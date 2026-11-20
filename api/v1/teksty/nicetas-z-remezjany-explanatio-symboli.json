@@ -1,0 +1,135 @@
+{
+  "formatVersion": 2,
+  "id": "nicetas-z-remezjany-explanatio-symboli",
+  "title": "Wykład Symbolu wiary",
+  "titleOriginal": "Explanatio Symboli",
+  "author": "Św. Niketas z Remezjany",
+  "authorOriginal": "Nicetas Remesianensis",
+  "era": "IV w.",
+  "yearWritten": "ok. 400",
+  "category": "patrystyka",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "J.-P. Migne, Patrologia Latina 52, Paris 1894; wersja cyfrowa: OpenGreekAndLatin (patrologia_latina-dev) (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 5 października 2026. Przekład z łaciny (wyd. J.-P. Migne, Patrologia Latina 52, Paris 1894, kol. 865–874 (tekst cyfrowy OGL patrologia_latina-dev)) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Krótki wykład Symbolu wiary dla kandydatów do chrztu, dawniej przypisywany Niketasowi z Akwilei; dziś uważa się go za część pouczeń Niketasa, biskupa Remezjany (ok. 400). Katecheta zaczyna od wyrzeczenia się nieprzyjaciela, jego aniołów i jego dzieł, a potem omawia kolejno artykuły Symbolu: Boga Ojca; Syna, który wcielił się naprawdę i cierpiał w ciele, nie w Bóstwie; Ducha Świętego; Kościół jako zgromadzenie wszystkich świętych od początku świata; odpuszczenie grzechów i zmartwychwstanie ciała. Symbol nazywa przymierzem zawartym z Panem i koroną z klejnotów zebranych z całego Pisma.",
+  "structureLabel": "14 paragrafów",
+  "structureLabelEn": "14 sections",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "Ten krótki wykład Symbolu wiary był przeznaczony dla kandydatów do chrztu. W *Patrologia Latina* J.-P. Migne’a jest wydrukowany jako dzieło Niketasa z Akwilei; dziś przypisuje się go Niketasowi, biskupowi Remezjany (ok. 400), jako część jego pouczeń dla przygotowujących się do chrztu.\nKatecheta zaczyna od wyrzeczenia się nieprzyjaciela, jego aniołów i jego dzieł, a potem omawia kolejno artykuły Symbolu. Bóg jest Ojcem wszechmogącym, niezrodzonym i niezmiennym, który przed wszystkimi wiekami zrodził z siebie Syna. Syn narodził się z Dziewicy i wcielił się naprawdę, a nie pozornie: jako człowiek jadł, spał i umarł, jako Bóg karmił tłumy, rozkazywał wichrom i wskrzeszał umarłych. Cierpiał nie w Bóstwie, lecz w ciele, pod Poncjuszem Piłatem, zmartwychwstał, wstąpił do nieba i przyjdzie sądzić żywych i umarłych. Duch Święty jest jeden, lecz bogaty w moce: ustanowił proroków, napełnił apostołów i uświęca wierzących w chrzcie. Kościół to zgromadzenie wszystkich świętych od początku świata, do którego należą także aniołowie; w nim osiąga się wspólnotę świętych, w chrzcie – odpuszczenie grzechów. Zmartwychwstanie ciała Niketas wyjaśnia obrazem ziarna pszenicy, które ożywa w ziemi zwilżone rosą. Przestrzega słuchaczy przed poganami, Żydami i heretykami, nazywa Symbol przymierzem zawartym z Panem i koroną z klejnotów zebranych z całego Pisma, a na koniec zachęca, by to wyznanie stale powracało w ich sercach.\nW Liturgii Godzin, w lekcjonarzu dwuletnim, czyta się fragmenty wykładu w piątek III tygodnia Wielkiego Postu i w XI Niedzielę zwykłą (rok I).\nPodstawą przekładu jest łaciński tekst z *Patrologia Latina* J.-P. Migne’a (t. 52), w wersji cyfrowej projektu OpenGreekAndLatin. Tekst ten pochodzi z automatycznego rozpoznawania druku; oczywiste zniekształcenia poprawiano bez zaznaczania. Nagłówki z numerami to paragrafy wydania (1–14). Artykuły Symbolu wyróżniono kursywą. Cytaty biblijne przełożono z łaciny Niketasa, więc brzmią czasem inaczej niż w polskich wydaniach Biblii; odsyłacze są według Biblii Tysiąclecia.\nTo nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Paragraf 1",
+      "content": "Kto wierzy w Chrystusa i idzie za Nim, gdy On prowadzi do prawdziwego życia – tak jak lud Izraela, idąc za Mojżeszem, wszedł do ziemi obiecanej – ten, ufny w przewodnictwo Chrystusa, wyrzeka się nieprzyjaciela[^1] i jego aniołów, i wszelkich praktyk magicznych, które są jego dziełem i działają przez aniołów szatana. Następnie wyrzeka się jego złych uczynków: kultu bożków, wróżb i przepowiedni, widowisk i teatrów[^2], rozpusty, pijaństwa, tańców i kłamstw. Te i inne sprawy węża krępują dusze ludzi i prowadzą do więzienia piekła. Uwalniając się więc od tego zła i odrzucając te kajdany za siebie, jakby ciskał je nieprzyjacielowi w twarz, człowiek wypowiada już szczerym głosem:",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "wyrzeka się nieprzyjaciela",
+          "text": "Migne drukuje ten wykład jako dzieło Niketasa z Akwilei; dziś przypisuje się go Niketasowi, biskupowi Remezjany (ok. 400). Kandydat do chrztu najpierw wyrzekał się szatana, jego aniołów i uczynków, a dopiero potem wypowiadał wyznanie wiary."
+        },
+        {
+          "n": 2,
+          "lemma": "widowisk i teatrów",
+          "text": "chodzi o widowiska cyrkowe, walki na arenie i przedstawienia teatralne, które w czasach autora wiązały się z kultem pogańskim i obyczajową rozwiązłością."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 2",
+      "content": "*Wierzę w Boga, Ojca wszechmogącego.* Słusznie wyznanie zaczyna się od wiary, bo tak wyraził to święty Paweł: „Sercem wierzy się dla sprawiedliwości, a ustami wyznaje się dla zbawienia” (Rz 10, 10). Wierzysz więc w Boga, Ojca wszechmogącego: w Boga niezrodzonego, który od nikogo nie pochodzi i od nikogo nie wziął początku; w Boga niewidzialnego, którego żadne cielesne oko nie zdoła zobaczyć; w Boga niepojętego, który wszystko ogarnia; w Boga niezmiennego, który nie zmienia się z biegiem czasu ani nie starzeje się z wiekiem, lecz zawsze jest ten sam; który nie zaczął żyć w czasie, lecz żyje zawsze i nie ma następcy; w Boga dobrego i sprawiedliwego, Stwórcę nieba i ziemi. Wyznajesz, że On jest Bogiem, ale musisz też wyznać, że ten sam Bóg jest Ojcem Syna. Nikt bowiem nie jest ojcem bez syna. Ojcem jest więc przez Syna, bo ma Syna, którego jest Ojcem. I to jest pobożne wyznanie wiary w Boga: wiedzieć, że On jest Bogiem, ale też poznać, że jest Ojcem – Ojcem swego żywego Słowa, swojej własnej Mocy i Mądrości. On przed wszystkimi wiekami, przed początkiem wszystkiego, przed jakimkolwiek czasem zrodził z siebie Syna: Duch zrodził Ducha, Bóg – Boga. W Nim zostało stworzone wszystko, co jest w niebiosach i co jest na ziemi, rzeczy widzialne i niewidzialne, jak uczy Paweł (Kol 1, 16), a potwierdza Jan: „Wszystko przez Niego się stało, a bez Niego nic się nie stało” (J 1, 3)."
+    },
+    {
+      "title": "Paragraf 3",
+      "content": "Wierząc więc w Boga Ojca, zaraz wyznasz, że wierzysz także *w Jego Syna, Jezusa Chrystusa*. On jest Synem Bożym, Jezusem Chrystusem. Imię Jezus w przekładzie z języka hebrajskiego znaczy Zbawiciel, Chrystus zaś jest określeniem godności królewskiej[^1]; jest więc On jakby zbawicielem i królem, jeden i ten sam Chrystus Jezus. On dla naszego zbawienia zstąpił od Ojca z nieba i przyjął ciało podobne do naszego. *Narodził się z Ducha Świętego i z Maryi Dziewicy* bez żadnego udziału mężczyzny: ciało z ciała zostało zrodzone mocą Ducha Świętego. Pozostając Bogiem, stał się człowiekiem, aby mógł ludziom przynieść zbawienie i przez to, że Go widzieli, i przez swoją naukę. Ludzie bowiem nie mogliby inaczej znieść Bóstwa, gdyby nie stało się ono widzialne przez przyjęcie ciała.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "określeniem godności królewskiej",
+          "text": "greckie słowo „Chrystus”, podobnie jak hebrajskie „Mesjasz”, znaczy „Namaszczony”; w Izraelu namaszczano królów, stąd autor widzi w tym imieniu tytuł królewski."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 4",
+      "content": "Narodził się więc ze świętej i nieskalanej Dziewicy, aby dać nam początek świętego narodzenia. Narodził się zgodnie z tym, co wcześniej zapowiedział prorok: „Oto Dziewica pocznie w łonie i porodzi Syna, a nazwą Go imieniem Emmanuel, co się tłumaczy: Bóg z nami” (Iz 7, 14; Mt 1, 23). Wierz więc, że Ten, który narodził się z Dziewicy, jest Bogiem z nami: Bogiem zrodzonym przed wiekami z Ojca, człowiekiem narodzonym z Dziewicy dla ludzi. Wcielił się naprawdę, a nie pozornie, jak twierdzą niektórzy błądzący heretycy. Wstydząc się tajemnicy Boga, mówią oni, że wcielenie Pana dokonało się jako zjawa: że to, co widziano, nie istniało naprawdę, lecz tylko zwodziło ludzkie oczy. Jakże dalekie jest to od prawdy Bożej! Jeśli bowiem wcielenie jest fałszywe, fałszywe będzie także zbawienie ludzi. A jeśli zbawienie w Chrystusie jest prawdziwe, to równie prawdziwe jest wcielenie. W Nim istnieje jedno i drugie: człowiek – to, co było widać; Bóg – to, czego nie było widać. Jadł jako człowiek, a pięcioma chlebami nakarmił pięć tysięcy ludzi, bo jest Bogiem. Spał w łodzi jako człowiek, ale rozkazywał wichrom i morzu, bo jest Bogiem. Jako człowiek dał przybić swoje ręce do krzyża, ale łotrowi, który Go wyznał, dał raj, bo jest Bogiem. Wreszcie jako człowiek przyjął śmierć, złożywszy na krótko ciało, ale czterodniowego zmarłego wskrzesił z grobu, bo jest Bogiem. Trzeba więc wierzyć, że Chrystus jest jednym i drugim: Bogiem i człowiekiem. Jako człowieka poznaje się Go bowiem po cierpieniach, a jako Boga objawiają Go Boskie dzieła. Masz więc czym odeprzeć nauczycieli fałszu. Jeśli ktoś będzie próbował szeptać ci do ucha, że Chrystus był tylko człowiekiem, powiedz: „Stał się człowiekiem, jak to zapowiedziano. Ja zaś poznałem Go już z cudów i z Jego własnych słów”. Sam bowiem Zbawiciel powiedział do Żydów: „Jeśli nie chcecie wierzyć Mnie, wierzcie przynajmniej dziełom. I poznajcie, że Ja jestem w Ojcu, a Ojciec we Mnie” (por. J 10, 38)."
+    },
+    {
+      "title": "Paragraf 5",
+      "content": "Następnie masz uwierzyć w mękę Pańską i wyznać, że Chrystus cierpiał i został ukrzyżowany przez Żydów, tak jak zapowiedzieli prorocy. Uważaj, abyś nie wstydził się męki twojego Pana. Gdyby niewiara Żydów albo głupota pogan chciała bluźnić przeciw wspaniałemu krzyżowi Chrystusa, pamiętaj zawsze o słowach Pana: „Kto Mnie wyzna przed ludźmi, tego i Ja wyznam przed moim Ojcem, który jest w niebie” (Mt 10, 32). Zresztą nie masz się czego wstydzić, jeśli zrozumiesz, na czym polega tajemnica cierpienia Chrystusa. Cierpiał nie w Bóstwie, lecz w ciele, Bóg bowiem jest zawsze niecierpiętliwy. Cierpiał zaś w ciele, jak uczy Apostoł (1 P 4, 1), aby z Jego rany przyszło zbawienie dla rodzaju ludzkiego. Tak też zapowiedział prorok Izajasz: „On – mówi – cierpiał za nasze grzechy i Jego raną wszyscy zostaliśmy uzdrowieni” (por. Iz 53, 5). Chrystus cierpiał bowiem z powodu naszego grzechu, abyśmy otrzymali w darze sprawiedliwość. *Cierpiał* więc *pod Poncjuszem Piłatem*. Wskazuje się tu czas, gdy Poncjusz Piłat był namiestnikiem Syrii i Palestyny. Dodaje się to zaś z rozwagą, ponieważ niektórzy heretycy, zwiedzeni podstępami demonów, rozprawiają o różnych chrystusach. Ty więc zostajesz pouczony także o czasie męki, abyś jako Chrystusa wyznawał Tego, który naprawdę cierpiał pod Poncjuszem Piłatem dla zbawienia świata, i nie twierdził, że cierpiał ktoś inny. *Umarł* zaś, aby znieść prawa śmierci."
+    },
+    {
+      "title": "Paragraf 6",
+      "content": "*Trzeciego dnia zmartwychwstał* żywy, jak mówi prorok: „wolny między umarłymi” (Ps 88, 6). Chrystus nie mógł być zatrzymany przez śmierć (por. Dz 2, 24), On, który ma całą władzę nad śmiercią i życiem (por. J 10, 18). *Wstąpił do nieba*, skąd też zstąpił, bo „nikt – jak sam mówi – nie wstąpił do nieba, oprócz Tego, który z nieba zstąpił, Syna Człowieczego, który był w niebie” (J 3, 13). *Siedzi po prawicy Ojca*, zgodnie z tym, co w psalmach Dawida powiedziano w imieniu Boga Ojca do Syna: „Siądź po mojej prawicy, aż położę Twoich nieprzyjaciół jako podnóżek pod Twoje stopy” (Ps 110, 1). *Stamtąd przyjdzie sądzić żywych i umarłych.* Wierz, że ten sam Chrystus, nasz Pan, przyjdzie z aniołami i ich zastępami, aby sądzić zarówno żywych, jak i dawno zmarłych, by oddać każdemu według jego czynów (por. Mt 16, 27): to znaczy, aby sprawiedliwych przeznaczyć do życia wiecznego, a bezbożnych poddać wiecznej karze."
+    },
+    {
+      "title": "Paragraf 7",
+      "content": "Wierzysz także *w Ducha Świętego*. Ten Duch Święty jest jeden i wszystko uświęca. On pochodzi od Ojca, On jedyny przenika tajemnice i głębokości Boga (por. 1 Kor 2, 10), On w postaci gołębicy zstąpił z nieba na Chrystusa. Ten Duch Święty jest wprawdzie jeden, ale wieloraki w swoich mocach i działaniach. On rozdziela każdemu dary łask, jak chce (por. 1 Kor 12, 11). On ustanowił proroków, On napełnił apostołów i On w chwili chrztu uświęca dusze i ciała wierzących. Bez Jego działania żadne stworzenie nie może dojść do wieczności, a w Jego chwałę pragną wejrzeć nawet aniołowie (por. 1 P 1, 12). On także swoim majestatem uświęca Trony i Panowania, i wszystkie Moce niebios. Kto zbluźni przeciw temu Duchowi Świętemu, nie dostąpi odpuszczenia ani w tym świecie, ani w przyszłym, jak oznajmił sam Pan (por. Mt 12, 32)."
+    },
+    {
+      "title": "Paragraf 8",
+      "content": "Tę wiarę w Trójcę, bracia, utwierdźcie w waszych sercach, wierząc w jednego Boga, Ojca wszechmogącego, i w Jego Syna, Jezusa Chrystusa, naszego Pana, i w Ducha Świętego, prawdziwe światło i Uświęciciela dusz. On jest zadatkiem naszego dziedzictwa (Ef 1, 14); On, jeśli będziemy w Niego wpatrzeni, wprowadzi nas we wszelką prawdę (por. J 16, 13) i sprawi, że złączymy się z mieszkańcami nieba. Tę bowiem regułę wiary apostołowie otrzymali od Pana: aby wszystkie narody, które uwierzą, chrzcili w imię Ojca i Syna, i Ducha Świętego (por. Mt 28, 19). Niech ta wiara trwa w was. Strzeżcie tego depozytu, najmilsi, unikając bezbożnych nowinek słownych i sprzeciwów zwodniczej wiedzy (por. 1 Tm 6, 20)."
+    },
+    {
+      "title": "Paragraf 9",
+      "content": "Jeśli poganie namawiają cię, abyś znów czcił wielu ojców, ty trzymaj się swego błogosławionego wyznania, bo wyznałeś jednego Boga Ojca. Nawet natura nie pozwala, aby jeden człowiek miał wielu ojców. Jeśli Żyd namawia cię, abyś nie wierzył, że Chrystus jest Synem Bożym, niech będzie dla ciebie jak nieprzyjaciel: albo z nim walcz, jeśli tak dobrze znasz Pisma, albo przynajmniej go unikaj, jeśli brak ci w tym wprawy. Jeśli jakiś heretyk pod chrześcijańskim imieniem uczy cię, że Chrystus jest stworzeniem, albo przekonuje, że Duch Święty nie ma udziału w chwale Ojca i Syna, niech będzie dla ciebie jak poganin i celnik (por. Mt 18, 17), bo prowadzi cię do bałwochwalstwa, kiedy namawia, abyś czcił stworzenie. A gdy usiłuje usidlić cię pokrętnymi pytaniami, schroń się za murem swojej wiary i mów za Apostołem: „Zostałem obmyty, zostałem uświęcony, zostałem usprawiedliwiony w imię naszego Pana Jezusa Chrystusa i w Duchu mojego Boga” (por. 1 Kor 6, 11). Nie wyprę się niczego z tego wyznania Trójcy, abym nie wyrządził szkody swemu zbawieniu i nie uszczuplił wiary."
+    },
+    {
+      "title": "Paragraf 10",
+      "content": "Po wyznaniu błogosławionej Trójcy wyznajesz już, że wierzysz w *święty Kościół powszechny*. Czymże jest Kościół, jeśli nie zgromadzeniem wszystkich świętych? Od początku świata bowiem czy to patriarchowie – Abraham, Izaak i Jakub – czy prorocy, czy apostołowie, czy męczennicy, czy inni sprawiedliwi, którzy byli, są i będą, stanowią jeden Kościół. Uświęceni jedną wiarą i jednym sposobem życia, naznaczeni pieczęcią jednego Ducha, stali się jednym ciałem, a Głową tego ciała jest Chrystus, jak się głosi i jak jest napisane (Kol 1, 18). Powiem jeszcze więcej: także aniołowie, także Moce i Potęgi niebieskie łączą się w tym jednym Kościele. Apostoł uczy nas bowiem, że w Chrystusie zostało pojednane wszystko, nie tylko to, co na ziemi, ale i to, co w niebie (por. Kol 1, 20). Wierz więc, że w tym jednym Kościele osiągniesz *wspólnotę świętych*. Wiedz, że jest to jeden Kościół powszechny, ustanowiony na całym świecie; masz mocno trwać we wspólnocie z nim. Są wprawdzie także inne, fałszywe kościoły, ale ty nie masz z nimi nic wspólnego: na przykład kościoły manichejczyków, katafrygów, marcjonitów[^1] czy innych heretyków lub schizmatyków. Te kościoły przestają już bowiem być święte, ponieważ zwiedzione naukami demonów inaczej wierzą i inaczej postępują, niż nakazał Chrystus Pan i niż przekazali apostołowie. Następnie wierzysz w *odpuszczenie grzechów*. Jest to bowiem łaska, dzięki której ci, którzy wierzą i wyznają, że Chrystus jest Bogiem, otrzymują przez chrzest odpuszczenie wszystkich swoich grzechów. Dlatego chrzest nazywa się także odrodzeniem, bo człowiek staje się przez niego bardziej niewinny i czysty niż wtedy, gdy rodzi się z łona swojej matki. W dalszej kolejności wierzysz także w *zmartwychwstanie* twojego *ciała* i w *życie wieczne*. Doprawdy, jeśli w to nie wierzysz, na próżno wierzysz w Boga. Wszystko bowiem, w co wierzymy, wierzymy ze względu na nasze zmartwychwstanie. W przeciwnym razie, „jeśli tylko w tym życiu pokładamy nadzieję w Chrystusie, naprawdę – jak mówi Apostoł – jesteśmy bardziej godni politowania niż wszyscy ludzie” (1 Kor 15, 19). Przecież Chrystus przyjął ludzkie ciało właśnie po to, aby naszej śmiertelnej naturze dać udział w życiu wiecznym.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "manichejczyków, katafrygów, marcjonitów",
+          "text": "manichejczycy wyznawali naukę Persa Maniego o dwóch odwiecznych zasadach, dobrej i złej; katafrygowie, czyli montaniści, pochodzili z Frygii i głosili nowe proroctwa swoich założycieli; marcjonici za Marcjonem przeciwstawiali Boga Starego Testamentu Bogu objawionemu przez Chrystusa."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 11",
+      "content": "Wielu jest wprawdzie heretyków, którzy wypaczają wiarę w zmartwychwstanie: przyznają zbawienie jedynie duszy, a zaprzeczają zmartwychwstaniu ciała. Ale ty, który wierzysz w Chrystusa, wyznajesz zmartwychwstanie swojego ciała. „Po to bowiem Chrystus umarł i zmartwychwstał, aby panować zarówno nad żywymi, jak i nad umarłymi” (Rz 14, 9). I nie wierzysz w to na próżno, masz bowiem godnych zaufania świadków. Posłuchaj proroka Izajasza, który jasno to zapowiada: „Powstaną umarli i zmartwychwstaną ci, którzy są w grobach, i zostaną wskrzeszeni ci, którzy są w ziemi” (Iz 26, 19). Masz też samego Pana proroków, który obiecuje w Ewangelii: „Ja jestem zmartwychwstaniem i życiem; kto wierzy we Mnie, choćby umarł, będzie żył” (J 11, 25). I w innym miejscu: „Zaprawdę, powiadam wam: nadchodzi godzina, gdy umarli, którzy są w grobach, usłyszą głos Syna Bożego i powstaną: ci, którzy czynili dobro – na zmartwychwstanie życia, ci zaś, którzy czynili zło – na zmartwychwstanie sądu” (J 5, 28–29). Masz apostoła Pawła, który stanowczo twierdzi: „Trzeba, aby to, co zniszczalne, przyoblekło się w niezniszczalność, a to, co śmiertelne, przyoblekło się w nieśmiertelność” (1 Kor 15, 53). Wiedzcie, że składamy się z dwóch substancji, to jest z ciała i z duszy. Ciało jest śmiertelne, dusza zaś nieśmiertelna. Kiedy człowiek odchodzi z tego życia, nie umiera dusza: ona odchodzi, a umiera tylko ciało. Gdy ciało rozkłada się w ziemi, dusza, stosownie do swoich zasług, zostaje zachowana albo w miejscu światła, albo w miejscu ciemności. W dniu zaś, gdy Pan przyjdzie z nieba ze swoimi świętymi aniołami, wszyscy zostaną wskrzeszeni, dusze powrócą do ciał i nastąpi sprawiedliwe oddzielenie dobrych od złych. Wtedy „sprawiedliwi zajaśnieją jak słońce w królestwie swego Ojca” (Mt 13, 43), bezbożni zaś i nieprawi pójdą w ciemności piekła, „gdzie będzie płacz oczu i zgrzytanie zębów” (por. Mt 8, 12), jak jest napisane."
+    },
+    {
+      "title": "Paragraf 12",
+      "content": "Abyś zaś nie wątpił w zmartwychwstanie ciała, weź choćby jeden przykład z rzeczy tego świata, jak uczy Apostoł (por. 1 Kor 15, 36). Oto ziarno pszenicy, martwe i suche, zostaje zasiane w ziemi; zwilżone rosą z nieba, gdy się rozłoży, dopiero wtedy ożywa i powstaje. Sądzę, że Ten, który dla człowieka wskrzesza ziarno pszenicy, będzie mógł wskrzesić samego człowieka zasianego w ziemi; co więcej, i może, i chce. Jak bowiem ziarno ożywia deszcz, tak ciało ma zostać ożywione rosą Ducha, jak woła Izajasz do Chrystusa: „Rosa bowiem, która od Ciebie pochodzi, jest dla nich uzdrowieniem”[^1] (Iz 26, 19). Prawdziwie uzdrowieniem, bo wskrzeszone ciała świętych nie lękają się już śmierci. Ci bowiem, którzy na tym świecie żyli według przykazań Chrystusa i Jego sprawiedliwych nakazów, będą żyć z Chrystusem w niebie. To jest owo życie wieczne i szczęśliwe, w które wierzysz; to owoc całej wiary i dobrego postępowania; to nadzieja, dla której się rodzimy, wierzymy i odradzamy. Dla niej prorocy, apostołowie i męczennicy zarówno znosili niezmierne trudy, jak i z radością przyjmowali śmierć. Tego życia nie będzie miał poganin ani nie posiądzie go niewierzący Żyd, ale też nie chrześcijanin, który służy wadom i występkom, bo zostało ono przygotowane jedynie dla wiernych, którzy żyją w czystości.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "„Rosa bowiem, która od Ciebie pochodzi, jest dla nich uzdrowieniem”",
+          "text": "Niketas cytuje Izajasza, podobnie jak wcześniejsze słowa tego wersetu w § 11, według dawnego przekładu łacińskiego opartego na greckiej Septuagincie; Wulgata św. Hieronima ma w tym miejscu inne brzmienie."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 13",
+      "content": "Skoro tak jest, najmilsi, trwajcie w tym, czego się nauczyliście i co zostało wam przekazane (por. 2 Tm 3, 14). Zachowujcie zawsze przymierze, które zawarliście z Panem, to jest ten Symbol, który wyznajecie wobec aniołów i ludzi[^1]. Słów jest w nim wprawdzie niewiele, ale zawierają wszystkie tajemnice. Zebrano je bowiem dla zwięzłości z całego Pisma niczym drogocenne klejnoty ułożone w jednej koronie[^2]. Uczyniono tak, aby wierzący mieli wiedzę zbawienną, która im wystarcza, skoro wielu z nich nie umie czytać, a ci, którzy umieją, pochłonięci sprawami tego świata, nie mogą czytać Pisma.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "wyznajecie wobec aniołów i ludzi",
+          "text": "w starożytnym Kościele kandydaci do chrztu otrzymywali tekst Symbolu ustnie, uczyli się go na pamięć i przed chrztem wyznawali go publicznie wobec wspólnoty."
+        },
+        {
+          "n": 2,
+          "lemma": "klejnoty ułożone w jednej koronie",
+          "text": "obraz Symbolu: krótkie artykuły wiary zostały wybrane z całego Pisma jak najcenniejsze kamienie i połączone w jedną całość, którą łatwo zachować w pamięci."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 14",
+      "content": "Tak więc, najmilsi, czy siedzicie, czy pracujecie, czy śpicie, czy czuwacie, niech to zbawienne wyznanie nieustannie powraca w waszych sercach. Niech wasza myśl będzie zawsze w niebie, nadzieja – w zmartwychwstaniu, pragnienie – w obietnicy. Krzyż Chrystusa i Jego chwalebną mękę nieście z ufnością przed sobą. A ilekroć nieprzyjaciel będzie drażnił twój umysł strachem, chciwością albo gniewem, odpowiedz mu groźnie: „Wyrzekłem się i wyrzekam się ciebie[^1], a także twoich dzieł i twoich aniołów, bo uwierzyłem Bogu żywemu i Jego Chrystusowi; naznaczony pieczęcią Jego Ducha, nauczyłem się już nie lękać nawet śmierci”. Tak będzie was chroniła ręka Boga, tak Duch Chrystusa będzie strzegł waszego świętego wejścia, odtąd i na wieki (por. Ps 121, 8), gdy rozmyślając o Chrystusie, będziecie mówić jedni do drugich: „Bracia, czy czuwamy, czy śpimy, razem z Panem żyjmy” (por. 1 Tes 5, 10). Jemu chwała na wieki wieków. Amen.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Wyrzekłem się i wyrzekam się ciebie",
+          "text": "nawiązanie do wyrzeczenia się szatana, jego aniołów i dzieł przed wyznaniem wiary (§ 1); ochrzczony ma ponawiać tę formułę przy każdej pokusie."
+        }
+      ]
+    }
+  ]
+}

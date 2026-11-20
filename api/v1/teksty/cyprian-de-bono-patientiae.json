@@ -1,0 +1,219 @@
+{
+  "formatVersion": 2,
+  "id": "cyprian-de-bono-patientiae",
+  "title": "O dobrodziejstwie cierpliwości",
+  "titleOriginal": "De bono patientiae",
+  "author": "Św. Cyprian z Kartaginy",
+  "authorOriginal": "Thascius Caecilius Cyprianus",
+  "era": "III w.",
+  "yearWritten": "ok. 256",
+  "category": "patrystyka",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "W. Hartel, S. Thasci Caecili Cypriani opera omnia I (CSEL 3.1), Wien 1868; wersja cyfrowa: OpenGreekAndLatin (csel-dev) (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 5 października 2026. Przekład z łaciny (wyd. W. Hartel, S. Thasci Caecili Cypriani opera omnia I (CSEL 3.1), Wien 1868) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Traktat Cypriana, biskupa Kartaginy, napisany ok. 256 roku, w czasie sporu z biskupem Rzymu Stefanem o ważność chrztu udzielanego przez heretyków. Cyprian uczy, że prawdziwa cierpliwość pochodzi od Boga, który znosi bluźnierców i bałwochwalców i czeka na ich nawrócenie, i że Chrystus okazał ją w całym życiu, a przede wszystkim w męce. Przywołuje przykłady sprawiedliwych od Abla do Hioba i Tobiasza, wywodzi niecierpliwość od diabła i Adama i pokazuje, że cierpliwość strzeże wiary, nadziei i miłości, pomaga znosić choroby i prześladowania i rodzi męczenników.",
+  "structureLabel": "24 rozdziały",
+  "structureLabelEn": "24 chapters",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "Cyprian, biskup Kartaginy, zginął śmiercią męczeńską w 258 roku. Traktat *O dobrodziejstwie cierpliwości* napisał około 256 roku, w czasie sporu z biskupem Rzymu Stefanem o ważność chrztu udzielanego przez heretyków. Zwraca się w nim do „najmilszych braci”, a pisze językiem kaznodziei, z mnóstwem cytatów z Pisma.\nCyprian zaczyna od tego, że cierpliwości potrzeba już do samego słuchania. Filozofowie też twierdzą, że do niej dążą, ale ich cierpliwość jest równie fałszywa jak ich mądrość; prawdziwa cierpliwość pochodzi od Boga. Bóg znosi bluźnierców i bałwochwalców, zsyła słońce i deszcz na dobrych i złych i czeka na nawrócenie. Chrystus okazał cierpliwość w całym życiu, a przede wszystkim w męce: znosił zdrajcę, oskarżycieli i oprawców, w milczeniu dał się prowadzić na krzyż, a nawet swoich przeciwników i bluźnierców, jeśli czynią pokutę, dopuszcza do przebaczenia. Zapowiadali ją patriarchowie, prorocy i sprawiedliwi: Abel, Abraham, Jakub, Józef, Mojżesz, Dawid, który oszczędził Saula, Hiob i Tobiasz. Niecierpliwość zaczęła się od diabła i od Adama; z niej Kain zabił brata, Ezaw sprzedał pierworództwo, a lud żydowski, nie mogąc się doczekać powrotu Mojżesza, odstąpił od Boga. Cierpliwość strzeże wiary, nadziei i miłości, czystości dziewic i wdów, pomaga znosić choroby, straty i prześladowania i rodzi męczenników. Dlatego chrześcijanin nie szuka zemsty, lecz czeka na sąd Pana, który jest blisko.\nW Liturgii Godzin czyta się rozdziały 13 i 15 w sobotę I tygodnia Adwentu; w lekcjonarzu dwuletnim także rozdziały 3–7 w Wielkim Poście roku II i rozdziały 3–4 w piątek XXVII tygodnia zwykłego roku I.\nPodstawą przekładu jest krytyczne wydanie łacińskie W. Hartla (CSEL 3.1, Wien 1868) w wersji cyfrowej projektu OpenGreekAndLatin. Nagłówki z numerami oznaczają rozdziały wydania (1–24). Cytaty biblijne przełożono z łaciny Cypriana, który korzystał z dawnego przekładu łacińskiego sprzed Wulgaty, więc brzmią czasem inaczej niż w polskich wydaniach Biblii; odsyłacze i numeracja psalmów są według Biblii Tysiąclecia.\nTo nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Rozdział 1",
+      "content": "Mam mówić, najmilsi bracia, o cierpliwości[^1] i głosić jej pożytki i korzyści. Od czegóż więc lepiej mógłbym zacząć niż od tego, że – jak widzę – także teraz cierpliwość jest wam potrzebna do słuchania, tak że bez cierpliwości nie moglibyście nawet słuchać i uczyć się tego, co teraz słyszycie? Zbawienne słowo i nauka zostają bowiem skutecznie przyswojone dopiero wtedy, gdy tego, co się mówi, słucha się cierpliwie. I nie znajduję, najmilsi bracia, wśród innych dróg niebieskiego pouczenia, którymi podąża wspólnota naszej nadziei i wiary, aby osiągnąć nagrody dane przez Boga, niczego bardziej pożytecznego dla życia ani większego dla chwały niż to, byśmy – my, którzy w posłuszeństwie bojaźni i oddania opieramy się na przykazaniach Pańskich – strzegli cierpliwości przede wszystkim i z całą pilnością.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "o cierpliwości",
+          "text": "Cyprian pisał ten traktat ok. 256 r., w czasie sporu z biskupem Rzymu Stefanem o ważność chrztu udzielanego przez heretyków; wezwanie do cierpliwości wiąże się także z tym sporem."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 2",
+      "content": "Także filozofowie[^1] twierdzą, że do niej dążą, lecz cierpliwość jest u nich tak samo fałszywa, jak fałszywa jest ich mądrość. Skądże bowiem mógłby być mądry albo cierpliwy ten, kto nie zna ani mądrości, ani cierpliwości Boga? Przecież sam Bóg upomina tych, którzy wydają się sobie mądrzy na tym świecie, i mówi: „Zniszczę mądrość mądrych i odrzucę roztropność roztropnych” (1 Kor 1, 19). Także błogosławiony apostoł Paweł, pełen Ducha Świętego i posłany, by powoływać i kształtować pogan, ostrzega i poucza, mówiąc: „Uważajcie, aby nikt was nie złupił przez filozofię i próżne oszustwo według ludzkiej tradycji, według żywiołów świata, a nie według Chrystusa, ponieważ w Nim mieszka cała pełnia Bóstwa” (Kol 2, 8–9). A w innym miejscu mówi: „Niech nikt się nie łudzi. Jeśli ktoś spośród was uważa się za mądrego, niech stanie się głupim dla tego świata, aby stać się mądrym. Mądrość bowiem tego świata jest głupstwem u Boga. Napisano bowiem: «On chwyta mądrych w ich przebiegłości». I znowu: «Bóg zna myśli mędrców, wie, że są głupie»” (1 Kor 3, 18–20). Jeśli więc nie ma tam prawdziwej mądrości, nie może tam być i prawdziwej cierpliwości. Jeśli bowiem cierpliwy jest ten, kto jest pokorny i cichy, a widzimy, że filozofowie nie są ani pokorni, ani cisi, lecz bardzo z siebie zadowoleni i właśnie przez to, że podobają się sobie, nie podobają się Bogu, to jasne, że nie ma cierpliwości tam, gdzie panuje zuchwała śmiałość udawanej wolności i bezwstydne popisywanie się odsłoniętą, na wpół nagą piersią.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "filozofowie",
+          "text": "pogańscy mędrcy, zwłaszcza stoicy i cynicy, którzy cierpliwe znoszenie przeciwności uważali za znak mądrości. Odsłonięta pierś to aluzja do stroju cyników, noszących płaszcz na nagim ciele."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 3",
+      "content": "My natomiast, najmilsi bracia, którzy jesteśmy filozofami nie w słowach, lecz w czynach, którzy okazujemy mądrość nie strojem, lecz prawdą, którzy wolimy świadomość cnót niż chełpienie się nimi, którzy nie mówimy o rzeczach wielkich, lecz nimi żyjemy, okazujmy jako słudzy i czciciele Boga w duchowej służbie cierpliwość, której uczymy się z niebieskich pouczeń. Tę cnotę mamy bowiem wspólną z Bogiem. Od Niego cierpliwość się zaczyna, od Niego jej blask i godność biorą początek. Źródło i wielkość cierpliwości pochodzą od Boga jako od jej Twórcy. Człowiek powinien miłować to, co drogie jest Bogu; Boski majestat zaleca dobro, które sam miłuje. Jeśli Bóg jest dla nas Panem i Ojcem, dążmy do cierpliwości Tego, który jest zarazem Panem i Ojcem, ponieważ słudzy powinni być posłuszni, a synom nie przystoi wyrodnieć."
+    },
+    {
+      "title": "Rozdział 4",
+      "content": "Jakaż zaś i jak wielka jest cierpliwość w Bogu! Ludzie na zniewagę Jego majestatu i czci wznieśli bezbożne świątynie, ulepione z ziemskiej materii podobizny i świętokradcze obrzędy, a On, znosząc to z największą cierpliwością, sprawia, że nad dobrymi i złymi jednakowo rodzi się dzień i wschodzi światło słońca. A gdy zrasza ziemię deszczami, nikt nie jest wyłączony z Jego dobrodziejstw: sprawiedliwym i niesprawiedliwym zsyła deszcze tak samo, bez różnicy (por. Mt 5, 45). Widzimy, że z niezmienną i jednakową dla wszystkich cierpliwością, na skinienie Boga, winnym i niewinnym, pobożnym i bezbożnym, wdzięcznym i niewdzięcznym służą pory roku, usługują żywioły, wieją wiatry, płyną źródła, rosną obfite żniwa, dojrzewają owoce winnic, drzewa obfitują w owoce, gaje okrywają się liśćmi, łąki kwitną. I choć Bóg bywa drażniony częstymi, a nawet nieustannymi zniewagami, powściąga swoje oburzenie i cierpliwie czeka na raz wyznaczony dzień odpłaty. Choć ma pomstę w swojej mocy, woli długo zachowywać cierpliwość, znosząc łaskawie i odwlekając, aby – jeśli to możliwe – długo przeciągana złość kiedyś się odmieniła, a człowiek, który tarzał się w zarazie błędów i zbrodni, choćby późno nawrócił się do Boga. On sam bowiem upomina i mówi: „Nie chcę śmierci umierającego, lecz raczej tego, żeby się nawrócił i żył” (por. Ez 18, 32; 33, 11). I znowu: „Nawróćcie się do Pana, Boga waszego, bo jest miłosierny i łaskawy, cierpliwy i wielki w zmiłowaniu, i odwołuje wyrok zapowiadający nieszczęścia” (Jl 2, 13). Przypomina o tym błogosławiony apostoł Paweł, kiedy, wzywając grzesznika do pokuty, przedstawia mu to i mówi: „Czy gardzisz bogactwem Jego dobroci, wyrozumiałości i cierpliwości, nie wiedząc, że cierpliwość i dobroć Boga prowadzi cię do pokuty? Ty zaś przez swoją zatwardziałość i serce niezdolne do pokuty gromadzisz sobie gniew na dzień gniewu i objawienia sprawiedliwego sądu Boga, który odda każdemu według jego uczynków” (Rz 2, 4–6). Nazwał sąd Boży sprawiedliwym, ponieważ jest późny, ponieważ odwleka się go bardzo długo, aby długa cierpliwość Boża zatroszczyła się o życie człowieka. Kara spada na bezbożnego i grzesznika dopiero wtedy, gdy pokuta za grzech nie może mu już pomóc."
+    },
+    {
+      "title": "Rozdział 5",
+      "content": "Abyśmy zaś mogli pełniej zrozumieć, najmilsi bracia, że cierpliwość jest przymiotem Boga i że każdy, kto jest łagodny, cierpliwy i cichy, naśladuje Boga Ojca, przypomnijmy, że Pan, dając w swojej Ewangelii przykazania prowadzące do zbawienia i przekazując Boże pouczenia, by wychować uczniów ku doskonałości, oznajmił i powiedział: „Słyszeliście, że powiedziano: «Będziesz miłował swego bliźniego, a nienawidził swego nieprzyjaciela». A Ja wam mówię: Miłujcie waszych nieprzyjaciół i módlcie się za tych, którzy was prześladują, abyście byli synami waszego Ojca, który jest w niebie, który sprawia, że Jego słońce wschodzi nad dobrymi i złymi, i zsyła deszcz na sprawiedliwych i niesprawiedliwych. Jeśli bowiem miłujecie tych, którzy was miłują, jaką będziecie mieli nagrodę? Czyż i celnicy tak nie czynią? A jeśli pozdrawiacie tylko waszych braci, cóż czynicie więcej? Czyż i poganie tego samego nie czynią? Bądźcie więc wy doskonali, jak doskonały jest wasz Ojciec niebieski” (Mt 5, 43–48). Tak, jak powiedział, stają się doskonałymi synowie Boży; tak, jak pokazał i nauczył, osiągają pełnię ci, którzy zostali odnowieni przez niebieskie narodzenie: jeśli trwa w nas cierpliwość Boga Ojca, jeśli Boże podobieństwo, które Adam utracił przez grzech, ujawnia się i jaśnieje w naszych czynach. Jakaż to chwała stać się podobnym do Boga! Jakie i jak wielkie szczęście mieć w swoich cnotach to, co może się równać z tym, za co wielbimy Boga!"
+    },
+    {
+      "title": "Rozdział 6",
+      "content": "A nie tylko słowami tego nauczał, najmilsi bracia, Jezus Chrystus, nasz Pan i Bóg, lecz wypełnił to także czynami. On, który powiedział, że po to zstąpił, aby pełnić wolę Ojca (por. J 6, 38), wśród innych cudownych dzieł mocy, w których ukazał znaki Bożego majestatu, zachował także w nieustannym znoszeniu cierpliwość Ojca. Toteż całe Jego działanie od samego przyjścia naznaczone jest towarzyszącą Mu cierpliwością. Najpierw, zstępując z niebieskich wyżyn na ziemię, Syn Boży nie gardzi przyobleczeniem się w ludzkie ciało i choć sam nie był grzesznikiem, dźwiga cudze grzechy. Złożywszy na ten czas nieśmiertelność, godzi się stać śmiertelnym, aby On, niewinny, zginął dla zbawienia winnych. Pan zostaje ochrzczony przez sługę, a Ten, który miał dać odpuszczenie grzechów, nie wzdraga się obmyć swego ciała w kąpieli odrodzenia. Przez czterdzieści dni pości Ten, przez którego inni bywają nasyceni; łaknie i odczuwa głód, aby ci, którzy cierpieli głód słowa i łaski, zostali nasyceni chlebem z nieba. Staje do walki z diabłem, który Go kusi, i poprzestając na tym, że pokonał nieprzyjaciela, nie posuwa się dalej niż do słów. Uczniom przewodził nie jak niewolnikom, z władzą pana, lecz dobrotliwy i łagodny miłował ich braterską miłością. Raczył nawet umyć stopy apostołom, aby – skoro Pan jest taki wobec sług – swoim przykładem pouczyć, jaki powinien być współsługa wobec towarzyszy i równych sobie. Nie trzeba się dziwić, że taki był wobec posłusznych Ten, który z długą cierpliwością zdołał znosić Judasza aż do końca: spożywać posiłek z nieprzyjacielem, znać wroga we własnym domu i nie ujawniać go, nie odrzucić pocałunku zdrajcy. A jak wielka była Jego równowaga ducha w znoszeniu Żydów i jak wielka cierpliwość: niewierzących nakłaniać do wiary przekonywaniem, niewdzięcznych otaczać życzliwą posługą, sprzeciwiającym się odpowiadać łagodnie, pysznych znosić łaskawie, prześladowcom pokornie ustępować, a zabójców proroków, zawsze zbuntowanych przeciw Bogu, aż do godziny krzyża i męki pragnąć zgromadzić (por. Mt 23, 37)."
+    },
+    {
+      "title": "Rozdział 7",
+      "content": "W samej zaś męce i na krzyżu, zanim doszło do okrutnej śmierci i przelania krwi, jakich obelg i zniewag cierpliwie wysłuchał, jakie szyderstwa i urągania zniósł! Przyjmował plwociny szydzących On, który niewiele wcześniej swoją śliną ukształtował oczy niewidomego (por. J 9, 6); znosił biczowanie Ten, w którego imię Jego słudzy biczują dziś diabła i jego aniołów; koronowano cierniem Tego, który wieńczy męczenników nieprzemijającymi kwiatami; bito dłońmi w twarz Tego, który zwycięzcom daje prawdziwe palmy[^1]; obdzierano z ziemskiej szaty Tego, który innych przyodziewa w szatę nieśmiertelności; karmiono żółcią Tego, który dał pokarm niebieski; pojono octem Tego, który podał nam zbawienny kielich. On, niewinny, On, sprawiedliwy, a raczej sama Niewinność i sama Sprawiedliwość, zostaje zaliczony do złoczyńców (por. Iz 53, 12), prawda zostaje przytłoczona fałszywymi świadectwami, sądzony jest Ten, który będzie sądził, a Słowo Boże w milczeniu prowadzone jest na krzyż (por. Iz 53, 7). A gdy przy krzyżu Pana gwiazdy pogrążają się w zamęcie, żywioły zostają wstrząśnięte, ziemia drży, noc zakrywa dzień, a słońce, by nie musieć patrzeć na zbrodnię Żydów, cofa swoje promienie i odwraca oczy, On nie mówi ani się nie porusza, ani nawet w samej męce nie ujawnia swego majestatu. Aż do końca wytrwale i nieprzerwanie wszystko znosi, aby w Chrystusie dopełniła się pełna i doskonała cierpliwość.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "prawdziwe palmy",
+          "text": "łacińskie *palmae* oznacza zarówno dłonie, którymi bito Chrystusa, jak i palmy, symbol zwycięstwa męczenników; Cyprian gra tym podwójnym znaczeniem."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 8",
+      "content": "A i potem jeszcze przyjmuje swoich zabójców, jeśli nawróceni przyjdą do Niego, i w zbawczej cierpliwości, łaskawie pragnąc ich ocalić, nikomu nie zamyka swojego Kościoła. Tych przeciwników, tych bluźnierców, tych, którzy zawsze byli wrogami Jego imienia, jeśli czynią pokutę za przewinienie, jeśli uznają popełnioną zbrodnię, dopuszcza nie tylko do przebaczenia winy, lecz także do nagrody Królestwa niebieskiego. Cóż można powiedzieć bardziej cierpliwego, cóż bardziej łaskawego? Krew Chrystusa daje życie nawet temu, kto krew Chrystusa przelał. Taka jest i tak wielka cierpliwość Chrystusa; gdyby nie była taka i tak wielka, Kościół nie miałby także apostoła Pawła."
+    },
+    {
+      "title": "Rozdział 9",
+      "content": "Jeśli więc i my, najmilsi bracia, jesteśmy w Chrystusie, jeśli przyoblekliśmy się w Niego, jeśli On jest drogą naszego zbawienia, to, idąc za Chrystusem Jego zbawczymi śladami, postępujmy według przykładów Chrystusa, jak poucza apostoł Jan, mówiąc: „Kto mówi, że trwa w Chrystusie, powinien sam tak postępować, jak On postępował” (1 J 2, 6). Podobnie Piotr, na którym z łaski Pana zbudowany został Kościół, pisze w swoim liście: „Chrystus cierpiał za was, zostawiając wam przykład, abyście szli Jego śladami. On grzechu nie popełnił, a w Jego ustach nie znaleziono podstępu. Gdy Mu złorzeczono, nie odpowiadał złorzeczeniem, gdy cierpiał, nie groził, lecz oddawał się w ręce temu, który niesprawiedliwie Go sądził[^1]” (1 P 2, 21–23).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "który niesprawiedliwie Go sądził",
+          "text": "tak brzmiał ten werset w łacińskim przekładzie Biblii, którego używał Cyprian; w innych przekładach jest mowa o Bogu, „który sądzi sprawiedliwie”."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 10",
+      "content": "Przekonujemy się wreszcie, że patriarchowie, prorocy i wszyscy sprawiedliwi, którzy jako poprzedzający Chrystusa obraz nosili w sobie Jego zapowiedź, wśród swoich chwalebnych cnót niczego bardziej nie strzegli niż cierpliwości, którą zachowywali z mężną i stałą równowagą ducha. Tak Abel, który jako pierwszy dał początek męczeństwu i uświęcił cierpienie sprawiedliwego, nie stawia oporu ani nie walczy z bratem bratobójcą, lecz pokorny i cichy cierpliwie daje się zabić. Tak Abraham, który wierzy Bogu i pierwszy zakłada korzeń i fundament wiary, wystawiony na próbę w swoim synu, nie wątpi ani się nie ociąga, lecz z całą cierpliwością oddania słucha przykazań Bożych. Także Izaak, który na podobieństwo ofiary Pańskiej stał się jej zapowiedzią, okazuje się cierpliwy, gdy ojciec ma go złożyć w ofierze. Jakub, zmuszony przez brata do ucieczki, cierpliwie opuszcza swój kraj, a później z jeszcze większą cierpliwością jako pokorny błagalnik darami pokoju skłania do zgody brata – bezbożnika i prześladowcę, jeszcze zawziętszego niż przedtem. Józef, sprzedany przez braci i wygnany, nie tylko cierpliwie im przebacza, lecz także przybywającym do niego hojnie i łaskawie rozdaje zboże za darmo. Mojżesz bywa często lekceważony przez niewdzięczny i wiarołomny lud i omal nie zostaje ukamienowany, a jednak łagodny i cierpliwy modli się za nich do Pana. A w Dawidzie, z którego według ciała bierze początek narodzenie Chrystusa, jak wielka, jak godna podziwu i jak chrześcijańska cierpliwość! Często miał w ręku możliwość zabicia króla Saula, który go prześladował i pragnął jego śmierci, a jednak, choć ten był w jego mocy i wydany mu w ręce, wolał go oszczędzić; nie odpłacił wrogowi tym samym, lecz jeszcze pomścił go[^1], gdy został zabity. Tylu wreszcie zabito proroków, tylu męczenników zostało uczczonych chwalebną śmiercią, a wszyscy oni doszli do niebieskich wieńców dzięki chwale cierpliwości. Nie można bowiem otrzymać wieńca za ból i cierpienia, jeśli w bólu i cierpieniu nie poprzedza go cierpliwość.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "pomścił go",
+          "text": "po śmierci Saula Dawid kazał zabić Amalekitę, który przyniósł mu wieść, że dobił króla (2 Sm 1)."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 11",
+      "content": "Aby zaś, najmilsi bracia, można było jaśniej i pełniej poznać, jak cierpliwość jest pożyteczna i konieczna, rozważmy wyrok Boży, który już na samym początku świata i rodzaju ludzkiego usłyszał Adam, gdy zapomniał o przykazaniu i przekroczył dane mu prawo. Wtedy zrozumiemy, jak bardzo musimy być cierpliwi na tym świecie, my, którzy rodzimy się w takim stanie, że musimy się tu trudzić wśród ucisków i zmagań. „Ponieważ – mówi – usłuchałeś głosu twojej żony i jadłeś z tego drzewa, z którego jako jedynego zakazałem ci jeść, przeklęta będzie ziemia we wszystkich twoich pracach; w smutku i jęku będziesz z niej jadł po wszystkie dni twojego życia. Ciernie i osty będzie ci rodzić, a ty będziesz jadł polną roślinność. W pocie twego oblicza będziesz jadł swój chleb, aż wrócisz do ziemi, z której zostałeś wzięty, bo ziemią jesteś i do ziemi odejdziesz” (Rdz 3, 17–19). Wszyscy jesteśmy związani i skrępowani więzami tego wyroku, dopóki nie dopełnimy swej służby śmiercią i nie odejdziemy z tego świata. Musimy trwać w smutku i jęku po wszystkie dni naszego życia, musimy jeść chleb w pocie i trudzie."
+    },
+    {
+      "title": "Rozdział 12",
+      "content": "Dlatego każdy, kto się rodzi i zostaje przyjęty w gościnę tego świata, zaczyna od łez. Choć jeszcze niczego nie zna i o niczym nie wie, w tej pierwszej chwili narodzin nie umie nic innego, jak tylko płakać. Z przyrodzonego przeczucia opłakuje niepokoje i trudy śmiertelnego życia, a nieświadoma jeszcze dusza już na samym początku płaczem i jękiem daje świadectwo o burzach świata, w który wchodzi. Jak długo bowiem tu się żyje, tak długo się poci i trudzi. A ci, którzy się pocą i trudzą, nie znajdą większej pomocy niż pociecha cierpliwości. Jest ona odpowiednia i potrzebna wszystkim na tym świecie, ale tym bardziej nam, których mocniej wstrząsają ataki diabła; nam, którzy codziennie stoimy w szyku bojowym i jesteśmy znużeni zmaganiem ze starym, zaprawionym w boju wrogiem; nam, którzy oprócz rozmaitych i nieustannych walk z pokusami musimy jeszcze w zmaganiach prześladowań porzucać majątki, iść do więzienia, nosić kajdany, oddawać życie, a miecz, dzikie zwierzęta, ogień, krzyże, wreszcie wszelkie rodzaje tortur i kar znosić z wiarą i mocą cierpliwości. Sam Pan nas do tego przygotowuje, mówiąc: „To wam powiedziałem, abyście we Mnie mieli pokój, na świecie zaś ucisk. Ale ufajcie: Ja zwyciężyłem świat” (J 16, 33). Jeśli więc my, którzy wyrzekliśmy się diabła i świata, częściej i gwałtowniej doznajemy ucisków i napaści diabła i świata, o ileż bardziej musimy trzymać się cierpliwości, aby z jej pomocą i w jej towarzystwie znosić wszystko, co wrogie."
+    },
+    {
+      "title": "Rozdział 13",
+      "content": "Zbawienne jest przykazanie naszego Pana i Nauczyciela: „Kto wytrwa do końca, ten będzie zbawiony” (Mt 10, 22). I znowu: „Jeśli będziecie trwać w moim słowie, będziecie prawdziwie moimi uczniami i poznacie prawdę, a prawda was wyzwoli” (J 8, 31–32). Trzeba znosić i wytrwać, najmilsi bracia, abyśmy, dopuszczeni do nadziei prawdy i wolności, mogli dojść do samej prawdy i wolności, bo to właśnie, że jesteśmy chrześcijanami, jest sprawą wiary i nadziei. Aby zaś nadzieja i wiara mogły dojść do swojego owocu, potrzeba cierpliwości. Nie dążymy bowiem do chwały obecnej, lecz do przyszłej, jak upomina także apostoł Paweł, mówiąc: „W nadziei zostaliśmy zbawieni. Nadzieja zaś, którą się widzi, nie jest nadzieją. Jak bowiem ktoś może spodziewać się tego, co widzi? Jeśli zaś spodziewamy się tego, czego nie widzimy, wytrwale na to czekamy” (Rz 8, 24–25). Oczekiwanie i cierpliwość są potrzebne, abyśmy dopełnili tego, czym zaczęliśmy być, i otrzymali od Boga to, czego się spodziewamy i w co wierzymy. W innym miejscu ten sam Apostoł poucza i uczy sprawiedliwych, którzy pełnią dobre uczynki i z przyrostu Bożego procentu[^1] gromadzą sobie skarby w niebie, aby byli również cierpliwi. Mówi: „Dopóki więc mamy czas, czyńmy dobro wobec wszystkich, a zwłaszcza wobec domowników wiary. Czyniąc zaś dobro, nie ustawajmy, bo w swoim czasie będziemy zbierać plon” (Ga 6, 10. 9). Upomina, aby nikt w niecierpliwości nie ustawał w dobrym działaniu, aby nikt, odciągnięty albo pokonany przez pokusy, nie zatrzymał się w połowie drogi chwały i sławy i aby nie przepadło to, co już dokonane, gdy to, co zaczęto, nie zostaje doprowadzone do końca. Jest bowiem napisane: „Sprawiedliwość sprawiedliwego nie wybawi go w dniu, w którym zbłądzi” (Ez 33, 12). I znowu: „Trzymaj, co masz, aby inny nie wziął twojej korony” (Ap 3, 11). Ten głos zachęca, by wytrwać cierpliwie i mężnie, aby ten, kto zmierza do korony, a jest już bliski chwały, został ukoronowany dzięki wytrwałej cierpliwości.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "z przyrostu Bożego procentu",
+          "text": "Cyprian obrazem z języka finansów przedstawia dobre uczynki jako pożyczkę daną Bogu, którą On zwraca z nawiązką w postaci skarbu w niebie."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 14",
+      "content": "Cierpliwość zaś, najmilsi bracia, nie tylko strzeże tego, co dobre, ale też odpiera to, co złe. Sprzyja Duchowi Świętemu i lgnie do tego, co niebieskie i Boże, a twierdzą swoich cnót stawia opór uczynkom ciała i cielesności, które zdobywają i biorą w niewolę duszę. Przyjrzyjmy się na przykład kilku sprawom spośród wielu, aby z niewielu zrozumieć także pozostałe. Cudzołóstwo, oszustwo, zabójstwo to grzechy śmiertelne[^1]. Niech tylko cierpliwość będzie mocna i stała w sercu, a ciało uświęcone i będące świątynią Boga nie zostanie splamione cudzołóstwem, niewinność poświęcona sprawiedliwości nie zostanie skażona zarazą oszustwa, a ręka, która niosła Eucharystię[^2], nie zbruka się mieczem i krwią.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "grzechy śmiertelne",
+          "text": "Cyprian nazywa tak najcięższe grzechy, które w Kościele III wieku wymagały długiej pokuty publicznej przed ponownym dopuszczeniem do Eucharystii."
+        },
+        {
+          "n": 2,
+          "lemma": "ręka, która niosła Eucharystię",
+          "text": "w czasach Cypriana wierni przyjmowali Ciało Pańskie do ręki, a niekiedy zanosili je do domu, by przyjmować je w ciągu tygodnia."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 15",
+      "content": "Miłość jest węzłem braterstwa, fundamentem pokoju, spoiwem i mocą jedności. Jest większa od nadziei i wiary, przewyższa dobre uczynki i męczeństwo, pozostanie z nami na zawsze, wieczna, w królestwie niebieskim. Odbierz jej cierpliwość, a opuszczona nie przetrwa; odbierz jej to, co daje siłę do wytrzymywania i znoszenia, a nie będzie trwać, bo nie będzie miała korzeni ani mocy. Toteż Apostoł, mówiąc o miłości, połączył z nią znoszenie i cierpliwość. „Miłość – mówi – jest wielkoduszna, miłość jest łaskawa, miłość nie zazdrości, nie unosi się pychą, nie wpada w gniew, nie myśli o złu, wszystko miłuje, wszystkiemu wierzy, we wszystkim pokłada nadzieję, wszystko wytrzymuje” (1 Kor 13, 4–5. 7). Pokazał przez to, że może ona wytrwale trwać, bo umie wszystko wytrzymywać. A w innym miejscu mówi: „Znosząc jedni drugich w miłości, starając się zachować jedność ducha w więzi pokoju” (Ef 4, 2–3). Wykazał, że nie można zachować ani jedności, ani pokoju, jeśli bracia nie będą się nawzajem wspierać, znosząc jedni drugich, i nie będą strzec więzi zgody z pomocą cierpliwości."
+    },
+    {
+      "title": "Rozdział 16",
+      "content": "Cóż dalej? Masz nie przysięgać ani nie złorzeczyć, nie domagać się zwrotu tego, co ci zabrano, po otrzymaniu policzka nadstawić bijącemu także drugi, bratu, który zgrzeszył przeciw tobie, przebaczać nie tylko siedemdziesiąt siedem razy, ale w ogóle wszystkie grzechy, miłować swoich nieprzyjaciół, modlić się za przeciwników i prześladowców (por. Mt 5, 34. 39. 44; 18, 22; Łk 6, 29–30) – czy zdołasz to wszystko wypełnić inaczej niż dzięki mocy cierpliwości i znoszenia? Widzimy, że tak postąpił Szczepan. Gdy Żydzi zabijali go przemocą i kamieniami, nie domagał się pomsty dla siebie, lecz przebaczenia dla swoich zabójców, mówiąc: „Panie, nie poczytaj im tego grzechu” (Dz 7, 60). Tak właśnie musiał postąpić pierwszy męczennik Chrystusa, który chwalebną śmiercią wyprzedził przyszłych męczenników: miał być nie tylko głosicielem męki Pańskiej, ale także naśladowcą Jego najcierpliwszej łagodności. Cóż mam powiedzieć o gniewie, o niezgodzie, o urazie, których nie powinno być w chrześcijaninie? Niech w sercu będzie cierpliwość, a one nie znajdą tam miejsca; a jeśli spróbują się zbliżyć, szybko zostaną wyrzucone i odejdą, aby serce pozostało mieszkaniem pokoju, w którym Bóg pokoju chętnie przebywa. Toteż Apostoł upomina i naucza, mówiąc: „Nie zasmucajcie Ducha Świętego Bożego, którym zostaliście opieczętowani na dzień odkupienia. Niech zniknie spośród was wszelka gorycz, gniew, oburzenie, krzyk i bluźnierstwo” (Ef 4, 30–31). Jeśli bowiem chrześcijanin wydostał się z cielesnej zapalczywości i kłótni jak z wirów morskich i zaczął już przebywać spokojny i łagodny w porcie Chrystusa, nie powinien dopuszczać do swego serca ani gniewu, ani niezgody, skoro nie wolno mu ani odpłacać złem za zło (por. Rz 12, 17), ani nienawidzić (por. 1 J 3, 15)."
+    },
+    {
+      "title": "Rozdział 17",
+      "content": "Cierpliwość jest także potrzebna wobec rozmaitych dolegliwości ciała i częstych, dotkliwych udręk, którymi codziennie trapiony i wstrząsany jest rodzaj ludzki. Skoro bowiem przy tamtym pierwszym przekroczeniu przykazania wraz z nieśmiertelnością odeszła siła ciała, a wraz ze śmiercią przyszła słabość, i skoro siły nie można odzyskać, dopóki nie zostanie odzyskana także nieśmiertelność, trzeba w tej kruchości i słabości ciała stale walczyć i zmagać się. Tej walki i tego zmagania nie można wytrzymać inaczej niż siłami cierpliwości. Abyśmy zaś zostali wypróbowani i doświadczeni, spadają na nas rozmaite bóle i rozliczne rodzaje doświadczeń: utrata majątku, palące gorączki, męczące rany, utrata bliskich. Nic bardziej nie odróżnia niesprawiedliwych od sprawiedliwych niż to, że w przeciwnościach niesprawiedliwy z niecierpliwości narzeka i bluźni, sprawiedliwy zaś przez cierpliwość okazuje się wypróbowany, jak jest napisane: „W cierpieniu wytrzymuj i w swoim poniżeniu miej cierpliwość, bo w ogniu wypróbowuje się złoto i srebro” (Syr 2, 4–5)."
+    },
+    {
+      "title": "Rozdział 18",
+      "content": "Tak Hiob został doświadczony i wypróbowany, a cnota cierpliwości wyniosła go na sam szczyt chwały. Ileż pocisków wypuścił przeciw niemu diabeł, ile mąk mu zadał! Uderza go utrata majątku, odbiera mu się liczne potomstwo: pan bogaty w dobra i ojciec jeszcze bogatszy w dzieci nagle nie jest już ani panem, ani ojcem. Dochodzi do tego ogrom ran, a gnijące i rozpływające się członki trawi jeszcze żarłoczna męka robactwa. A żeby nie zostało nic, czego Hiob nie doświadczyłby w swoich próbach, diabeł uzbraja przeciw niemu nawet żonę, posługując się tym dawnym podstępem swojej złości, jakby przez kobietę mógł zwieść i oszukać wszystkich, tak jak uczynił na początku. A jednak Hiob nie załamuje się pod ciężkimi i licznymi ciosami, lecz pośród tych udręk i ucisków dzięki zwycięskiej cierpliwości nie przestaje błogosławić Boga (por. Hi 1, 21; 2, 10). Także Tobiasz[^1], po wspaniałych dziełach swojej sprawiedliwości i miłosierdzia, został doświadczony utratą wzroku. Im cierpliwiej znosił ślepotę, tym obficiej zaskarbił sobie łaskę Boga chwałą swojej cierpliwości.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Tobiasz",
+          "text": "chodzi o ojca, który w Biblii Tysiąclecia nosi imię Tobit; w łacińskiej Biblii ojciec i syn mają to samo imię."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 19",
+      "content": "A żeby, najmilsi bracia, dobro cierpliwości zajaśniało jeszcze bardziej, rozważmy z drugiej strony, jakie zło sprowadza niecierpliwość. Jak bowiem cierpliwość jest dobrem Chrystusa, tak niecierpliwość jest złem diabła. I jak cierpliwym okazuje się ten, w kim mieszka i trwa Chrystus, tak niecierpliwy jest zawsze ten, czyj umysł opanowała złość diabła. Spójrzmy choćby na same początki. Diabeł nie mógł ścierpieć[^1], że człowiek został stworzony na obraz Boży; dlatego jako pierwszy zginął i doprowadził do zguby innych. Adam wbrew niebieskiemu przykazaniu, w niecierpliwym pożądaniu śmiercionośnego pokarmu, popadł w śmierć i nie zachował łaski otrzymanej od Boga, bo nie strzegła jej cierpliwość. Kain zabił brata, ponieważ nie mógł ścierpieć jego ofiary i daru (por. Rdz 4, 3–8). A Ezaw z rzeczy większych zszedł do mniejszych, bo przez niecierpliwość utracił swoje pierworództwo dla soczewicy (por. Rdz 25, 29–34). A lud żydowski, niewierny i niewdzięczny wobec Bożych dobrodziejstw – czyż nie przez grzech niecierpliwości najpierw odstąpił od Boga? Nie mogąc znieść zwłoki Mojżesza, który rozmawiał z Bogiem, ośmielił się żądać bezbożnych bogów, aby nazwać przewodnikami swojej drogi głowę cielca i wytwór z ziemi (por. Wj 32, 1–6). I nigdy nie porzucił tej niecierpliwości, lecz zawsze niecierpliwy wobec pouczeń i Bożego kierownictwa, zabijając swoich proroków i wszystkich sprawiedliwych, posunął się aż do krzyża i do przelania krwi Pana. Niecierpliwość także w Kościele rodzi heretyków i na podobieństwo Żydów popycha ich do buntu przeciw pokojowi i miłości Chrystusa, do wrogiej i szalonej nienawiści. Aby zaś nie wyliczać zbyt długo wszystkiego po kolei: wszystko, co cierpliwość buduje swoimi dziełami ku chwale, niecierpliwość burzy ku ruinie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Diabeł nie mógł ścierpieć",
+          "text": "Cyprian, za wcześniejszą tradycją, uważa, że upadek diabła wziął się z zazdrości wobec człowieka stworzonego na obraz Boży; rozwija tę myśl w traktacie o zazdrości i zawiści."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 20",
+      "content": "Dlatego, najmilsi bracia, starannie rozważywszy dobra płynące z cierpliwości i zło płynące z niecierpliwości, trzymajmy się w pełni cierpliwości, przez którą trwamy w Chrystusie i możemy razem z Chrystusem dojść do Boga. Jest ona bogata i wieloraka, nie zamyka jej wąska granica ani nie ścieśniają ciasne ramy. Szeroko sięga moc cierpliwości; jej obfitość i hojność wypływa wprawdzie ze źródła jednego imienia, lecz wezbranymi strumieniami rozlewa się wieloma drogami chwały. Nic też w naszych czynach nie może postąpić ku pełni chwały, jeśli nie otrzyma od niej trwałości, która tę pełnię zapewnia. To cierpliwość poleca nas Bogu i dla Niego nas zachowuje. To ona łagodzi gniew, kiełzna język, kieruje umysłem, strzeże pokoju, utrzymuje karność, łamie zapęd żądzy, tłumi gwałtowność pychy, gasi pożar waśni, powściąga potęgę bogatych, krzepi ubogich w niedostatku, strzeże w dziewicach błogosławionej nieskazitelności, we wdowach[^1] czystości okupionej trudem, w złączonych węzłem małżeńskim nierozerwalnej miłości. Czyni nas pokornymi w powodzeniu, mężnymi w przeciwnościach, cichymi wobec krzywd i zniewag. Uczy szybko przebaczać tym, którzy zawinili, a gdy sam zawinisz, długo i usilnie prosić o przebaczenie. Przezwycięża pokusy, znosi prześladowania, uwieńcza cierpienia i męczeństwo. To ona mocno umacnia fundamenty naszej wiary. To ona sprawia, że nadzieja wzrasta wysoko. Ona kieruje naszym postępowaniem, abyśmy mogli trzymać się drogi Chrystusa, gdy idziemy naprzód, znosząc wszystko na Jego wzór. Ona sprawia, że pozostajemy synami Bożymi, gdy naśladujemy cierpliwość naszego Ojca.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "w dziewicach … we wdowach",
+          "text": "w Kościele Cypriana dziewice poświęcone Bogu i wdowy, które nie wyszły ponownie za mąż, stanowiły uznane, szanowane grupy wiernych; Cyprian poświęcił dziewicom osobny traktat."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 21",
+      "content": "Wiem też, najmilsi bracia, że bardzo wielu – czy to pod ciężarem dręczących ich krzywd, czy z bólu – pragnie szybkiej pomsty na tych, którzy przeciw nim się srożą i szaleją. Dlatego na koniec nie wolno przemilczeć i tego, że postawieni pośród wichrów tego burzliwego świata i pośród prześladowań ze strony Żydów, pogan, a także heretyków, mamy cierpliwie czekać dnia pomsty i nie spieszyć się, pełni skarg, do pomszczenia naszego bólu. Napisano bowiem: „Czekaj na Mnie – mówi Pan – w dniu mojego zmartwychwstania[^1], na świadectwo, bo mój sąd dosięgnie zgromadzeń narodów, abym pochwycił królów i wylał na nich mój gniew” (So 3, 8). Pan każe nam czekać i z mężną cierpliwością wyczekiwać dnia przyszłej pomsty. On też mówi w Apokalipsie: „Nie pieczętuj słów proroctwa tej księgi, bo czas jest już bliski. Ci, którzy trwają w wyrządzaniu krzywdy, niech nadal krzywdzą, i kto jest plugawy, niech nadal się plugawi, sprawiedliwy zaś niech jeszcze pełniej czyni sprawiedliwość, a podobnie święty niech jeszcze bardziej się uświęca. Oto przychodzę szybko, a moja zapłata jest ze Mną, aby oddać każdemu według jego czynów” (Ap 22, 10–12). Dlatego także męczennicy, którzy wołają i w wybuchu bólu spieszą się do swojej pomsty, otrzymują polecenie, by jeszcze czekali i okazali cierpliwość, aż dopełnią się czasy i dopełni się liczba męczenników. „A gdy otworzył – mówi – piątą pieczęć, ujrzałem pod ołtarzem Bożym dusze zabitych za słowo Boże i za ich męczeńskie świadectwo. I zawołali donośnym głosem: «Dokądże, Panie święty i prawdziwy, nie sądzisz i nie pomścisz naszej krwi na mieszkańcach ziemi?». I każdemu z nich dano białą szatę, i powiedziano im, aby odpoczęli jeszcze przez krótki czas, dopóki nie dopełni się liczba ich współsług i braci, którzy potem zostaną zabici tak jak oni” (Ap 6, 9–11).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "w dniu mojego zmartwychwstania",
+          "text": "stary przekład łaciński, idący za greckim, ma tu „zmartwychwstanie” w miejscu, gdzie tekst hebrajski mówi o dniu, w którym Pan powstanie; Cyprian odczytuje te słowa jako zapowiedź Chrystusa zmartwychwstałego, który przyjdzie na sąd."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 22",
+      "content": "Kiedy zaś nadejdzie Boża pomsta za krew sprawiedliwych, oznajmia Duch Święty przez proroka Malachiasza: „Oto nadchodzi dzień Pański, płonący jak piec, i wszyscy obcy, i wszyscy nieprawi będą jak słoma, a nadchodzący dzień ich spali – mówi Pan” (Ml 3, 19). To samo czytamy w psalmach, gdzie zapowiada się przyjście Boga Sędziego, budzące cześć majestatem Jego sądu: „Bóg przyjdzie jawnie, nasz Bóg, i nie będzie milczał. Ogień zapłonie przed Nim, a wokół Niego potężna burza. Wezwie niebo w górze i ziemię, aby oddzielić swój lud. Zgromadźcie przy Nim Jego sprawiedliwych, tych, którzy przy ofiarach zawierają Jego przymierze. I niebiosa ogłoszą Jego sprawiedliwość, bo Bóg jest sędzią” (Ps 50, 3–6). Również Izajasz zapowiada to samo: „Oto bowiem Pan przyjdzie jak ogień, a Jego rydwany jak burza, aby w gniewie wymierzyć pomstę. W ogniu Pana bowiem będą sądzeni i Jego mieczem będą zranieni” (Iz 66, 15–16). I znowu: „Pan, Bóg Zastępów, wyruszy i zetrze wojnę. Wzbudzi bój i z mocą zawoła na swoich nieprzyjaciół: «Milczałem; czyż zawsze będę milczał?»” (Iz 42, 13–14)."
+    },
+    {
+      "title": "Rozdział 23",
+      "content": "Kim zaś jest Ten, który mówi, że wcześniej milczał, ale nie zawsze będzie milczał? Oczywiście Ten, który jak owca został zaprowadzony na ofiarę i jak baranek niemy wobec strzygącego nie otworzył swoich ust (por. Iz 53, 7). Oczywiście Ten, który nie krzyczał i nie słyszano Jego głosu na ulicach (por. Iz 42, 2). Oczywiście Ten, który nie stawiał oporu i się nie sprzeciwiał, gdy nadstawiał grzbiet pod bicze, a policzki pod uderzenia, i nie odwracał twarzy od hańby plwocin (por. Iz 50, 5–6). Oczywiście Ten, który oskarżany przez kapłanów i starszych nic nie odpowiadał i ku zdumieniu Piłata zachował najcierpliwsze milczenie (por. Mt 27, 12–14). To On, choć milczał w męce, potem nie będzie milczał, gdy przyjdzie wymierzyć pomstę. To On jest naszym Bogiem, to znaczy Bogiem nie wszystkich, lecz wiernych i wierzących[^1]; gdy przyjdzie jawnie w powtórnym przyjściu, nie będzie milczał. Wcześniej bowiem był ukryty w uniżeniu, a przyjdzie jawnie w mocy.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Bogiem nie wszystkich, lecz wiernych i wierzących",
+          "text": "Cyprian objaśnia słowa psalmu „nasz Bóg” (Ps 50, 3): Chrystus, który przyjdzie jawnie, jest „naszym” Bogiem, to znaczy Bogiem tych, którzy w Niego uwierzyli."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 24",
+      "content": "Na Niego czekajmy, najmilsi bracia, na naszego Sędziego i Mściciela, który pomści zarazem siebie, lud swojego Kościoła i całą rzeszę sprawiedliwych od początku świata. Kto zbyt gorączkowo spieszy się do swojej pomsty, niech zważy, że jeszcze nie został pomszczony sam Ten, który pomści. Bóg Ojciec nakazał oddawać pokłon swojemu Synowi, a apostoł Paweł, pomny na ten Boży nakaz, pisze: „Bóg wywyższył Go i obdarzył imieniem, które jest ponad wszelkie imię, aby na imię Jezusa zgięło się każde kolano istot niebieskich, ziemskich i podziemnych” (Flp 2, 9–10). A w Apokalipsie anioł powstrzymuje Jana, który chciał oddać mu pokłon, i mówi: „Uważaj, nie czyń tego, bo jestem współsługą twoim i twoich braci. Panu Jezusowi oddaj pokłon[^1]” (Ap 19, 10; por. Ap 22, 9). Jakiż jest Pan Jezus i jak wielka Jego cierpliwość, skoro Ten, któremu oddaje się pokłon w niebie, jeszcze nie jest pomszczony na ziemi! O Jego cierpliwości, najmilsi bracia, myślmy w naszych prześladowaniach i cierpieniach. Na Jego przyjście czekajmy z pełnym i uległym oddaniem i nie dążmy w bezbożnym i bezwstydnym pośpiechu do tego, abyśmy my, słudzy, zostali obronieni wcześniej niż nasz Pan. Raczej wytrwajmy i trudźmy się, a czuwając całym sercem i stojąc niewzruszenie w gotowości do wszelkiego znoszenia, zachowujmy przykazania Pańskie, abyśmy, gdy nadejdzie ów dzień gniewu i pomsty, nie zostali ukarani razem z bezbożnymi i grzesznikami, lecz doznali czci razem ze sprawiedliwymi i bojącymi się Boga.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Panu Jezusowi oddaj pokłon",
+          "text": "w znanym nam tekście Apokalipsy anioł mówi: „Bogu oddaj pokłon”; łaciński tekst, którym posługiwał się Cyprian, miał tu imię Jezusa, co autor wykorzystuje jako dowód, że Chrystusowi należy się boska cześć."
+        }
+      ]
+    }
+  ]
+}

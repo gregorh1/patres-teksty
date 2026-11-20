@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "id": "euzebiusz-z-cezarei-historia-koscielna",
+  "title": "Historia kościelna",
+  "titleOriginal": "Ἐκκλησιαστικὴ ἱστορία",
+  "author": "Euzebiusz z Cezarei",
+  "authorOriginal": "Εὐσέβιος Καισαρείας",
+  "era": "IV w.",
+  "yearWritten": "ok. 312–325",
+  "category": "patrystyka",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "K. Lake, J. E. L. Oulton, Eusebius. The Ecclesiastical History I–II, London–New York 1926–1932; wersja cyfrowa: OpenGreekAndLatin (First1KGreek) (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 5 listopada 2026. Przekład z greki (wyd. K. Lake, J. E. L. Oulton, Eusebius. The Ecclesiastical History I–II, London–New York 1926–1932 (tekst cyfrowy First1KGreek)) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Pierwsza historia Kościoła, którą Euzebiusz, biskup Cezarei Palestyńskiej, napisał w dziesięciu księgach i uzupełniał w kolejnych wydaniach, ostatnim po zwycięstwie Konstantyna nad Licyniuszem w 324 roku. Opowiada w niej dzieje Kościoła od Chrystusa i apostołów przez kolejnych biskupów, pisarzy, herezje i prześladowania aż do pokoju za Konstantyna. Przytacza przy tym wiele dokumentów: listy, edykty i opisy męczeństw. Ten tekst zawiera tylko wybór, rozdziały 1–3 księgi dziesiątej. Euzebiusz dedykuje w nich tę księgę Paulinowi, biskupowi Tyru, i dziękuje Bogu za pokój Kościoła po wielkim prześladowaniu. Opisuje odbudowę kościołów, wspanialszych niż te zburzone, ustawy cesarzy na rzecz chrześcijan i uroczystości poświęcenia nowych kościołów, na które zjeżdżali się biskupi i wierni z dalekich stron. Widzi w nich spełnienie psalmów i proroctwa Ezechiela o kościach, które łączą się w jedno ciało. Liturgia Godzin czyta ten fragment 31 grudnia, we wspomnienie świętego Sylwestra I, papieża.",
+  "structureLabel": "rozdziały 1–3 księgi 10",
+  "structureLabelEn": "chapters 1–3 of book 10",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "Euzebiusz (ok. 260 – 339/340) był od ok. 313 roku biskupem Cezarei w Palestynie. Wykształcił się w szkole, którą w Cezarei założył Orygenes, a prowadził prezbiter Pamfil. *Historia kościelna* to pierwsza historia Kościoła: od Chrystusa i apostołów przez kolejnych biskupów, pisarzy, herezje i prześladowania aż do pokoju za Konstantyna. Euzebiusz przytacza w niej wiele dokumentów: listy, edykty, opisy męczeństw, spisy biskupów. Dzieło ma 10 ksiąg, a autor uzupełniał je w kolejnych wydaniach. Księga 10, ostatnia, powstała po zwycięstwie Konstantyna nad Licyniuszem w 324 roku.\nTen przekład obejmuje tylko wybór: rozdziały 1–3 księgi 10, które czyta się w Liturgii Godzin. Euzebiusz dedykuje w nich księgę 10 Paulinowi, biskupowi Tyru, i dziękuje Bogu za pokój Kościoła po wielkim prześladowaniu. Opisuje odbudowę kościołów, wspanialszych niż te zburzone, ustawy cesarzy na rzecz chrześcijan i ich dary dla biskupów, wreszcie uroczystości poświęcenia nowych kościołów, na które zjeżdżali się biskupi i wierni z dalekich stron. Widzi w nich spełnienie psalmów i proroctwa Ezechiela o kościach, które łączą się w jedno ciało.\nW Liturgii Godzin ten fragment czyta się 31 grudnia, we wspomnienie św. Sylwestra I, papieża.\nPrzekład oddaje grecki tekst wydania K. Lake'a i J. E. L. Oultona (Loeb, 1926–1932), w wersji cyfrowej First1KGreek. Numery na początku akapitów to numery rozdziałów księgi 10.\nTo nowy przekład wyboru z dzieła, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Księga 10",
+      "content": "{1} Dzięki niech będą Bogu wszechmogącemu i Królowi wszechświata za wszystko, a największe dzięki Zbawicielowi i Odkupicielowi naszych dusz, Jezusowi Chrystusowi. Modlimy się, aby przez Niego pokój, wolny zarówno od zewnętrznych utrapień, jak i od niepokojów ducha, został nam na zawsze zachowany, trwały i niewzruszony.\nRazem z modlitwami dodajemy teraz do wcześniej napisanych ksiąg „Historii kościelnej” także tę dziesiątą i tobie ją dedykujemy, najczcigodniejszy mój Paulinie[^1], ogłaszając cię jakby pieczęcią całego dzieła. Słusznie też w doskonałej liczbie[^2] umieścimy tutaj doskonałe i świąteczne słowo o odnowie Kościołów, posłuszni Duchowi Bożemu, który nakazuje mniej więcej tak: „Śpiewajcie Panu pieśń nową, bo uczynił cuda. Jego prawica i Jego święte ramię przyniosły Mu zbawienie. Pan dał poznać swoje zbawienie, wobec narodów objawił swoją sprawiedliwość” (Ps 98, 1–2).\nPosłuszni więc słowu Pisma, które nakazuje śpiewać pieśń nową, wołajmy teraz w tej księdze, że po owych strasznych i mrocznych widokach i opowieściach dostąpiliśmy łaski oglądania i świętowania takich rzeczy, jakie wielu przed nami, prawdziwie sprawiedliwych i męczenników Boga, pragnęło zobaczyć na ziemi, a nie zobaczyło, i usłyszeć, a nie usłyszało (por. Mt 13, 17). Oni jednak, odszedłszy stąd jak najprędzej, otrzymali dobra o wiele większe w samych niebiosach, porwani do raju Bożej rozkoszy. My zaś wyznajemy, że i to, co nas spotkało, przerasta naszą miarę. Do głębi zdumiewa nas łaska hojnego Sprawcy tych darów; słusznie więc ją podziwiamy i czcimy całą mocą duszy, poświadczając prawdziwość proroctw zapisanych w Piśmie, w których powiedziano: „Pójdźcie i zobaczcie dzieła Pana, cuda, jakie uczynił na ziemi; kładzie kres wojnom aż po krańce ziemi. Łuk połamie, skruszy oręż i tarcze spali w ogniu” (Ps 46, 9–10). Radując się, że spełniło się to wyraźnie na nas, podejmijmy dalszy ciąg opowiadania.\nW sposób, który już opisaliśmy, zniknął cały ród wrogów Boga[^3] i tak nagle został wymazany sprzed oczu ludzi, że znowu spełniło się słowo Boże, które mówi: „Widziałem bezbożnego wywyższonego i wyniesionego jak cedry Libanu. Przeszedłem, a oto go nie było; szukałem jego miejsca, a nie można go było znaleźć” (Ps 37, 35–36). Odtąd zaś dzień już pogodny i jasny, którego nie zaciemniała żadna chmura, promieniami niebieskiego światła oświecał Kościoły Chrystusa na całym świecie. Nikt też nie miał za złe tym, którzy byli poza naszą wspólnotą, że cieszą się razem z nami, jeśli nie tymi samymi dobrami, to przynajmniej ich odblaskiem i udziałem w tym, czego Bóg nam udzielił.\n{2} Wszyscy więc ludzie byli wolni od ucisku tyranów, a uwolnieni od dawnych nieszczęść, każdy na swój sposób wyznawał, że jedynym prawdziwym Bogiem jest Ten, który broni pobożnych. Najbardziej jednak nas, którzy nadzieję złożyliśmy w Chrystusie Bożym, ogarniała niewypowiedziana radość i rozkwitało w nas Boże wesele, gdy patrzyliśmy, jak każde miejsce, niedawno obrócone w ruinę przez bezbożność tyranów, ożywa jakby po długiej i śmiertelnej zarazie, a świątynie znowu wznoszą się od fundamentów na niezmierną wysokość i otrzymują wspaniałość o wiele większą niż te dawne, które zostały zburzone.\nTakże najwyżsi cesarze[^4] nieustannie wydawali ustawy na rzecz chrześcijan i umacniali w ten sposób jeszcze bardziej i na długo dary, które otrzymaliśmy z hojności Boga. Biskupi otrzymywali też osobiście skierowane do nich listy cesarza, zaszczyty i dary pieniężne. Nie od rzeczy będzie w stosownym miejscu opowiadania wyryć w tej księdze, jak na świętej tablicy, słowa tych pism przełożone z języka łacińskiego na grecki, aby pamięć o nich przetrwała także dla wszystkich, którzy przyjdą po nas.\n{3} Potem zaczęło się widowisko, którego wszyscy pragnęliśmy i za którym tęskniliśmy: w miastach uroczystości poświęcenia kościołów i oddawanie Bogu nowo wzniesionych domów modlitwy, zjazdy biskupów w jednym miejscu, napływ ludzi z dalekich, obcych krain, wzajemna życzliwość ludów, zjednoczenie członków ciała Chrystusa, które schodziły się w jedno harmonijne spojenie. Spełniało się bowiem proroctwo, które w tajemniczy sposób zapowiadało przyszłość: schodziła się kość do kości i spojenie do spojenia (por. Ez 37, 7) i działo się wszystko inne, co słowo Boże, prorokując w obrazach, nieomylnie zapowiedziało. Jedna była moc Ducha Bożego, przenikająca wszystkie członki, jedna dusza wszystkich, ten sam zapał wiary i jeden hymn ku czci Boga płynący od wszystkich. Co więcej, przełożeni oddawali Bogu doskonałą cześć, kapłani spełniali czynności święte, a Kościół zachowywał godne Boga obrzędy: tu śpiewano psalmy i słuchano innych słów, które Bóg nam przekazał, tam pełniono święte posługi sprawowania tajemnic; były też niewysłowione znaki zbawczej męki[^6]. Ludzie w każdym wieku, mężczyźni i kobiety, wszyscy razem, z całych sił umysłu, w modlitwach i dziękczynieniu, z radosnym sercem i duszą oddawali cześć Bogu, Sprawcy tych dóbr.\nKażdy też z obecnych przełożonych[^5] wygłaszał, na ile go było stać, mowy świąteczne i nadawał uroczystości Boży blask.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Paulinie",
+          "text": "Paulin, biskup Tyru, przyjaciel Euzebiusza, któremu autor dedykuje księgę 10."
+        },
+        {
+          "n": 2,
+          "lemma": "w doskonałej liczbie",
+          "text": "w starożytności, zwłaszcza w tradycji pitagorejskiej, dziesiątkę uważano za liczbę doskonałą; dlatego dziesiąta księga ma zawierać „doskonałe” słowo o odnowie."
+        },
+        {
+          "n": 3,
+          "lemma": "wrogów Boga",
+          "text": "chodzi o cesarzy prześladowców, których upadek i śmierć Euzebiusz opisał w poprzednich księgach, zwłaszcza o Maksencjusza i Maksymina Daję."
+        },
+        {
+          "n": 4,
+          "lemma": "najwyżsi cesarze",
+          "text": "Konstantyn i Licyniusz, którzy w 313 r. zapewnili chrześcijanom wolność wyznania; Licyniusz później zwrócił się przeciw chrześcijanom i w 324 r. został pokonany przez Konstantyna."
+        },
+        {
+          "n": 5,
+          "lemma": "przełożonych",
+          "text": "Euzebiusz ma na myśli biskupów i innych przewodników Kościołów, nie urzędników państwowych."
+        },
+        {
+          "n": 6,
+          "lemma": "niewysłowione znaki zbawczej męki",
+          "text": "chodzi o Eucharystię, sprawowaną na pamiątkę męki Chrystusa."
+        }
+      ]
+    }
+  ]
+}

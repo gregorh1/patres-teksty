@@ -1,0 +1,798 @@
+{
+ "authors": [
+  {
+   "id": "justyn",
+   "name": "Św. Justyn Męczennik",
+   "nameOriginal": "Ἰουστῖνος ὁ Μάρτυς",
+   "dates": "ok. 100–165",
+   "era": "II w.",
+   "bio": "Urodził się na początku II wieku we Flawii Neapolis w Samarii (dzisiejszy Nablus) w rodzinie pogańskiej. Szukając prawdy, przeszedł przez szkoły stoików, perypatetyków, pitagorejczyków i platoników, aż spotkany nad morzem starzec skierował go ku prorokom i Chrystusowi. Także jako chrześcijanin nosił płaszcz filozofa; w Rzymie prowadził szkołę, w której wykładał wiarę jako prawdziwą filozofię. Około 165 roku, za prefekta Rzymu Juniusza Rustyka, został ścięty razem z sześcioma towarzyszami; zachowały się akta ich męczeństwa.",
+   "significance": "Najważniejszy z apologetów II wieku. Zachowały się jego dwie Apologie, skierowane do cesarza Antonina Piusa i do senatu rzymskiego, oraz Dialog z Żydem Tryfonem. Uczył, że Logos, który w pełni objawił się w Chrystusie, był jak ziarno obecny w całym rodzaju ludzkim, dlatego wszystko, co prawdziwe u filozofów, należy do chrześcijan. W Pierwszej Apologii zostawił najstarszy dokładny opis chrztu, Eucharystii i niedzielnej liturgii. Jest patronem filozofów."
+  },
+  {
+   "id": "orygenes",
+   "name": "Orygenes",
+   "nameOriginal": "Ὠριγένης",
+   "dates": "ok. 185–254",
+   "era": "III w.",
+   "bio": "Urodził się w Aleksandrii w rodzinie chrześcijańskiej. Jego ojciec Leonidas poniósł śmierć męczeńską; według Euzebiusza matka ukryła wtedy synowi ubranie, by nie poszedł za ojcem. Jeszcze jako młodzieniec prowadził w Aleksandrii nauczanie katechumenów i całe życie poświęcił studiowaniu Pisma Świętego. Około 232 roku przeniósł się do Cezarei Palestyńskiej, gdzie nauczał i głosił homilie. W prześladowaniu za cesarza Decjusza był więziony i torturowany; zmarł kilka lat później, według tradycji w Tyrze.",
+   "significance": "Najwybitniejszy teolog i komentator Pisma Świętego w Kościele III wieku. Stworzył Heksaplę, zestawienie tekstu Starego Testamentu w sześciu kolumnach, oraz komentarze i homilie do większości ksiąg biblijnych; wiele z nich, jak homilie o Księdze Rodzaju i Wyjścia czy Komentarz do Pieśni nad Pieśniami, przetrwało tylko po łacinie, w przekładach Rufina i Hieronima. Napisał też pierwszy systematyczny wykład wiary (O zasadach), odpowiedź pogańskiemu filozofowi (Przeciw Celsusowi), Zachętę do męczeństwa i najstarszy grecki traktat o modlitwie. Z jego myśli czerpali Ojcowie Wschodu i Zachodu, ale niektóre poglądy przypisywane jemu i jego późniejszym zwolennikom potępiono w VI wieku, dlatego nie jest czczony jako święty."
+  },
+  {
+   "id": "augustyn",
+   "name": "Św. Augustyn z Hippony",
+   "nameOriginal": "Aurelius Augustinus Hipponensis",
+   "dates": "354–430",
+   "era": "IV–V w.",
+   "bio": "Urodził się w 354 roku w Tagaście w rzymskiej Afryce jako syn poganina Patrycjusza i chrześcijanki Moniki. Studiował w Kartaginie, gdzie lektura „Hortensjusza” Cycerona rozbudziła w nim pragnienie mądrości, przez dziewięć lat należał do manichejczyków i uczył retoryki w Tagaście, Kartaginie, Rzymie i Mediolanie. W Mediolanie, pod wpływem kazań Ambrożego i ksiąg platończyków, nawrócił się w 386 roku, a w 387 roku przyjął z rąk Ambrożego chrzest; wkrótce potem w Ostii zmarła Monika. Po powrocie do Afryki został w 391 roku prezbiterem, a kilka lat później biskupem Hippony, gdzie przez ponad trzydzieści lat głosił kazania i spierał się z manichejczykami, donatystami i pelagianami. Zmarł 28 sierpnia 430 roku w Hipponie oblężonej przez Wandalów.",
+   "significance": "Najważniejszy teolog łaciński starożytności. W „Wyznaniach” opowiedział swoje życie jako modlitwę do Boga. W 22 księgach „O państwie Bożym” odpowiedział poganom, którzy po złupieniu Rzymu w 410 roku obwiniali chrześcijan. W sporze z pelagianami bronił łaski danej darmo, grzechu pierworodnego i chrztu dzieci, między innymi w „O naturze i łasce” i „O przeznaczeniu świętych”. Pisał też przeciw manichejczykom i donatystom. Pismo wykładał w kazaniach do ludu, w „Objaśnieniach Psalmów”, w homiliach na Ewangelię i na Pierwszy List św. Jana oraz w „O kazaniu Pana na górze”. Polska Liturgia Godzin czyta jego teksty częściej niż teksty innych autorów. Wspomnienie 28 sierpnia."
+  },
+  {
+   "id": "chryzostom",
+   "name": "Św. Jan Chryzostom",
+   "nameOriginal": "Ἰωάννης ὁ Χρυσόστομος",
+   "dates": "ok. 349–407",
+   "era": "IV–V w.",
+   "bio": "Arcybiskup Konstantynopola, najwybitniejszy kaznodzieja Kościoła wschodniego, którego przydomek \"Złotousty\" (Chrysostomos) oddaje niezwykłą moc jego wymowy. Urodził się w Antiochii, gdzie studiował retorykę u słynnego Libaniusza. Po latach surowej ascezy na pustyni został kapłanem, a potem patriarchą stolicy cesarstwa. Jego bezkompromisowa krytyka nadwornej rozrzutności i niemoralności sprowadziła na niego gniew cesarzowej Eudoksji — dwukrotnie skazany na wygnanie, zmarł w drodze do odległego miejsca zesłania.",
+   "significance": "Pozostawił ogromny dorobek homiletyczny i egzegetyczny — ponad 700 homilii i komentarzy do Pisma Świętego. Patron kaznodziejów. Jego liturgia (Boska Liturgia św. Jana Chryzostoma) jest do dziś głównym obrządkiem eucharystycznym w Kościołach wschodnich."
+  },
+  {
+   "id": "kasjan",
+   "name": "Św. Jan Kasjan",
+   "nameOriginal": "Ioannes Cassianus",
+   "dates": "ok. 360 – ok. 435",
+   "era": "IV–V w.",
+   "bio": "Urodził się około 360 roku, prawdopodobnie w Scytii Mniejszej (dzisiejsza Dobrudża). Jako młody człowiek wstąpił razem z przyjacielem Germanem do klasztoru w Betlejem, a około 385 roku obaj udali się do Egiptu, gdzie przez wiele lat poznawali życie mnichów w Sketis i w delcie Nilu. Około 400 roku przybyli do Konstantynopola; Jan Chryzostom wyświęcił tam Kasjana na diakona, a po wygnaniu biskupa Kasjan zawiózł do Rzymu list w jego obronie. Około 415 roku osiadł w Marsylii, gdzie założył dwa klasztory, męski i żeński, i zmarł około 435 roku.",
+   "significance": "Przeniósł na Zachód naukę egipskich Ojców pustyni. „O instytucjach klasztornych” opisują zwyczaje klasztorów Egiptu i Palestyny oraz osiem wad głównych, a „Rozmowy z Ojcami” – nauczanie starców o czystości serca, rozeznaniu i modlitwie nieustannej; oba dzieła Reguła św. Benedykta poleca mnichom do czytania. Jego nauka o ośmiu wadach dała początek późniejszej liście grzechów głównych, a zalecana przez niego formuła „Boże, wejrzyj ku wspomożeniu memu” otwiera godziny modlitwy Kościoła. Jego pogląd na współdziałanie łaski i wolnej woli z trzynastej rozmowy zakwestionował Prosper z Akwitanii."
+  },
+  {
+   "id": "grzegorz-nazjanzu",
+   "name": "Św. Grzegorz z Nazjanzu",
+   "nameOriginal": "Γρηγόριος ὁ Ναζιανζηνός",
+   "dates": "ok. 329–390",
+   "era": "IV w.",
+   "bio": "Urodził się około 329 roku w Arianzos koło Nazjanzu w Kapadocji jako syn Grzegorza, biskupa Nazjanzu. Studiował w Cezarei, Aleksandrii i Atenach, gdzie zaprzyjaźnił się z Bazylim Wielkim. Ojciec wyświęcił go na prezbitera wbrew jego woli, a biskupstwa w Sasimie, na które w 372 roku wyświęcił go Bazyli, Grzegorz nigdy nie objął. W 379 roku przybył do Konstantynopola, by prowadzić małą wspólnotę wierną wierze nicejskiej. W 381 roku Sobór Konstantynopolitański uznał go za biskupa tego miasta, a po śmierci Melecjusza z Antiochii Grzegorz przez pewien czas soborowi przewodniczył. Wobec sporów zrezygnował jednak z urzędu. Ostatnie lata spędził w rodzinnych stronach, gdzie zmarł około 390 roku.",
+   "significance": "Wschód nazywa go Teologiem, przede wszystkim z powodu pięciu „Mów teologicznych” o Trójcy Świętej, wygłoszonych w Konstantynopolu w 380 roku. Zachowały się 44 jego mowy, około 250 listów i wiele wierszy religijnych, wśród nich poemat o własnym życiu. Razem z Bazylim Wielkim i Grzegorzem z Nyssy należy do Ojców kapadockich, a Kościół zachodni zalicza go do czterech wielkich doktorów Wschodu. Liturgia Godzin czyta fragmenty jego mów między innymi 2 stycznia, we wspomnienie Bazylego i Grzegorza, w Adwencie, w Wielkim Poście i w święto Chrztu Pańskiego."
+  },
+  {
+   "id": "pseudo-barnaba",
+   "name": "Pseudo-Barnaba",
+   "nameOriginal": "Pseudo-Barnabas",
+   "dates": "",
+   "era": "I–II w.",
+   "bio": "Pseudo-Barnaba to umowne miano nieznanego autora „Listu Barnaby”, chrześcijanina piszącego po grecku po zburzeniu świątyni jerozolimskiej w 70 roku, a przed powstaniem Bar Kochby (132–135); badacze proponują zwłaszcza lata ok. 96–98 albo ok. 130. Tradycja przypisała list Barnabie, lewicie z Cypru i towarzyszowi Pawła znanemu z Dziejów Apostolskich, choć sam tekst nie wymienia autora. Jako dzieło Barnaby cytowali go Klemens Aleksandryjski i Orygenes, a Euzebiusz z Cezarei zaliczył go do pism nienależących do Nowego Testamentu. Ze względu na alegoryczny sposób czytania Pisma list często łączy się z Aleksandrią, ale miejsce jego powstania nie jest pewne.",
+   "significance": "„List Barnaby” należy do najstarszych pism chrześcijańskich spoza Nowego Testamentu i zalicza się go do pism Ojców apostolskich. Odczytuje Stary Testament jako zapowiedź Chrystusa, krzyża, chrztu i Kościoła, ostro przy tym polemizując z judaizmem, a kończy się nauką o dwóch drogach, światła i ciemności, bliską Didache. W starożytności miał wielki autorytet: Kodeks Synajski z IV wieku umieszcza go zaraz po Nowym Testamencie. Liturgia Godzin czyta jego fragmenty w okresie zwykłym, a lekcjonarz dwuletni także w Wielkim Poście."
+  },
+  {
+   "id": "ignacy",
+   "name": "Św. Ignacy Antiocheński",
+   "nameOriginal": "Ἰγνάτιος Ἀντιοχείας",
+   "dates": "zm. ok. 110",
+   "era": "I–II w.",
+   "bio": "Był biskupem Antiochii w Syrii na przełomie I i II wieku; według Euzebiusza objął urząd po Ewodiuszu. Sam nazywał siebie Teoforem, czyli Noszącym Boga. Za panowania cesarza Trajana został aresztowany i pod strażą żołnierzy wysłany do Rzymu, by zginąć na arenie. W drodze przez Azję Mniejszą przyjmował delegacje Kościołów, w Smyrnie spotkał biskupa Polikarpa, a do wspólnot pisał listy. Według tradycji zginął w Rzymie rozszarpany przez dzikie zwierzęta około 110 roku.",
+   "significance": "Należy do Ojców Apostolskich, a jego siedem listów to jedno z najważniejszych świadectw wiary Kościoła w pokoleniu po apostołach. Ignacy wzywa w nich do jedności wokół biskupa, prezbiterów i diakonów oraz jednej Eucharystii, broni prawdziwego człowieczeństwa Chrystusa przeciw tym, którzy uważali Jego mękę za pozorną, a Rzymian prosi, by nie ratowali go przed męczeństwem, bo jest pszenicą Bożą, którą zmielą zęby dzikich zwierząt. „Listy” to także pierwszy zachowany tekst, w którym Kościół zostaje nazwany katolickim."
+  },
+  {
+   "id": "klemens-rzymski",
+   "name": "Św. Klemens Rzymski",
+   "nameOriginal": "Κλήμης Ῥώμης",
+   "dates": "zm. ok. 101",
+   "era": "I w.",
+   "bio": "Według najstarszych list biskupów Rzymu, przekazanych przez Ireneusza i Euzebiusza, był trzecim następcą apostoła Piotra, po Linusie i Anaklecie, i kierował Kościołem rzymskim w ostatnich latach I wieku. Ireneusz pisze, że widział apostołów i słyszał ich nauczanie; poza tym o jego życiu wiadomo niewiele. Według późniejszej legendy cesarz Trajan zesłał go na Krym, gdzie poniósł śmierć męczeńską, utopiony w morzu z kotwicą u szyi. Relikwie uważane za jego szczątki przywieźli w IX wieku do Rzymu święci Cyryl i Metody.",
+   "significance": "Tradycja od II wieku przypisuje mu „List do Koryntian”, napisany w imieniu Kościoła rzymskiego około 96 roku, gdy w Koryncie usunięto z urzędu prezbiterów. To najstarsze zachowane pismo chrześcijańskie poza Nowym Testamentem, którego czas powstania znamy dość dokładnie, i wczesne świadectwo troski Kościoła rzymskiego o inne wspólnoty. List wzywa do zgody i pokory, wykłada porządek posług pochodzący od apostołów i kończy się wielką modlitwą za Kościół i za władców. Klemensa zalicza się do Ojców Apostolskich."
+  },
+  {
+   "id": "tertulian",
+   "name": "Tertulian",
+   "nameOriginal": "Quintus Septimius Florens Tertullianus",
+   "dates": "ok. 160 – po 220",
+   "era": "II–III w.",
+   "bio": "Urodził się w Kartaginie w rodzinie pogańskiej i otrzymał staranne wykształcenie retoryczne; dobrze znał także prawo. Jako dorosły przyjął chrześcijaństwo i od końca II wieku poświęcił swój talent obronie i wykładowi wiary, pisząc liczne dzieła apologetyczne, polemiczne i moralne. Około 207 roku przyłączył się do montanizmu, ruchu „Nowego Proroctwa” o surowych wymaganiach moralnych, i coraz ostrzej krytykował Kościół. Zmarł po 220 roku; według Hieronima dożył sędziwego wieku.",
+   "significance": "Pierwszy wielki pisarz chrześcijański piszący po łacinie; wprowadził do teologii wiele pojęć, które na stałe weszły do języka Kościoła, m.in. „Trinitas” (Trójca) i „persona” (osoba). Napisał „Apologetyk” w obronie chrześcijan, traktaty przeciw heretykom, jak „Przeciw Marcjonowi” i „Przeciw Prakseaszowi”, oraz pisma o życiu chrześcijańskim. Jego traktat „O modlitwie” to najstarszy zachowany komentarz do Modlitwy Pańskiej. Z powodu przejścia do montanizmu nie jest czczony jako święty."
+  },
+  {
+   "id": "polikarp",
+   "name": "Św. Polikarp ze Smyrny",
+   "nameOriginal": "Πολύκαρπος Σμύρνης",
+   "dates": "zm. ok. 155",
+   "era": "II w.",
+   "bio": "Był biskupem Smyrny w Azji Mniejszej (dziś Izmir w Turcji). Według Ireneusza z Lyonu, który w młodości go słuchał, Polikarp znał apostoła Jana i innych, którzy widzieli Pana, a biskupem ustanowili go apostołowie. Gościł Ignacego Antiocheńskiego, wiezionego na śmierć do Rzymu, i otrzymał od niego list. Jako starzec przybył do Rzymu, by z papieżem Anicetem omówić dzień obchodzenia Paschy; nie doszli do zgody, ale rozstali się w pokoju. Zginął w Smyrnie, spalony na stadionie, gdy odmówił znieważenia Chrystusa, któremu – jak powiedział – służył od osiemdziesięciu sześciu lat.",
+   "significance": "Należy do Ojców apostolskich i jest ogniwem łączącym pokolenie apostołów z Kościołem II wieku; jego świadectwo o nauce apostołów przekazał dalej Ireneusz. Z jego pism zachował się tylko „List do Filipian”, prosty i utkany z cytatów z Pisma, w którym wzywa do wierności nauce Pana i przesyła Filipianom listy Ignacego. „Męczeństwo Polikarpa”, list Kościoła w Smyrnie o jego śmierci, jest najstarszym zachowanym chrześcijańskim opisem męczeństwa."
+  },
+  {
+   "id": "cyprian",
+   "name": "Św. Cyprian z Kartaginy",
+   "nameOriginal": "Thascius Caecilius Cyprianus",
+   "dates": "ok. 200–258",
+   "era": "III w.",
+   "bio": "Urodził się około 200 roku w Afryce Północnej, najpewniej w Kartaginie, w zamożnej rodzinie pogańskiej, i zasłynął jako nauczyciel retoryki. Około 246 roku przyjął chrzest, rozdał dużą część majątku ubogim, wkrótce został prezbiterem, a około 248 roku biskupem Kartaginy. W czasie prześladowania za Decjusza kierował Kościołem z ukrycia przez listy, a potem rozstrzygał sprawę tych, którzy w prześladowaniu wyparli się wiary, i zmagał się z rozłamami, które z tego wyrosły. Za cesarza Waleriana został zesłany do Kurubis, a 14 września 258 roku ścięty pod Kartaginą.",
+   "significance": "Obok Tertuliana najważniejszy łaciński pisarz chrześcijański III wieku. Traktat „O jedności Kościoła katolickiego”, z którego pochodzi zdanie, że nie może mieć Boga za Ojca, kto nie ma Kościoła za matkę, oraz „Listy” ukształtowały zachodnią naukę o Kościele i urzędzie biskupa. „O upadłych”, „O modlitwie Pańskiej”, „O śmiertelności”, „O dobrodziejstwie cierpliwości”, „O zazdrości i zawiści”, „O dobrych uczynkach i jałmużnie”, „O stroju dziewic” i „Do Fortunata o zachęcie do męczeństwa” to pouczenia dla wiernych, w których wymowa dawnego retora łączy się z nieustannym cytowaniem Pisma. Jego imię wymienia się w Kanonie rzymskim, a wspomnienie obchodzi się 16 września razem ze św. Korneliuszem."
+  },
+  {
+   "id": "pseudo-ambrozy",
+   "name": "Pseudo-Ambroży",
+   "nameOriginal": "Pseudo-Ambrosius",
+   "dates": "",
+   "era": "IV–V w.",
+   "bio": "Pseudo-Ambroży to umowne miano nieznanych autorów pism przekazanych w rękopisach pod imieniem św. Ambrożego, biskupa Mediolanu (zm. 397). Sława Ambrożego sprawiła, że kopiści przypisywali mu wiele cudzych tekstów, zwłaszcza kazań. Benedyktyni z kongregacji św. Maura, którzy pod koniec XVII wieku wydali jego dzieła, uznali te pisma za nieautentyczne, kierując się stylem i treścią, i wydrukowali je w dodatku; część tych kazań badacze przypisali później innym autorom, m.in. Maksymowi z Turynu. Homilię paschalną (kazanie 35) napisał nieznany łaciński kaznodzieja z czasów starożytnych.",
+   "significance": "Kazania przypisywane Ambrożemu przez wieki czytano jako dzieła biskupa Mediolanu. „Homilia paschalna (Kazanie 35)” łączy Paschę z męką Zbawiciela i z wiosną, w której Bóg uporządkował świat, opowiada o zstąpieniu Chrystusa do otchłani i zwraca się do nowo ochrzczonych w noc paschalną; samego Chrystusa nazywa dniem, który Pan uczynił. Liturgia Godzin czyta jej fragment w środę w oktawie Wielkanocy jako dzieło autora starożytnego."
+  },
+  {
+   "id": "pseudo-chryzostom",
+   "name": "Pseudo-Chryzostom",
+   "nameOriginal": "Pseudo-Chrysostomus",
+   "dates": "",
+   "era": "IV–V w.",
+   "bio": "Pseudo-Chryzostom to umowne miano nieznanych autorów pism przekazanych pod imieniem św. Jana Chryzostoma, biskupa Konstantynopola (zm. 407). Sława najwybitniejszego kaznodziei Kościoła greckiego sprawiła, że przypisano mu bardzo wiele cudzych homilii, nie tylko greckich: na Zachodzie krążyły pod jego imieniem także kazania napisane od razu po łacinie. Do nich należą dwa kazania „O pocieszeniu w obliczu śmierci”, dzieło nieznanego łacińskiego kaznodziei z późnej starożytności; wydanie Migne’a drukuje je wśród pism niepewnych w dodatku do dzieł Augustyna.",
+   "significance": "„O pocieszeniu w obliczu śmierci” to dwa kazania do ludzi w żałobie. Pierwsze odróżnia smutek według Boga od smutku tego świata i uczy, jak chrześcijanin ma opłakiwać zmarłych; drugie broni wiary w zmartwychwstanie ciała, przywołując obraz obumierającego ziarna, wizję Ezechiela i świadectwo męczenników. Lekcjonarz dwuletni Liturgii Godzin podaje fragmenty obu kazań w okresie zwykłym."
+  },
+  {
+   "id": "sewerian",
+   "name": "Sewerian z Gabali",
+   "nameOriginal": "Σευηριανὸς Γαβάλων",
+   "dates": "zm. po 408",
+   "era": "IV–V w.",
+   "bio": "Był biskupem Gabali (dziś Dżabla) na wybrzeżu Syrii. Około 400 roku przybył do Konstantynopola i zyskał tam sławę jako kaznodzieja, choć według historyka Sokratesa mówił po grecku z wyraźnym syryjskim akcentem. Początkowo cieszył się życzliwością Jana Chryzostoma, wkrótce jednak stał się jednym z jego przeciwników i w 403 roku uczestniczył w synodzie „pod Dębem”, który złożył Jana z urzędu. Według Gennadiusza zmarł za panowania cesarza Teodozjusza II, a więc po 408 roku.",
+   "significance": "Należy do kaznodziejów szkoły antiocheńskiej, która objaśniała Pismo przede wszystkim w jego dosłownym, historycznym sensie. Wiele jego homilii przetrwało pod imieniem jego przeciwnika, Jana Chryzostoma, a część tylko w dawnych przekładach, np. ormiańskich; badacze wciąż ustalają, które z nich do niego należą. Najbardziej znany jest jego cykl sześciu homilii o stworzeniu świata. Także „Homilię o umyciu nóg” na Wielki Czwartek rękopis podaje jako mowę Chryzostoma; Sewerianowi przypisał ją wydawca, Antoine Wenger."
+  },
+  {
+   "id": "sulpicjusz-sewer",
+   "name": "Sulpicjusz Sewer",
+   "nameOriginal": "Sulpicius Severus",
+   "dates": "ok. 363 – ok. 420",
+   "era": "IV–V w.",
+   "bio": "Pochodził z arystokratycznej rodziny w Akwitanii, w południowo-zachodniej Galii, i zdobył sławę jako adwokat. Ożenił się z kobietą z bogatego rodu konsularnego, lecz żona wcześnie zmarła. Pod wpływem św. Marcina z Tours, którego poznał osobiście, porzucił karierę i z gronem przyjaciół prowadził życie ascetyczne w swojej posiadłości Primuliacum; Gennadiusz nazywa go prezbiterem. Przyjaźnił się i korespondował z Paulinem z Noli. Zmarł około 420 roku.",
+   "significance": "Jego „Żywot św. Marcina”, napisany jeszcze za życia biskupa, rozsławił Marcina na całym Zachodzie i stał się wzorem łacińskiej hagiografii. Uzupełniają go „Dialogi” oraz „Listy”, w których Sulpicjusz opowiada o ocaleniu Marcina z pożaru, o swoim śnie o jego wejściu do nieba oraz o jego śmierci i pogrzebie. Napisał też „Kronikę”, zwięzłe dzieje biblijne i kościelne od stworzenia świata do swoich czasów; za klasyczny styl nazywano go chrześcijańskim Salustiuszem."
+  },
+  {
+   "id": "ambrozy",
+   "name": "Św. Ambroży z Mediolanu",
+   "nameOriginal": "Ambrosius Mediolanensis",
+   "dates": "ok. 339–397",
+   "era": "IV w.",
+   "bio": "Urodził się około 339 roku w Trewirze jako syn prefekta pretorium Galii. Po śmierci ojca dorastał w Rzymie, zdobył wykształcenie prawnicze i około 370 roku został namiestnikiem Emilii i Ligurii z siedzibą w Mediolanie. W 374 roku, gdy po śmierci ariańskiego biskupa Auksencjusza spór o następcę groził zamieszkami, lud obwołał go biskupem, choć był dopiero katechumenem; przyjął chrzest, a tydzień później święcenia biskupie. Bronił wiary nicejskiej i niezależności Kościoła wobec dworu, cesarza Teodozjusza po rzezi w Tesalonice skłonił do publicznej pokuty, a w 387 roku ochrzcił Augustyna. Zmarł w Mediolanie 4 kwietnia 397 roku.",
+   "significance": "Jeden z czterech wielkich doktorów Kościoła zachodniego, obok Hieronima, Augustyna i Grzegorza Wielkiego. Przeniósł na Zachód dorobek egzegezy greckiej, zwłaszcza Filona, Orygenesa i Bazylego, a w kazaniach wykładał Pismo przede wszystkim w sensie duchowym i moralnym. W aplikacji są jego wykłady Pisma „O raju”, „O Kainie i Ablu”, „O Jakubie i życiu szczęśliwym”, „O Józefie”, „O patriarchach”, „O skardze Hioba i Dawida”, „Apologia proroka Dawida” i „Wykład Psalmu 118”, katechezy „O sakramentach” i „O misteriach” oraz traktaty „O ucieczce od świata”, „O dziewicach” i „O dziewictwie”. Jego hymny, śpiewane w liturgii do dziś, stały się wzorem łacińskiej hymnodii; jego wspomnienie przypada 7 grudnia."
+  },
+  {
+   "id": "atanazy",
+   "name": "Św. Atanazy Aleksandryjski",
+   "nameOriginal": "Ἀθανάσιος Ἀλεξανδρείας",
+   "dates": "ok. 295–373",
+   "era": "IV w.",
+   "bio": "Urodził się około 295 roku, najpewniej w Aleksandrii. Jako diakon i sekretarz biskupa Aleksandra towarzyszył mu na Soborze Nicejskim w 325 roku, a w 328 roku został jego następcą na stolicy aleksandryjskiej. Przez blisko pół wieku bronił wiary nicejskiej w bóstwo Syna Bożego przeciw arianom. Pięciokrotnie skazywano go na wygnanie, łącznie na około siedemnaście lat; przebywał wtedy między innymi w Trewirze, w Rzymie i wśród mnichów egipskiej pustyni. Zmarł w Aleksandrii 2 maja 373 roku.",
+   "significance": "Najważniejszy obrońca wiary Soboru Nicejskiego; Kościół zachodni zalicza go do czterech wielkich doktorów Wschodu. Jego dwuczęściowy wykład wiary otwiera traktat „Przeciw poganom”, który obala bałwochwalstwo i prowadzi do Boga przez duszę i ład stworzenia, a dopełnia „O wcieleniu Słowa”: tylko Słowo, przez które powstał świat, mogło odnowić upadłego człowieka, stało się więc człowiekiem, abyśmy zostali przebóstwieni. Napisał także mowy przeciw arianom, listy o bóstwie Ducha Świętego i żywot świętego Antoniego, który rozsławił mnichów egipskich i stał się wzorem późniejszych żywotów świętych."
+  },
+  {
+   "id": "euzebiusz-z-vercelli",
+   "name": "Św. Euzebiusz z Vercelli",
+   "nameOriginal": "Eusebius Vercellensis",
+   "dates": "zm. 371",
+   "era": "IV w.",
+   "bio": "Pochodził z Sardynii; w Rzymie był lektorem, a około 345 roku został pierwszym biskupem Vercelli w północnej Italii. Ze swoimi duchownymi prowadził wspólne życie na wzór mnichów. Na synodzie w Mediolanie w 355 roku odmówił podpisania potępienia Atanazego, za co cesarz Konstancjusz II zesłał go do Scytopolis w Palestynie, a potem do Kapadocji i do Tebaidy w Egipcie. Po śmierci cesarza uczestniczył w synodzie w Aleksandrii w 362 roku, a po powrocie do Italii razem z Hilarym z Poitiers zwalczał arianizm. Zmarł w Vercelli w 371 roku.",
+   "significance": "Należał do najwytrwalszych obrońców wiary nicejskiej na Zachodzie w czasach, gdy cesarz popierał arian. Ambroży pisał o nim, że jako pierwszy na Zachodzie połączył posługę duchownych z regułą życia mniszego. Z jego pism zachowało się tylko kilka listów; dwa z nich składają się na „Listy”, w tym list z wygnania do wiernych Vercelli i sąsiednich Kościołów, świadectwo przemocy, jakiej doznawał od arian. Tradycja przypisuje jego ręce Kodeks z Vercelli, jeden z najstarszych rękopisów Ewangelii w łacińskim przekładzie sprzed Wulgaty."
+  },
+  {
+   "id": "hieronim",
+   "name": "Św. Hieronim ze Strydonu",
+   "nameOriginal": "Eusebius Sophronius Hieronymus",
+   "dates": "ok. 347–420",
+   "era": "IV–V w.",
+   "bio": "Urodził się około 347 roku w Strydonie, na pograniczu Dalmacji i Panonii, w zamożnej rodzinie chrześcijańskiej. Studiował w Rzymie i tam przyjął chrzest, potem żył jako pustelnik na pustyni Chalkis w Syrii, gdzie uczył się hebrajskiego, a w Antiochii przyjął święcenia kapłańskie. W latach 382–385 był w Rzymie sekretarzem papieża Damazego, który polecił mu poprawić łaciński przekład Ewangelii. Od 386 roku mieszkał w Betlejem, gdzie razem z rzymską wdową Paulą założył klasztory męski i żeński, i tam zmarł w 419 lub 420 roku.",
+   "significance": "Największy biblista starożytnego Zachodu i jeden z czterech wielkich doktorów Kościoła łacińskiego. Przełożył z hebrajskiego na łacinę większość ksiąg Starego Testamentu i poprawił przekład Ewangelii; jego praca stała się podstawą Wulgaty. Pisał komentarze biblijne, wśród nich wykład Dwunastu Proroków Mniejszych z „Komentarzem do Księgi Joela”, a także polemiki, listy i kazania do mnichów w Betlejem; Liturgia Godzin czyta jako jego dzieło „Kazanie do nowo ochrzczonych o Psalmie 41”. Przełożył na łacinę homilie Orygenesa, m.in. o Ewangelii Łukasza i o Księdze Izajasza. Jest patronem tłumaczy; jego wspomnienie przypada 30 września."
+  },
+  {
+   "id": "niketas",
+   "name": "Św. Niketas z Remezjany",
+   "nameOriginal": "Nicetas Remesianensis",
+   "dates": "zm. po 414",
+   "era": "IV–V w.",
+   "bio": "Był biskupem Remezjany w Dacji (dziś Bela Palanka w Serbii), miasta na szlaku z Naissus do Serdyki; urząd sprawował w ostatnich dziesięcioleciach IV wieku i na początku V. Głosił Ewangelię ludom bałkańskim, zwłaszcza trackim Bessom, i przygotowywał dorosłych do chrztu. Przyjaźnił się z Paulinem z Noli i dwukrotnie odwiedził go w Italii; Paulin w wierszach na jego cześć sławił go za to, że nauczył barbarzyńców wysławiać Chrystusa. Zmarł po 414 roku.",
+   "significance": "Jest ważnym świadkiem katechezy i liturgii na Bałkanach na przełomie IV i V wieku. Według Gennadiusza napisał sześć ksiąg pouczeń dla kandydatów do chrztu; z nich pochodzi „Wykład Symbolu wiary”, jedno z najstarszych świadectw słów o świętych obcowaniu w Symbolu. Kazanie „O pożytku śpiewu psalmów” uczy, jak śpiewać na nocnych czuwaniach: ze zrozumieniem i jednym głosem. Jego pisma długo krążyły pod imionami innych autorów; część badaczy przypisuje mu też hymn „Te Deum”, ale nie jest to pewne."
+  },
+  {
+   "id": "pacjan",
+   "name": "Św. Pacjan z Barcelony",
+   "nameOriginal": "Pacianus Barcinonensis",
+   "dates": "zm. przed 392",
+   "era": "IV w.",
+   "bio": "Był biskupem Barcelony w drugiej połowie IV wieku. Hieronim w dziele „O sławnych mężach” chwali go za czystość obyczajów i wymowę, za życie i nauczanie. Jako biskup zwalczał pogański zwyczaj przebierania się za jelenie w noworoczne kalendy i spierał się z nowacjanami. Miał syna Dekstra, wysokiego urzędnika cesarskiego, któremu Hieronim zadedykował swoje dzieło. Zmarł w sędziwym wieku za panowania cesarza Teodozjusza, przed 392 rokiem.",
+   "significance": "Należy do najważniejszych łacińskich pisarzy Kościoła w Hiszpanii IV wieku. W trzech listach do nowacjanina Symproniana bronił władzy Kościoła odpuszczania grzechów pokutującym i zostawił słynne zdanie: „Chrześcijanin to moje imię, a katolik – przydomek”. Napisał też „Upomnienie do pokuty” oraz krótkie kazanie „O chrzcie”, w którym słowami Pawła wyjaśnia kandydatom, jak w chrzcie człowiek rodzi się na nowo."
+  },
+  {
+   "id": "euzebiusz-aleksandryjski",
+   "name": "Euzebiusz Aleksandryjski",
+   "nameOriginal": "Εὐσέβιος Ἀλεξανδρείας",
+   "dates": "",
+   "era": "V–VI w.",
+   "bio": "Pod imieniem Euzebiusza, biskupa Aleksandrii, zachował się po grecku zbiór 22 kazań wraz z żywotem, którego autor przedstawia się jako jego notariusz Jan. Według tego żywota Euzebiusz był mnichem żyjącym pod Aleksandrią, którego biskup Cyryl Aleksandryjski przed śmiercią wyznaczył na swego następcę; po latach przekazał on urząd nawróconemu przez siebie Aleksandrowi i wrócił na pustynię. Ani Euzebiusza, ani Aleksandra nie ma jednak na liście biskupów Aleksandrii, gdzie po Cyrylu następuje Dioskur. Część badaczy uważa go za postać literacką, a za rzeczywistego autora kazań samego Jana; zbiór datuje się zwykle na V lub VI wiek.",
+   "significance": "Kazania noszące jego imię to proste, praktyczne pouczenia o życiu chrześcijańskim dla zwykłych wiernych; część z nich ma postać rozmowy biskupa z Aleksandrem, który pyta o sprawy wiary i obyczajów. Są cennym świadectwem pobożności Kościoła greckiego późnej starożytności. „Kazanie o dniu Pańskim” wyjaśnia, dlaczego w niedzielę trzeba powstrzymać się od pracy, rano iść do kościoła i z czystym sumieniem przystępować do Komunii, a gani tańce, widowiska i procesy w dniu Pańskim."
+  },
+  {
+   "id": "faust-z-riez",
+   "name": "Faust z Riez",
+   "nameOriginal": "Faustus Reiensis",
+   "dates": "ok. 405 – ok. 490",
+   "era": "V w.",
+   "bio": "Pochodził z Brytanii i urodził się na początku V wieku. Wstąpił do klasztoru na wyspie Lérins u wybrzeży Prowansji i około 433 roku został jego opatem, gdy dotychczasowy opat Maksym objął biskupstwo Riez. Około 460 roku ponownie zastąpił Maksyma, tym razem na stolicy biskupiej w Riez, i stał się jednym z najbardziej wpływowych biskupów Galii. Za sprzeciw wobec arianizmu wizygocki król Euryk wygnał go około 477 roku; do Riez wrócił po śmierci króla w 484 roku i zmarł pod koniec V wieku.",
+   "significance": "Jeden z najważniejszych teologów i kaznodziejów Galii V wieku, związany ze środowiskiem Lérins. Po synodach w Arles i Lyonie, które potępiły skrajną naukę o predestynacji, napisał dwie księgi o łasce Bożej i wolnej woli, mocno podkreślając udział ludzkiej woli w zbawieniu; to stanowisko, nazwane później semipelagiańskim, odrzucił synod w Orange w 529 roku. Jego kazania krążyły w zbiorze homilii Euzebiusza Gallikańskiego; z tego zbioru pochodzi „Kazanie o Objawieniu Pańskim”, które Liturgia Godzin czyta pod imieniem Euzebiusza."
+  },
+  {
+   "id": "pseudo-augustyn",
+   "name": "Pseudo-Augustyn",
+   "nameOriginal": "Pseudo-Augustinus",
+   "dates": "",
+   "era": "V–VI w.",
+   "bio": "Pseudo-Augustyn to umowne miano nieznanych autorów kazań i innych pism przekazanych pod imieniem św. Augustyna, biskupa Hippony (zm. 430). Kaznodzieje chętnie korzystali z jego kazań, przerabiali je i łączyli z własnymi, a kopiści przypisywali mu całe zbiory takich tekstów. Benedyktyni z kongregacji św. Maura, wydając pod koniec XVII wieku dzieła Augustyna, zebrali ponad trzysta takich kazań w Dodatku do jego kazań. Wiele z nich pochodzi od Cezarego z Arles (VI wiek), który swobodnie przerabiał kazania Augustyna i rozsyłał swoje zbiory kazań innym duchownym.",
+   "significance": "Kazania Pseudo-Augustyna przez wieki czytano jako dzieła biskupa Hippony; wiele z nich przekazuje jego myśli w cudzym opracowaniu. „Kazanie na Boże Narodzenie” to kompilacja z ustępów Augustyna, pełna paradoksów wcielenia: „Bóg stał się człowiekiem, aby człowiek stał się bogiem”. „Kazanie o męczennikach”, łączone z Cezarym z Arles, uczy, że święto męczenników obchodzi naprawdę ten, kto ich naśladuje, zwłaszcza w miłości i przebaczaniu. Fragmenty obu kazań czyta się w Liturgii Godzin."
+  },
+  {
+   "id": "fulgencjusz",
+   "name": "Św. Fulgencjusz z Ruspe",
+   "nameOriginal": "Fulgentius Ruspensis",
+   "dates": "ok. 462 – 527",
+   "era": "V–VI w.",
+   "bio": "Urodził się około 462 roku w Telepte w prowincji Byzacena (dzisiejsza Tunezja), w rodzinie senatorskiej, w czasach panowania ariańskich Wandalów. Otrzymał staranne wykształcenie, także greckie, i był prokuratorem podatkowym swojej prowincji, lecz porzucił karierę dla życia mniszego. Około 502 roku przyjął święcenia biskupie w Ruspe, a wkrótce król Trazamund wygnał go wraz z wieloma innymi biskupami katolickimi na Sardynię, gdzie założył klasztor i pisał. Do Afryki wrócił po śmierci króla w 523 roku; zmarł 1 stycznia 527 roku. Tak datują jego życie nowsze badania; według starszej rachuby, opartej na tych samych danych z jego żywota, urodził się około 467 roku, biskupem został około 507 roku, a zmarł w 532 lub 533 roku.",
+   "significance": "Najwybitniejszy teolog Afryki łacińskiej po Augustynie, którego naukę o łasce i o Trójcy wiernie przejmował. Przeciw arianom napisał między innymi dziesięć ksiąg „Przeciw Fabianowi”, z których zachowały się wyciągi, naukę o łasce i przeznaczeniu wyłożył w trzech księgach „Do Monimusa”, a w dziele „O odpuszczeniu grzechów” uczył, że Bóg odpuszcza grzechy tylko w tym życiu. Jego krótki wykład wiary „O wierze do Piotra” w średniowieczu uchodził za dzieło Augustyna. „Listy” to pouczenia duchowe i odpowiedzi na pytania o wiarę, a „Kazania” – proste i obrazowe przemowy do ludu na święta roku liturgicznego i w dni męczenników."
+  },
+  {
+   "id": "kwodwultdeus",
+   "name": "Św. Kwodwultdeus",
+   "nameOriginal": "Quodvultdeus",
+   "dates": "zm. ok. 453",
+   "era": "V w.",
+   "bio": "Był diakonem Kościoła w Kartaginie i korespondentem Augustyna; to na jego prośbę Augustyn napisał katalog herezji (O herezjach). Około 437 roku został biskupem Kartaginy. Gdy w 439 roku miasto zajęli ariańscy Wandalowie, król Genzeryk wygnał go wraz z wieloma duchownymi; według Wiktora z Wity załadowano ich na zniszczone statki, które mimo to szczęśliwie dotarły do Neapolu. Tam spędził resztę życia na wygnaniu i zmarł około 453 roku.",
+   "significance": "Ważny świadek Kościoła afrykańskiego w czasie najazdu Wandalów, w myśli i stylu kontynuator Augustyna. Jego kazania do kandydatów do chrztu długo przypisywano Augustynowi i dopiero badania XX wieku przywróciły je Kwodwultdeusowi; przypisuje mu się też księgę o obietnicach i przepowiedniach Bożych. W zbiorze „Kazania” objaśnia katechumenom wyznanie wiary i wzywa nowo ochrzczonych do nowego życia, przestrzegając przed manichejczykami, arianami i pelagianami."
+  },
+  {
+   "id": "leon-wielki",
+   "name": "Św. Leon Wielki",
+   "nameOriginal": "Leo Magnus",
+   "dates": "ok. 400–461",
+   "era": "V w.",
+   "bio": "Urodził się około 400 roku; według Liber pontificalis pochodził z Toskanii. Jako diakon Kościoła rzymskiego za papieży Celestyna I i Sykstusa III cieszył się takim autorytetem, że na jego prośbę Jan Kasjan napisał dzieło przeciw Nestoriuszowi. W 440 roku, gdy przebywał z misją w Galii, został wybrany biskupem Rzymu. W 452 roku z poselstwem cesarskim spotkał się z Attylą, który potem wycofał się z Italii, a w 455 roku wyjednał u Genzeryka, by łupiący Rzym Wandalowie nie palili miasta i nie mordowali mieszkańców. Zmarł 10 listopada 461 roku.",
+   "significance": "Jeden z najwybitniejszych papieży starożytności i doktor Kościoła. Jego list dogmatyczny do biskupa Flawiana o jednej osobie Chrystusa w dwóch naturach przyjął Sobór Chalcedoński w 451 roku, a ojcowie soboru wołali, że przez Leona przemówił Piotr. Zachowało się ponad sto jego listów i 96 kazań; „Kazania”, krótkie, uroczyste i pisane rytmiczną prozą, wykładają tajemnice roku liturgicznego, przede wszystkim wcielenie, i wzywają do postu, modlitwy i jałmużny. Ich fragmenty należą do stałych czytań Liturgii Godzin."
+  },
+  {
+   "id": "pseudo-fulgencjusz",
+   "name": "Pseudo-Fulgencjusz",
+   "nameOriginal": "Pseudo-Fulgentius",
+   "dates": "",
+   "era": "VI w.",
+   "bio": "Pseudo-Fulgencjusz to umowne miano nieznanego autora (lub autorów) kazań przekazanych wśród pism św. Fulgencjusza, biskupa Ruspe w Afryce Północnej (zm. prawdopodobnie w 527 roku). W Patrologia Latina J.-P. Migne’a wydrukowano wśród jego kazań także kazanie na Zesłanie Ducha Świętego, lecz Liturgia Godzin podaje je jako dzieło nieznanego autora afrykańskiego z VI wieku. Myśli kaznodziei są bardzo bliskie nauczaniu Augustyna, którego wiernym kontynuatorem był także Fulgencjusz.",
+   "significance": "„Kazanie na Zesłanie Ducha Świętego” to krótka nauka o darze Ducha dla Kościoła. Wyjaśnia, dlaczego Duch nie mógł przyjść, dopóki Chrystus nie odszedł, a dar języków odczytuje jako zapowiedź Kościoła, który w swojej jedności mówi językami wszystkich narodów; heretycy, którzy oddzielają się od tego ciała, nie mają Ducha Świętego. Liturgia Godzin czyta je w sobotę VII tygodnia wielkanocnego, w przeddzień uroczystości Zesłania Ducha Świętego."
+  },
+  {
+   "id": "kolumban",
+   "name": "Św. Kolumban",
+   "nameOriginal": "Columbanus",
+   "dates": "ok. 543–615",
+   "era": "VI–VII w.",
+   "bio": "Urodził się około 543 roku w Leinsterze w Irlandii. Przez wiele lat był mnichem w klasztorze Bangor pod kierunkiem opata Komgalla, aż około 590 roku z dwunastoma towarzyszami opuścił ojczyznę jako pielgrzym dla Chrystusa. W Burgundii założył klasztory w Annegray, Luxeuil i Fontaine, lecz popadł w konflikt z królewskim dworem i częścią biskupów galijskich, także o datę Wielkanocy, i w 610 roku został wygnany. Po pobycie wśród Alamanów nad Jeziorem Bodeńskim przeszedł do Italii, gdzie król Longobardów Agilulf dał mu ziemię w Bobbio; tam założył klasztor i zmarł w 615 roku.",
+   "significance": "Najbardziej znany z irlandzkich mnichów, którzy jako pielgrzymi dla Chrystusa odnowili życie monastyczne na kontynencie. Jego reguły i księga pokutna przyczyniły się do upowszechnienia w Europie prywatnej, wielokrotnie powtarzanej spowiedzi, a z jego klasztorów wyszło wielu biskupów, opatów i założycieli nowych wspólnot. Zachowały się też jego listy, między innymi do papieży, oraz „Pouczenia”, krótkie przemowy do mnichów o przemijaniu doczesnego życia, czujności i pragnieniu Chrystusa, żywego źródła."
+  },
+  {
+   "id": "marcin-z-bragi",
+   "name": "Św. Marcin z Bragi",
+   "nameOriginal": "Martinus Bracarensis",
+   "dates": "ok. 515 – 579/580",
+   "era": "VI w.",
+   "bio": "Urodził się w Panonii około 515 roku. Pielgrzymował do miejsc świętych na Wschodzie, gdzie zdobył rozległe wykształcenie i poznał grekę, a około 550 roku jako mnich przybył drogą morską do Galicji w północno-zachodniej części Półwyspu Iberyjskiego, rządzonej przez Swebów. Pod Bragą założył klasztor w Dumio i został jego biskupem, a później metropolitą Bragi; w 572 roku przewodniczył synodowi w tym mieście. Zmarł w 579 lub 580 roku.",
+   "significance": "Nazywany apostołem Swebów, przyczynił się do ich przejścia z arianizmu do wiary katolickiej i do odnowy Kościoła w Galicji; Grzegorz z Tours pisał, że w swoich czasach nie miał sobie równych w wykształceniu. Zostawił krótkie traktaty moralne wzorowane na Senece, kazanie przeciw pogańskim zwyczajom wieśniaków, zbiór kanonów i przekład z greki sentencji Ojców pustyni. Do jego pism ascetycznych należy „Zachęta do pokory”, list do człowieka sprawującego władzę."
+  },
+  {
+   "id": "skarga",
+   "name": "Piotr Skarga",
+   "nameOriginal": "Piotr Skarga Pawęski SJ",
+   "dates": "1536–1612",
+   "era": "XVI w.",
+   "bio": "Jezuita, kaznodzieja królewski, pisarz i działacz kontrreformacyjny — jedna z najważniejszych postaci polskiego Kościoła doby renesansu i baroku. Urodził się w Grójcu koło Radomia. Studiował w Akademii Krakowskiej, po czym wstąpił do Towarzystwa Jezusowego w Rzymie. Był rektorem Akademii Wileńskiej, a od 1588 roku nadwornym kaznodzieją króla Zygmunta III Wazy. Przez 24 lata głosił kazania na Wawelu — słynne \"Kazania sejmowe\" powstały jako literacki zapis jego troski o losy Rzeczypospolitej.",
+   "significance": "Autor \"Żywotów świętych\" — najpoczytniejszej książki w dawnej Polsce, oraz \"Kazań sejmowych\" — profetycznego dzieła o zagrożeniach dla państwa polskiego. Uznawany za jednego z najwybitniejszych prozaików staropolskich i prekursora polskiego kaznodziejstwa patriotycznego."
+  },
+  {
+   "id": "anonim",
+   "name": "Anonim",
+   "nameOriginal": "",
+   "dates": "",
+   "era": "I–XIII w.",
+   "bio": "Pod tym hasłem zebrano utwory, których autorzy nie są znani z imienia. Cztery z nich to greckie pisma z I i II wieku, zwykle zaliczane do pism Ojców apostolskich: „Didache”, pouczenie dla gminy chrześcijańskiej, powstałe zapewne w Syrii lub Palestynie; „List do Diogneta”, apologia skierowana do wykształconego poganina; homilia z połowy II wieku, zwana „Drugim Listem Klemensa do Koryntian”; oraz „Męczeństwo Polikarpa”, list Kościoła w Smyrnie o śmierci jego biskupa. Z początku III wieku pochodzi łacińskie „Męczeństwo Perpetuy i Felicyty”, relacja o męczennikach z Kartaginy, w której nieznany redaktor zebrał zapiski samej Perpetui z więzienia i widzenie katechisty Saturusa. Ostatni utwór, „Bogurodzica”, to polska pieśń religijna datowana najczęściej na XIII wiek; jej najstarszy zapis pochodzi z początku XV wieku.",
+   "significance": "„Didache” to najstarszy zachowany zbiór wskazań dla wspólnoty chrześcijańskiej: uczy o dwóch drogach, o chrzcie, poście i modlitwie i podaje modlitwy dziękczynne nad kielichem i chlebem. „List do Diogneta” słynie z opisu chrześcijan, którzy są w świecie tym, czym dusza w ciele. Tak zwany „Drugi List Klemensa” to najstarsza zachowana homilia chrześcijańska, a „Męczeństwo Polikarpa” – najstarszy zachowany chrześcijański opis męczeństwa. „Męczeństwo Perpetuy i Felicyty” przechowuje jeden z najstarszych tekstów napisanych przez chrześcijańską kobietę, a jego fragmenty czyta się 7 marca, we wspomnienie obu męczennic. „Bogurodzica” jest najstarszą znaną polską pieśnią religijną; według Jana Długosza śpiewało ją rycerstwo przed bitwą pod Grunwaldem."
+  },
+  {
+   "id": "klemens-aleksandryjski",
+   "name": "Klemens Aleksandryjski",
+   "nameOriginal": "Κλήμης ὁ Ἀλεξανδρεύς",
+   "dates": "ok. 150 – ok. 215",
+   "era": "II–III w.",
+   "bio": "Urodził się około 150 roku w rodzinie pogańskiej, według części świadectw w Atenach, i otrzymał staranne wykształcenie greckie. Po przyjęciu chrześcijaństwa wędrował po Italii, Syrii i Palestynie w poszukiwaniu nauczycieli, aż w Aleksandrii znalazł Pantajnosa, którego cenił najwyżej. Tam sam został nauczycielem, wykładającym wiarę wykształconym chrześcijanom i poganom, i prezbiterem. Około 202 roku, w prześladowaniu za cesarza Septymiusza Sewera, opuścił Aleksandrię; w 211 roku jego dawny uczeń Aleksander, biskup w Kapadocji, a później w Jerozolimie, posłał przez niego list do Kościoła w Antiochii. Zmarł przed około 215 rokiem.",
+   "significance": "Pierwszy wielki teolog Aleksandrii, który chciał pokazać wykształconym Grekom, że wiara chrześcijańska jest prawdziwą filozofią, a filozofia grecka była dla pogan przygotowaniem do Ewangelii, jak Prawo dla Żydów. Jego najważniejsze pisma, „Zachęta do Greków”, „Wychowawca” i „Kobierce”, ukazują Słowo, które najpierw nawraca, potem wychowuje, a w końcu naucza. Z mniejszych dzieł zachował się traktat „Który bogacz może być zbawiony?” o właściwym użyciu bogactwa. Jego ideałem jest chrześcijanin, który przez wiarę, poznanie i miłość coraz bardziej upodabnia się do Boga."
+  },
+  {
+   "id": "hipolit",
+   "name": "Św. Hipolit Rzymski",
+   "nameOriginal": "Ἱππόλυτος Ῥώμης",
+   "dates": "ok. 170 – 235",
+   "era": "II–III w.",
+   "bio": "Był prezbiterem Kościoła w Rzymie na przełomie II i III wieku, wykształconym w filozofii greckiej i piszącym po grecku; patriarcha Focjusz nazywa go uczniem Ireneusza. Sprzeciwiał się nauczaniu i postępowaniu papieży Zefiryna i Kallista, a według poglądu rozpowszechnionego od XIX wieku stanął nawet na czele odrębnej wspólnoty. W 235 roku, w prześladowaniu za cesarza Maksymina Traka, został zesłany razem z papieżem Poncjanem do kopalń Sardynii, gdzie obaj zmarli; ich ciała sprowadził do Rzymu papież Fabian. Tradycja przypisuje mu „Odparcie wszystkich herezji”, ale to autorstwo, a z nim obraz Hipolita jako przeciwnika Kallista, który się na nim opiera, jest przedmiotem sporu uczonych.",
+   "significance": "Najważniejszy pisarz Kościoła rzymskiego III wieku piszący po grecku, któremu tradycja przypisuje wiele dzieł: komentarz do Księgi Daniela, najstarszy zachowany chrześcijański komentarz do księgi biblijnej, pismo o Antychryście, kronikę świata i tablice do obliczania daty Wielkanocy; autorstwo części z nich jest sporne. W „Odparciu wszystkich herezji” autor wywodzi herezje z filozofii greckiej, misteriów i astrologii, a kończy wykładem o Słowie wcielonym, który Liturgia Godzin czyta 30 grudnia. Kościół czci Hipolita jako męczennika razem z papieżem Poncjanem; ich wspomnienie przypada 13 sierpnia."
+  },
+  {
+   "id": "hilary",
+   "name": "Św. Hilary z Poitiers",
+   "nameOriginal": "Hilarius Pictaviensis",
+   "dates": "ok. 315–367",
+   "era": "IV w.",
+   "bio": "Urodził się około 315 roku w Poitiers w Galii, w zamożnej rodzinie pogańskiej, i otrzymał staranne wykształcenie. Do wiary doszedł jako dorosły, szukając prawdy o Bogu w lekturze Pisma, i wtedy przyjął chrzest. Około 350 roku został biskupem Poitiers. Gdy sprzeciwił się biskupom Galii sprzyjającym arianom, cesarz Konstancjusz II zesłał go w 356 roku do Azji Mniejszej, gdzie poznał teologię greckiego Wschodu i w 359 roku wziął udział w synodzie w Seleucji. Około 360 roku wrócił do Galii, umacniał tam wiarę nicejską i był opiekunem Marcina, późniejszego biskupa Tours. Zmarł w Poitiers w 367 roku.",
+   "significance": "Nazywany „Atanazym Zachodu”, jako pierwszy wielki teolog łaciński wyłożył naukę o Trójcy w sporze z arianami: jego główne dzieło to dwanaście ksiąg „O Trójcy”, napisanych na wygnaniu. Napisał też komentarz do Ewangelii Mateusza i jako jeden z pierwszych układał łacińskie hymny. W „Traktatach o Psalmach” przeniósł na Zachód duchowe objaśnianie Pisma, które poznał u Orygenesa, i czytał psalmy jako proroctwo o Chrystusie i Kościele. W 1851 roku ogłoszony doktorem Kościoła; jego wspomnienie przypada 13 stycznia."
+  },
+  {
+   "id": "zenon",
+   "name": "Św. Zenon z Werony",
+   "nameOriginal": "Zeno Veronensis",
+   "dates": "zm. ok. 371",
+   "era": "IV w.",
+   "bio": "Według tradycji pochodził z Afryki Północnej; wskazują na to jego kazanie o męczenniku Arkadiuszu, czczonym w Cezarei Mauretańskiej, i styl, w którym słychać pisarzy afrykańskich, zwłaszcza Tertuliana, Cypriana i Laktancjusza. Około 362 roku został biskupem Werony w północnej Italii i kierował tamtejszym Kościołem prawdopodobnie do 371 roku. Głosił kazania w mieście, w którym żyli jeszcze poganie i Żydzi, co roku w noc paschalną chrzcił wielu nowych wiernych, poświęcił nowy kościół i bronił równości Ojca i Syna przeciw arianom. Zmarł około 371 roku; Ambroży wspomina go w jednym z listów jako biskupa świętej pamięci.",
+   "significance": "Jego „Traktaty” to jeden z najstarszych zachowanych zbiorów łacińskich kazań: dłuższe mowy o cnotach i o tekstach Pisma oraz krótkie, niemal poetyckie przemowy paschalne do przystępujących do chrztu i do neofitów, cenne świadectwo obrzędów wtajemniczenia. Zenon był mówcą wyrobionym w retoryce, który przywoływał Wergiliusza i Cycerona i chętnie łączył obrazy z Pisma z obrazami z przyrody i codziennego życia. Jest patronem Werony, gdzie jego imię nosi bazylika San Zeno; wspomina się go 12 kwietnia."
+  },
+  {
+   "id": "faustyn",
+   "name": "Faustyn Prezbiter",
+   "nameOriginal": "Faustinus Presbyter",
+   "dates": "2. poł. IV w.",
+   "era": "IV w.",
+   "bio": "O jego życiu wiadomo niewiele. Był prezbiterem w drugiej połowie IV wieku i należał do stronnictwa lucyferian, nazwanego od Lucyfera, biskupa Cagliari, które odmawiało wspólnoty biskupom ustępującym arianom na soborze w Rimini w 359 roku, także gdy potem odwołali. Razem z prezbiterem Marcelinem skierował około 383–384 roku do cesarzy prośbę, w której opisał ucisk swojej wspólnoty, i uzyskał od Teodozjusza I reskrypt, który brał ją w obronę. Na prośbę cesarzowej Flacylli, żony Teodozjusza, napisał traktat przeciw arianom. Data jego śmierci nie jest znana.",
+   "significance": "Jego traktat „O Trójcy Świętej”, zwany też „O wierze przeciw arianom”, jest zwięzłą odpowiedzią na fragmenty Pisma, którymi arianie przeczyli bóstwu Syna i Ducha Świętego, pisaną żywo, jak spór z obecnym przeciwnikiem. Fragment tego dzieła o Chrystusie, Królu i Kapłanie namaszczonym Duchem Świętym, czyta Liturgia Godzin. Zachowały się też jego prośba do cesarzy, ważne świadectwo sporów po soborze w Rimini, i krótkie wyznanie wiary dla Teodozjusza, w którym odpiera zarzut sabelianizmu."
+  },
+  {
+   "id": "ambrozjaster",
+   "name": "Ambrozjaster",
+   "nameOriginal": "Ambrosiaster",
+   "dates": "działał 366–384",
+   "era": "IV w.",
+   "bio": "Ambrozjaster to umowna nazwa nieznanego z imienia autora łacińskiego, który działał w Rzymie w IV wieku; w komentarzu do Pierwszego Listu do Tymoteusza pisze, że Kościołem kieruje obecnie Damazy, biskup Rzymu w latach 366–384. W średniowieczu jego komentarz do listów Pawła krążył pod imieniem Ambrożego z Mediolanu. Gdy nowożytni uczeni wykazali, że Ambroży go nie napisał, nazwali nieznanego autora Ambrozjastrem, czyli „rzekomym Ambrożym”. Z jego pism widać, że dobrze znał prawo i urzędy rzymskie oraz zwyczaje żydowskie. Próbowano utożsamić go z różnymi znanymi postaciami, między innymi z nawróconym Żydem Izaakiem, ale żadna z tych hipotez nie zyskała powszechnej zgody.",
+   "significance": "Jego komentarz do trzynastu listów Pawła, bez Listu do Hebrajczyków, jest pierwszym zachowanym łacińskim komentarzem do wszystkich listów Apostoła i zachował się w kilku redakcjach. Wykłada Pawła zwięźle i rzeczowo, przede wszystkim w sensie dosłownym i historycznym, według dawnych przekładów łacińskich sprzed Wulgaty. Ten sam autor napisał „Pytania o Stary i Nowy Testament”, przez wieki przypisywane Augustynowi, a sam Augustyn cytował jego wykład Listu do Rzymian jako dzieło „świętego Hilarego”. W aplikacji jest jego „Komentarz do Drugiego Listu do Koryntian”."
+  },
+  {
+   "id": "chromacjusz",
+   "name": "Św. Chromacjusz z Akwilei",
+   "nameOriginal": "Chromatius Aquileiensis",
+   "dates": "zm. ok. 407",
+   "era": "IV–V w.",
+   "bio": "Urodził się zapewne w Akwilei, jednym z najważniejszych miast północnej Italii. Jako prezbiter należał do wspólnoty duchownych i ascetów skupionej wokół biskupa Waleriana, do której przez pewien czas należeli też Rufin i Hieronim; ten ostatni nazwał ją „chórem błogosławionych”. W 381 roku uczestniczył w synodzie w Akwilei, który pod przewodnictwem Ambrożego z Mediolanu potępił biskupów ariańskich. Około 388 roku został biskupem Akwilei. Przyjaźnił się z Rufinem i Hieronimem i próbował ich pogodzić, gdy poróżnił ich spór o Orygenesa, a w Rzymie wstawiał się za wygnanym Janem Chryzostomem. Zmarł około 407 roku.",
+   "significance": "Jeden z najbardziej szanowanych biskupów Zachodu na przełomie IV i V wieku i opiekun uczonych: na jego prośbę Rufin przełożył na łacinę „Historię kościelną” Euzebiusza, a Hieronim dedykował mu przekłady ksiąg Starego Testamentu; do niego Rufin skierował też list otwierający przekład homilii Orygenesa o Księdze Jozuego. Jego pisma długo uchodziły za zaginione, dopiero w XX wieku rozpoznano wiele jego kazań i odnaleziono dalsze traktaty o Ewangelii Mateusza. W aplikacji są jego „Traktaty o Ewangelii Mateusza”, proste wykłady łączące sens dosłowny, typologiczny i moralny. Kościół wspomina go 2 grudnia."
+  },
+  {
+   "id": "gaudencjusz",
+   "name": "Św. Gaudencjusz z Brescii",
+   "nameOriginal": "Gaudentius Brixiensis",
+   "dates": "zm. ok. 410",
+   "era": "IV–V w.",
+   "bio": "Był uczniem i następcą Filastriusza, biskupa Brescii w północnej Italii. Gdy po jego śmierci wierni Brescii wybrali go na biskupa, przebywał na Wschodzie, w podróży przez Kapadocję do Jerozolimy; wrócił dopiero pod naciskiem tamtejszych biskupów, a święcenia przyjął w obecności Ambrożego z Mediolanu. Z Cezarei Kapadockiej przywiózł relikwie Czterdziestu Męczenników z Sebasty i wzniósł dla relikwii, które zebrał, bazylikę Zgromadzenia Świętych. Około 405 roku papież Innocenty I i cesarz Honoriusz wysłali go z poselstwem do Konstantynopola w obronie Jana Chryzostoma; posłów zatrzymano w Tracji i odesłano, a Jan podziękował Gaudencjuszowi listem. Zmarł około 410 roku.",
+   "significance": "Jego „Traktaty” to jeden z ważnych zbiorów kazań z północnej Italii czasów Ambrożego: dziesięć kazań paschalnych, które wykładają Paschę z Księgi Wyjścia jako figurę chrztu i Eucharystii, a po nich dalsze kazania i listy. Pisze jak pasterz, chętnie objaśnia Pismo typologicznie i przeciw arianom broni bóstwa Syna i Ducha Świętego. Kazanie na poświęcenie bazyliki Zgromadzenia Świętych jest cennym świadectwem kultu relikwii. Jego wspomnienie obchodzi się 25 października."
+  },
+  {
+   "id": "piotr-chryzolog",
+   "name": "Św. Piotr Chryzolog",
+   "nameOriginal": "Petrus Chrysologus",
+   "dates": "ok. 380 – ok. 450",
+   "era": "IV–V w.",
+   "bio": "Urodził się około 380 roku w Forum Cornelii, dzisiejszej Imoli w Emilii. Wychował go i wyświęcił na diakona tamtejszy biskup Korneliusz. Około 431 roku został biskupem Rawenny, wówczas siedziby cesarskiego dworu na Zachodzie, i cieszył się poparciem cesarzowej Galli Placydii. Głosił kazania do wiernych w Rawennie i okolicznych miastach, konsekrował biskupów sąsiednich Kościołów i występował przeciw pogańskim obchodom. Gdy w 449 roku zwrócił się do niego Eutyches, odpowiedział mu listem, w którym wzywał, by poddał się sądowi biskupa Rzymu. Zmarł około 450 roku, według tradycji w rodzinnej Imoli.",
+   "significance": "Jeden z największych kaznodziejów łacińskiego Zachodu; przydomek Chryzolog znaczy „mówiący złotymi słowami”. Zachował się zbiór jego kazań, ułożony w VIII wieku przez biskupa Feliksa, oraz list do Eutychesa. Jego krótkie kazania, pełne antytez i gier słów, objaśniają czytania liturgiczne, Symbol wiary i Modlitwę Pańską i często mówią o tajemnicy wcielenia. W 1729 roku papież Benedykt XIII ogłosił go doktorem Kościoła. W aplikacji są jego „Kazania”; jego wspomnienie przypada 30 lipca."
+  },
+  {
+   "id": "prosper",
+   "name": "Św. Prosper z Akwitanii",
+   "nameOriginal": "Prosper Aquitanus",
+   "dates": "ok. 390 – po 455",
+   "era": "V w.",
+   "bio": "Urodził się około 390 roku w Akwitanii i otrzymał staranne wykształcenie. Pod koniec lat dwudziestych V wieku mieszkał w Marsylii jako świecki teolog i razem z przyjacielem Hilarym napisał stamtąd do Augustyna o sprzeciwach, jakie jego nauka o łasce budziła wśród mnichów Galii. Po śmierci Augustyna bronił jej w wierszach i traktatach, a około 431 roku pojechał do Rzymu, by prosić o poparcie papieża Celestyna I. Później osiadł w Rzymie i pracował przy papieżu Leonie Wielkim. Zmarł po 455 roku, do którego doprowadził swoją kronikę.",
+   "significance": "Najwierniejszy w Galii V wieku obrońca nauki Augustyna o łasce. Napisał poemat „O niewdzięcznych”, pismo „Przeciw Kolatorowi” o trzynastej rozmowie Jana Kasjana, zbiór zdań wyjętych z Augustyna i kronikę świata. Przypisuje mu się sformułowanie zasady, że prawo modlitwy ustanawia prawo wiary. Traktat „O powołaniu wszystkich narodów”, którego autorstwo jest prawdopodobne, choć nie pewne, szuka miary w sporze o łaskę i podkreśla, że Bóg chce zbawienia wszystkich ludzi."
+  },
+  {
+   "id": "wincenty-z-lerynu",
+   "name": "Św. Wincenty z Lerynu",
+   "nameOriginal": "Vincentius Lirinensis",
+   "dates": "zm. przed 450",
+   "era": "V w.",
+   "bio": "Pochodził z Galii. Jak sam wspomina, przez pewien czas był miotany burzami świeckiej służby, zanim schronił się w klasztorze na wyspie Lérins u wybrzeży Prowansji, gdzie został mnichem i kapłanem. Według tradycji był bratem św. Lupusa, biskupa Troyes. Około 434 roku, mniej więcej trzy lata po Soborze Efeskim, napisał pod imieniem Peregrinus, czyli „pielgrzym”, swoje „Przypomnienie”. Gennadiusz z Marsylii podaje, że zmarł za panowania cesarzy Teodozjusza II i Walentyniana III, a więc przed 450 rokiem.",
+   "significance": "Jego „Przypomnienie” jest klasycznym wykładem o tradycji w Kościele. Sformułował w nim regułę, by trzymać się tego, w co wierzono wszędzie, zawsze i przez wszystkich, i nazwał trzy jej znamiona: powszechność, starożytność i zgodność. Opisał też prawdziwy postęp w wierze jako wzrost bez zmiany, podobny do dorastania ciała; z tego obrazu korzystali późniejsi teolodzy, a Sobór Watykański I przytoczył jego słowa. Martyrologium Rzymskie wspomina go 24 maja."
+  },
+  {
+   "id": "walerian",
+   "name": "Św. Walerian z Cimiez",
+   "nameOriginal": "Valerianus Cemeliensis",
+   "dates": "zm. ok. 460",
+   "era": "V w.",
+   "bio": "Był biskupem Cemenelum, rzymskiego miasta na wzgórzu nad dzisiejszą Niceą (dziś jej dzielnica Cimiez), w połowie V wieku. O jego życiu przed objęciem biskupstwa nic pewnego nie wiadomo; często łączy się go ze środowiskiem klasztoru na wyspie Lérins, z którego wyszło wielu biskupów Prowansji tego czasu. Według dawnych świadectw uczestniczył w synodach biskupów Galii w latach czterdziestych V wieku, w tym w Riez, Orange i Vaison. Głosił kazania do wiernych swojego niewielkiego Kościoła, a do mnichów napisał list o cnotach i porządku życia. Zmarł zapewne około 460 roku.",
+   "significance": "Jeden z kaznodziejów Galii V wieku, po którym zachował się zbiór dwudziestu homilii i list do mnichów. Jego homilie są krótkimi kazaniami moralnymi: każda omawia jedną cnotę albo wadę, opiera się na Piśmie, zwłaszcza Księdze Przysłów, Ewangeliach i Listach Pawła, i przemawia obrazami z natury i z codziennego życia. W aplikacji są jego „Homilie”, od kazania o karności po kazanie o chciwości. Fragment homilii o matce siedmiu braci machabejskich czyta się w lekcjonarzu dwuletnim Liturgii Godzin."
+  },
+  {
+   "id": "patryk",
+   "name": "Św. Patryk",
+   "nameOriginal": "Patricius",
+   "dates": "V w.",
+   "era": "V w.",
+   "bio": "Był Brytyjczykiem, synem diakona Kalpurniusza i wnukiem prezbitera Potytusa; daty jego życia są niepewne, a jego misja przypada na V wiek. W wieku około szesnastu lat został porwany przez najeźdźców do Irlandii, gdzie jako niewolnik pasł trzodę i w niewoli nawrócił się do Boga. Posłuszny głosowi we śnie, uciekł i wrócił statkiem z poganami do swoich, lecz w nocnym widzeniu usłyszał „Głos Irlandczyków”, który wzywał go z powrotem. Przyjął święcenia i jako biskup wrócił do Irlandii, gdzie chrzcił tysiące ludzi i ustanawiał duchownych, znosząc więzienie, zagrożenie życia i zarzuty niektórych starszych. Zmarł w Irlandii; tradycja wskazuje 17 marca jako dzień jego śmierci.",
+   "significance": "Apostoł Irlandii i jej patron. Zostawił dwa pisma uznawane za autentyczne: „Wyznanie” i list do żołnierzy Korotyka, którzy uprowadzili i zabili świeżo ochrzczonych; to najstarsze zachowane świadectwa dziejów Kościoła w Irlandii. „Wyznanie”, pisane prostą, szorstką łaciną pełną cytatów z Pisma, ukazuje człowieka, który wszystko, co osiągnął, uważa za dar Boga dla grzesznika. Wokół jego postaci narosło wiele późniejszych legend; jego wspomnienie przypada 17 marca."
+  },
+  {
+   "id": "cezary-z-arles",
+   "name": "Św. Cezary z Arles",
+   "nameOriginal": "Caesarius Arelatensis",
+   "dates": "ok. 470 – 542",
+   "era": "V–VI w.",
+   "bio": "Urodził się około 470 roku w Chalon-sur-Saône w Burgundii, w rodzinie gallo-rzymskiej. Młodo wstąpił do klasztoru na wyspie Lérins, a gdy surowa asceza nadwątliła jego zdrowie, przeniósł się do Arles, gdzie uczył się u retora Julianusa Pomeriusa. Biskup Arles Eoniusz, jego krewny, wyświęcił go na prezbitera i powierzył mu klasztor, a około 502 roku Cezary został po nim biskupem. Pod rządami kolejno Wizygotów, Ostrogotów i Franków bywał oskarżany o zdradę: wygnano go do Bordeaux, a potem wezwano przed króla Teodoryka do Rawenny; papież Symmach nadał mu paliusz i uczynił go wikariuszem Stolicy Apostolskiej w Galii. Przewodniczył wielu synodom, założył w Arles klasztor żeński, którym kierowała jego siostra Cezaria, i zmarł 27 sierpnia 542 roku.",
+   "significance": "Najsłynniejszy kaznodzieja Galii VI wieku. Pisał kazania krótkie i proste, dla mieszczan i wieśniaków, przerabiał kazania Augustyna i innych Ojców i rozsyłał zbiory kazań innym duchownym, by czytali je ludowi; dlatego wiele jego kazań przetrwało pod imieniem Augustyna. Napisał reguły dla mniszek i dla mnichów, a synod w Orange w 529 roku, któremu przewodniczył, przyjął naukę o łasce opartą na Augustynie. W aplikacji są „Kazania” z dodatku do kazań Augustyna, w dużej części jego autorstwa. Kościół wspomina go 27 sierpnia."
+  },
+  {
+   "id": "grzegorz-wielki",
+   "name": "Św. Grzegorz Wielki",
+   "nameOriginal": "Gregorius Magnus",
+   "dates": "ok. 540 – 604",
+   "era": "VI–VII w.",
+   "bio": "Urodził się około 540 roku w Rzymie w zamożnej rodzinie senatorskiej. Około 573 roku był prefektem miasta, lecz wkrótce porzucił urzędy, rodzinny dom na Celiusie zamienił w klasztor św. Andrzeja i sam został w nim mnichem. Papież Pelagiusz II wyświęcił go na diakona i wysłał jako swego przedstawiciela na dwór cesarski w Konstantynopolu, gdzie spędził kilka lat. W 590 roku, w czasie zarazy, został wybrany na papieża; prowadził Kościół w latach wojen z Longobardami, troszczył się o głodujący Rzym i wysłał mnichów z Augustynem na misję do Anglów. Zmarł 12 marca 604 roku.",
+   "significance": "Jeden z czterech wielkich doktorów Kościoła zachodniego, papież, który sam nazywał się sługą sług Bożych. Jego „Reguła pasterska” i „Moralia” na Księgę Hioba kształtowały duszpasterstwo i duchowość średniowiecza, a tradycja związała jego imię z chorałem gregoriańskim. „Homilie na Ewangelie” wygłosił do ludu Rzymu w pierwszych latach pontyfikatu, a druga księga „Dialogów”, „Życie świętego Benedykta”, jest głównym źródłem wiedzy o ojcu zachodnich mnichów. Jego wspomnienie przypada 3 września, w rocznicę przyjęcia przez niego urzędu papieskiego."
+  },
+  {
+   "id": "bernard",
+   "name": "Św. Bernard z Clairvaux",
+   "nameOriginal": "Bernardus Claraevallensis",
+   "dates": "1090–1153",
+   "era": "XI–XII w.",
+   "bio": "Urodził się w 1090 roku w Fontaine pod Dijon w Burgundii, w rodzinie rycerskiej. Około 1112 roku wstąpił do ubogiego klasztoru w Cîteaux, przyprowadzając ze sobą około trzydziestu krewnych i przyjaciół. W 1115 roku poprowadził grupę mnichów, którzy założyli klasztor w Clairvaux, i był jego opatem aż do śmierci; z Clairvaux wyszło kilkadziesiąt nowych fundacji. Mimo słabego zdrowia brał żywy udział w sprawach Kościoła: poparł papieża Innocentego II w czasie schizmy, spierał się z Abelardem, a na polecenie Eugeniusza III, dawnego mnicha z Clairvaux, głosił drugą wyprawę krzyżową. Zmarł w Clairvaux 20 sierpnia 1153 roku, a w 1174 roku został kanonizowany.",
+   "significance": "Najbardziej wpływowy duchowny XII wieku i główny mistrz duchowości cysterskiej, zwany „Doktorem miodopłynnym”. Pisał o stopniach pokory i pychy, o miłowaniu Boga i o łasce, a Eugeniuszowi III radził, jak sprawować urząd papieski; jego najsłynniejszym dziełem są kazania na Pieśń nad Pieśniami. Pisma o Maryi, wśród nich „Homilie na chwałę Dziewicy Matki”, na wieki ukształtowały pobożność maryjną Zachodu. W 1830 roku ogłoszono go doktorem Kościoła; jego wspomnienie przypada 20 sierpnia."
+  },
+  {
+   "id": "aelred",
+   "name": "Św. Aelred z Rievaulx",
+   "nameOriginal": "Aelredus Rievallensis",
+   "dates": "1110–1167",
+   "era": "XII w.",
+   "bio": "Urodził się w 1110 roku w Hexham w Northumbrii, w rodzinie dziedzicznych kapłanów tamtejszego kościoła. Jako młodzieniec żył na dworze króla Szkocji Dawida I, wychowywał się z jego synem Henrykiem i doszedł do urzędu zarządcy dworu. W 1134 roku wstąpił do cysterskiego klasztoru Rievaulx w Yorkshire, gdzie był mistrzem nowicjuszy; w 1143 roku został opatem nowej fundacji w Revesby, a w 1147 roku opatem Rievaulx. Pod jego rządami wspólnota rozrosła się do kilkuset mnichów i braci konwersów, a on sam, mimo ciężkiej choroby w ostatnich latach, odwiedzał klasztory zależne w Anglii i Szkocji. Zmarł w Rievaulx 12 stycznia 1167 roku.",
+   "significance": "Najważniejszy pisarz duchowy angielskich cystersów, nazywany „Bernardem Północy”; za namową Bernarda z Clairvaux napisał „Zwierciadło miłości”. Najbardziej znany jest jego traktat „O przyjaźni duchowej”, który przyjaźń między ludźmi ukazuje jako drogę do przyjaźni z Bogiem. Pisał też kazania, rozważanie o dwunastoletnim Jezusie w świątyni i dzieła historyczne, w tym żywot króla Edwarda Wyznawcy. Regułę „O życiu pustelnic”, napisaną dla siostry, Migne wydrukował wśród pism przypisywanych Augustynowi, a jej ostatnia część krążyła też wśród „Rozmyślań” Anzelma."
+  },
+  {
+   "id": "guigo-ii",
+   "name": "Guigo II Kartuz",
+   "nameOriginal": "Guigo II Carthusiensis",
+   "dates": "zm. ok. 1188",
+   "era": "XII w.",
+   "bio": "O jego pochodzeniu i młodości nic pewnego nie wiadomo. Był mnichem Wielkiej Kartuzji, macierzystego klasztoru kartuzów w Alpach koło Grenoble, założonego przez świętego Brunona w 1084 roku; kartuzi łączą życie pustelnicze w osobnych celach ze wspólną liturgią. W latach 1174–1180 był dziewiątym przeorem Wielkiej Kartuzji, a więc i całego zakonu. Nazywa się go Guigonem II, by odróżnić go od Guigona I, piątego przeora, który spisał zwyczaje kartuzów. Po złożeniu urzędu żył jeszcze kilka lat i zmarł prawdopodobnie około 1188 roku.",
+   "significance": "Autor „Drabiny mnichów”, najbardziej znanego średniowiecznego opisu czterech stopni duchowej lektury Pisma: czytania, rozważania, modlitwy i kontemplacji. Dzieło szybko się rozeszło, przepisywane także pod imionami Augustyna i Bernarda z Clairvaux, i przekładano je na języki narodowe; Migne wydrukował je wśród pism przypisywanych Augustynowi jako „Drabinę raju”. Do dziś uchodzi za klasyczny wykład lectio divina. Guigo napisał też dwanaście krótkich „Medytacji”."
+  },
+  {
+   "id": "cyryl-aleksandryjski",
+   "name": "Św. Cyryl Aleksandryjski",
+   "nameOriginal": "Κύριλλος Ἀλεξανδρείας",
+   "dates": "ok. 375–444",
+   "era": "IV–V w.",
+   "bio": "Urodził się w Egipcie między 370 a 380 rokiem. Był siostrzeńcem Teofila, biskupa Aleksandrii, i w 403 roku towarzyszył mu na synodzie „pod Dębem”, który złożył z urzędu Jana Chryzostoma. W 412 roku został po nim biskupem Aleksandrii. Od 428 roku spierał się z Nestoriuszem, biskupem Konstantynopola, który nie chciał nazywać Maryi Bożą Rodzicielką; na Soborze Efeskim w 431 roku przewodniczył biskupom, którzy potępili Nestoriusza, a w 433 roku pojednał się z Janem z Antiochii na podstawie wspólnego wyznania wiary. Zmarł w Aleksandrii 27 czerwca 444 roku.",
+   "significance": "Jeden z najważniejszych teologów wcielenia: uczył, że Słowo Boże i człowiek Jezus to jeden i ten sam Chrystus, a Maryja jest więc prawdziwie Bożą Rodzicielką; później nazwano go „pieczęcią Ojców”. Napisał objaśnienia Starego Testamentu, komentarz do Ewangelii Jana i homilie o Ewangelii Łukasza, pisma przeciw arianom i Nestoriuszowi oraz obronę chrześcijaństwa przed pismem cesarza Juliana Apostaty. W 1882 roku papież Leon XIII ogłosił go doktorem Kościoła. W aplikacji są w całości „Glafyry do Pięcioksięgu”, „O oddawaniu czci Bogu w Duchu i prawdzie” i komentarz do proroków mniejszych, a we fragmentach komentarze do Izajasza i do Ewangelii Jana. Wspomnienie 27 czerwca."
+  },
+  {
+   "id": "maksym-z-turynu",
+   "name": "Św. Maksym z Turynu",
+   "nameOriginal": "Maximus Taurinensis",
+   "dates": "zm. między 408 a 423",
+   "era": "IV–V w.",
+   "bio": "Pierwszy znany biskup Turynu; o jego życiu wiadomo niewiele poza tym, co mówią jego kazania. Głosił je na przełomie IV i V wieku do ludu, który niedawno przyjął wiarę, gdy w okolicy żyły jeszcze pogańskie zwyczaje, a przez Italię przechodziły wojny i najazdy. Gennadiusz z Marsylii, który pod koniec V wieku spisał katalog pisarzy kościelnych, nazywa go znawcą Pisma, który umiał przemawiać do ludu bez przygotowania, i podaje, że zmarł za panowania cesarzy Honoriusza i Teodozjusza II, czyli między 408 a 423 rokiem. Biskup Maksym, który podpisał akta synodów w Mediolanie w 451 roku i w Rzymie w 465 roku, był najpewniej jego następcą.",
+   "significance": "Jeden z pierwszych kaznodziejów północnej Italii, od którego zachowało się wiele kazań. Mówił krótko, prosto i obrazowo: objaśniał czytania z Ewangelii, przemawiał na święta roku liturgicznego i na dni apostołów i męczenników, także miejscowych, a słuchaczy upominał za chciwość i pogańskie zwyczaje. Krzyż widział w maszcie okrętu i w pługu rolnika. Dawne wydania przypisywały mu więcej kazań, niż przyjmuje dziś wydanie krytyczne. W aplikacji są jego „Kazania” w układzie Patrologii łacińskiej; Martyrologium Rzymskie wspomina go 25 czerwca."
+  },
+  {
+   "id": "ireneusz",
+   "name": "Św. Ireneusz z Lyonu",
+   "nameOriginal": "Εἰρηναῖος Λουγδούνου",
+   "dates": "ok. 140 – ok. 202",
+   "era": "II w.",
+   "bio": "Urodził się w Azji Mniejszej, prawdopodobnie w Smyrnie. Jako młody człowiek słuchał tam biskupa Polikarpa, ucznia apostoła Jana. Później przybył do Galii i został prezbiterem Kościoła w Lugdunum, dzisiejszym Lyonie. Około 177 roku zaniósł do Rzymu, do papieża Eleuteriusza, list chrześcijan z Lyonu. Gdy w prześladowaniu zginął biskup Lyonu Potyn, Ireneusz został jego następcą. Około 190 roku napisał do papieża Wiktora i prosił go, by nie zrywał jedności z Kościołami Azji, które obchodziły Wielkanoc w innym dniu niż Rzym. Zmarł około 202 roku. Późniejsza tradycja czci go jako męczennika, ale starsze źródła nie mówią o jego śmierci.",
+   "significance": "Najważniejszy teolog Kościoła II wieku. W pięciu księgach „Przeciw herezjom” opisuje i odpiera nauki gnostyków i przeciwstawia im wiarę, którą apostołowie przekazali Kościołowi przez kolejnych biskupów. Uczy, że Syn Boży zjednoczył w sobie na nowo całą historię człowieka od Adama, aby ją uzdrowić, i że Bóg stopniowo przyzwyczaja człowieka do siebie. W przekładzie ormiańskim zachował się też jego krótki „Wykład nauki apostolskiej”. W 2022 roku papież Franciszek ogłosił go doktorem Kościoła. Liturgia Godzin często czyta „Przeciw herezjom”, między innymi we wspomnienie Ireneusza 28 czerwca."
+  },
+  {
+   "id": "teofil-z-antiochii",
+   "name": "Św. Teofil z Antiochii",
+   "nameOriginal": "Θεόφιλος Ἀντιοχείας",
+   "dates": "zm. po 180",
+   "era": "II w.",
+   "bio": "Był biskupem Antiochii w Syrii w drugiej połowie II wieku, według Euzebiusza z Cezarei szóstym po apostołach. Urodził się w rodzinie pogańskiej i otrzymał greckie wykształcenie. Sam pisze, że uwierzył, gdy czytał pisma proroków i zobaczył, że ich zapowiedzi się spełniły. Euzebiusz wymienia jego pisma przeciw Marcjonowi i Hermogenesowi oraz książki pouczające wiernych, ale wszystkie zaginęły. O jego życiu nie wiadomo więcej. Zmarł po 180 roku, bo w ostatniej księdze „Do Autolika” wspomina śmierć cesarza Marka Aureliusza.",
+   "significance": "Z jego pism zachowały się tylko trzy księgi „Do Autolika”, obrona wiary skierowana do wykształconego poganina. Teofil pokazuje w nich, jak człowiek poznaje niewidzialnego Boga, wykłada sześć dni stworzenia i dowodzi, że księgi Mojżesza są starsze od poetów i filozofów greckich. Jako pierwszy znany autor chrześcijański nazywa Boga, Jego Słowo i Jego Mądrość słowem „trójca”. Należy do apologetów greckich II wieku, obok Justyna i Atenagorasa. Liturgia Godzin czyta fragment pierwszej księgi „Do Autolika” w środę III tygodnia Wielkiego Postu."
+  },
+  {
+   "id": "euzebiusz-z-cezarei",
+   "name": "Euzebiusz z Cezarei",
+   "nameOriginal": "Εὐσέβιος Καισαρείας",
+   "dates": "ok. 260–339",
+   "era": "III–IV w.",
+   "bio": "Urodził się około 260 roku, najpewniej w Cezarei Palestyńskiej. Był uczniem i przyjacielem prezbitera Pamfila, z którym pracował w bibliotece założonej przez Orygenesa; dlatego nazywał siebie Euzebiuszem Pamfila. Pamfil zginął śmiercią męczeńską w czasie wielkiego prześladowania. Około 313 roku Euzebiusz został biskupem Cezarei. W sporze o naukę Ariusza początkowo stanął po jego stronie. Na Soborze Nicejskim w 325 roku przedstawił wyznanie wiary swojego Kościoła i podpisał wyznanie soboru. Cenił go cesarz Konstantyn, a w 336 roku Euzebiusz wygłosił mowę na trzydziestolecie jego panowania. Zmarł około 339 roku.",
+   "significance": "Nazywa się go ojcem historii Kościoła. Jego „Historia kościelna” w dziesięciu księgach to pierwsza historia chrześcijaństwa, od apostołów do pokoju za Konstantyna. Euzebiusz przytacza w niej wiele dokumentów, które inaczej by zaginęły. Napisał też „Kronikę”, dwuczęściową obronę wiary, czyli „Przygotowanie ewangeliczne” i „Dowód ewangeliczny”, komentarze do Psalmów i do Księgi Izajasza, spis nazw miejsc biblijnych i „Życie Konstantyna”. Kościół zachodni nie czci go jako świętego. Liturgia Godzin czyta fragment „Historii kościelnej” 31 grudnia, a fragment „Komentarza do Księgi Izajasza” w II Niedzielę Adwentu."
+  },
+  {
+   "id": "epifaniusz-z-salaminy",
+   "name": "Św. Epifaniusz z Salaminy",
+   "nameOriginal": "Ἐπιφάνιος Σαλαμῖνος",
+   "dates": "ok. 315–403",
+   "era": "IV w.",
+   "bio": "Urodził się około 315 roku w Palestynie, w okolicy Eleuteropolis. Jako młody człowiek poznał mnichów egipskich, a potem założył klasztor w rodzinnej okolicy i przez blisko trzydzieści lat był jego przełożonym. W 367 roku został biskupem Salaminy, zwanej wtedy Konstancją, na Cyprze. Znał kilka języków, w tym hebrajski. Bronił wiary nicejskiej i zwalczał nauki, które uważał za herezje, zwłaszcza poglądy przypisywane Orygenesowi. W latach dziewięćdziesiątych IV wieku spierał się o nie z Janem, biskupem Jerozolimy, a w 403 roku pojechał w tej sprawie do Konstantynopola. Zmarł w tym samym roku na statku, w drodze powrotnej na Cypr.",
+   "significance": "Jego najważniejsze dzieło to „Panarion”, czyli „Apteczka”, opis i odparcie osiemdziesięciu herezji. Epifaniusz przytacza w nim wiele dokumentów, które bez niego byłyby dziś nieznane, między innymi „List do Flory” gnostyka Ptolemeusza, dlatego „Panarion” jest ważnym źródłem do dziejów pierwszych wieków chrześcijaństwa. Wcześniej napisał „Ankoratus”, wykład wiary w Trójcę, a później pisma o miarach i wagach w Biblii i o dwunastu kamieniach na napierśniku arcykapłana. Kościół czci go jako świętego 12 maja. Lekcjonarz dwuletni Liturgii Godzin czyta fragment „Panarionu” w IV Niedzielę Wielkiego Postu."
+  },
+  {
+   "id": "dydym",
+   "name": "Dydym Aleksandryjski",
+   "nameOriginal": "Δίδυμος ὁ Τυφλός",
+   "dates": "ok. 313–398",
+   "era": "IV w.",
+   "bio": "Urodził się około 313 roku i spędził życie w Aleksandrii. W dzieciństwie stracił wzrok, stąd jego przydomek Ślepy. Mimo to opanował ze słuchu gramatykę, retorykę, filozofię i całe Pismo Święte. Żył jak asceta i nauczał w Aleksandrii; według Rufina z Akwilei biskup Atanazy powierzył mu nauczanie w szkole Kościoła tego miasta. Jego uczniami albo słuchaczami byli między innymi Hieronim, Rufin i Palladiusz. Według Hieronima odwiedził go pustelnik Antoni. Zmarł około 398 roku.",
+   "significance": "Należał do najbardziej znanych nauczycieli Pisma w IV wieku i w wykładzie szedł za Orygenesem. Po łacinie, w przekładzie Hieronima, zachował się jego traktat „O Duchu Świętym”. W 1941 roku w Tura pod Kairem odkryto papirusy z jego komentarzami do Księgi Rodzaju, Hioba, Koheleta, Zachariasza i Psalmów. W VI wieku pisma Dydyma potępiono razem z poglądami przypisywanymi Orygenesowi i dlatego wiele z nich zaginęło. Przypisuje mu się też trzy księgi „O Trójcy Świętej”, ale autorstwo jest sporne. Liturgia Godzin czyta fragment tego dzieła w poniedziałek VI tygodnia wielkanocnego."
+  },
+  {
+   "id": "pseudo-epifaniusz",
+   "name": "Pseudo-Epifaniusz",
+   "nameOriginal": "Pseudo-Epiphanius",
+   "dates": "",
+   "era": "IV–V w.",
+   "bio": "Pseudo-Epifaniusz to umowne miano nieznanych autorów pism przekazanych pod imieniem św. Epifaniusza, biskupa Salaminy na Cyprze (zm. 403). W rękopisach przypisano mu także cudze teksty, wśród nich kilka greckich homilii na święta roku kościelnego. Patrologia Graeca J.-P. Migne’a drukuje je wśród pism wątpliwych Epifaniusza. Do nich należy homilia na Wielką Sobotę. Badacze nie uważają jej za dzieło Epifaniusza, a jej autor i czas powstania są nieznane. Liturgia Godzin podaje ją jako dzieło autora starożytnego.",
+   "significance": "„Starożytna homilia na Świętą i Wielką Sobotę” mówi o pogrzebie ciała Pana, o Józefie z Arymatei i o zstąpieniu Chrystusa do otchłani. Zaczyna się od słów o wielkim milczeniu na ziemi, bo Król śpi. Kończy się rozmową Chrystusa z Adamem, którego Pan budzi i wyprowadza z otchłani razem z Ewą i świętymi. Kaznodzieja pisze kwieciście, z antytezami i grami słów. Fragmenty z początku homilii i z rozmowy z Adamem są drugim czytaniem Godziny czytań w Wielką Sobotę w Liturgii Godzin i w lekcjonarzu dwuletnim."
+  },
+  {
+   "id": "benedykt-z-nursji",
+   "name": "Św. Benedykt z Nursji",
+   "nameOriginal": "Benedictus Nursinus",
+   "dates": "ok. 480 – ok. 547",
+   "era": "V–VI w.",
+   "bio": "Urodził się około 480 roku w Nursji w środkowej Italii. Wysłany na studia do Rzymu, porzucił je i zamieszkał jako pustelnik w grocie w Subiaco. Wokół niego zebrali się uczniowie, dla których założył tam kilka małych klasztorów. Około 529 roku przeniósł się z częścią mnichów na Monte Cassino, między Rzymem a Neapolem, i tam założył klasztor, w którym żył aż do śmierci. Jego siostra Scholastyka prowadziła życie poświęcone Bogu w pobliżu. Zmarł około 547 roku. Prawie wszystko, co wiemy o jego życiu, pochodzi z drugiej księgi „Dialogów” Grzegorza Wielkiego.",
+   "significance": "Nazywany jest ojcem mnichów Zachodu. Jego „Reguła” dla mnichów, umiarkowana i oparta na Piśmie, uczy posłuszeństwa, pokory, wspólnej modlitwy i pracy pod kierunkiem opata. Z czasem stała się główną regułą życia zakonnego na łacińskim Zachodzie, a według niej żyją do dziś benedyktyni, cystersi i inne wspólnoty. W 1964 roku papież Paweł VI ogłosił go patronem Europy. Liturgia Godzin czyta fragmenty jego „Reguły” w jego święto 11 lipca."
+  },
+  {
+   "id": "paulin-z-noli",
+   "name": "Św. Paulin z Noli",
+   "nameOriginal": "Paulinus Nolanus",
+   "dates": "ok. 354–431",
+   "era": "IV–V w.",
+   "bio": "Urodził się około 354 roku w Bordeaux, w bogatym rodzie senatorskim z Akwitanii. Był uczniem poety Auzoniusza, senatorem i namiestnikiem Kampanii. Ożenił się z Hiszpanką Terazją. Po chrzcie i śmierci małego syna oboje wyrzekli się majątku i rozdali go ubogim. Około 394 roku w Barcelonie Paulin przyjął święcenia kapłańskie, a w następnym roku osiadł w Noli w Kampanii, przy grobie męczennika Feliksa. Budował tam bazyliki i prowadził z żoną i przyjaciółmi życie ascetyczne. Później został biskupem Noli. Zmarł 22 czerwca 431 roku.",
+   "significance": "Był też poetą: co roku na święto św. Feliksa pisał na jego cześć wiersz, a z jego twórczości zachowało się ponad trzydzieści utworów. Korespondował z Augustynem, Hieronimem, Sulpicjuszem Sewerem i innymi, a jego listy pokazują przyjaźń ludzi, którzy porzucili świat dla Chrystusa. Opisał też budowle i obrazy w Noli. Liturgia Godzin wspomina go 22 czerwca i czyta wtedy fragment jego listu do Alipiusza."
+  },
+  {
+   "id": "julian-pomeriusz",
+   "name": "Julian Pomeriusz",
+   "nameOriginal": "Iulianus Pomerius",
+   "dates": "działał ok. 500",
+   "era": "V–VI w.",
+   "bio": "Pochodził z Afryki, z Mauretanii. Pod koniec V wieku przybył do Galii i osiadł w Arles, gdzie uczył retoryki i przyjął święcenia kapłańskie. Jego uczniem był młody Cezary, późniejszy biskup Arles, który przyszedł do Arles z klasztoru na wyspie Lérins. Ruricjusz, biskup Limoges, pisał do Pomeriusza listy i zapraszał go do siebie, ale Pomeriusz pozostał w Arles. Około 500 roku na prośbę biskupa Juliana napisał trzy księgi „O życiu kontemplacyjnym”. Dat jego narodzin i śmierci nie znamy.",
+   "significance": "Znany przede wszystkim z dzieła „O życiu kontemplacyjnym”, które mówi o życiu kontemplacyjnym i czynnym, o obowiązkach biskupów i duchownych, o majątku Kościoła oraz o cnotach i wadach. W średniowieczu dzieło było bardzo poczytne, często pod imieniem Prospera z Akwitanii, i korzystały z niego synody i reguły duchownych. Przez Cezarego z Arles nauka Pomeriusza wpłynęła na duszpasterstwo Galii. Jego inne pisma zaginęły."
+  },
+  {
+   "id": "izydor-z-sewilli",
+   "name": "Św. Izydor z Sewilli",
+   "nameOriginal": "Isidorus Hispalensis",
+   "dates": "ok. 560–636",
+   "era": "VI–VII w.",
+   "bio": "Urodził się około 560 roku w rodzinie, która przeniosła się z Kartageny do Sewilli. Wychowywał go starszy brat Leander, biskup Sewilli. Około 600 roku Izydor został po nim biskupem tego miasta. Był biskupem ponad trzydzieści lat, w królestwie Wizygotów, którzy niedługo wcześniej porzucili arianizm i przyjęli wiarę katolicką. Przewodniczył II synodowi w Sewilli w 619 roku i IV synodowi w Toledo w 633 roku. Dbał o szkoły i wykształcenie duchownych. Zmarł w Sewilli 4 kwietnia 636 roku.",
+   "significance": "Jeden z najbardziej uczonych ludzi swojej epoki. Jego „Etymologie” w dwudziestu księgach zebrały wiedzę starożytności i przez całe średniowiecze służyły jako encyklopedia. Napisał też dzieła o urzędach kościelnych, o sławnych mężach, historię Gotów, kronikę świata i „Sentencje”, podręcznik nauki chrześcijańskiej i życia duchowego. W 1722 roku papież Innocenty XIII ogłosił go doktorem Kościoła. Liturgia Godzin wspomina go 4 kwietnia i czyta wtedy fragment „Sentencji”."
+  },
+  {
+   "id": "braulion-z-saragossy",
+   "name": "Św. Braulion z Saragossy",
+   "nameOriginal": "Braulio Caesaraugustanus",
+   "dates": "ok. 590–651",
+   "era": "VII w.",
+   "bio": "Urodził się około 590 roku. Kształcił się w Sewilli u Izydora i został jego uczniem i przyjacielem. Był archidiakonem przy swoim bracie Janie, biskupie Saragossy, a w 631 roku został po nim biskupem. Brał udział w IV, V i VI synodzie w Toledo, w latach 633, 636 i 638, i był doradcą królów Chindaswinta i Recesvinta. Jego archidiakonem był Eugeniusz, którego król Chindaswint uczynił biskupem Toledo. Zmarł w 651 roku.",
+   "significance": "Był jednym z najlepiej wykształconych biskupów wizygockiej Hiszpanii. Po śmierci Izydora uporządkował i podzielił na księgi jego „Etymologie”, a jego pisma opisał w krótkim spisie. Napisał „Żywot świętego Emiliana”, pustelnika z La Rioja. Jego listy, pisane starannie, z grami słów i cytatami z Pisma, Ojców i poetów rzymskich, pokazują życie Kościoła w Hiszpanii VII wieku. Kościół wspomina go 26 marca."
+  },
+  {
+   "id": "grzegorz-z-elwiry",
+   "name": "Św. Grzegorz z Elwiry",
+   "nameOriginal": "Gregorius Illiberitanus",
+   "dates": "zm. po 392",
+   "era": "IV w.",
+   "bio": "Był biskupem Elwiry (łac. Illiberis), miasta w Hiszpanii w pobliżu dzisiejszej Grenady, w drugiej połowie IV wieku. Należał do najwytrwalszych na Zachodzie obrońców wiary nicejskiej przeciw arianom. Nie przyjął ustępstw, na które zgodziła się wtedy część biskupów zachodnich. Zwolennicy Lucyfera z Cagliari, który zrywał wspólnotę z biskupami ustępliwymi wobec arian, stawiali go za wzór niezłomności. Hieronim pisze w 392 roku, że Grzegorz jeszcze żyje. Data jego śmierci nie jest znana.",
+   "significance": "Hieronim w dziele „O sławnych mężach” wymienia go jako autora traktatów pisanych „przeciętnym stylem” i księgi o wierze. Jego pisma długo krążyły pod imionami innych autorów. Dwadzieścia kazań o Księgach Pisma Świętego wydano w 1900 roku pod imieniem Orygenesa, a uczeni wkrótce rozpoznali w nich jego dzieło. Zachowały się też jego objaśnienia Pieśni nad Pieśniami. Lekcjonarz dwuletni Liturgii Godzin czyta dwa z jego kazań."
+  },
+  {
+   "id": "beda",
+   "name": "Św. Beda Czcigodny",
+   "nameOriginal": "Beda Venerabilis",
+   "dates": "ok. 673–735",
+   "era": "VII–VIII w.",
+   "bio": "Urodził się około 673 roku w Northumbrii, w północnej Anglii, na ziemiach klasztoru Wearmouth. W wieku siedmiu lat rodzina oddała go pod opiekę opata Benedykta Biscopa, a potem opata Ceolfrida w Jarrow. W tym podwójnym klasztorze Wearmouth-Jarrow spędził całe życie. Jako trzydziestoletni mnich przyjął święcenia kapłańskie. Prawie nie opuszczał klasztoru. Odwiedził tylko kilka miejsc w Northumbrii, między innymi Lindisfarne i York. Uczył, pisał i śpiewał z braćmi oficjum. Zmarł w Jarrow w 735 roku. Jego uczeń opisał, że do ostatniego dnia dyktował przekład Ewangelii Jana na język staroangielski.",
+   "significance": "Był nauczycielem, komentatorem Pisma i historykiem. Napisał komentarze do wielu ksiąg Pisma, homilie na Ewangelie, dzieła o rachubie czasu i „Historię kościelną narodu Anglów”, główne źródło wiedzy o chrystianizacji Anglii. Przyczynił się do rozpowszechnienia liczenia lat od narodzenia Chrystusa. W 1899 roku papież Leon XIII ogłosił go doktorem Kościoła. Liturgia Godzin wspomina go 25 maja i czyta jego homilie także w inne dni."
+  },
+  {
+   "id": "jan-z-fecamp",
+   "name": "Jan z Fécamp",
+   "nameOriginal": "Iohannes Fiscannensis",
+   "dates": "ok. 990–1078",
+   "era": "X–XI w.",
+   "bio": "Urodził się około 990 roku w okolicach Rawenny. Był uczniem Wilhelma z Volpiano, opata i reformatora klasztorów, który odnowił też opactwo w Fécamp w Normandii. Od 1028 roku przez pięćdziesiąt lat był opatem benedyktyńskiego klasztoru Świętej Trójcy w Fécamp. Rządził opactwem za kolejnych książąt Normandii, od Roberta I po Wilhelma Zdobywcę. Klasztor był wtedy ważnym ośrodkiem życia mniszego. Z powodu niskiego wzrostu nazywano go zdrobniale Jeannelin. Zmarł w 1078 roku.",
+   "significance": "Pisał modlitwy i rozważania, złożone z wersetów Pisma i zdań Ojców. Przez wieki przepisywano je pod imionami Augustyna, Anzelma i Alkuina, a część weszła do zbioru „Rozmyślań” przypisywanych Augustynowi. Cesarzowej Agnieszce, wdowie po Henryku III, posłał list z wyborem modlitw. Jego najważniejsze dzieło to „Wyznanie teologiczne”, długa modlitwa w trzech częściach, którą napisał w młodości. Lekcjonarz dwuletni Liturgii Godzin czyta fragment drugiej części."
+  },
+  {
+   "id": "anzelm-z-canterbury",
+   "name": "Św. Anzelm z Canterbury",
+   "nameOriginal": "Anselmus Cantuariensis",
+   "dates": "1033–1109",
+   "era": "XI–XII w.",
+   "bio": "Urodził się w 1033 roku w Aoście, w północnej Italii. Jako młody człowiek przeszedł przez Alpy do Burgundii i Normandii, gdzie w 1060 roku wstąpił do benedyktyńskiego opactwa Bec, w którym uczył wtedy przeor Lanfrank. Był tam przeorem, a od 1078 roku opatem. W 1093 roku został arcybiskupem Canterbury. Bronił wolności Kościoła w sporach z królami Anglii, Wilhelmem II i Henrykiem I, i dwa razy musiał opuścić kraj. Zmarł w Canterbury 21 kwietnia 1109 roku.",
+   "significance": "Teolog, który chciał zrozumieć to, w co wierzy. W „Monologionie” i „Proslogionie” rozważał istnienie i przymioty Boga, a w dziele „Dlaczego Bóg stał się człowiekiem” pytał, dlaczego odkupienie wymagało wcielenia. Pierwotny tytuł „Proslogionu” brzmiał „Wiara szukająca zrozumienia”. Pisał też modlitwy i rozmyślania, bardzo czytane w średniowieczu. W 1720 roku papież Klemens XI ogłosił go doktorem Kościoła. Liturgia Godzin wspomina go 21 kwietnia."
+  },
+  {
+   "id": "odylon-z-cluny",
+   "name": "Św. Odylon z Cluny",
+   "nameOriginal": "Odilo Cluniacensis",
+   "dates": "ok. 962–1049",
+   "era": "X–XI w.",
+   "bio": "Urodził się około 962 roku w możnym rodzie z Owernii. Był kanonikiem w Brioude. Potem wstąpił do benedyktyńskiego opactwa Cluny w Burgundii, a w 994 roku został jego piątym opatem, po Majolu. Kierował nim ponad pół wieku. Często podróżował, także do Rzymu, i utrzymywał kontakty z papieżami, cesarzami i królami. Około 1031 roku odmówił przyjęcia arcybiskupstwa Lyonu. Zmarł 1 stycznia 1049 roku w klasztorze Souvigny. Jego żywot napisał mnich Jotsald.",
+   "significance": "Za jego rządów Cluny stało się ośrodkiem wielkiej sieci klasztorów i odnowy życia mniszego. Wspierał rozejm Boży, który zakazywał walk w określone dni. Przypisuje się mu ustanowienie w klasztorach kluniackich wspomnienia wszystkich wiernych zmarłych 2 listopada, które przyjął potem cały Kościół zachodni. Zostawił kazania na święta roku liturgicznego, żywoty cesarzowej Adelajdy i opata Majola oraz listy. Lekcjonarz dwuletni Liturgii Godzin czyta trzy jego kazania."
+  },
+  {
+   "id": "piotr-damiani",
+   "name": "Św. Piotr Damiani",
+   "nameOriginal": "Petrus Damiani",
+   "dates": "1007–1072",
+   "era": "XI w.",
+   "bio": "Urodził się w 1007 roku w Rawennie. Wcześnie osierocony, wychowywał się u starszego brata Damiana, który zadbał o jego wykształcenie. Uczył się w Faenzy i Parmie i przez pewien czas nauczał sztuk wyzwolonych. Około 1035 roku wstąpił do pustelni w Fonte Avellana w Apeninach, a od 1043 roku był jej przełożonym. W 1057 roku został kardynałem biskupem Ostii. Papieże posyłali go jako legata między innymi do Mediolanu, do Francji i do Niemiec. Zmarł w Faenzy w lutym 1072 roku.",
+   "significance": "Jeden z głównych rzeczników odnowy Kościoła w XI wieku. Występował przeciw symonii i rozluźnieniu obyczajów duchownych i propagował życie pustelnicze. Zostawił liczne listy, często długie jak traktaty. W jednym z nich, do pustelnika Leona, wyłożył, że Kościół jest cały obecny w każdym wierzącym, także w samotnym mnichu. Pisał też kazania, żywoty świętych, między innymi Romualda, modlitwy i hymny. W 1828 roku papież Leon XII ogłosił go doktorem Kościoła. Liturgia Godzin wspomina go 21 lutego."
+  },
+  {
+   "id": "gueryk-z-igny",
+   "name": "Bł. Gueryk z Igny",
+   "nameOriginal": "Guerricus Igniacensis",
+   "dates": "zm. 1157",
+   "era": "XII w.",
+   "bio": "Pochodził prawdopodobnie z Tournai, na terenie dzisiejszej Belgii. Był tam kanonikiem i nauczycielem w szkole katedralnej. Około 1125 roku przybył do Clairvaux, by poznać Bernarda, i został mnichem jego klasztoru. W 1138 roku wybrano go opatem cysterskiego klasztoru Igny w diecezji Reims, założonego kilka lat wcześniej przez mnichów z Clairvaux. Rządził tą wspólnotą do śmierci w 1157 roku. Swoje kazania wygłaszał do mnichów w kapitularzu, w dni świąteczne roku liturgicznego. Cystersi czczą go jako błogosławionego.",
+   "significance": "Jeden z najważniejszych pisarzy duchowych pierwszego pokolenia cystersów, obok Bernarda z Clairvaux, Wilhelma z Saint-Thierry i Aelreda z Rievaulx. Zostawił tylko zbiór kazań na święta roku liturgicznego, od Adwentu do Wszystkich Świętych. Mówi w nich rytmiczną prozą pełną słów Pisma, jak jego mistrz Bernard. Często mówi o tym, jak Chrystus kształtuje się w duszy wierzącego, i wiele miejsca poświęca Maryi. Liturgia Godzin czyta jego kazanie na Wniebowzięcie we wspomnienie Najświętszej Maryi Panny w sobotę, a lekcjonarz dwuletni sięga po jego kazania kilka razy w roku."
+  },
+  {
+   "id": "baldwin-z-canterbury",
+   "name": "Baldwin z Canterbury",
+   "nameOriginal": "Balduinus Cantuariensis",
+   "dates": "zm. 1190",
+   "era": "XII w.",
+   "bio": "Urodził się w Exeter w Anglii. Był nauczycielem w tamtejszej szkole, a potem archidiakonem Totnes w diecezji Exeter. Około 1169 roku wstąpił do cystersów w klasztorze Ford w hrabstwie Devon i wkrótce został jego opatem. W 1180 roku został biskupem Worcesteru, a w 1185 roku arcybiskupem Canterbury. W 1188 roku objechał Walię, głosząc trzecią wyprawę krzyżową. W 1189 roku koronował Ryszarda Lwie Serce. W następnym roku sam wyruszył do Ziemi Świętej i zmarł w listopadzie 1190 roku w obozie krzyżowców pod Akką.",
+   "significance": "Teolog i pisarz duchowy cysterski. Zostawił szesnaście „Traktatów”, prawdopodobnie kazań do mnichów przerobionych do czytania, traktat „O sakramencie ołtarza”, w którym objaśnia biblijne teksty o Eucharystii, oraz dzieło „O zalecaniu wiary”. Pisze jasno i porządnie: dzieli wykład na części, pary i trójki i stale wplata w tekst słowa Pisma. Polska Liturgia Godzin czyta fragmenty jego „Traktatów” cztery razy w okresie zwykłym, a lekcjonarz dwuletni sięga także po traktat o sakramencie ołtarza."
+  },
+  {
+   "id": "izaak-ze-stella",
+   "name": "Izaak ze Stella",
+   "nameOriginal": "Isaac de Stella",
+   "dates": "ok. 1100 – ok. 1169",
+   "era": "XII w.",
+   "bio": "Urodził się około 1100 roku w Anglii. Studiował prawdopodobnie we Francji, w szkołach, w których rozwijała się wtedy teologia. Potem wstąpił do cystersów. Około 1147 roku został opatem klasztoru L’Étoile, po łacinie Stella, koło Poitiers. Pod koniec życia osiadł z kilkoma braćmi na wyspie Ré u wybrzeży Atlantyku, gdzie założyli ubogą wspólnotę. Część jego kazań wygłosił do tych braci. Zmarł prawdopodobnie około 1169 roku. W Liturgii Godzin nazywa się go błogosławionym.",
+   "significance": "Teolog i kaznodzieja cysterski. Zachowały się jego kazania na niedziele i święta roku liturgicznego, list o duszy do Alchera, mnicha z Clairvaux, i list o Mszy do Jana, biskupa Poitiers. W kazaniach łączy lekturę Pisma z precyzją teologa szkoły: rozróżnia, wylicza i definiuje. Często mówi o „całym Chrystusie”, głowie i ciele. Maryję, Kościół i każdą wierną duszę nazywa jedną matką i dziewicą. Liturgia Godzin czyta cztery jego kazania: w Adwencie, w okresie wielkanocnym i dwa razy w okresie zwykłym."
+  },
+  {
+   "id": "piotr-z-blois",
+   "name": "Piotr z Blois",
+   "nameOriginal": "Petrus Blesensis",
+   "dates": "ok. 1135 – ok. 1211",
+   "era": "XII–XIII w.",
+   "bio": "Urodził się około 1135 roku w Blois nad Loarą. Studiował w Tours, prawo w Bolonii i teologię w Paryżu. W latach 1167–1168 przebywał na dworze królów Sycylii jako wychowawca młodego króla Wilhelma II. Potem przeniósł się do Anglii, gdzie spędził większość życia. Był sekretarzem arcybiskupów Canterbury, Ryszarda i Baldwina, i wykonywał poselstwa w ich imieniu oraz w imieniu króla Henryka II. Był archidiakonem Bath, a pod koniec życia archidiakonem Londynu. Zmarł około 1211 roku.",
+   "significance": "Słynął jako mistrz łacińskiego stylu. Najbardziej znany jest zbiór jego listów, który sam ułożył; w średniowieczu przepisywano go i czytano jako wzór sztuki pisania. Zostawił też kazania na rok liturgiczny i do duchownych i zakonników oraz pisma moralne i duchowe, między innymi o przyjaźni chrześcijańskiej. W kazaniach mówi żywo i obrazowo, lubi podziały, łańcuchy cytatów z Pisma i objaśnienia alegoryczne. Lekcjonarz dwuletni Liturgii Godzin czyta cztery jego kazania."
+  },
+  {
+   "id": "rupert-z-deutz",
+   "name": "Rupert z Deutz",
+   "nameOriginal": "Rupertus Tuitiensis",
+   "dates": "ok. 1075 – 1129",
+   "era": "XI–XII w.",
+   "bio": "Urodził się około 1075 roku, prawdopodobnie w okolicy Liège. Jako dziecko został oddany do benedyktyńskiego opactwa św. Wawrzyńca w Liège i tam został mnichem i kapłanem. Spierał się z mistrzami szkół we Francji, między innymi w Laon, o wolę Bożą wobec zła i o Eucharystię. Opiekę zapewnili mu arcybiskup Kolonii Fryderyk i Kunon, opat w Siegburgu, któremu dedykował wiele dzieł. W 1120 roku został opatem klasztoru w Deutz pod Kolonią i rządził nim do śmierci w 1129 roku.",
+   "significance": "Jeden z najpłodniejszych egzegetów XII wieku. Pisał przede wszystkim komentarze do Pisma: do Ewangelii Jana, do proroków mniejszych, do Apokalipsy i do Pieśni nad Pieśniami, którą objaśnił w całości w odniesieniu do Maryi. W dziele „O oficjach Bożych” objaśnił liturgię roku kościelnego. W dziele „O Trójcy Świętej i Jej dziełach” czyta całe Pismo jako historię dzieł Ojca, Syna i Ducha Świętego. Lekcjonarz dwuletni Liturgii Godzin czyta fragment tego dzieła w III Niedzielę Adwentu."
+  },
+  {
+   "id": "tomasz-a-kempis",
+   "name": "Tomasz a Kempis",
+   "nameOriginal": "Thomas a Kempis",
+   "dates": "ok. 1380 – 1471",
+   "era": "XIV–XV w.",
+   "bio": "Urodził się około 1380 roku w Kempen w Nadrenii jako Tomasz Hemerken. Uczył się w szkole w Deventer, gdzie poznał Braci Wspólnego Życia i ruch odnowy pobożności zwany devotio moderna. Około 1399 roku wstąpił do klasztoru kanoników regularnych Świętej Agnieszki koło Zwolle, należącego do kongregacji z Windesheimu; wcześniej wstąpił tam jego starszy brat Jan. Około 1413 roku przyjął święcenia kapłańskie. W klasztorze przepisywał księgi, był podprzeorem i mistrzem nowicjuszy. Spędził tam resztę życia i zmarł w 1471 roku.",
+   "significance": "Pisarz duchowy z kręgu devotio moderna. Zostawił kazania i pouczenia dla nowicjuszy, modlitwy i rozważania, żywoty założycieli ruchu, Gerarda Groote i Florensa Radewijnsa, oraz kronikę swojego klasztoru. Zwykle przypisuje mu się „O naśladowaniu Chrystusa”, cztery księgi krótkich rad o życiu wewnętrznym; jego autograf z 1441 roku zawiera wszystkie cztery księgi. Od XV wieku to jedna z najczęściej czytanych książek chrześcijańskich. Liturgia Godzin czyta jej rozdziały cztery razy, w Adwencie i w okresie zwykłym."
+  },
+  {
+   "id": "tomasz-z-akwinu",
+   "name": "Św. Tomasz z Akwinu",
+   "nameOriginal": "Thomas de Aquino",
+   "dates": "ok. 1225 – 1274",
+   "era": "XIII w.",
+   "bio": "Urodził się około 1225 roku w zamku Roccasecca koło Akwinu, w rodzinie hrabiów z Akwinu. Jako dziecko został oddany do opactwa Monte Cassino, a potem studiował w Neapolu. Tam w 1244 roku wstąpił do dominikanów, choć rodzina przez około rok przetrzymywała go, by odwieść go od tej decyzji. Studiował u Alberta Wielkiego w Paryżu i w Kolonii. Od 1256 roku był mistrzem teologii w Paryżu. Potem uczył we Włoszech, między innymi w Orvieto i w Rzymie, znów w Paryżu i w Neapolu. Zmarł 7 marca 1274 roku w opactwie Fossanova, w drodze na sobór w Lyonie.",
+   "significance": "Najbardziej wpływowy teolog średniowiecza. Napisał „Summę teologii” i „Summę przeciw poganom”, komentarze do ksiąg Pisma Świętego i do pism Arystotelesa oraz wiele mniejszych dzieł. Od średniowiecza przypisuje mu się też oficjum na uroczystość Bożego Ciała, z hymnami i czytaniami. W 1323 roku papież Jan XXII ogłosił go świętym, a w 1567 roku Pius V doktorem Kościoła. Jego wspomnienie przypada 28 stycznia. Liturgia Godzin czyta jego wykład Składu Apostolskiego, komentarz do Ewangelii Jana i lekcje oficjum Bożego Ciała."
+  },
+  {
+   "id": "pius-xi",
+   "name": "Pius XI",
+   "nameOriginal": "Pius XI",
+   "dates": "1857–1939",
+   "era": "XIX–XX w.",
+   "bio": "Achille Ratti urodził się w 1857 roku w Desio koło Mediolanu. W 1879 roku przyjął święcenia kapłańskie. Uczył w seminarium w Mediolanie, a potem przez wiele lat pracował w Bibliotece Ambrozjańskiej i został jej prefektem. Od 1911 roku pracował w Bibliotece Watykańskiej, a w 1914 roku został jej prefektem. W 1918 roku Benedykt XV wysłał go do Polski jako wizytatora apostolskiego, a w 1919 roku mianował nuncjuszem w Warszawie. W 1921 roku został arcybiskupem Mediolanu i kardynałem, a 6 lutego 1922 roku papieżem. Zmarł 10 lutego 1939 roku.",
+   "significance": "Papież okresu międzywojennego. W 1929 roku zawarł z Włochami traktaty laterańskie, na mocy których powstało Państwo Watykańskie. W encyklikach pisał między innymi o Chrystusie Królu, którego święto ustanowił w 1925 roku, o małżeństwie chrześcijańskim i o porządku społecznym, a także przeciw nazizmowi i komunizmowi. Wspierał Akcję Katolicką i misje. Ogłosił wielu świętych i błogosławionych, między innymi kanonizował Teresę od Dzieciątka Jezus i Andrzeja Bobolę. Liturgia Godzin czyta fragmenty jego encykliki o św. Jozafacie, 12 listopada, i listu o męczennikach wrześniowych."
+  },
+  {
+   "id": "amadeusz-z-lozanny",
+   "name": "Św. Amadeusz z Lozanny",
+   "nameOriginal": "Amedeus Lausannensis",
+   "dates": "1108–1159",
+   "era": "XII w.",
+   "bio": "Urodził się w 1108 roku w Delfinacie, w rodzie panów z Clermont. Jego ojciec wstąpił do cysterskiego klasztoru w Bonnevaux i zabrał tam syna. Amadeusz wychował się w opactwach Bonnevaux i Clairvaux, gdzie był uczniem Bernarda i został mnichem. W 1139 roku został opatem cysterskiego klasztoru Hautecombe w Sabaudii, a w 1145 roku biskupem Lozanny. Jako biskup głosił kazania do wiernych swojej diecezji. Zachowało się z nich osiem homilii o Maryi. Zmarł w 1159 roku.",
+   "significance": "Cysterski biskup i kaznodzieja, uczeń Bernarda z Clairvaux. Zostawił osiem homilii o Maryi, w których prowadzi słuchaczy od Jej wybrania i zwiastowania przez narodzenie i mękę Syna do Jej wzięcia do nieba i chwały. Pisze prozą bogatą w obrazy z Pieśni nad Pieśniami, z Psalmów i z proroków, w zdaniach o wyraźnym rytmie. Liturgia Godzin czyta jego homilię 7 we wspomnienie Najświętszej Maryi Panny Królowej, 22 sierpnia, a homilię 8 w tekstach wspólnych o Najświętszej Maryi Pannie. W polskich tekstach własnych czyta się ją także w kilku uroczystościach maryjnych."
+  }
+ ],
+ "authorMapping": {
+  "Św. Augustyn z Hippony": "augustyn",
+  "Św. Jan Chryzostom": "chryzostom",
+  "Anonim (Ojcowie Apostolscy)": "anonim",
+  "Anonim": "anonim",
+  "Piotr Skarga": "skarga",
+  "Św. Justyn Męczennik": "justyn",
+  "Orygenes": "orygenes",
+  "Pseudo-Barnaba": "pseudo-barnaba",
+  "Św. Ignacy Antiocheński": "ignacy",
+  "Św. Klemens Rzymski": "klemens-rzymski",
+  "Tertulian": "tertulian",
+  "Św. Polikarp ze Smyrny": "polikarp",
+  "Św. Cyprian z Kartaginy": "cyprian",
+  "Pseudo-Ambroży": "pseudo-ambrozy",
+  "Pseudo-Chryzostom": "pseudo-chryzostom",
+  "Sewerian z Gabali": "sewerian",
+  "Sulpicjusz Sewer": "sulpicjusz-sewer",
+  "Św. Ambroży z Mediolanu": "ambrozy",
+  "Św. Atanazy Aleksandryjski": "atanazy",
+  "Św. Euzebiusz z Vercelli": "euzebiusz-z-vercelli",
+  "Św. Hieronim ze Strydonu": "hieronim",
+  "Św. Niketas z Remezjany": "niketas",
+  "Św. Pacjan z Barcelony": "pacjan",
+  "Euzebiusz Aleksandryjski": "euzebiusz-aleksandryjski",
+  "Faust z Riez": "faust-z-riez",
+  "Pseudo-Augustyn": "pseudo-augustyn",
+  "Św. Fulgencjusz z Ruspe": "fulgencjusz",
+  "Św. Kwodwultdeus": "kwodwultdeus",
+  "Św. Leon Wielki": "leon-wielki",
+  "Pseudo-Fulgencjusz": "pseudo-fulgencjusz",
+  "Św. Kolumban": "kolumban",
+  "Św. Marcin z Bragi": "marcin-z-bragi",
+  "Kościół w Smyrnie": "anonim",
+  "Ambrozjaster": "ambrozjaster",
+  "Faustyn Prezbiter": "faustyn",
+  "Guigo II Kartuz": "guigo-ii",
+  "Klemens Aleksandryjski": "klemens-aleksandryjski",
+  "Św. Aelred z Rievaulx": "aelred",
+  "Św. Bernard z Clairvaux": "bernard",
+  "Św. Cezary z Arles": "cezary-z-arles",
+  "Św. Chromacjusz z Akwilei": "chromacjusz",
+  "Św. Cyryl Aleksandryjski": "cyryl-aleksandryjski",
+  "Św. Gaudencjusz z Brescii": "gaudencjusz",
+  "Św. Grzegorz Wielki": "grzegorz-wielki",
+  "Św. Hilary z Poitiers": "hilary",
+  "Św. Hipolit Rzymski": "hipolit",
+  "Św. Jan Kasjan": "kasjan",
+  "Św. Maksym z Turynu": "maksym-z-turynu",
+  "Św. Patryk": "patryk",
+  "Św. Piotr Chryzolog": "piotr-chryzolog",
+  "Św. Prosper z Akwitanii": "prosper",
+  "Św. Walerian z Cimiez": "walerian",
+  "Św. Wincenty z Lerynu": "wincenty-z-lerynu",
+  "Św. Zenon z Werony": "zenon",
+  "Św. Ireneusz z Lyonu": "ireneusz",
+  "Św. Teofil z Antiochii": "teofil-z-antiochii",
+  "Euzebiusz z Cezarei": "euzebiusz-z-cezarei",
+  "Św. Epifaniusz z Salaminy": "epifaniusz-z-salaminy",
+  "Dydym Aleksandryjski": "dydym",
+  "Pseudo-Epifaniusz": "pseudo-epifaniusz",
+  "Św. Grzegorz z Nazjanzu": "grzegorz-nazjanzu",
+  "Św. Benedykt z Nursji": "benedykt-z-nursji",
+  "Św. Paulin z Noli": "paulin-z-noli",
+  "Julian Pomeriusz": "julian-pomeriusz",
+  "Św. Izydor z Sewilli": "izydor-z-sewilli",
+  "Św. Braulion z Saragossy": "braulion-z-saragossy",
+  "Św. Grzegorz z Elwiry": "grzegorz-z-elwiry",
+  "Św. Beda Czcigodny": "beda",
+  "Jan z Fécamp": "jan-z-fecamp",
+  "Św. Anzelm z Canterbury": "anzelm-z-canterbury",
+  "Św. Odylon z Cluny": "odylon-z-cluny",
+  "Św. Piotr Damiani": "piotr-damiani",
+  "Bł. Gueryk z Igny": "gueryk-z-igny",
+  "Baldwin z Canterbury": "baldwin-z-canterbury",
+  "Izaak ze Stella": "izaak-ze-stella",
+  "Piotr z Blois": "piotr-z-blois",
+  "Rupert z Deutz": "rupert-z-deutz",
+  "Tomasz a Kempis": "tomasz-a-kempis",
+  "Św. Tomasz z Akwinu": "tomasz-z-akwinu",
+  "Pius XI": "pius-xi",
+  "Św. Amadeusz z Lozanny": "amadeusz-z-lozanny"
+ }
+}

@@ -1,0 +1,222 @@
+{
+  "formatVersion": 2,
+  "id": "cyprian-de-mortalitate",
+  "title": "O śmiertelności",
+  "titleOriginal": "De mortalitate",
+  "author": "Św. Cyprian z Kartaginy",
+  "authorOriginal": "Thascius Caecilius Cyprianus",
+  "era": "III w.",
+  "yearWritten": "ok. 252",
+  "category": "patrystyka",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "W. Hartel, S. Thasci Caecili Cypriani opera omnia I (CSEL 3.1), Wien 1868; wersja cyfrowa: OpenGreekAndLatin (csel-dev) (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 5 października 2026. Przekład z łaciny (wyd. W. Hartel, S. Thasci Caecili Cypriani opera omnia I (CSEL 3.1), Wien 1868) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Traktat Cypriana, biskupa Kartaginy, napisany ok. 252 roku, gdy Kartaginę i całe cesarstwo nawiedziła zaraza, dla braci, z których wielu zachwiała w wierze śmierć bliskich i lęk przed chorobą. Cyprian uczy, że śmierci boi się tylko ten, komu brak wiary: chrześcijanie chorują i umierają razem z poganami, ale dla nich choroba jest próbą, a śmierć uwolnieniem z walki z diabłem. Zakazuje opłakiwania zmarłych braci, bo o śmierci trzeba powiedzieć: „Nie jest to wyjście, lecz przejście”, i kończy obrazem raju jako ojczyzny, w której czekają na nas patriarchowie, apostołowie, męczennicy i nasi bliscy.",
+  "structureLabel": "26 rozdziałów",
+  "structureLabelEn": "26 chapters",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "Cyprian, biskup Kartaginy, zginął śmiercią męczeńską w 258 roku. Traktat *O śmiertelności* napisał około 252 roku, gdy Kartaginę i całe cesarstwo nawiedziła zaraza. Zwraca się w nim do „najmilszych braci”, z których wielu zachwiała w wierze śmierć bliskich i lęk przed chorobą, a pisze językiem kaznodziei, z mnóstwem cytatów z Pisma.\nPan zapowiedział wojny, głód i zarazy, a gdy to się spełnia, królestwo Boże jest już blisko; śmierci boi się tylko ten, komu brak wiary. Życie na świecie to nieustanna walka z diabłem, a śmierć z niej uwalnia, jak Symeona, który ujrzawszy Dziecię, prosił: „Teraz, o Panie, pozwalasz odejść słudze swemu w pokoju”. Chrześcijanie chorują i umierają razem z poganami, bo mają to samo ciało; choroba jest dla nich próbą, jak dla Hioba, Tobiasza i Pawła, i odsłania, czy zdrowi służą chorym, a bogaci dzielą się z ubogimi. Ten, kto umiera przed męczeństwem, nie traci nagrody, bo Bóg widzi wolę. Cyprian opowiada o umierającym biskupie, któremu w widzeniu ukazał się młodzieniec i zawołał: „Boicie się cierpieć, nie chcecie odejść – cóż mam z wami zrobić?”. Zakazuje opłakiwania zmarłych braci i przywdziewania czarnych szat, „skoro oni tam przyjęli już białe szaty”, bo o śmierci trzeba powiedzieć: „Nie jest to wyjście, lecz przejście”. Kończy obrazem raju jako ojczyzny, w której czekają na nas patriarchowie, apostołowie, męczennicy i nasi bliscy.\nW Liturgii Godzin czyta się fragmenty traktatu w piątek XXXIV tygodnia zwykłego; lekcjonarz dwuletni – w czwartek XXIII tygodnia zwykłego (rok II).\nPodstawą przekładu jest krytyczne wydanie W. Hartla (*Corpus Scriptorum Ecclesiasticorum Latinorum* 3.1, Wiedeń 1868), w wersji cyfrowej projektu OpenGreekAndLatin. Drobne błędy wersji cyfrowej poprawiano bez zaznaczania, a słowa, które wydawca uznał za wtręt, pominięto. Nagłówki z numerami to rozdziały wydania (1–26). Cytaty biblijne przełożono z łaciny Cypriana, więc brzmią czasem inaczej niż w polskich wydaniach Biblii; odsyłacze są według Biblii Tysiąclecia.\nTo nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Rozdział 1",
+      "content": "Najmilsi bracia, u większości z was umysł jest mocny, wiara niezachwiana, a dusza oddana Bogu; nie porusza jej to, że obecna zaraza[^1] zbiera tak obfite żniwo. Niczym potężna i niewzruszona skała raczej sama rozbija burzliwe natarcia i gwałtowne fale świata, niż daje się rozbić, i pokusy jej nie pokonują, lecz ją wypróbowują. Zauważam jednak, że niektórzy w naszym ludzie nie stoją dość mężnie i nie dobywają z serca Bożej i niezwyciężonej siły – czy to z powodu słabości ducha, czy małej wiary, czy przywiązania do słodyczy życia doczesnego, czy delikatności właściwej ich płci, czy wreszcie, co gorsze, z powodu błędnego rozumienia prawdy. Dlatego nie można było tej sprawy ani pominąć, ani przemilczeć. Trzeba, na ile starczy moich skromnych sił, z pełną mocą i słowem zaczerpniętym z czytania Pańskiego[^2] stłumić gnuśność rozpieszczonego ducha, aby ten, kto już zaczął być człowiekiem Boga i Chrystusa, został uznany za godnego Boga i Chrystusa.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "zaraza",
+          "text": "epidemia, która od około 250 r. przez kilkanaście lat nawiedzała Cesarstwo Rzymskie, a w latach 252–254 dotknęła Kartaginę; od tego traktatu bywa nazywana „zarazą Cypriana”."
+        },
+        {
+          "n": 2,
+          "lemma": "czytania Pańskiego",
+          "text": "chodzi o Pismo Święte czytane w zgromadzeniu wiernych; Cyprian zapowiada, że jego słowo będzie się opierać na Biblii."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 2",
+      "content": "Kto bowiem walczy w służbie Boga, kto postawiony w niebieskim obozie już spodziewa się dóbr Bożych, ten powinien zdać sobie sprawę, że wobec burz i zawieruch świata nie może być w nas żadnego lęku ani zamętu. Przecież Pan przepowiedział, że to nadejdzie. Przewidującym napomnieniem swego głosu pouczał i nauczał, przygotowywał i umacniał lud swojego Kościoła do znoszenia wszystkiego, co ma przyjść. Zapowiedział i proroczo oznajmił, że w różnych miejscach powstaną wojny i głód, trzęsienia ziemi i zarazy (por. Mt 24, 7). A żeby nie wstrząsnął nami niespodziewany i nowy lęk przed nękającymi nas klęskami, z góry ostrzegł, że w czasach ostatecznych przeciwności będą się coraz bardziej mnożyć. Oto spełnia się to, co zostało powiedziane. A skoro spełnia się to, co zostało zapowiedziane, nastąpi też wszystko, co zostało obiecane, bo sam Pan to przyrzeka, mówiąc: „Kiedy zobaczycie, że to wszystko się dzieje, wiedzcie, że bliskie jest królestwo Boże” (Łk 21, 31). Najmilsi bracia, królestwo Boże jest już blisko. Nagroda życia, radość zbawienia wiecznego, nieprzemijające wesele i posiadanie raju, niedawno utraconego, już nadchodzą, gdy świat przemija. Już niebieskie zajmuje miejsce ziemskiego, wielkie – małego, wieczne – przemijającego. Czy jest tu miejsce na niepokój i troskę? Kto pośród tego jest wylękniony i smutny, jeśli nie ten, komu brak nadziei i wiary? Śmierci boi się bowiem ten, kto nie chce iść do Chrystusa. A nie chce iść do Chrystusa ten, kto nie wierzy, że zaczyna królować z Chrystusem."
+    },
+    {
+      "title": "Rozdział 3",
+      "content": "Napisano: „Sprawiedliwy żyje z wiary” (Ha 2, 4; por. Rz 1, 17). Jeśli jesteś sprawiedliwy i żyjesz z wiary, jeśli prawdziwie wierzysz, to dlaczego – skoro masz być z Chrystusem i jesteś pewny obietnicy Pana – nie przyjmujesz z otwartymi ramionami tego, że jesteś wzywany do Chrystusa, i nie cieszysz się, że uwalniasz się od diabła? Oto Symeon, ów sprawiedliwy, który był prawdziwie sprawiedliwy, który z pełną wiarą zachowywał przykazania Boże. Otrzymał od Boga zapowiedź, że nie umrze, zanim nie zobaczy Chrystusa. Gdy więc Chrystus jako niemowlę przyszedł z Matką do świątyni, Symeon poznał w Duchu, że narodził się już Chrystus, o którym wcześniej mu zapowiedziano. Gdy Go ujrzał, wiedział, że wkrótce umrze. Radosny więc z powodu bliskiej już śmierci i pewny rychłego wezwania, wziął Dziecię w ramiona i błogosławiąc Boga, zawołał: „Teraz, o Panie, pozwalasz odejść słudze swemu w pokoju według słowa Twego, bo moje oczy ujrzały Twoje zbawienie” (Łk 2, 29–30). Dowodził w ten sposób i poświadczał, że dopiero wtedy my, słudzy Boży, zaznajemy pokoju, dopiero wtedy swobodnego, dopiero wtedy spokojnego odpoczynku, gdy wyrwani z zawieruch tego świata zawijamy do portu wiecznego schronienia i bezpieczeństwa, gdy przebywszy tę śmierć, przechodzimy do nieśmiertelności. Tam bowiem jest nasz pokój, tam pewne ukojenie, tam trwałe, mocne i wieczne bezpieczeństwo."
+    },
+    {
+      "title": "Rozdział 4",
+      "content": "Czymże zresztą innym jest codzienne życie na świecie, jeśli nie walką z diabłem, nieustannym zmaganiem się z jego pociskami i strzałami? Ścieramy się z chciwością, z nieczystością, z gniewem, z żądzą zaszczytów; nieustanne i uciążliwe są zmagania z cielesnymi wadami i ze światowymi pokusami. Umysł człowieka, oblężony i zewsząd otoczony natarciem diabła, ledwie odpiera poszczególne ataki, ledwie stawia opór. Gdy zostanie powalona chciwość, powstaje pożądliwość; gdy zostanie stłumiona pożądliwość, jej miejsce zajmuje żądza zaszczytów; gdy wzgardzi się żądzą zaszczytów, rozjątrza gniew, nadyma pycha, kusi pijaństwo, zawiść rozbija zgodę, zazdrość zrywa przyjaźń. Jesteś zmuszany do złorzeczenia, czego zakazuje prawo Boże; jesteś przymuszany do przysięgania[^1], czego nie wolno.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "przysięgania",
+          "text": "chrześcijanie, posłuszni nakazowi Jezusa, by w ogóle nie przysięgać (por. Mt 5, 34), unikali przysiąg, których w życiu publicznym i handlowym wymagano, często na imię bóstw lub cesarza."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 5",
+      "content": "Tyle prześladowań znosi codziennie dusza, tyle niebezpieczeństw osacza serce – i czy miło nam długo tu stać pośród mieczy diabła? Raczej należałoby pragnąć i życzyć sobie, by z pomocą szybciej przychodzącej śmierci spieszyć do Chrystusa. On sam nas poucza, mówiąc: „Zaprawdę, zaprawdę, powiadam wam: wy będziecie płakać i zawodzić, a świat będzie się radował; wy będziecie smutni, ale smutek wasz przemieni się w radość” (J 16, 20). Któż nie chciałby być wolny od smutku, któż nie spieszyłby się do radości? A kiedy nasz smutek przemieni się w radość, sam Pan wyjaśnia także, mówiąc: „Znowu was zobaczę i rozraduje się serce wasze, a radości waszej nikt wam nie odbierze” (J 16, 22). Skoro więc oglądać Chrystusa to radować się i nie może być naszej radości, jeśli się nie ujrzy Chrystusa, to jakaż to ślepota ducha, jakie szaleństwo kochać udręki, cierpienia i łzy świata, a nie spieszyć raczej do radości, której nigdy nie można odebrać!"
+    },
+    {
+      "title": "Rozdział 6",
+      "content": "Dzieje się tak, najmilsi bracia, ponieważ brak wiary, ponieważ nikt nie wierzy, że prawdziwe jest to, co obiecuje Bóg, który jest prawdomówny i którego słowo jest dla wierzących wieczne i niewzruszone. Gdyby ci coś obiecał człowiek poważny i godny pochwały, uwierzyłbyś obiecującemu i nie sądziłbyś, że zwiedzie cię lub oszuka ten, o kim wiesz, że dotrzymuje słowa i jest stały w swoich czynach. Bóg mówi do ciebie, a ty, niewierny, chwiejesz się w niedowiarstwie? Bóg temu, kto odchodzi z tego świata, obiecuje nieśmiertelność i wieczność, a ty wątpisz? To znaczy wcale nie znać Boga, to znaczy grzechem niedowiarstwa obrażać Chrystusa, nauczyciela wiary, to znaczy, będąc w Kościele, nie mieć wiary w domu wiary."
+    },
+    {
+      "title": "Rozdział 7",
+      "content": "Jak korzystne jest odejście ze świata, pokazuje sam Chrystus, nauczyciel naszego zbawienia i naszego dobra. Kiedy Jego uczniowie zasmucili się, że zapowiedział już swoje odejście, powiedział do nich: „Gdybyście Mnie miłowali, cieszylibyście się, że idę do Ojca” (J 14, 28). Pouczał i pokazywał w ten sposób, że gdy drodzy nam, których kochamy, odchodzą ze świata, należy raczej się cieszyć, niż boleć. Pamiętając o tym, błogosławiony apostoł Paweł pisze w swoim liście: „Dla mnie życiem jest Chrystus, a śmierć zyskiem” (Flp 1, 21). Za największy zysk uważa bowiem to, by nie być już trzymanym w sidłach świata, nie podlegać już żadnym grzechom i wadom ciała, lecz uwolnionym od dławiących udręk i wyrwanym z jadowitej paszczy diabła wyruszyć na wezwanie Chrystusa ku radości zbawienia wiecznego."
+    },
+    {
+      "title": "Rozdział 8",
+      "content": "Niektórych jednak niepokoi to, że ta choroba atakuje naszych na równi z poganami. Jak gdyby chrześcijanin uwierzył po to, by wolny od zetknięcia ze złem szczęśliwie korzystać ze świata i z doczesności, a nie po to, by wycierpiawszy tu wszystkie przeciwności, zostać zachowanym dla przyszłej radości. Niektórych niepokoi to, że ta zaraza jest wspólna nam i innym. Cóż jednak na tym świecie nie jest nam wspólne z innymi, dopóki według prawa pierwszych narodzin[^1] pozostaje nam to wspólne ciało? Dopóki jesteśmy tu, na świecie, łączy nas z rodzajem ludzkim jednakowe ciało, oddziela duch. Dlatego dopóki „to, co zniszczalne, nie przyobleknie się w niezniszczalność, a to, co śmiertelne, nie przyjmie nieśmiertelności” (por. 1 Kor 15, 53), i dopóki Duch nie zaprowadzi nas do Boga Ojca, wszelkie dolegliwości ciała są nam wspólne z rodzajem ludzkim. Tak gdy ziemia jałowieje, nie wydając plonów, głód nikogo nie omija; tak gdy wróg wtargnie do jakiegoś miasta i je zajmie, niewola pustoszy wszystkich razem. Gdy bezchmurne niebo wstrzymuje deszcz, jedna susza dotyka wszystkich, a gdy statek rozbija się o skały, rozbicie jest wspólne wszystkim płynącym bez wyjątku. Tak też ból oczu, napady gorączki i choroby wszystkich członków są nam wspólne z innymi, dopóki nosimy na świecie to wspólne ciało.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "pierwszych narodzin",
+          "text": "chodzi o narodziny naturalne, przez które wszyscy ludzie mają to samo śmiertelne ciało, w odróżnieniu od nowych narodzin w chrzcie."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 9",
+      "content": "Co więcej, jeśli chrześcijanin pozna i zachowa w pamięci, na jakich warunkach i według jakiego prawa uwierzył, zrozumie, że musi trudzić się na świecie bardziej niż inni, bo więcej musi walczyć z napaściami diabła. Uczy tego i z góry ostrzega Pismo Boże, mówiąc: „Synu, gdy przystępujesz do służby Bożej, trwaj w sprawiedliwości i bojaźni i przygotuj swoją duszę na próbę” (Syr 2, 1). I znowu: „W cierpieniu wytrwaj, w swoim uniżeniu miej cierpliwość, bo w ogniu wypróbowuje się złoto i srebro” (Syr 2, 4–5)."
+    },
+    {
+      "title": "Rozdział 10",
+      "content": "Tak Hiob po utracie majątku, po śmierci dzieci, ciężko dotknięty jeszcze ranami i robactwem, nie został pokonany, lecz wypróbowany. Pośród samych zmagań i cierpień okazał cierpliwość pobożnej duszy, mówiąc: „Nagi wyszedłem z łona matki, nagi też pójdę pod ziemię. Pan dał i Pan wziął; jak się Panu podobało, tak się stało. Niech imię Pańskie będzie błogosławione” (Hi 1, 21). A gdy także żona nakłaniała go, aby pod naporem bólu, tracąc cierpliwość, powiedział coś przeciw Bogu głosem pełnym skargi i żalu, odpowiedział: „Mówisz jak jedna z niemądrych kobiet. Jeśli dobro przyjęliśmy z ręki Pana, czyż zła nie zniesiemy? We wszystkim, co go spotkało, Hiob nie zgrzeszył swymi wargami przed Panem” (Hi 2, 10). Dlatego Pan Bóg daje mu świadectwo, mówiąc: „Czy zwróciłeś uwagę na mego sługę Hioba? Nie ma bowiem na ziemi nikogo podobnego do niego: to człowiek bez zarzutu, prawdziwy czciciel Boga” (Hi 1, 8). Także Tobiasz[^1] po wspaniałych czynach, po licznych i chlubnych świadectwach swego miłosierdzia, utraciwszy wzrok, bał się Boga i błogosławił Go w przeciwnościach, a przez samo nieszczęście swego ciała wzrósł w chwale. Jego również żona próbowała sprowadzić na złą drogę, mówiąc: „Gdzie są twoje sprawiedliwe uczynki? Oto co cierpisz” (Tb 2, 14). On jednak, stały i mocny w bojaźni Bożej, uzbrojony wiarą i pobożnością do znoszenia wszelkiego cierpienia, nie uległ w bólu pokusie słabej żony, lecz jeszcze większą cierpliwością bardziej zjednał sobie Boga. Potem wychwala go anioł Rafał, mówiąc: „Objawiać i wysławiać dzieła Boże jest rzeczą chwalebną. Kiedy bowiem modliłeś się ty i Sara, ja zanosiłem pamięć waszej modlitwy przed oblicze chwały Bożej. A gdy ty w prostocie grzebałeś umarłych i nie zawahałeś się wstać, zostawić swego posiłku, odejść i pochować zmarłego, zostałem posłany, aby cię wypróbować. I znowu posłał mnie Bóg, aby uzdrowić ciebie i Sarę, twoją synową. Ja jestem bowiem Rafał, jeden z siedmiu świętych aniołów, którzy stoimy i przebywamy przed chwałą Boga” (Tb 12, 11–15[^2]).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Tobiasz",
+          "text": "w Biblii łacińskiej, której używał Cyprian, ojciec i syn noszą to samo imię Tobiasz; w Biblii Tysiąclecia ojciec nazywa się Tobit."
+        },
+        {
+          "n": 2,
+          "lemma": "Tb 12, 11–15",
+          "text": "Cyprian przytacza słowa Rafała według starego przekładu łacińskiego, którego brzmienie różni się od tekstu znanego z dzisiejszych wydań Biblii."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 11",
+      "content": "Tak zawsze znosili przeciwności sprawiedliwi; tej zasady, wziętej z prawa Pańskiego, trzymali się apostołowie: nie szemrać w przeciwnościach, lecz mężnie i cierpliwie przyjmować wszystko, co przydarza się na świecie. Lud żydowski natomiast zawsze w tym upadał, że często szemrał przeciw Bogu, jak poświadcza Pan Bóg w Księdze Liczb, mówiąc: „Niech ustanie ich szemranie przeciw Mnie, a nie pomrą” (Lb 17, 25). Nie wolno szemrać w przeciwnościach, najmilsi bracia, lecz trzeba cierpliwie i mężnie znosić wszystko, co się wydarzy, skoro napisano: „Ofiarą dla Boga duch skruszony; serca skruszonego i upokorzonego Bóg nie gardzi” (Ps 51, 19). Także w Księdze Powtórzonego Prawa Duch Święty napomina przez Mojżesza, mówiąc: „Pan, Bóg twój, będzie cię trapił i ześle na ciebie głód, i okaże się w twoim sercu, czy dobrze strzegłeś Jego przykazań, czy nie” (por. Pwt 8, 2–3). I znowu: „Doświadcza was Pan, Bóg wasz, aby poznać, czy miłujecie Pana, Boga waszego, z całego serca waszego i z całej duszy waszej” (Pwt 13, 4)."
+    },
+    {
+      "title": "Rozdział 12",
+      "content": "Tak Abraham podobał się Bogu, bo aby podobać się Bogu, nie bał się stracić syna ani nie wzbraniał się go zabić. Ty, który nie umiesz stracić syna zgodnie z prawem i losem śmiertelności, cóż byś zrobił, gdyby ci kazano zabić syna? Bojaźń Boża i wiara powinny cię uczynić gotowym na wszystko. Niech nawet przyjdzie utrata majątku, niech napastliwe choroby nieustannie i krwawo dręczą ciało, niech żałobna i smutna rozłąka odbierze ci żonę, dzieci, odchodzących bliskich – niech to nie będą dla ciebie przeszkody, lecz bitwy. Niech nie osłabiają ani nie łamią wiary chrześcijanina, lecz raczej niech ukazują jego męstwo w zmaganiu, skoro wszelką krzywdę obecnego zła trzeba lekceważyć, ufając przyszłym dobrom. Jeśli najpierw nie stoczy się walki, nie może być zwycięstwa; dopiero gdy w starciu odniesie się zwycięstwo, zwycięzcy otrzymują też wieniec. Sternika poznaje się w czasie burzy, żołnierza wypróbowuje się w bitwie. Łatwo się przechwalać, gdy nie ma niebezpieczeństwa; dopiero zmaganie w przeciwnościach jest sprawdzianem prawdy. Drzewo osadzone na głębokim korzeniu nie chwieje się, gdy napierają wiatry; okręt spojony mocnymi wiązaniami fale uderzają, ale go nie przebijają; a gdy na klepisku młóci się zboże, mocne i ciężkie ziarna nie zważają na wiatry, puste zaś plewy porywa podmuch."
+    },
+    {
+      "title": "Rozdział 13",
+      "content": "Tak też apostoł Paweł po rozbiciach okrętu, po chłostach, po wielu ciężkich udrękach ciała mówi, że przeciwności go nie dręczą, lecz uszlachetniają, aby – im ciężej był doświadczany – tym prawdziwiej został wypróbowany. „Dany mi został – mówi – oścień dla mego ciała, wysłannik szatana, aby mnie policzkował, żebym się nie wynosił. Dlatego trzy razy prosiłem Pana, aby odszedł ode mnie, a On mi powiedział: «Wystarczy ci moja łaska, bo moc doskonali się w słabości»” (2 Kor 12, 7–9). Kiedy więc srożą się choroba, niemoc i jakieś spustoszenie, wtedy nasza moc się doskonali, wtedy wiara, jeśli wytrwa w próbie, otrzymuje wieniec, jak jest napisane: „Naczynia garncarza wypróbowuje piec, a ludzi sprawiedliwych – próba utrapienia” (Syr 27, 5). Tym właśnie różnimy się od innych, którzy nie znają Boga, że oni w przeciwnościach narzekają i szemrzą, nas zaś przeciwności nie odwodzą od prawdziwego męstwa i wiary, lecz w cierpieniu nas wypróbowują."
+    },
+    {
+      "title": "Rozdział 14",
+      "content": "Że teraz rozluźnione wnętrzności, przechodząc w biegunkę, wyczerpują siły ciała; że ogień, który zapłonął w głębi kości, wybucha ranami w gardle; że ciągłe wymioty wstrząsają trzewiami; że oczy płoną od nabiegłej krwi; że niektórym zakażenie chorobliwym rozkładem odejmuje stopy lub inne części ciała; że choroba, wybuchając, przez ubytki i okaleczenia ciała osłabia chód, zamyka słuch albo odbiera wzrok – wszystko to służy jako dowód wiary. Jakaż to wielkość ducha – stawić czoło tylu natarciom zniszczenia i śmierci z niewzruszoną mocą duszy! Jakaż wzniosłość – stać prosto pośród ruiny rodzaju ludzkiego, a nie leżeć powalonym razem z tymi, którzy nie mają żadnej nadziei w Bogu; raczej się cieszyć i przyjąć dar tego czasu: oto gdy mocno okazujemy naszą wiarę i, znosząc trud, idziemy do Chrystusa wąską drogą Chrystusa (por. Mt 7, 14), otrzymamy nagrodę za Jego drogę i za wiarę z wyroku Jego samego. Niech boi się śmierci – lecz tylko ten, kto nie odrodził się z wody i z Ducha (por. J 3, 5) i jest wydany ogniom piekła. Niech boi się śmierci ten, kto nie został naznaczony krzyżem i męką Chrystusa. Niech boi się śmierci ten, kto z tej śmierci przejdzie do śmierci drugiej (por. Ap 2, 11). Niech boi się śmierci ten, kogo po odejściu ze świata wieczny płomień będzie dręczył nieustającymi karami. Niech boi się śmierci ten, komu dłuższa zwłoka przynosi tylko tyle, że jego męki i jęki zostają na razie odroczone."
+    },
+    {
+      "title": "Rozdział 15",
+      "content": "Wielu spośród nas umiera w tej zarazie, to znaczy: wielu spośród nas zostaje wyzwolonych ze świata. Ta zaraza jest plagą dla Żydów, pogan i wrogów Chrystusa, dla sług Bożych zaś – zbawiennym odejściem. To, że bez żadnej różnicy w rodzaju ludzkim razem z niesprawiedliwymi umierają i sprawiedliwi, nie powinno was skłaniać do myśli, że dobrych i złych czeka wspólna zguba. Sprawiedliwi zostają wezwani do ochłody[^1], niesprawiedliwi porwani na kaźń; wiernym prędzej dane jest schronienie, niewiernym – kara. Jesteśmy nierozważni i niewdzięczni wobec Bożych dobrodziejstw, najmilsi bracia, i nie dostrzegamy, co nam zostaje dane. Oto odchodzą w pokoju dziewice, bezpieczne wraz ze swą chwałą, nie lękając się nadchodzących gróźb Antychrysta, zepsucia i domów rozpusty[^2]. Chłopcy uchodzą przed niebezpieczeństwami śliskiego wieku i szczęśliwie dochodzą do nagrody za czystość i niewinność. Delikatna matrona nie boi się już tortur, bo dzięki szybkiej śmierci zyskała to, że uniknęła strachu przed prześladowaniem, rąk kata i jego męczarni. Lęk przed zarazą i przed tym czasem rozpala trwożliwych, przywołuje do porządku opieszałych, budzi gnuśnych; zbiegów[^3] przymusza do powrotu, pogan skłania do wiary. Dawny lud wiernych zostaje wezwany do odpoczynku, a do bitwy gromadzi się nowe, liczne wojsko o większej sile. Będzie ono walczyć bez lęku przed śmiercią, gdy nadejdzie bitwa, bo wstępuje do służby w czasie zarazy.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "ochłody",
+          "text": "w języku pierwszych chrześcijan ochłoda (*refrigerium*) oznaczała odpoczynek i szczęście zmarłych sprawiedliwych u Boga; tym samym słowem nazywano też ucztę ku czci zmarłych."
+        },
+        {
+          "n": 2,
+          "lemma": "domów rozpusty",
+          "text": "w czasie prześladowań sędziowie skazywali niekiedy chrześcijańskie dziewice na oddanie do domu publicznego, co uważano za karę gorszą od śmierci."
+        },
+        {
+          "n": 3,
+          "lemma": "zbiegów",
+          "text": "Cyprian ma zapewne na myśli tych, którzy w prześladowaniu za cesarza Decjusza (250–251) zaparli się wiary, a teraz, w obliczu zarazy, wracają do Kościoła."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 16",
+      "content": "A cóż dalej, najmilsi bracia? Jak ważne, jak stosowne, jak potrzebne jest to, że ta zaraza i plaga, która wydaje się straszna i śmiercionośna, bada sprawiedliwość każdego i doświadcza umysły rodzaju ludzkiego: czy zdrowi służą chorym, czy krewni z oddaniem kochają swoich bliskich, czy panowie litują się nad chorymi niewolnikami, czy lekarze nie opuszczają chorych, którzy ich błagają, czy gwałtowni powściągają swoją przemoc, czy chciwi przynajmniej ze strachu przed śmiercią gaszą nienasycony żar szalejącej chciwości, czy pyszni zginają kark, czy bezczelni hamują swoją zuchwałość, czy bogaci – gdy giną im bliscy i sami mają umrzeć bez dziedzica – przynajmniej wtedy coś ofiarują i rozdadzą. Choćby ta zaraza nie przyniosła nic innego, to nam, chrześcijanom i sługom Bożym, dała bardzo wiele: zaczęliśmy chętnie pragnąć męczeństwa, ucząc się nie bać śmierci. To są dla nas ćwiczenia, a nie pogrzeby: dają duszy chwałę męstwa, a przez wzgardę dla śmierci przygotowują do wieńca."
+    },
+    {
+      "title": "Rozdział 17",
+      "content": "Lecz może ktoś zarzuci i powie: „Zasmuca mnie w obecnej zarazie to, że ja, który byłem gotów do wyznania i całym sercem, z pełnym męstwem poświęciłem się, by znieść mękę, zostaję pozbawiony mego męczeństwa, bo uprzedza mnie śmierć”. Po pierwsze, męczeństwo nie leży w twojej mocy, lecz w łaskawości Boga, i nie możesz mówić, że straciłeś coś, o czym nie wiesz, czy zasłużysz, aby to otrzymać. Po drugie, Bóg bada nerki i serce (por. Jr 17, 10), patrzy na to, co ukryte, i zna je; On cię widzi, chwali i uznaje, a skoro dostrzega, że męstwo było w tobie gotowe, oddaje ci nagrodę za męstwo. Czy Kain, gdy składał Bogu dar, już zabił brata? A jednak Bóg, który widzi naprzód, zawczasu potępił bratobójstwo poczęte w jego myśli. Jak tam zła myśl i zgubny zamiar nie uszły wzroku Boga, który widzi naprzód, tak i w sługach Bożych, którzy myślą o wyznaniu i w duchu poczynają męczeństwo, duch oddany dobru zostaje uwieńczony z wyroku Boga. Czym innym jest, gdy dla męczeństwa brakuje ducha, a czym innym, gdy duchowi zabrakło męczeństwa. Jakim cię Pan znajdzie, gdy cię wzywa, takim też cię osądzi, skoro sam zaświadcza i mówi: „I poznają wszystkie Kościoły, że Ja jestem Tym, który bada nerki i serce” (Ap 2, 23). Bóg bowiem nie szuka naszej krwi, lecz wiary. Przecież ani Abraham, ani Izaak, ani Jakub nie zostali zabici, a jednak, uczczeni za zasługi wiary i sprawiedliwości, zasłużyli, by być pierwszymi wśród patriarchów; na ich ucztę zostaje zgromadzony każdy, kto okaże się wierny, sprawiedliwy i godny pochwały (por. Mt 8, 11)."
+    },
+    {
+      "title": "Rozdział 18",
+      "content": "Powinniśmy pamiętać, że mamy pełnić nie naszą wolę, lecz Bożą, zgodnie z tym, o co Pan kazał nam się codziennie modlić (por. Mt 6, 10). Jakże to opaczne i przewrotne: prosimy, aby spełniała się wola Boża, a gdy Bóg odwołuje nas i wzywa z tego świata, nie słuchamy od razu rozkazu Jego woli! Opieramy się i wzbraniamy, i jak krnąbrni niewolnicy jesteśmy prowadzeni przed oblicze Pana ze smutkiem i żalem, bo odchodzimy stąd skrępowani koniecznością, a nie z posłuszeństwa woli; i chcemy, by obdarzył nas niebieskimi nagrodami Ten, do którego przychodzimy wbrew woli. Po cóż więc modlimy się i prosimy, aby przyszło królestwo niebieskie, skoro cieszy nas ziemska niewola? Po cóż w często powtarzanych modlitwach prosimy i błagamy, aby prędzej nadszedł dzień królestwa, jeśli większe są nasze pragnienia i gorętsze życzenia, by tutaj służyć diabłu, niż by królować z Chrystusem?"
+    },
+    {
+      "title": "Rozdział 19",
+      "content": "Wreszcie, aby wyraźniej zajaśniały znaki Bożej opatrzności, że Pan, który zna przyszłość, troszczy się o prawdziwe zbawienie swoich, stało się tak: jeden z naszych współbraci w biskupstwie, wyczerpany chorobą i zaniepokojony zbliżającą się śmiercią, prosił dla siebie o przedłużenie życia. Wtedy przy nim, gdy się modlił i już niemal umierał, stanął młodzieniec czcigodny w swej godności i majestacie, wysokiej postawy i jaśniejącego oblicza, tak że gdy stał obok, ludzki wzrok ledwie mógłby go oglądać cielesnymi oczami – tamten jednak mógł już oglądać taką postać, bo miał odejść ze świata. I ów młodzieniec nie bez pewnego oburzenia w duchu i w głosie zawołał groźnie: „Boicie się cierpieć, nie chcecie odejść – cóż mam z wami zrobić?”. Był to głos kogoś, kto karci i napomina; kto, zatroskany z powodu prześladowania, a spokojny co do wezwania, nie przychyla się do pragnienia chwili, lecz troszczy się o przyszłość. Nasz brat i współbrat w biskupstwie usłyszał w godzinie śmierci to, co miał powiedzieć innym. Kto bowiem usłyszał to, mając umrzeć, usłyszał po to, by przekazać; usłyszał nie dla siebie, lecz dla nas. Czegóż bowiem miałby się uczyć ten, kto już odchodził? Owszem, nauczył się, ale dla pozostających, abyśmy – dowiadując się, że został skarcony biskup, który prosił o zwłokę – poznali, co jest dobre dla wszystkich."
+    },
+    {
+      "title": "Rozdział 20",
+      "content": "Także mnie, najmniejszemu i ostatniemu, jakże często zostało objawione, jak często i jak wyraźnie z łaskawości Bożej mi nakazano, abym nieustannie świadczył i publicznie głosił, że nie należy opłakiwać naszych braci, wyzwolonych ze świata przez wezwanie Pańskie. Wiemy przecież, że nie tracimy ich, lecz wysyłamy przodem[^1]; że odchodząc, idą przed nami. Należy więc za nimi tęsknić, jak tęskni się za tymi, którzy wyruszają w drogę lub odpływają, a nie ich opłakiwać; nie wolno nam tu przywdziewać czarnych szat[^2], skoro oni tam przyjęli już białe szaty. Nie wolno też dawać poganom sposobności, by słusznie i zasadnie nas ganili, że tych, o których mówimy, iż żyją u Boga, opłakujemy jak zmarłych i straconych, i że wiary, którą wyznajemy słowem i głosem, nie potwierdzamy świadectwem serca i całego wnętrza. Sprzeniewierzamy się naszej nadziei i wierze, jeśli to, co mówimy, wydaje się udawane, zmyślone i obłudne. Na nic się nie zda okazywać męstwo w słowach, a czynami burzyć prawdę.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "nie tracimy ich, lecz wysyłamy przodem",
+          "text": "po łacinie gra słów: *non amitti sed praemitti*, „nie zostają utraceni, lecz wysłani przodem”; podobnie dalej: odchodzący (*recedentes*) idą przed nami (*praecedere*)."
+        },
+        {
+          "n": 2,
+          "lemma": "czarnych szat",
+          "text": "w świecie rzymskim na znak żałoby noszono ciemne szaty; Cyprian przeciwstawia im białe szaty, w które w Apokalipsie są przyobleczeni zbawieni (por. Ap 7, 9. 13–14)."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 21",
+      "content": "Wreszcie apostoł Paweł gani, karci i potępia tych, którzy smucą się z powodu odejścia swoich bliskich. „Nie chcemy – mówi – abyście nie wiedzieli, bracia, o tych, którzy zasnęli, abyście się nie smucili jak inni, którzy nie mają nadziei. Jeśli bowiem wierzymy, że Jezus umarł i zmartwychwstał, tak też Bóg tych, którzy zasnęli w Jezusie, przyprowadzi razem z Nim” (1 Tes 4, 13–14). Mówi, że smucą się z powodu odejścia swoich ci, którzy nie mają nadziei. My zaś żyjemy nadzieją, wierzymy w Boga i ufamy, że Chrystus cierpiał za nas i zmartwychwstał; trwamy w Chrystusie i przez Niego, i w Nim zmartwychwstajemy. Dlaczego więc albo sami nie chcemy odejść stąd ze świata, albo opłakujemy i żałujemy naszych odchodzących, jakby byli straceni? Przecież sam Chrystus, nasz Pan i Bóg, napomina i mówi: „Ja jestem zmartwychwstaniem. Kto wierzy we Mnie, choćby umarł, żyć będzie, a każdy, kto żyje i wierzy we Mnie, nie umrze na wieki” (J 11, 25–26). Jeśli wierzymy w Chrystusa, zawierzmy Jego słowom i obietnicom, abyśmy – nie mając umrzeć na wieki – z radosną ufnością przyszli do Chrystusa, z którym będziemy żyć i królować zawsze."
+    },
+    {
+      "title": "Rozdział 22",
+      "content": "To, że na razie umieramy, znaczy, że przez śmierć przechodzimy do nieśmiertelności. Życie wieczne nie może nastać, jeśli nie będzie nam dane stąd odejść. Nie jest to wyjście, lecz przejście: po przebyciu doczesnej drogi przeprawa ku temu, co wieczne. Któż nie spieszyłby się ku lepszemu? Któż nie pragnąłby jak najprędzej zostać przemieniony i ukształtowany na nowo na obraz Chrystusa i wyniesiony do godności niebieskiej łaski? Głosi to apostoł Paweł: „Nasze zaś obywatelstwo – mówi – jest w niebie, skąd też oczekujemy Pana Jezusa Chrystusa, który przemieni nasze ciało poniżone, upodobnione do ciała swojej chwały” (Flp 3, 20–21). Że takimi będziemy, obiecuje też Chrystus Pan, gdy prosi za nami Ojca, abyśmy byli z Nim i radowali się z Nim w wiecznych przybytkach i w królestwie niebieskim. Mówi: „Ojcze, chcę, aby ci, których Mi dałeś, byli ze Mną tam, gdzie Ja jestem, i oglądali chwałę, którą Mi dałeś, zanim powstał świat” (J 17, 24). Kto ma przyjść do stolicy Chrystusa, do chwały królestwa niebieskiego, nie powinien płakać i zawodzić, lecz raczej, zgodnie z obietnicą Pana i z wiarą w Jego prawdę, cieszyć się z tej swojej podróży i z tego przeniesienia."
+    },
+    {
+      "title": "Rozdział 23",
+      "content": "Tak też, jak czytamy, został przeniesiony Henoch, który podobał się Bogu. Poświadcza to Pismo Boże w Księdze Rodzaju, mówiąc: „I Henoch podobał się Bogu, i potem już go nie znaleziono, bo Bóg go przeniósł” (Rdz 5, 24). Podobać się w oczach Boga – to właśnie znaczyło zasłużyć na przeniesienie z dala od tej zarazy świata. Również przez Salomona[^1] Duch Święty uczy, że tych, którzy podobają się Bogu, zabiera się stąd wcześniej i prędzej uwalnia, aby przebywając dłużej na tym świecie, nie skalali się zetknięciem z nim: „Został porwany, aby zło nie odmieniło jego umysłu. Dusza jego bowiem podobała się Bogu, dlatego pospieszył wyprowadzić go spośród nieprawości” (Mdr 4, 11. 14). Tak i w psalmach dusza oddana Bogu spieszy do swego Boga z duchową wiarą, jak napisano: „Jak bardzo umiłowane są Twoje przybytki, Boże Zastępów! Tęskni i spieszy dusza moja do dziedzińców Bożych” (Ps 84, 2–3).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "przez Salomona",
+          "text": "Cyprian, jak wielu starożytnych autorów, przypisuje Księgę Mądrości królowi Salomonowi."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 24",
+      "content": "Długo pozostawać na świecie chce ten, kogo świat cieszy, kogo, schlebiając i zwodząc, wabi ponętami ziemskiej rozkoszy. Skoro zaś świat nienawidzi chrześcijanina (por. J 15, 18), czemu kochasz tego, kto ciebie nienawidzi, a nie idziesz raczej za Chrystusem, który cię odkupił i miłuje? Jan w swoim liście głośno woła i napomina, abyśmy nie szli za pragnieniami ciała i nie kochali świata. „Nie kochajcie – mówi – świata ani tego, co jest na świecie. Jeśli ktoś kocha świat, nie ma w nim miłości Ojca, bo wszystko, co jest na świecie, jest pożądliwością ciała i pożądliwością oczu, i pogonią za zaszczytami tego świata, która nie pochodzi od Ojca, lecz z pożądliwości świata. I świat przeminie, i jego pożądliwość; kto zaś pełni wolę Bożą, trwa na wieki, jak i Bóg trwa na wieki” (1 J 2, 15–17). Raczej więc, najmilsi bracia, z prawym umysłem, niezachwianą wiarą i mocnym męstwem bądźmy gotowi na każdą wolę Bożą; odrzućmy lęk przed śmiercią i myślmy o nieśmiertelności, która po niej przychodzi. Pokażmy, że jesteśmy tym, w co wierzymy: nie opłakujmy odejścia drogich nam osób, a gdy nadejdzie dzień naszego własnego wezwania, przyjdźmy do Pana bez wahania i chętnie, skoro On sam nas woła."
+    },
+    {
+      "title": "Rozdział 25",
+      "content": "Słudzy Boży zawsze powinni byli tak czynić, a teraz powinni tym bardziej, gdy świat już się wali, osaczony przez wichry nękających go nieszczęść. Widzimy, że zaczęły się już rzeczy ciężkie, i wiemy, że nadciągają jeszcze cięższe; uważajmy więc za największy zysk, jeśli prędko stąd odejdziemy. Gdyby w twoim mieszkaniu ściany chwiały się ze starości, a dach drżał nad głową, gdyby dom, już zmęczony, już wyczerpany, groził rychłym zawaleniem, bo jego mury podupadają z wiekiem, czyż nie wyprowadziłbyś się czym prędzej? Gdyby podczas twojej żeglugi mroczna i gwałtowna burza, wzburzywszy silnie fale, zapowiadała bliskie rozbicie, czyż nie spieszyłbyś co sił do portu? Oto świat chwieje się i upada, a o swoim upadku świadczy już nie starością, lecz końcem. A ty nie dziękujesz Bogu, nie cieszysz się, że przez wcześniejsze odejście zostajesz zabrany i wyzwolony spod grożących zawaleń, rozbić i klęsk?"
+    },
+    {
+      "title": "Rozdział 26",
+      "content": "Trzeba rozważać, najmilsi bracia, i wciąż na nowo pamiętać, że wyrzekliśmy się świata[^1] i że na razie żyjemy tu jako goście i przybysze (por. Hbr 11, 13). Przyjmijmy z radością dzień, który każdemu wyznacza jego własny dom, który wyrywa nas stąd, uwalnia z sideł świata i przywraca do raju i królestwa. Któż, przebywając na obczyźnie, nie spieszyłby się, by wrócić do ojczyzny? Któż, płynąc spiesznie do swoich, nie wyczekiwałby gorąco pomyślnego wiatru, aby móc prędko uściskać tych, których kocha? Za naszą ojczyznę uważamy raj, za ojców mamy już patriarchów. Czemu więc nie spieszymy i nie biegniemy, by ujrzeć naszą ojczyznę, by pozdrowić naszych ojców? Czeka tam na nas wielka liczba drogich nam osób; tęskni za nami liczna i wielka rzesza rodziców, braci i dzieci, pewnych już własnego ocalenia, a wciąż jeszcze zatroskanych o nasze zbawienie. Jakaż to będzie wspólna radość dla nich i dla nas, gdy przyjdziemy, by ich zobaczyć i uściskać! Jakaż tam rozkosz królestwa niebieskiego, gdzie nie ma lęku przed śmiercią, a życie trwa na wieki! Jakież najwyższe i nieprzemijające szczęście! Tam chwalebny chór apostołów[^2], tam poczet radujących się proroków, tam niezliczony lud męczenników, uwieńczonych za chwałę zwycięstwa w walce i w męce. Tam triumfujące dziewice, które mocą wstrzemięźliwości ujarzmiły pożądliwość ciała. Tam nagrodzeni miłosierni, którzy karmiąc ubogich i hojnie ich wspierając, pełnili dzieła sprawiedliwości[^3], którzy zachowując przykazania Pana, przenieśli ziemskie majątki do skarbców niebieskich (por. Mt 6, 20). Do nich, najmilsi bracia, spieszmy z gorącym pragnieniem; prośmy, by dane nam było prędko być z nimi, prędko przyjść do Chrystusa. Niech Bóg widzi tę naszą myśl, niech Chrystus patrzy na to postanowienie naszego ducha i naszej wiary – On, który każdemu da tym obfitsze nagrody swojej miłości, im goręcej kto za Nim tęsknił.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "wyrzekliśmy się świata",
+          "text": "aluzja do chrztu, przy którym katechumen wyrzekał się szatana i świata; Cyprian kilkakrotnie przypomina to wyrzeczenie w swoich pismach."
+        },
+        {
+          "n": 2,
+          "lemma": "chwalebny chór apostołów",
+          "text": "wyliczenie apostołów, proroków i męczenników w niebie przypomina późniejszy hymn *Te Deum* („Ciebie, Boga, wysławiamy”)."
+        },
+        {
+          "n": 3,
+          "lemma": "dzieła sprawiedliwości",
+          "text": "u Cypriana, jak w Biblii, jałmużna i wspieranie ubogich są „sprawiedliwością”; temu tematowi poświęcił osobne pismo *O dobrych uczynkach i jałmużnie*."
+        }
+      ]
+    }
+  ]
+}

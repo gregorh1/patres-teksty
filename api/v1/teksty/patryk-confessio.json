@@ -1,0 +1,242 @@
+{
+  "formatVersion": 2,
+  "id": "patryk-confessio",
+  "title": "Wyznanie",
+  "titleOriginal": "Confessio",
+  "author": "Św. Patryk",
+  "authorOriginal": "Patricius",
+  "era": "V w.",
+  "yearWritten": "V w.",
+  "category": "patrystyka",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "J.-P. Migne, Patrologia Latina 53, Paris 1865; wersja cyfrowa: OpenGreekAndLatin (patrologia_latina-dev) (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 20 października 2026. Przekład z łaciny (wyd. J.-P. Migne, Patrologia Latina 53, kol. 801–814 (tekst cyfrowy OGL patrologia_latina-dev)) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Autobiograficzne wyznanie wiary i dziękczynienia, które Patryk, Brytyjczyk i biskup misyjny w Irlandii, napisał prawdopodobnie pod koniec życia dla swoich braci i krewnych oraz dla ochrzczonych przez siebie ludzi, odpowiadając zarazem krytykom, którzy podważali jego biskupstwo z powodu grzechu z młodości. Opowiada o porwaniu do Irlandii w wieku około szesnastu lat, nawróceniu w niewoli, ucieczce i widzeniach, które wezwały go z powrotem, a potem o owocach misji, przeciwnościach i gotowości na męczeństwo. Pamięta się zwłaszcza nocne widzenie listu „Głos Irlandczyków”: „Prosimy cię, święty młodzieńcze, przyjdź i chodź znowu między nami”; fragment o ludach odrodzonych dla Boga czyta się 17 marca.",
+  "structureLabel": "25 rozdziałów",
+  "structureLabelEn": "25 chapters",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "Patryk (Patricius), Brytyjczyk, syn diakona Kalpurniusza, w V wieku biskup misyjny w Irlandii, napisał *Wyznanie* po łacinie prawdopodobnie pod koniec życia, gdy wciąż pracował wśród Irlandczyków. Dzieło nie ma jednego adresata. Patryk pisze dla swoich „braci i krewnych” i dla ludzi, których ochrzcił, a zarazem odpowiada krytykom, wśród nich niektórym ze swoich „starszych”. Podważali oni jego biskupstwo z powodu grzechu, który wyznał, zanim został diakonem. *Wyznanie* jest autobiograficznym wyznaniem wiary i dziękczynieniem za łaskę okazaną grzesznikowi. Patryk pisze prostą, szorstką łaciną, pełną cytatów z Pisma, i sam wstydzi się swego nieuctwa.\nW rozdz. 1 Patryk mówi o swoim pochodzeniu i o tym, jak w wieku około szesnastu lat został uprowadzony do Irlandii, gdzie w niewoli nawrócił się do Boga. Rozdz. 2–5 to wyznanie wiary i wdzięczności oraz usprawiedliwienie się z nieuctwa wobec wykształconych. Rozdz. 6–10 opowiadają o modlitwie w niewoli, o Bożym głosie wzywającym do ucieczki, o podróży z poganami, głodzie i cudzie ze stadem świń, o nocnej pokusie szatana, o drugiej niewoli i o widzeniu, w którym Patryk usłyszał „Głos Irlandczyków”. W rozdz. 11–13 mówi o widzeniach Ducha modlącego się w nim, o oskarżeniu przez starszych z powodu grzechu z młodości i o zdradzie najbliższego przyjaciela. Rozdz. 14–17 są dziękczynieniem za powołanie mimo oporu krewnych i starszych; misję wśród ludów Irlandii Patryk widzi w świetle zapowiedzi Pisma. Rozdz. 18–22 mówią o owocach misji, o mnichach i dziewicach Chrystusa, o pozostaniu w Irlandii z posłuszeństwa Duchowi, o bezinteresownej posłudze i o uwięzieniu. W rozdz. 23–25 Patryk wspomina wydatki na rzecz misji, mówi o gotowości na męczeństwo i o Chrystusie, prawdziwym Słońcu, i zapewnia, że wszystko było darem Bożym. Dzieło kończą słowa: „To jest moje wyznanie, zanim umrę”.\nW Liturgii Godzin czyta się rozdz. 14–16 („Wiele ludów odrodziło się przeze mnie dla Boga”) 17 marca, w dzień św. Patryka, biskupa.\nPodstawą przekładu jest tekst łaciński Patrologii Migne’a (PL 53, kol. 801–814) w wersji cyfrowej projektu OpenGreekAndLatin. Tekst pochodzi z OCR i ma błędy, które tłumacze odczytali z kontekstu. Numery rozdziałów (1–25) są według wydania Migne’a. Nowsze wydania dzielą tekst na 62 paragrafy; czytanie z Liturgii Godzin odpowiada w nich mniej więcej § 34–39. Cytaty biblijne przełożono z łaciny Patryka, który czytał Pismo w przekładach łacińskich starszych niż Wulgata albo bliskich jej, więc brzmią czasem inaczej niż w polskich wydaniach Biblii. Odsyłacze i numeracja psalmów są według Biblii Tysiąclecia.\nTo nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Rozdział 1",
+      "content": "Ja, Patryk, grzesznik, człowiek najbardziej nieokrzesany, najmniejszy ze wszystkich wiernych i przez bardzo wielu najbardziej wzgardzony, miałem za ojca Kalpurniusza, diakona, syna Potytusa, niegdyś prezbitera, który mieszkał w osadzie *Bonavem Taberniae*[^1]. W pobliżu miał posiadłość Enon i tam dostałem się do niewoli. Miałem wtedy około szesnastu lat. Nie znałem prawdziwego Boga. Zostałem uprowadzony do niewoli w Irlandii wraz z tyloma tysiącami ludzi. Zasłużyliśmy na to, bo odstąpiliśmy od Boga, nie przestrzegaliśmy Jego przykazań i nie słuchaliśmy naszych kapłanów, którzy upominali nas, byśmy dbali o swoje zbawienie. I Pan sprowadził na nas gniew swojego oburzenia (por. Iz 42, 25) i rozproszył nas między wiele ludów, aż po krańce ziemi (por. Dz 13, 47). Tu teraz przebywa moja małość, wśród obcych. I tam Pan otworzył mój niewierzący umysł, abym choć późno przypomniał sobie moje przewinienia i z całego serca nawrócił się do Pana, Boga mojego (por. Jl 2, 12). On wejrzał na moją uniżoność (por. Łk 1, 48), zlitował się nad moją młodością i niewiedzą i strzegł mnie, zanim Go poznałem i zanim nabrałem rozumu i umiałem odróżnić dobro od zła. Ochraniał mnie i pocieszał jak ojciec syna.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "*Bonavem Taberniae*",
+          "text": "nazwa osady w zapisie wydania. Miejsca nie udało się ustalić; leżało zapewne w rzymskiej Brytanii."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 2",
+      "content": "Dlatego nie mogę milczeć, i nie byłoby to nawet dobre, o tak wielkich dobrodziejstwach i o tak wielkiej łasce, jaką Pan raczył mi okazać w ziemi mojej niewoli. Bo taka jest nasza odpłata: abyśmy po naszym nawróceniu i poznaniu Boga wywyższali Go i wyznawali Jego cuda wobec każdego narodu, który jest pod całym niebem. Nie ma bowiem innego Boga, nigdy nie było i po Nim nie będzie, oprócz Boga Ojca niezrodzonego, który jest bez początku i od którego pochodzi wszelki początek, który wszystko dzierży, jak powiedzieliśmy. I wyznajemy Jego Syna, Jezusa Chrystusa. Świadczymy, że On zawsze był z Ojcem, przed początkiem świata. Duchowo, u Ojca, został w niewypowiedziany sposób zrodzony przed wszelkim początkiem. Przez Niego stało się wszystko, co widzialne i niewidzialne. Stał się człowiekiem, zwyciężył śmierć i został wzięty do nieba, do Ojca. A Ojciec dał Mu wszelką władzę ponad wszelkie imię, w niebie, na ziemi i w otchłani, aby wszelki język wyznał, że Jezus Chrystus jest Panem i Bogiem (por. Flp 2, 9–11). W Niego wierzymy i oczekujemy Jego przyjścia. On wkrótce przyjdzie jako sędzia żywych i umarłych i odda każdemu według jego uczynków. I wylał na nas obficie dar Ducha Świętego i zadatek nieśmiertelności. Duch sprawia, że wierzący i posłuszni stają się dziećmi Boga Ojca i współdziedzicami Chrystusa (por. Rz 8, 16–17). Jego wyznajemy i wielbimy: jednego Boga w Trójcy świętego imienia. On sam bowiem powiedział przez proroka: „Wzywaj Mnie w dniu utrapienia, a wyzwolę cię, i będziesz Mnie wielbił” (Ps 50, 15)[^1]. I znowu mówi: „Dzieła zaś Boże objawiać i wyznawać jest rzeczą chwalebną” (Tb 12, 7).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "(Ps 50, 15)",
+          "text": "psalmy podaje się w numeracji Biblii Tysiąclecia. Wulgata i starsze przekłady łacińskie, z których korzystał Patryk, liczą większość psalmów o jeden numer niżej."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 3",
+      "content": "Choć w wielu sprawach jestem niedoskonały, pragnę, aby moi bracia i krewni wiedzieli, jaki jestem, aby mogli dostrzec pragnienie mojej duszy. Znam świadectwo mojego Pana, który w psalmie oświadcza: „Wytracisz tych, którzy mówią kłamstwo” (Ps 5, 7). I znowu: „Usta, które kłamią, zabijają duszę” (Mdr 1, 11). Ten sam Pan mówi w Ewangelii: „Z każdego bezużytecznego słowa, które ludzie wypowiedzą, zdadzą sprawę w dniu sądu” (Mt 12, 36). Dlatego powinienem z bojaźnią i drżeniem bardzo się lękać tego wyroku w owym dniu, w którym nikt nie zdoła się wymknąć ani ukryć, lecz wszyscy bez wyjątku zdamy sprawę nawet z najmniejszych grzechów przed trybunałem Chrystusa Pana. Dlatego już od dawna myślałem o tym, żeby pisać, ale aż dotąd się wahałem. Bałem się bowiem, że narażę się na ludzkie języki. Nie uczyłem się przecież tak jak inni, którzy w najlepszy sposób, jednakowo dobrze przyswoili sobie i prawo, i Pisma święte. Od dzieciństwa nigdy nie zmieniali swojej mowy, lecz raczej wciąż doskonalili ją coraz bardziej."
+    },
+    {
+      "title": "Rozdział 4",
+      "content": "Moja bowiem mowa i mój sposób wyrażania się przeszły w obcy język. Łatwo można się przekonać po smaku mojego pisma, jak bardzo jestem wyćwiczony i wykształcony w mowie. Mędrzec bowiem mówi: „Po mowie poznaje się i rozum, i wiedzę, i naukę prawdy” (Syr 4, 24). Ale na cóż zda się wymówka, choćby zgodna z prawdą, zwłaszcza gdy łączy się z zuchwałością? Przecież teraz, na starość, sam sięgam po to, czego nie zdobyłem w młodości. Moje grzechy przeszkodziły mi wtedy utrwalić to, czego przedtem nie przeczytałem do końca. Ale kto mi uwierzy? Choćbym powtórzył, co już wcześniej powiedziałem: jako młodzieniec, a raczej prawie chłopiec bez zarostu, dostałem się do niewoli, zanim wiedziałem, do czego mam dążyć, a czego powinienem unikać. Dlatego dziś się rumienię i bardzo się lękam odsłaniać moją nieumiejętność. Nie potrafię bowiem wyłożyć tego zwięzłą i wymowną mową, tak jak tego pragną mój duch i moja dusza i jak to ukazują mój umysł i moje serce. Gdyby jednak dano mi to, co dano innym, i tak nie milczałbym ze względu na odpłatę. A jeśli niektórym się wydaje, że w tej sprawie wysuwam się naprzód z moim nieuctwem i dość ociężałym językiem, to przecież napisano: „Języki jąkających się szybko nauczą się mówić o pokoju” (Iz 32, 4). O ileż bardziej my powinniśmy do tego dążyć, my, którzy jesteśmy, jak mówi Apostoł, listem Chrystusa ku zbawieniu aż po krańce ziemi. Nie jest to list wymowny, lecz prawomocny i bardzo mocno wypisany w naszych sercach, nie atramentem, lecz Duchem Boga żywego (por. 2 Kor 3, 2–3)."
+    },
+    {
+      "title": "Rozdział 5",
+      "content": "I znowu Duch świadczy: „Także praca na roli[^1] została stworzona przez Najwyższego” (Syr 7, 15). Ja więc jestem pierwszym z prostaków, zbiegiem, człowiekiem nieuczonym, który nie umie zatroszczyć się o przyszłość. Wiem jednak z całą pewnością, że zanim zostałem upokorzony, byłem jak kamień leżący w głębokim błocie. I przyszedł Ten, który jest mocny, i w swoim miłosierdziu podniósł mnie. Dźwignął mnie wysoko i umieścił na szczycie muru. Dlatego powinienem głośno wołać, aby czymś odpłacić Panu za tak wielkie Jego dobrodziejstwa tu i na wieki (por. Ps 116, 12), dobrodziejstwa, których umysł ludzki nie zdoła ogarnąć. Dziwcie się więc, wielcy i mali, którzy boicie się Boga (por. Ap 19, 5), i wy, retorzy, którzy nie znacie Pana. Słuchajcie i zbadajcie, kto mnie, głupiego, podniósł spośród tych, którzy uchodzą za mądrych i biegłych w prawie, możnych w mowie i we wszystkim. Mnie, wzgardzonego przez ten świat, natchnął bardziej niż innych, chociaż taki byłem. Natchnął mnie, abym z bojaźnią i czcią, bez zarzutu, wiernie służył ludowi, do którego przeniosła mnie miłość Chrystusa i któremu mnie oddała na całe moje życie, jeśli będę tego godny. Natchnął mnie wreszcie, abym z pokorą i szczerze im służył.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "praca na roli",
+          "text": "łac. *rusticatio*, słowo pokrewne z *rusticus* („wieśniak, prostak”). Patryk wiąże cytat z określeniem siebie jako „prostaka”: nawet to, co wiejskie i proste, zostało stworzone przez Boga."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 6",
+      "content": "Dlatego, według miary wiary w Trójcę, trzeba rozeznawać i, nie bacząc na niebezpieczeństwo, czynić znanym dar Boży i wieczną pociechę. Trzeba bez lęku, z ufnością, wszędzie szerzyć imię Boga, abym także po mojej śmierci zostawił to w spuściźnie[^1] moim braciom i synom, których ochrzciłem w Panu, tylu tysiącom ludzi. A nie byłem godny ani nie byłem taki, aby Pan użyczył tego swojemu słudze. Nie byłem godny, aby po utrapieniach i tak wielkich ciężarach, po niewoli, po wielu latach dał mi wśród tego ludu tak wielką łaskę, na którą w młodości nigdy nie liczyłem i o której nawet nie myślałem. Gdy przybyłem do Irlandii, codziennie pasłem trzodę i często w ciągu dnia się modliłem. Coraz bardziej wzrastały we mnie miłość Boga i bojaźń przed Nim, umacniała się wiara i ożywiał się duch. W ciągu jednego dnia odmawiałem nawet do stu modlitw, a w nocy prawie tyle samo. Przebywałem nawet w lasach i na górze i przed świtem budziłem się na modlitwę, w śniegu, w mrozie, w deszczu. I nie czułem nic złego ani nie było we mnie żadnego lenistwa, jak teraz widzę, bo wtedy duch we mnie płonął. I tam właśnie pewnej nocy usłyszałem we śnie głos, który mówił do mnie: „Dobrze pościsz, wkrótce wrócisz do swojej ojczyzny”. A po niedługim czasie znowu usłyszałem odpowiedź, która mówiła do mnie: „Oto twój statek jest gotowy”. Nie był on jednak blisko, lecz może o jakieś dwieście mil. Nigdy tam nie byłem i nie znałem tam nikogo.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "zostawił to w spuściźnie",
+          "text": "tekst wydania jest tu niepewny. Z kontekstu wynika, że chodzi o dziedzictwo pozostawione ochrzczonym przez Patryka."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 7",
+      "content": "Wtedy rzuciłem się do ucieczki i porzuciłem człowieka, u którego przebywałem sześć lat. Szedłem w mocy Pana, który kierował moją drogę ku dobremu, i niczego się nie bałem, dopóki nie dotarłem do owego statku. W dniu, w którym przybyłem, statek odbijał od brzegu. Zacząłem z nimi rozmawiać, by móc z nimi popłynąć. Szyprowi się to nie spodobało i odpowiedział ostro, z oburzeniem: „W żadnym razie nie próbuj płynąć z nami”. Gdy to usłyszałem, odszedłem od nich, aby wrócić do szałasu, w którym się zatrzymałem. Po drodze zacząłem się modlić i zanim skończyłem modlitwę, usłyszałem, jak jeden z nich głośno woła za mną: „Chodź szybko, bo ci ludzie cię wołają”. Natychmiast do nich wróciłem, a oni zaczęli mi mówić: „Chodź, przyjmujemy cię w zaufaniu. Zawrzyj z nami przyjaźń, w jaki sposób zechcesz”. Tego dnia jednak odmówiłem z bojaźni Bożej[^1]. Miałem natomiast nadzieję, że usłyszę od nich: „Chodź w wierze Jezusa Chrystusa”, bo byli poganami. I to u nich uzyskałem, i zaraz wypłynęliśmy.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "odmówiłem z bojaźni Bożej",
+          "text": "tekst wydania jest tu niepewny. Chodzi zapewne o odmowę udziału w pogańskim obrzędzie zawierania przyjaźni, który proponowali żeglarze."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 8",
+      "content": "Po trzech dniach dotarliśmy do lądu i przez dwadzieścia osiem dni szliśmy przez pustkowie. Zabrakło im żywności i dotkliwie dał się im we znaki głód. Pewnego dnia szyper zaczął do mnie mówić: „Cóż ty na to, chrześcijaninie? Mówisz, że twój Bóg jest wielki i wszechmocny. Czemu więc nie możesz się za nami pomodlić? Grozi nam przecież śmierć z głodu. Trudno bowiem, żebyśmy kiedykolwiek spotkali tu jakiegoś człowieka”. A ja powiedziałem im wyraźnie: „Nawróćcie się z wiarą i z całego serca do Pana, Boga naszego, bo dla Niego nie ma nic niemożliwego (por. Łk 1, 37). On dziś ześle wam pożywienie na waszą drogę, abyście się nasycili, bo wszędzie ma wszystkiego w obfitości”. I z pomocą Boga tak się stało. Oto przed naszymi oczami pojawiło się na drodze stado świń. Zabili ich wiele i spędzili tam dwie noce, dobrze się posiliwszy. Ich mięso przywróciło im siły, bo wielu z nich osłabło i zostawiono ich na pół żywych przy drodze. Potem złożyli Bogu najgorętsze dzięki, a ja zyskałem szacunek w ich oczach."
+    },
+    {
+      "title": "Rozdział 9",
+      "content": "Od tego dnia mieli pożywienia pod dostatkiem. Znaleźli też miód leśny i dali mi część. A jeden z nich powiedział: „To jest ofiarowane bożkom”. Bogu niech będą dzięki, odtąd niczego z tego nie skosztowałem. Tej samej nocy, gdy spałem, szatan mocno mnie doświadczył. Będę to pamiętał, dopóki będę w tym ciele. Spadło na mnie coś jakby ogromny głaz i nie mogłem poruszyć żadnym członkiem. Nie wiem jednak, skąd mi przyszło na myśl, by zawołać Eliasza. I wśród tego ujrzałem, jak na niebie wschodzi słońce. Gdy z całych sił wołałem: „Eliaszu! Eliaszu![^1]”, oto blask słońca spadł na mnie i natychmiast zdjął ze mnie cały ciężar. Wierzę, że przyszedł mi z pomocą Chrystus, mój Pan, i że Jego Duch już wtedy wołał za mną. I mam nadzieję, że tak będzie w dniu mojego ucisku, jak świadczy Pan w Ewangelii: „W owym dniu nie wy jesteście tymi, którzy mówią, lecz Duch Ojca waszego, który mówi w was” (por. Mt 10, 19–20).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Eliaszu! Eliaszu!",
+          "text": "łac. *Helias* (Eliasz) brzmi podobnie jak gr. *hēlios* („słońce”). Dlatego wołanie łączy się z widzeniem wschodzącego słońca."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 10",
+      "content": "I znowu, po niewielu latach, jeszcze raz dostałem się do niewoli. Pierwszą noc spędziłem z nimi. Usłyszałem wtedy Bożą odpowiedź, która mówiła do mnie: „Przez dwa miesiące będziesz z nimi”. Tak też się stało. Sześćdziesiątej nocy Pan wyzwolił mnie z ich rąk. W drodze zapewniał nam pożywienie, ogień i co dzień suchą pogodę, aż czternastego dnia dotarliśmy do ludzi. Jak już wyżej wspomniałem, przez dwadzieścia osiem dni szliśmy przez pustkowie, a w noc, kiedy dotarliśmy do ludzi, nie mieliśmy już nic do jedzenia. Potem, po kilku latach, byłem w Brytanii u moich krewnych. Przyjęli mnie jak syna i szczerze prosili, abym przynajmniej teraz, po tylu udrękach, które przeszedłem, nigdy już od nich nie odchodził. I tam właśnie ujrzałem w nocnym widzeniu męża, który przychodził jakby z Irlandii. Miał na imię Wiktoryk[^1] i niósł niezliczone listy. Dał mi jeden z nich, a ja przeczytałem początek listu, który brzmiał: „Głos Irlandczyków”. Kiedy czytałem na głos początek listu, wydawało mi się, że w tej samej chwili słyszę głos tych, którzy mieszkali przy lesie Foclut[^2], blisko Morza Zachodniego. Wołali jakby jednymi ustami: „Prosimy cię, święty młodzieńcze, przyjdź i chodź znowu między nami”. Serce mi się ścisnęło i nie mogłem czytać dalej, i wtedy się obudziłem. Bogu niech będą dzięki, bo po bardzo wielu latach Pan dał im to, o co wołali.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Wiktoryk",
+          "text": "postać znana tylko z tego widzenia; w innych wydaniach imię brzmi *Victoricus*."
+        },
+        {
+          "n": 2,
+          "lemma": "lesie Foclut",
+          "text": "miejsce w zachodniej Irlandii, zwykle szukane nad zatoką Killala (dzisiejsze hrabstwo Mayo); dokładne położenie jest niepewne."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 11",
+      "content": "Innej nocy, nie wiem, Bóg wie, czy we mnie, czy obok mnie, słyszałem bardzo uczone słowa, których nie mogłem zrozumieć. Dopiero na końcu tej mowy mówiący przemówił tak: „Ten, który oddał za ciebie swoje życie”[^1]. Wtedy obudziłem się pełen radości. Innym razem zobaczyłem Go, jak modlił się we mnie. Byłem jakby wewnątrz swego ciała i słyszałem Go nad sobą, to znaczy nad człowiekiem wewnętrznym, a tam modlił się żarliwie, wśród westchnień. Byłem przy tym zdumiony, dziwiłem się i zastanawiałem, kim jest Ten, który modli się we mnie. Lecz na końcu modlitwy przemówił tak, że okazało się, iż jest Duchem. Wtedy się obudziłem i przypomniały mi się słowa Apostoła: „Duch wspomaga słabość naszej modlitwy. Nie wiemy bowiem, o co mamy się modlić, jak należy, ale sam Duch wstawia się za nami w westchnieniach niewymownych” (por. Rz 8, 26), których nie można wyrazić słowami. I jeszcze: „Pan, nasz Rzecznik, wstawia się za nami” (por. Rz 8, 34; 1 J 2, 1). Niektórzy z moich starszych[^2] przybyli wtedy i z powodu moich grzechów wystąpili przeciw mojemu trudnemu biskupstwu. Kiedy tak wystawili mnie na próbę, owego dnia zostałem pchnięty z taką siłą, że mogłem upaść tu i na wieki. Ale Pan łaskawie oszczędził przybysza i obcego przez wzgląd na swoje imię. Bardzo mi pomógł, gdy mnie tak deptano, i nie popadłem nieszczęśliwie w niesławę i hańbę. Proszę Boga, aby im nie poczytano za grzech tej sposobności. Po trzydziestu latach znaleźli ją bowiem przeciwko mnie w tym, co wyznałem, zanim zostałem diakonem.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "„Ten, który oddał za ciebie swoje życie”",
+          "text": "zdanie jest w tekście wydania urwane. Mówiący daje się w nim poznać jako Chrystus (por. J 10, 11; Ga 2, 20)."
+        },
+        {
+          "n": 2,
+          "lemma": "moich starszych",
+          "text": "starsi w Kościele, zapewne przełożeni Patryka w Brytanii, którzy rozpatrywali sprawę przeciw niemu."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 12",
+      "content": "Z powodu niepokoju, ze smutkiem w duszy, wyjawiłem mojemu najbliższemu przyjacielowi to, co uczyniłem w dzieciństwie, jednego dnia, a raczej w ciągu jednej godziny, bo nie byłem jeszcze dość silny. Nie wiem, Bóg wie, czy miałem wtedy piętnaście lat. Nie wierzyłem w Boga żywego, i to od dzieciństwa, lecz trwałem w śmierci i w niewierze, aż zostałem surowo skarcony i naprawdę upokorzony głodem i nagością. Dzień po dniu, nie z własnej woli, wędrowałem po Irlandii, aż niemal opadłem z sił. Ale to raczej wyszło mi na dobre, bo przez to Pan mnie poprawił i przysposobił, abym dziś był tym, co niegdyś było ode mnie dalekie: abym troszczył się i zabiegał o zbawienie innych, ja, który wtedy nie myślałem nawet o sobie samym. Owego więc dnia, kiedy zostałem odrzucony przez wspomnianych wyżej, tej samej nocy ujrzałem w nocnym widzeniu napis przed moją twarzą, pozbawiony czci. Wtedy usłyszałem Bożą odpowiedź, która mówiła do mnie: „Z przykrością patrzyliśmy na twarz wyznaczonego, z imieniem odartym z czci[^1]”. Nie powiedział: „Z przykrością patrzyłeś”, lecz: „Z przykrością patrzyliśmy”, jakby się tam ze mną połączył. Tak jak powiedział: „Kto was dotyka, jakby dotykał źrenicy Mego oka” (Za 2, 12). Dlatego dziękuję Temu, który mnie we wszystkim umacniał, że nie dopuścił, aby mi to przeszkodziło w podróży, którą postanowiłem odbyć, ani w mojej pracy, której nauczyłem się od Chrystusa. Przeciwnie, odczułem przez to w sobie niemałą moc, a moja wiara została wypróbowana wobec Boga i ludzi.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "z imieniem odartym z czci",
+          "text": "chodzi zapewne o imię Patryka zapisane bez należnej mu godności, co było znakiem hańby. Tekst wydania jest w tym miejscu niejasny."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 13",
+      "content": "Dlatego mówię śmiało: sumienie nic mi nie wyrzuca, ani tu, ani w przyszłości. Biorę Boga na świadka, że nie skłamałem w tym, co wam opowiedziałem. Bardziej jednak boleję z powodu mojego najbliższego przyjaciela: czemu zasłużyliśmy na to, by usłyszeć taką odpowiedź, my, ja i on, któremu powierzyłem nawet swoją duszę? Od niektórych braci dowiedziałem się przed tą rozprawą, że także on będzie się za mną ujmował pod moją nieobecność. W rozprawie tej nie uczestniczyłem, bo nie było mnie w Brytanii, i to nie ja ją wywołałem. Sam przecież powiedział mi własnymi ustami: „Oto masz zostać wyniesiony do godności biskupiej”, a nie byłem jej godny. Skąd mu się więc potem wzięło, żeby wobec wszystkich, dobrych i złych, publicznie mnie znieważyć z powodu tego, co przedtem sam z siebie i z radością mi darował? Jest Pan, który jest większy od wszystkich. Dość już o tym. Nie powinienem jednak ukrywać daru Bożego, którego On udzielił nam w ziemi mojej niewoli: wtedy bowiem gorliwie Go szukałem, tam Go znalazłem, a On zachował mnie od wszelkiej nieprawości. Tak wierzę, dzięki Jego Duchowi, który we mnie mieszka i działa we mnie aż do dziś. Znów mówię śmiało: Bóg wie, że gdyby to człowiek przemówił do mnie, może bym milczał przez wzgląd na miłość Chrystusa."
+    },
+    {
+      "title": "Rozdział 14",
+      "content": "Dlatego niestrudzenie dziękuję mojemu Bogu, który zachował mnie wiernym w dniu mojej próby. Toteż dziś z ufnością składam Mu ofiarę, moją duszę jako ofiarę żywą (por. Rz 12, 1), Chrystusowi, mojemu Panu, który zachował mnie od wszystkich moich udręk. Mogę więc powiedzieć: Kim ja jestem, Panie, i czym jest moje powołanie (por. 2 Sm 7, 18), że objawiłeś mi tak wielką Boską moc? Objawiłeś ją, abym dziś wśród ludów wytrwale się radował i wywyższał Twoje imię, gdziekolwiek będę, nie tylko w pomyślności, lecz także w uciskach. Cokolwiek mnie spotka, dobro czy zło, powinienem przyjmować jednakowo i zawsze dziękować Bogu. On mi pokazał, że mam wierzyć w Niego bez końca i bez cienia wątpliwości. On mnie wysłuchał, tak że ja, nieuczony, w ostatnich dniach odważyłem się podjąć to dzieło, tak pobożne i tak przedziwne. W ten sposób naśladuję tamtych, o których Pan już dawno zapowiedział, że będą głosić Jego Ewangelię na świadectwo wszystkim narodom przed końcem świata (por. Mt 24, 14). I tak się to spełniło, jak widzieliśmy. Oto jesteśmy świadkami, że Ewangelia została ogłoszona aż tam, gdzie dalej nie ma już nikogo."
+    },
+    {
+      "title": "Rozdział 15",
+      "content": "Długo byłoby opowiadać szczegółowo, a choćby i po części, cały mój trud. Powiem krótko, jak najlitościwszy Bóg często wybawiał mnie z niewoli i z dwunastu niebezpieczeństw, w których zagrożone było moje życie. Nie mówię tu o licznych zasadzkach ani o tym, czego nie potrafię wyrazić słowami. Nie chcę też nużyć czytelników. Mam jednak za poręczyciela Boga, który zna wszystko, zanim się stanie. Toteż mnie, biedną sierotę, Boży głos bardzo często napominał. Skąd mi ta mądrość, której we mnie nie było, mnie, który ani nie znałem liczby moich dni, ani nie rozumiałem Boga? Skąd mi potem dar tak wielki i tak zbawienny: poznać i kochać Boga, nawet za cenę utraty ojczyzny i rodziców? Ofiarowywano mi wiele darów, z płaczem i łzami. Uraziłem ich, a wbrew ich życzeniu także niektórych z moich starszych. Ale pod Bożym kierownictwem w żaden sposób się nie zgodziłem ani im nie uległem. Nie była to moja zasługa: to Bóg zwyciężył we mnie i oparł się im wszystkim. Stało się tak, abym przyszedł do ludów Irlandii głosić Ewangelię i znosić zniewagi od niewierzących, abym do dna zaznał hańby mojego życia na obczyźnie i wielu prześladowań, aż do więzów, i abym oddał mój stan wolnego człowieka dla dobra innych."
+    },
+    {
+      "title": "Rozdział 16",
+      "content": "Jeśli zaś będę godny, gotów jestem bez wahania i z największą radością oddać za Jego imię nawet moje życie. Tam właśnie pragnę je poświęcić aż do śmierci, jeśli Pan mi na to pozwoli. Jestem bowiem wielkim dłużnikiem Boga, który dał mi tak wielką łaskę, że przeze mnie liczne ludy odrodziły się w Bogu, a potem doszły do pełni[^1]. Wszędzie też ustanawiano dla nich duchownych, dla ludu, który dopiero co doszedł do wiary i który Pan wziął sobie z krańców ziemi, jak niegdyś obiecał przez proroków: „Do Ciebie przyjdą ludy z krańców ziemi i powiedzą: «Jakże fałszywe bożki sprawili sobie nasi ojcowie, a nie ma z nich żadnego pożytku»” (Jr 16, 19). I jeszcze: „Ustanowiłem cię światłością dla pogan, abyś był zbawieniem aż po krańce ziemi” (Iz 49, 6). I tam chcę czekać na Jego obietnicę, a On przecież nigdy nie zawodzi. Tak zapowiada w Ewangelii: „Przyjdą ze wschodu i z zachodu i zasiądą do stołu z Abrahamem, Izaakiem i Jakubem” (Mt 8, 11). Wierzymy, że tak przyjdą wierzący z całego świata.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "doszły do pełni",
+          "text": "łac. *consummari* może oznaczać dopełnienie chrześcijańskiego wtajemniczenia, być może przez bierzmowanie."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 17",
+      "content": "Dlatego trzeba łowić dobrze i starannie, jak Pan zawczasu napomina, mówiąc: „Pójdźcie za Mną, a uczynię was rybakami ludzi” (Mt 4, 19). I znowu mówi przez proroków: „Oto Ja posyłam wielu rybaków i myśliwych – mówi Pan” (Jr 16, 16), i tak dalej. Bardzo więc trzeba było zarzucać nasze sieci, aby złowić dla Boga obfite mnóstwo i tłumy. Trzeba było, aby wszędzie byli duchowni, którzy chrzciliby i napominali lud potrzebujący i spragniony. Tak Pan w Ewangelii napomina i poucza, mówiąc: „Idźcie więc i nauczajcie wszystkie narody, chrzcząc je w imię Ojca i Syna, i Ducha Świętego, ucząc je zachowywać wszystko, co wam przykazałem. A oto Ja jestem z wami przez wszystkie dni, aż do skończenia świata” (Mt 28, 19–20). I znowu mówi: „Idźcie więc na cały świat i głoście Ewangelię wszelkiemu stworzeniu. Kto uwierzy i przyjmie chrzest, będzie zbawiony; kto zaś nie uwierzy, będzie potępiony” (Mk 16, 15–16). I jeszcze: „Ta Ewangelia królestwa będzie głoszona po całym świecie na świadectwo wszystkim narodom, i wtedy nadejdzie koniec” (Mt 24, 14). Także przez proroka Pan zapowiada: „I stanie się w ostatnich dniach – mówi Pan – wyleję z Mego Ducha na wszelkie ciało, a prorokować będą wasi synowie i wasze córki. Wasi synowie będą mieli widzenia, a wasi starcy będą śnić sny. Także na Moje sługi i na Moje służebnice wyleję w owych dniach z Mego Ducha, i będą prorokować” (Jl 3, 1–2; Dz 2, 17–18). A u Ozeasza mówi: „Nazwę Moim ludem lud, który nie był Moim ludem, a tę, która nie dostąpiła miłosierdzia, nazwę tą, która dostąpiła miłosierdzia” (Oz 2, 25; Rz 9, 25; 1 P 2, 10). „I stanie się, że w miejscu, gdzie im powiedziano: «Nie jesteście Moim ludem», tam nazwą ich synami Boga żywego” (Oz 2, 1; Rz 9, 26)."
+    },
+    {
+      "title": "Rozdział 18",
+      "content": "Skąd więc to, że w Irlandii ci, którzy nigdy nie znali Boga, a aż dotąd czcili zawsze tylko bożki i rzeczy nieczyste, niedawno stali się ludem Pana i nazywają się synami Bożymi? Synowie Szkotów[^1] i córki miejscowych królów stają się, jak widać, mnichami i dziewicami Chrystusa. Była też pewna błogosławiona Szkotka, z urodzenia szlachetna, bardzo piękna, dorosła, którą ochrzciłem. Po kilku dniach przyszła do nas w pewnej sprawie. Oznajmiła nam, że otrzymała odpowiedź od posłańca Bożego, który wezwał ją, by została dziewicą Chrystusa i zbliżyła się do Boga. Bogu niech będą dzięki: szóstego dnia potem przyjęła to wezwanie najlepiej i z największym zapałem. Tak też czynią wszystkie dziewice Boże, i to nie za wolą swoich ojców. Przeciwnie, znoszą prześladowanie i fałszywe oskarżenia ze strony swoich rodziców, a mimo to ich liczba coraz bardziej rośnie. A tych z naszego rodu, którzy się tam narodzili, nie umiemy nawet zliczyć, pomijając już wdowy i żyjących we wstrzemięźliwości. Najwięcej jednak cierpią te, które są w niewoli: nie ustają mimo zastraszania i gróźb. Ale Pan dał łaskę wielu swoim służebnicom: choć im się zabrania, dzielnie idą za tym przykładem.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Szkotów",
+          "text": "w czasach Patryka łacińska nazwa *Scotti* oznaczała mieszkańców Irlandii; dopiero później przeszła na lud osiadły w dzisiejszej Szkocji."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 19",
+      "content": "Dlatego chciałbym nawet je opuścić i pójść do Brytanii, a byłem na to gotów z największą chęcią, jak do ojczyzny i do rodziców. Co więcej, chciałbym udać się aż do Galii, by odwiedzić braci i ujrzeć oblicze świętych mojego Pana. Bóg wie, jak bardzo tego pragnąłem. Jestem jednak związany Duchem (por. Dz 20, 22), który mi oświadcza, że jeśli to uczynię, uzna mnie winnym. Boję się też zmarnować trud, który rozpocząłem. I nie ja tu decyduję, lecz Chrystus Pan, który mi rozkazał przyjść i pozostać z nimi przez resztę mojego życia, jeśli Pan zechce i ustrzeże mnie od wszelkiej złej drogi, abym nie zgrzeszył przed Nim. Mam nadzieję, że tak właśnie powinienem był postąpić. Sobie samemu jednak nie ufam, dopóki jestem w tym ciele śmierci (por. Rz 7, 24). Mocny jest bowiem ten, kto codziennie usiłuje odwieść mnie od wiary i od czystości, którą postanowiłem zachować aż do końca życia dla Chrystusa, mojego Pana. A ciało, ten wróg, zawsze ciągnie ku śmierci, to znaczy ku pokusom, by spełniać to, co niedozwolone. Wiem też po części, dlaczego nie prowadziłem życia doskonałego, jak inni wierzący. Wyznaję to jednak mojemu Panu i nie rumienię się przed Nim, bo nie kłamię: odkąd Go poznałem w mojej młodości, rosła we mnie miłość Boga i bojaźń przed Nim, i aż dotąd, za łaską Pana, ustrzegłem wiarę (por. 2 Tm 4, 7)."
+    },
+    {
+      "title": "Rozdział 20",
+      "content": "Niech się śmieje i szydzi, kto chce: ja nie będę milczał ani nie ukryję znaków i cudów, które Pan mi ukazał na wiele lat przed tym, zanim się wydarzyły. On bowiem zna wszystko, nawet przed odwiecznymi czasami (por. 2 Tm 1, 9). Dlatego powinienem był bez ustanku dziękować Bogu, który często przebaczał moją głupotę[^1], i to nie w jednym tylko miejscu, aby się na mnie gwałtownie nie rozgniewać. Bo to mnie dano jako pomocnika, a ja nie od razu zgodziłem się na to, co mi zostało ukazane i do czego nakłaniał mnie Duch. I Pan zmiłował się nade mną tysiące tysięcy razy, bo widział we mnie, że jestem gotów. Ale wśród tych okoliczności nie wiedziałem, co mam począć ze swoim położeniem, ponieważ wielu sprzeciwiało się temu poselstwu. Między sobą, za moimi plecami, rozprawiali i mówili: „Po co ten naraża się na niebezpieczeństwo wśród wrogów, którzy nie znają Pana?”. Nie mówili tego ze złości; po prostu nie mogli tego pojąć z powodu mojego nieokrzesania. Sam to poświadczam, bo to zrozumiałem. Ja również nie od razu poznałem łaskę, która była wtedy we mnie; teraz pojmuję to, co powinienem był pojąć już wcześniej.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "moją głupotę",
+          "text": "tekst wydania jest w tym miejscu niepewny: zdanie urywa się i jego dalszy ciąg da się odczytać tylko w przybliżeniu."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 21",
+      "content": "Teraz więc po prostu przedstawiłem to moim braciom i współsługom, którzy mi uwierzyli. Dlatego mówiłem i mówię, aby umocnić i utwierdzić waszą wiarę. Obyście i wy naśladowali większe rzeczy i dokonywali jeszcze lepszych. To będzie moją chwałą, bo „mądry syn jest chwałą ojca” (por. Prz 10, 1; 15, 20). Wy wiecie, i Bóg wie, jak postępowałem wśród was od mojej młodości: w wierze prawdy i w szczerości serca. Także wobec ludów, wśród których mieszkam, dochowałem wierności i będę jej dochowywał. Bóg wie, że nikogo z nich nie oszukałem i nawet o tym nie myślę. Powstrzymuje mnie wzgląd na Boga i Jego Kościół: nie chcę wzbudzić prześladowania przeciw nim i przeciw nam wszystkim ani dopuścić, by przeze mnie bluźniono imieniu Pana. Jest bowiem napisane: „Biada człowiekowi, przez którego bluźni się imieniu Pana” (por. Mt 18, 7; Rz 2, 24). Choć bowiem we wszystkim jestem nieumiejętny, starałem się jakoś strzec siebie, także wobec braci chrześcijan, dziewic Chrystusa i pobożnych niewiast. One dawały mi z własnej woli drobne dary i kładły na ołtarzu coś ze swoich ozdób, a ja im to zwracałem. One zaś obrażały się na mnie, że tak postępuję. Ja jednak czyniłem to ze względu na nadzieję wieczności, aby we wszystkim ostrożnie się strzec. Nie chciałem, by niewierni pod jakimkolwiek pozorem przyczepili się do mnie albo do posługi, którą pełnię jako sługa. Nie chciałem też nawet w najmniejszej rzeczy dać niewierzącym okazji do oczerniania czy umniejszania."
+    },
+    {
+      "title": "Rozdział 22",
+      "content": "Czyżbym może, kiedy ochrzciłem tyle tysięcy ludzi, oczekiwał od któregoś z nich choćby pół skrupułu[^1]? Powiedzcie mi, a oddam wam. A kiedy Pan przez moją małość i posługę ustanawiał duchownych, udzielałem im tego za darmo. Jeśli zażądałem od kogoś z nich choćby ceny mojego obuwia, powiedzcie, powiedzcie przeciwko mnie, a oddam wam (por. 1 Sm 12, 3). To raczej ja wydawałem na was, żeby mnie przyjmowano. Dla was chodziłem pośród was i wszędzie, wśród wielu niebezpieczeństw, aż do najdalszych stron, za którymi nikogo już nie było i dokąd nigdy nie dotarł nikt, kto by chrzcił, ustanawiał duchownych albo prowadził lud do pełni. Dzięki darowi Pana wszystko to zdziałałem gorliwie i z największą chęcią dla waszego zbawienia. Tymczasem dawałem podarki królom, a poza tym płaciłem ich synom, którzy chodzą ze mną. Mimo to pochwycono mnie razem z moimi towarzyszami. Tego dnia bardzo chcieli mnie zabić, ale czas jeszcze nie nadszedł (por. J 7, 30). Zabrali wszystko, co u nas znaleźli, a mnie samego zakuli w żelazo. Czternastego dnia Pan uwolnił mnie z ich mocy i zwrócono nam wszystko, co było nasze. Stało się tak dzięki Bogu i dzięki bliskim przyjaciołom, których sobie wcześniej zapewniliśmy.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "pół skrupułu",
+          "text": "skrupuł to najmniejsza rzymska jednostka wagi (1/24 uncji), używana też przy liczeniu drobnych monet; Patryk ma na myśli zapłatę najdrobniejszą z możliwych."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 23",
+      "content": "Wy zaś wiecie z doświadczenia, ile wydałem na tych, którzy sprawowali sądy we wszystkich krainach, jakie często odwiedzałem. Sądzę bowiem, że rozdałem im nie mniej niż cenę piętnastu ludzi[^1]. Czyniłem to, abyście wy mieli ze mnie pożytek i abym ja zawsze cieszył się wami w Bogu. Nie żałuję tego i to mi nie wystarcza: wciąż wydaję i jeszcze więcej wydam. Pan ma moc sprawić, abym potem samego siebie wydał za wasze dusze (por. 2 Kor 12, 15). Oto wzywam Boga na świadka mojej duszy, że nie kłamię (por. 2 Kor 1, 23). Nie pisałem do was, jak to bywa, ani dla pochlebstwa, ani z chciwości, ani też w nadziei na zaszczyt od was. Wystarcza mi bowiem zaszczyt, którego nie widać, a w który wierzy się sercem; wierny zaś jest Ten, który obiecał (por. Hbr 10, 23), i nigdy nie kłamie. Widzę jednak, że już w obecnym świecie Pan wywyższył mnie ponad miarę. A nie byłem tego godny ani taki, by mi to dał, skoro wiem z całą pewnością, że bardziej przystoją mi ubóstwo i nieszczęście niż przyjemności i bogactwa. Przecież i Chrystus Pan stał się dla nas ubogi (por. 2 Kor 8, 9). Ja zaś, nędzny i nieszczęśliwy, nawet gdybym chciał bogactw, już ich nie mam. Nie sądzę też sam siebie (por. 1 Kor 4, 3), bo codziennie spodziewam się albo śmierci, albo podstępu, albo powrotu do niewoli, albo jakiegokolwiek innego nieszczęścia. Niczego z tego jednak się nie lękam, ze względu na obietnice niebios. Rzuciłem się bowiem w ręce Boga wszechmogącego, który panuje wszędzie, jak mówi prorok: „Rzuć swoją troskę na Boga, a On cię wyżywi” (Ps 55, 23).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "cenę piętnastu ludzi",
+          "text": "chodzi zapewne o wartość piętnastu niewolników, która w Irlandii służyła jako miara majątku."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 24",
+      "content": "Oto teraz polecam moją duszę mojemu Bogu, najwierniejszemu, dla którego mimo mojej niskości pełnię poselstwo (por. 2 Kor 5, 20; Ef 6, 20). On nie ma względu na osoby (por. Dz 10, 34) i wybrał mnie do tej posługi, abym był jednym z Jego najmniejszych sług. Czym więc odpłacę Mu za wszystko, czym mnie obdarzył (por. Ps 116, 12)? Co mam powiedzieć albo co obiecać mojemu Panu? Nic bowiem nie mogę, jeśli On sam mi nie da. On jednak bada serca i nerki (por. Ps 7, 10) i wie, że pragnę tego bardzo, aż nadto. Byłem gotów, by dał mi pić swój kielich (por. Mt 20, 22), jak pozwolił innym, którzy Go miłowali. Niech więc mój Bóg nie dopuści, abym kiedykolwiek utracił Jego lud, który pozyskałem na krańcach ziemi. Proszę Boga, aby dał mi wytrwałość i raczył sprawić, abym ze względu na mojego Boga aż do mego odejścia był Mu wiernym świadkiem. A jeśli kiedykolwiek naśladowałem coś dobrego ze względu na mojego Boga, którego kocham, proszę Go, aby dał mi przelać krew za Jego imię razem z tymi przybyszami i jeńcami. Niech tak się stanie, choćbym nawet miał zostać bez pogrzebu, choćby moje ciało najnędzniej rozszarpano członek po członku między psy i dzikie zwierzęta albo choćby ptaki niebieskie je pożarły. Jestem najzupełniej pewien, że gdyby mnie to spotkało, zyskałbym duszę razem z moim ciałem. Bez żadnej bowiem wątpliwości w owym dniu powstaniemy w jasności słońca, to znaczy w chwale Chrystusa Jezusa, naszego Odkupiciela, Syna Boga żywego. Powstaniemy jako współdziedzice Chrystusa (por. Rz 8, 17) i upodobnieni do Jego przyszłego obrazu (por. Rz 8, 29). Z Niego bowiem i przez Niego, i w Nim będziemy królować (por. Rz 11, 36)."
+    },
+    {
+      "title": "Rozdział 25",
+      "content": "To słońce, które widzimy, na rozkaz Boga wschodzi codziennie dla nas, ale nigdy nie będzie królować i jego blask nie przetrwa. A wszyscy, którzy oddają mu cześć, nieszczęśni, marnie skończą w karze. My zaś wierzymy w prawdziwe Słońce[^1], Chrystusa, i Jemu oddajemy cześć. On nigdy nie zginie. Nie zginie też ten, kto pełni Jego wolę, lecz będzie trwał na wieki (por. 1 J 2, 17), tak jak Chrystus trwać będzie na wieki. On króluje z Bogiem Ojcem wszechmogącym i z Duchem Świętym przed wiekami i teraz, i na wszystkie wieki wieków. Amen. Oto jeszcze raz i jeszcze raz krótko przedstawię słowa mojego wyznania. Świadczę w prawdzie i w radości serca, przed Bogiem i Jego świętymi aniołami, że nigdy nie miałem żadnego innego powodu poza Ewangelią i jej obietnicami, by kiedykolwiek wrócić do tego ludu, od którego wcześniej ledwie uciekłem. Proszę zaś wierzących i bojących się Boga, każdego, kto raczy przejrzeć albo przyjąć to pismo. Napisał je w Irlandii Patryk, grzesznik i do tego nieuczony. Niech nikt nigdy nie mówi, że jeśli zdziałałem albo ukazałem coś małego zgodnie z upodobaniem Bożym, sprawiło to moje nieuctwo. Uznajcie raczej, i niech się wierzy jak najprawdziwiej, że był to dar Boży. To jest moje wyznanie, zanim umrę.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "prawdziwe Słońce",
+          "text": "Patryk przeciwstawia Chrystusa słońcu czczonemu przez pogan; obraz Chrystusa jako Słońca nawiązuje do „słońca sprawiedliwości” (por. Ml 3, 20)."
+        }
+      ]
+    }
+  ]
+}

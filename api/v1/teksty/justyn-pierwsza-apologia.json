@@ -1,0 +1,646 @@
+{
+  "formatVersion": 2,
+  "id": "justyn-pierwsza-apologia",
+  "title": "Pierwsza Apologia",
+  "titleOriginal": "Ἀπολογία πρώτη",
+  "author": "Św. Justyn Męczennik",
+  "authorOriginal": "Ἰουστῖνος ὁ Μάρτυς",
+  "era": "II w.",
+  "yearWritten": "ok. 150–155",
+  "category": "patrystyka",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "G. Rauschen, S. Iustini Apologiae duae (Florilegium Patristicum 2), Bonn 1911; wersja cyfrowa: First1KGreek (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 4 października 2026. Przekład z greki (wyd. G. Rauschen, S. Iustini Apologiae duae (Florilegium Patristicum 2), Bonn 1911) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Prośba do cesarza Antonina Piusa, jego synów, senatu i ludu rzymskiego, napisana po grecku w Rzymie około 150–155 roku przez filozofa i męczennika Justyna. Justyn domaga się, by chrześcijan sądzono za czyny, a nie za samo imię, wykłada ich wiarę i życie oraz dowód z proroctw. Rozdziały 61–67 to najstarszy tak dokładny opis chrztu, Eucharystii i niedzielnego zgromadzenia.",
+  "structureLabel": "68 rozdziałów",
+  "structureLabelEn": "68 chapters",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "Justyn urodził się na początku II wieku we Flawii Neapolis w Samarii (dzisiejszy Nablus), w rodzinie pogańskiej. Jak sam opowiada w innych pismach, szukał prawdy w kolejnych szkołach filozoficznych, aż przez lekturę proroków doszedł do wiary w Chrystusa. Nie przestał przy tym uważać się za filozofa: w Rzymie prowadził szkołę chrześcijańską i tam około 165 roku poniósł śmierć męczeńską.\n*Pierwszą Apologię* napisał w Rzymie po grecku, około 150–155 roku; sam mówi, że Chrystus narodził się „sto pięćdziesiąt lat temu” (rozdz. 46). Ma ona formę prośby skierowanej do cesarza Antonina Piusa, jego synów Werysyma (późniejszego Marka Aureliusza) i Lucjusza (Werusa), do senatu i ludu rzymskiego. Justyn domaga się, by chrześcijan sądzono za czyny, a nie za samo imię, i wykłada, w co wierzą i jak żyją. Budowa dzieła:\n• rozdz. 1–12: adres i żądanie sprawiedliwego sądu; odparcie zarzutu bezbożności; demony jako sprawcy prześladowań;\n• rozdz. 13–20: nauka i życie chrześcijan, przykłady nauki Chrystusa, wiara w zmartwychwstanie i sąd;\n• rozdz. 21–29: nauka o Chrystusie a mity o synach Zeusa; Szymon, Menander i Marcjon; obyczaje chrześcijan;\n• rozdz. 30–53: dowód z proroctw Starego Testamentu; Logos, w którym uczestniczy cały rodzaj ludzki, tak że ci, którzy żyli zgodnie z nim, jak Sokrates, byli chrześcijanami;\n• rozdz. 54–60: demony podrabiające proroctwa w mitach, znak krzyża w świecie, Platon zależny od Mojżesza;\n• rozdz. 61–67: chrzest, Eucharystia i niedzielne zgromadzenie, najstarszy tak dokładny opis liturgii chrześcijańskiej;\n• rozdz. 68: zakończenie i reskrypt cesarza Hadriana do Minucjusza Fundanusa, prokonsula Azji, w greckim przekładzie zachowanym przez Euzebiusza; jego autentyczność bywa dyskutowana.\nDzieło przetrwało, razem z tak zwaną *Drugą Apologią*, w jednym średniowiecznym rękopisie, a fragmenty przytacza Euzebiusz z Cezarei.\nW *Liturgii Godzin* rozdziały 66–67 czyta się w III Niedzielę Wielkanocną, a rozdział 61 w środę III tygodnia wielkanocnego. W lekcjonarzu dwuletnim rozdział 61 przypada w piątek II i III tygodnia wielkanocnego, a rozdziały 66–67 w sobotę II i V tygodnia wielkanocnego.\nPrzekład oparto na wydaniu G. Rauschena (*S. Iustini Apologiae duae*, Florilegium Patristicum 2, Bonn 1911) w cyfrowym opracowaniu First1KGreek. To nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Rozdział 1",
+      "content": "Imperatorowi Tytusowi Eliuszowi Hadrianowi Antoninowi Pobożnemu[^1], Cezarowi Augustowi, i Werysymowi, jego synowi, Filozofowi, i Lucjuszowi, rodzonemu synowi Cezara Filozofa, a przybranemu synowi Pobożnego, miłośnikowi wykształcenia, oraz świętemu Senatowi i całemu ludowi rzymskiemu. W obronie ludzi z każdego narodu, niesprawiedliwie znienawidzonych i krzywdzonych, ja, Justyn, syn Pryskusa, syna Bakcheiosa, z Flawii Neapolis w Syrii Palestyńskiej, sam będąc jednym z nich, kieruję to wystąpienie i tę prośbę.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Antoninowi Pobożnemu",
+          "text": "Antoninus Pius, cesarz w latach 138–161; jego przydomek Εὐσεβής (*Eusebēs*) znaczy „Pobożny”, do czego Justyn nawiązuje w rozdz. 2 i 3, mówiąc o „pobożnych i filozofach”. Werysym to przybrany syn Antonina, późniejszy cesarz Marek Aureliusz, a Lucjusz – Lucjusz Werus, późniejszy współcesarz."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 2",
+      "content": "Rozum nakazuje, aby ci, którzy są prawdziwie pobożni i są filozofami, czcili i miłowali jedynie prawdę, a odmawiali pójścia za mniemaniami dawnych, jeśli są one złe. Roztropny rozum nakazuje bowiem nie tylko nie iść za tymi, którzy coś niesprawiedliwie uczynili albo niesłusznie czegoś nauczali, lecz wymaga także, aby ten, kto miłuje prawdę, na wszelki sposób, przedkładając to nawet nad własne życie, wybierał mówienie i czynienie tego, co sprawiedliwe, choćby groziła mu śmierć. Wy zatem słyszycie, że wszędzie nazywa się was pobożnymi i filozofami, stróżami sprawiedliwości i miłośnikami wykształcenia; czy zaś nimi rzeczywiście jesteście, to się okaże. Przychodzimy bowiem z tym pismem nie po to, by wam schlebiać, ani nie po to, by mówić wam to, co miłe, lecz by się domagać, abyście wydali wyrok zgodnie z dokładnym i wnikliwym rozumem. Nie wydawajcie wyroku przeciwko samym sobie, opanowani uprzedzeniem albo chęcią przypodobania się ludziom zabobonnym, nierozumnym popędem albo złą pogłoską, która od dawna zawładnęła umysłami. My bowiem uznaliśmy, że nikt nie może nam wyrządzić żadnego zła, jeśli nie dowiedzie się nam, że czynimy nieprawość, albo jeśli nie zostaniemy rozpoznani jako ludzie źli. Wy możecie nas zabić, ale zaszkodzić nam nie możecie."
+    },
+    {
+      "title": "Rozdział 3",
+      "content": "Aby jednak nikt nie pomyślał, że są to słowa nierozumne i zuchwałe, prosimy, by zbadano zarzuty stawiane tym ludziom, a jeśli okaże się, że są prawdziwe, by ich ukarano, jak należy karać tych, którym dowiedziono winy. Jeśli zaś nikt nie ma im czego zarzucić, prawdziwy rozum nie pozwala z powodu złej pogłoski krzywdzić niewinnych ludzi, a raczej samych siebie, skoro chcecie rozstrzygać sprawy nie osądem, lecz namiętnością. Każdy rozsądny człowiek uzna, że jest to wezwanie piękne i jedynie sprawiedliwe: aby rządzeni zdawali z własnego życia i nauki rachunek bez zarzutu, a rządzący podobnie wydawali wyroki, idąc nie za przemocą i tyranią, lecz za pobożnością i filozofią. W ten sposób bowiem i rządzący, i rządzeni zażywaliby dobra. Ktoś z dawnych powiedział przecież: „Jeśli rządzący i rządzeni nie będą filozofować, państwa nie będą mogły być szczęśliwe” (por. Platon, *Państwo* 473 d). Naszym więc zadaniem jest dać wszystkim wgląd w nasze życie i naszą naukę, abyśmy sami nie ściągnęli na siebie kary za winy, które w swojej ślepocie popełniają ci, którzy nie znają naszych spraw. Waszym zaś zadaniem jest, jak nakazuje rozum, wysłuchać nas i okazać się dobrymi sędziami. Gdy bowiem już się dowiecie, nie będziecie mieli przed Bogiem żadnej wymówki, jeśli nie postąpicie sprawiedliwie."
+    },
+    {
+      "title": "Rozdział 4",
+      "content": "Na podstawie samego miana nie ocenia się niczego jako dobrego ani złego, jeśli nie bierze się pod uwagę czynów, które się za nim kryją. Jeśli zaś chodzi o samo imię, za które nas oskarżacie, to przecież jesteśmy ludźmi najlepszymi[^1]. Nie uważamy jednak za słuszne prosić o uwolnienie ze względu na imię, jeśli dowiedzie się nam, że jesteśmy źli. Ale jeśli okaże się, że ani z powodu samego imienia, ani z powodu naszego sposobu życia nie popełniamy żadnej nieprawości, to wy musicie się lękać, abyście, niesprawiedliwie karząc tych, którym niczego nie dowiedziono, sami nie ściągnęli na siebie kary sprawiedliwości. Z samego imienia nie może bowiem słusznie wynikać ani pochwała, ani kara, jeśli czynami nie da się wykazać czegoś cnotliwego albo złego. Przecież wszystkich innych oskarżonych przed waszym sądem nie karzecie, zanim nie dowiedzie się im winy. W naszym zaś przypadku samo imię przyjmujecie jako dowód, choć jeśli chodzi o imię, powinniście raczej karać oskarżycieli. Oskarża się nas bowiem o to, że jesteśmy chrześcijanami, a nienawidzić tego, co dobre, nie jest rzeczą sprawiedliwą.\nI jeszcze jedno: jeśli ktoś z oskarżonych się wyprze, mówiąc, że nie jest chrześcijaninem, wypuszczacie go, jakbyście nie mogli mu dowieść żadnej winy; jeśli zaś ktoś wyzna, że nim jest, karzecie go za to wyznanie. Tymczasem należałoby zbadać życie zarówno tego, kto wyznaje, jak i tego, kto się wypiera, aby z czynów było widać, jaki jest każdy z nich. Jak bowiem niektórzy, przejąwszy to od Nauczyciela, Chrystusa, zachęcają, by podczas przesłuchania się nie wypierać, tak samo ci, którzy źle żyją, dają być może sposobność tym, którzy i tak chętnie zarzucają wszystkim chrześcijanom niegodziwość i nieprawość. Nie dzieje się to jednak słusznie. Przecież i miano filozofów, i ich strój przybierają niektórzy, którzy nie czynią nic godnego tego, co obiecują. Wiecie też, że i ci spośród dawnych, którzy mieli przeciwne poglądy i głosili przeciwne nauki, nazywani są jednym imieniem: filozofami. Niektórzy z nich nauczali bezbożności, a poeci przedstawiają Zeusa jako rozpustnika, i to razem z jego dziećmi. Tych zaś, którzy idą za ich naukami, wcale nie powstrzymujecie, przeciwnie: wyznaczacie nagrody i zaszczyty dla tych, którzy pięknie brzmiącymi słowami znieważają bogów.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "najlepszymi",
+          "text": "Justyn gra słowami Χριστός (*Christos*) i χρηστός (*chrēstos*, „dobry, zacny”), które w ówczesnej wymowie brzmiały niemal tak samo; stąd dalej: „nienawidzić tego, co dobre”."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 5",
+      "content": "Cóż to więc ma znaczyć? W naszym przypadku, choć zapewniamy, że nie czynimy żadnej nieprawości i nie wyznajemy tych bezbożnych poglądów, nie przeprowadzacie sądu, lecz gnani nierozumną namiętnością i biczem złych demonów karzecie bez sądu i bez namysłu. Powiem bowiem prawdę. Dawniej złe demony ukazywały się ludziom, cudzołożyły z kobietami, deprawowały chłopców i pokazywały straszne zjawy. Przerazili się więc ci, którzy nie oceniali tych wydarzeń rozumem: porwani strachem i nie wiedząc, że to złe demony, nazywali je bogami i każdemu dawali to imię, jakie każdy demon sam sobie nadał. Kiedy zaś Sokrates prawdziwym rozumem i wnikliwym badaniem starał się wydobyć to na jaw i odciągnąć ludzi od demonów, wtedy demony przez ludzi, którzy radują się złem, sprawiły, że i on został zabity jako bezbożnik i niegodziwiec; mówiono, że wprowadza nowe demony. To samo czynią one wobec nas. Nie tylko bowiem wśród Greków Logos[^1] zdemaskował to przez Sokratesa, lecz także wśród barbarzyńców uczynił to sam Logos, który przybrał postać, stał się człowiekiem i został nazwany Jezusem Chrystusem. Uwierzyliśmy Mu i dlatego mówimy, że demony, które tego dokonały, nie tylko nie są prawe, lecz są demonami złymi i występnymi, których czyny nie dorównują nawet czynom ludzi pragnących cnoty.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Logos",
+          "text": "λόγος (*logos*) znaczy też „słowo” i „rozum”; tym samym słowem Justyn nazywał wcześniej „rozum”, którym kierują się ludzie. Ten sam Logos, którego cząstką kierował się Sokrates, stał się człowiekiem w Jezusie Chrystusie."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 6",
+      "content": "Stąd też nazwano nas bezbożnikami[^1]. I owszem, przyznajemy, że jesteśmy bezbożnikami wobec takich rzekomych bogów, ale nie wobec Boga najprawdziwszego, Ojca sprawiedliwości, wstrzemięźliwości i innych cnót, w którym nie ma żadnej domieszki zła. Jego właśnie czcimy i Jemu oddajemy pokłon, a także Synowi, który od Niego przyszedł i tego nas nauczył, i zastępowi innych dobrych aniołów[^2], którzy idą za Nim i upodabniają się do Niego, oraz Duchowi Prorockiemu, oddając cześć w rozumie i prawdzie. Każdemu zaś, kto chce się nauczyć, hojnie przekazujemy to, czego sami zostaliśmy nauczeni.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "bezbożnikami",
+          "text": "ἄθεοι (*atheoi*) to dosłownie „ci, którzy są bez bogów”; poganie zarzucali chrześcijanom ateizm, bo nie czcili bogów państwa."
+        },
+        {
+          "n": 2,
+          "lemma": "zastępowi innych dobrych aniołów",
+          "text": "Justyn wymienia aniołów między Synem a Duchem Prorockim; to miejsce było później często omawiane w dyskusjach o jego teologii."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 7",
+      "content": "Ktoś jednak powie: niektórych już schwytano i dowiedziono im, że są złoczyńcami. Owszem, często skazujecie wielu, za każdym razem badając życie oskarżonych, ale nie skazujecie nikogo z powodu tych, którym winę dowiedziono wcześniej. Ogólnie zaś przyznajemy i to, że jak u Greków wszyscy, którzy głosili takie nauki, jakie im się podobały, nazywani są jednym imieniem filozofii, choć ich nauki są ze sobą sprzeczne, tak i wśród barbarzyńców ci, którzy są mędrcami albo za mędrców uchodzą, noszą wspólne imię, które stało się przedmiotem oskarżenia: wszyscy bowiem nazywani są chrześcijanami. Dlatego prosimy, aby badano czyny wszystkich, których się przed wami oskarża, aby ten, komu dowiedziono winy, był karany jako przestępca, a nie jako chrześcijanin; jeśli zaś okaże się, że ktoś jest bez winy, aby go uwolniono jako chrześcijanina, który nie popełnia żadnej nieprawości. Nie będziemy przecież prosić, abyście karali oskarżycieli: dość im kary w ich własnej przewrotności i w nieznajomości tego, co dobre."
+    },
+    {
+      "title": "Rozdział 8",
+      "content": "Zważcie, że mówimy to ze względu na was, skoro w naszej mocy jest wyprzeć się podczas przesłuchania. Nie chcemy jednak żyć w kłamstwie. Pragniemy bowiem życia wiecznego i czystego, dążymy do przebywania z Bogiem, Ojcem i Stwórcą wszystkiego, i spieszymy się, aby wyznać wiarę. Jesteśmy bowiem przekonani i wierzymy, że osiągnąć to mogą ci, którzy swoimi czynami przekonali Boga, że szli za Nim i pragnęli przebywać u Niego, tam gdzie zło nie stawia już oporu. Krótko mówiąc: oto czego oczekujemy, czego nauczyliśmy się przez Chrystusa i czego nauczamy. Podobnie Platon powiedział, że Radamantys i Minos będą karać niesprawiedliwych, którzy do nich przyjdą. My również mówimy, że tak się stanie, ale z ręki Chrystusa, i że niesprawiedliwi, w tych samych ciałach połączeni z duszami, poniosą karę wieczną, a nie tylko przez okres tysiąca lat, jak tamten mówił. Jeśli więc ktoś powie, że to niewiarygodne albo niemożliwe, jest to błąd, który szkodzi nam, a nie komuś innemu, dopóki nie dowiedzie się nam, że czynimy jakąś nieprawość."
+    },
+    {
+      "title": "Rozdział 9",
+      "content": "Nie czcimy też licznymi ofiarami i wieńcami z kwiatów tych, których ludzie ukształtowali, ustawili w świątyniach i nazwali bogami. Wiemy bowiem, że są to rzeczy bez duszy i martwe, które nie mają postaci Boga (nie sądzimy bowiem, aby Bóg miał taką postać, jaką według niektórych odtwarza się na Jego cześć), lecz noszą imiona i kształty tych złych demonów, które się ukazywały. Po cóż mówić wam, którzy to wiecie, jak rzemieślnicy obrabiają materiał: strugają, tną, odlewają i kują? Często z naczyń przeznaczonych do pospolitego użytku, zmieniwszy dzięki swojej sztuce jedynie ich kształt i nadawszy im postać, robią bogów i tak ich nazywają. Uważamy to nie tylko za nierozumne, ale także za zniewagę Boga, który ma niewypowiedzianą chwałę i postać, a którego imię nadaje się rzeczom zniszczalnym i potrzebującym ludzkiej troski. Dobrze też wiecie, że twórcy tych posągów to ludzie rozpustni, mający w sobie wszelkie zło, którego nie będziemy wyliczać; uwodzą nawet własne niewolnice, które pracują razem z nimi. Cóż za obłęd! Mówi się, że ludzie rozwiąźli kształtują i przerabiają bogów, aby oddawano im pokłon, i takich ludzi ustanawia się stróżami świątyń, w których te posągi się stawia. Nie dostrzega się zaś, że już samo myślenie albo mówienie, iż ludzie są stróżami bogów, jest bezbożne."
+    },
+    {
+      "title": "Rozdział 10",
+      "content": "Przekazano nam jednak, że Bóg nie potrzebuje od ludzi materialnych darów, bo widzimy, że to On sam daje wszystko. Nauczono nas natomiast, i jesteśmy o tym przekonani, i w to wierzymy, że przyjmuje On tylko tych, którzy naśladują dobra właściwe Jemu: wstrzemięźliwość, sprawiedliwość, miłość do ludzi i wszystko, co jest właściwe Bogu, którego nie nazywa się żadnym imieniem nadanym przez ludzi. Nauczono nas też, że On, będąc dobry, na początku stworzył wszystko z bezkształtnej materii[^1] ze względu na ludzi. Przekazano nam, że jeśli oni swoimi czynami okażą się godni Jego zamysłu, dostąpią przebywania z Nim i będą współkrólować, stawszy się niezniszczalni i wolni od cierpienia. Jak bowiem na początku stworzył ludzi, gdy ich nie było, tak samo, sądzimy, tych, którzy wybierają to, co Mu miłe, ze względu na ten wybór uzna za godnych niezniszczalności i wspólnoty z Nim. To, że na początku zaistnieliśmy, nie zależało od nas. Natomiast do tego, byśmy szli za tym, co Mu miłe, wybierając to dzięki władzom rozumnym, którymi sam nas obdarzył, On nas przekonuje i prowadzi do wiary. Uważamy też, że dla dobra wszystkich ludzi nie należy im przeszkadzać w poznawaniu tych prawd, lecz trzeba ich do tego wręcz zachęcać. Czego bowiem nie zdołały dokonać ludzkie prawa, tego dokonałby boski Logos, gdyby złe demony nie rozsiały wielu fałszywych i bezbożnych oskarżeń. Wzięły sobie przy tym za sprzymierzeńca złe pożądanie, które jest w każdym człowieku, ze swej natury skłonne do wszystkiego i wielorakie. Żadne z tych oskarżeń nas nie dotyczy.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "z bezkształtnej materii",
+          "text": "Justyn mówi językiem Księgi Mądrości (Mdr 11, 17) i Platona; zdanie to bywa przywoływane w dyskusjach o stworzeniu z niczego."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 11",
+      "content": "A wy, usłyszawszy, że oczekujemy królestwa, bez rozeznania przyjęliście, że mówimy o królestwie ludzkim, podczas gdy my mówimy o królestwie u Boga. Widać to choćby z tego, że przesłuchiwani przez was wyznajemy, że jesteśmy chrześcijanami, choć wiemy, że za to wyznanie grozi kara śmierci. Gdybyśmy bowiem oczekiwali królestwa ludzkiego, wypieralibyśmy się, żeby nas nie zabito, i staralibyśmy się ukrywać, żeby dostąpić tego, czego oczekujemy. Ponieważ jednak nie w teraźniejszości pokładamy nadzieję, nie przejmujemy się tymi, którzy nas zabijają, skoro i tak każdy musi umrzeć."
+    },
+    {
+      "title": "Rozdział 12",
+      "content": "Spośród wszystkich ludzi to my jesteśmy waszymi najlepszymi pomocnikami i sprzymierzeńcami w strzeżeniu pokoju, bo jesteśmy przekonani, że ani złoczyńca, ani chciwiec, ani człowiek podstępny, ani też człowiek prawy nie może się ukryć przed Bogiem i że każdy idzie na wieczną karę albo do zbawienia według tego, na co zasłużył swoimi czynami. Gdyby bowiem wszyscy ludzie to wiedzieli, nikt nie wybierałby zła na krótki czas, wiedząc, że idzie na wieczne potępienie w ogniu, lecz wszelkimi sposobami panowałby nad sobą i przyozdabiał się cnotą, aby otrzymać od Boga dobra i ujść kar. Ci bowiem, którzy z powodu ustanowionych przez was praw i kar starają się ukryć, gdy popełniają nieprawość, a popełniają ją, bo wiedzą, że przed wami, skoro jesteście ludźmi, można się ukryć, gdyby się dowiedzieli i nabrali przekonania, że przed Bogiem nie może się ukryć nic, nie tylko żaden czyn, ale nawet zamiar, z pewnością ze względu na grożące kary żyliby pod każdym względem przyzwoicie, jak sami przyznacie. Wy jednak zdajecie się obawiać, że wszyscy zaczną postępować sprawiedliwie i nie będziecie już mieli kogo karać. Ale taka troska przystoi katom, a nie dobrym władcom.\nJesteśmy przekonani, że i to, jak już powiedzieliśmy, sprawiają złe demony, które domagają się ofiar i czci nawet od ludzi żyjących nierozumnie. Nie przypuszczamy jednak, abyście wy, którzy dążycie do pobożności i filozofii[^2], zrobili coś nierozumnego. Jeśli zaś i wy, podobnie jak ludzie bezmyślni, wyżej cenicie obyczaje niż prawdę, róbcie, co w waszej mocy. Lecz władcy, którzy wyżej cenią mniemania niż prawdę, mają tyle mocy, ile zbójcy na pustkowiu. Że nie przyniesie wam to pomyślności[^3], dowodzi Logos[^1], od którego, po Bogu, który Go zrodził, nie znamy władcy bardziej królewskiego i sprawiedliwego. Jak bowiem wszyscy wzbraniają się przejmować po ojcach ubóstwo, cierpienia czy niesławę, tak człowiek rozsądny nie wybierze niczego, czego wybierać nie pozwala rozum. Wszystko to, mówię, zapowiedział nasz Nauczyciel, Jezus Chrystus, Syn i Posłaniec Boga, Ojca wszechrzeczy i Władcy; od Niego też otrzymaliśmy imię chrześcijan. Dlatego umacniamy się we wszystkim, czego nas nauczył, bo widać, że rzeczywiście spełnia się to, co zapowiedział, zanim się stało. A to jest dzieło Boga: powiedzieć coś, zanim się stanie, i pokazać, że dzieje się tak, jak zostało przepowiedziane.\nMoglibyśmy wprawdzie na tym poprzestać i nic już nie dodawać, uznawszy, że prosimy o to, co sprawiedliwe i prawdziwe. Wiemy jednak, że niełatwo duszy opanowanej przez niewiedzę szybko się odmienić. Dlatego chętnie dodajemy jeszcze kilka słów, aby przekonać miłujących prawdę, bo wiemy, że gdy przedstawi się prawdę, można się wyzbyć niewiedzy.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Logos",
+          "text": "Justyn gra tu podwójnym znaczeniem słowa λόγος (*logos*): to zarówno Logos, Syn zrodzony przez Boga, jak i rozum, który w następnym zdaniu nie pozwala człowiekowi rozsądnemu wybierać zła."
+        },
+        {
+          "n": 2,
+          "lemma": "do pobożności i filozofii",
+          "text": "aluzja do przydomków adresatów (zob. wyżej, przypis do rozdz. 1)."
+        },
+        {
+          "n": 3,
+          "lemma": "nie przyniesie wam to pomyślności",
+          "text": "Justyn używa czasownika καλλιερέω (*kalliereō*), który oznaczał uzyskanie pomyślnych znaków przy składaniu ofiary; z ironią stosuje język pogańskiego kultu wobec tych, którzy karzą chrześcijan."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 13",
+      "content": "Któż zatem rozsądny nie przyzna, że nie jesteśmy bezbożnikami? Czcimy przecież Stwórcę tego wszechświata i mówimy, jak nas nauczono, że nie potrzebuje On krwi, libacji ani kadzideł. Wysławiamy Go, ile tylko możemy, słowem modlitwy i dziękczynienia za wszystko, co spożywamy. Przyjęliśmy bowiem naukę, że jedyną godną Go czcią jest nie spalać w ogniu tego, co On stworzył nam na pożywienie, lecz przeznaczać to dla siebie i dla potrzebujących, Jemu zaś okazywać wdzięczność i słowem zanosić uroczyste modły i hymny: za to, że zostaliśmy stworzeni, za wszystkie środki służące zdrowiu, za rozmaite właściwości rzeczy i za zmiany pór roku; a także zanosić prośby, abyśmy przez wiarę w Niego znów zaistnieli w niezniszczalności.\nWykażemy też, że rozumnie czcimy Jezusa Chrystusa, który stał się naszym Nauczycielem w tych sprawach i po to się narodził, a został ukrzyżowany za Poncjusza Piłata, namiestnika Judei za czasów cesarza Tyberiusza. Nauczyliśmy się bowiem, że jest On Synem prawdziwego Boga, i stawiamy Go na drugim miejscu[^1], a Ducha Prorockiego na trzecim. Właśnie tu zarzucają nam szaleństwo, mówiąc, że po niezmiennym i wiecznym Bogu, Rodzicielu wszechrzeczy, drugie miejsce dajemy ukrzyżowanemu człowiekowi. Nie znają bowiem tajemnicy, która się w tym kryje. Prosimy was, abyście zwrócili na nią uwagę, gdy będziemy ją wyjaśniać.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "na drugim miejscu",
+          "text": "sformułowanie Justyna o Synu na drugim i Duchu Prorockim na trzecim miejscu, wyrażone przed soborowymi definicjami o Trójcy, było później często omawiane w dyskusjach o jego teologii."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 14",
+      "content": "Ostrzegamy was bowiem z góry: strzeżcie się, aby demony, które już wcześniej oskarżyliśmy, nie zwiodły was i nie odwiodły od tego, byście w ogóle przeczytali i zrozumieli to, co mówimy. Usiłują one bowiem mieć was za niewolników i sługi. To przez zjawy we śnie, to znów przez magiczne sztuczki podporządkowują sobie wszystkich, którzy w żaden sposób nie walczą o własne zbawienie. Tak i my, przekonani przez Logos, odstąpiliśmy od nich i idziemy za jedynym niezrodzonym Bogiem przez Syna. Niegdyś lubowaliśmy się w nierządzie, teraz miłujemy jedynie wstrzemięźliwość. Uprawialiśmy sztuki magiczne, teraz poświęciliśmy się dobremu i niezrodzonemu Bogu. Ponad wszystko ceniliśmy sposoby zdobywania pieniędzy i majątku, teraz to, co mamy, oddajemy na wspólny użytek i dzielimy się z każdym potrzebującym. Nienawidziliśmy się wzajemnie i zabijaliśmy, a z ludźmi obcego plemienia z powodu ich obyczajów nie chcieliśmy nawet dzielić ogniska; teraz zaś, po ukazaniu się Chrystusa, żyjemy razem przy jednym stole, modlimy się za nieprzyjaciół i staramy się przekonać tych, którzy niesprawiedliwie nas nienawidzą, aby żyjąc według pięknych przykazań Chrystusa, mieli dobrą nadzieję otrzymać wraz z nami to samo od Boga, Władcy wszystkich.\nAbyście zaś nie myśleli, że zwodzimy was sofistyką, uznaliśmy za stosowne, zanim przejdziemy do dowodu, przypomnieć niektóre z nauk samego Chrystusa. Wasza zaś rzecz, jako potężnych władców, zbadać, czy naprawdę tego nas nauczono i tego nauczamy. Jego słowa były krótkie i zwięzłe, nie był bowiem sofistą, lecz Jego słowo było mocą Bożą."
+    },
+    {
+      "title": "Rozdział 15",
+      "content": "O wstrzemięźliwości powiedział tyle: „Kto patrzy na kobietę, aby jej pożądać, już popełnił cudzołóstwo w sercu przed Bogiem” (por. Mt 5, 28). I: „Jeśli twoje prawe oko jest dla ciebie powodem grzechu, wyłup je; lepiej bowiem dla ciebie z jednym okiem wejść do królestwa niebieskiego, niż z dwojgiem oczu zostać posłanym w ogień wieczny” (por. Mt 5, 29; Mk 9, 47). I: „Kto poślubia kobietę oddaloną przez innego męża, cudzołoży” (por. Mt 5, 32; Łk 16, 18). I: „Są tacy, których ludzie uczynili eunuchami, są tacy, którzy urodzili się eunuchami, a są i tacy, którzy sami siebie uczynili eunuchami dla królestwa niebieskiego. Ale nie wszyscy to pojmują” (por. Mt 19, 11–12).\nJak więc w oczach naszego Nauczyciela grzesznikami są ci, którzy zgodnie z prawem ludzkim zawierają powtórne małżeństwa[^1], tak samo ci, którzy patrzą na kobietę, aby jej pożądać. Odrzuca On bowiem nie tylko tego, kto cudzołoży czynem, ale także tego, kto chce cudzołożyć, bo przed Bogiem jawne są nie tylko czyny, ale i myśli. Wielu też mężczyzn i wiele kobiet w wieku sześćdziesięciu i siedemdziesięciu lat, którzy od dzieciństwa są uczniami Chrystusa, zachowuje czystość. Chlubię się, że mogę wskazać takich ludzi w każdym narodzie. Cóż dopiero mówić o niezliczonej rzeszy tych, którzy porzucili rozpustę i przyjęli tę naukę? Chrystus bowiem nie wezwał do nawrócenia sprawiedliwych ani wstrzemięźliwych, lecz bezbożnych, rozpustnych i niesprawiedliwych. Powiedział tak: „Nie przyszedłem wezwać sprawiedliwych, lecz grzeszników do nawrócenia” (Łk 5, 32; por. Mt 9, 13). Ojciec niebieski chce bowiem raczej nawrócenia grzesznika niż jego ukarania (por. Ez 18, 23).\nO miłowaniu wszystkich nauczał tak: „Jeśli miłujecie tych, którzy was miłują, cóż nowego czynicie? Przecież i rozpustnicy to czynią. A Ja wam mówię: Módlcie się za waszych nieprzyjaciół, miłujcie tych, którzy was nienawidzą, błogosławcie tym, którzy was przeklinają, i módlcie się za tych, którzy was krzywdzą” (por. Mt 5, 46. 44; Łk 6, 27–28. 32).\nO dzieleniu się z potrzebującymi i o tym, by nic nie robić dla rozgłosu, powiedział tak: „Dawajcie każdemu, kto prosi, i nie odwracajcie się od tego, kto chce pożyczyć. Jeśli bowiem pożyczacie tym, od których spodziewacie się otrzymać, cóż nowego czynicie? To samo robią i celnicy. Wy zaś nie gromadźcie sobie skarbów na ziemi, gdzie mól i rdza niszczą, a złodzieje się włamują; gromadźcie sobie skarby w niebie, gdzie ani mól, ani rdza nie niszczą. Cóż bowiem pomoże człowiekowi, jeśli zyska cały świat, a straci swoją duszę? Albo co da w zamian za nią? Gromadźcie więc skarby w niebie, gdzie ani mól, ani rdza nie niszczą” (por. Mt 5, 42; Łk 6, 30. 34; Mt 6, 19–20; 16, 26). I: „Bądźcie dobrzy i miłosierni, jak i wasz Ojciec jest dobry i miłosierny, i każe swojemu słońcu wschodzić nad grzesznikami, sprawiedliwymi i złymi. Nie martwcie się o to, co będziecie jeść albo w co się ubierzecie. Czyż nie jesteście ważniejsi od ptaków i zwierząt? A Bóg je karmi. Nie martwcie się więc o to, co będziecie jeść albo w co się ubierzecie, bo wasz Ojciec niebieski wie, że tego potrzebujecie. Szukajcie zaś królestwa niebieskiego, a wszystko to będzie wam dodane. Gdzie bowiem jest skarb, tam jest i umysł człowieka” (por. Łk 6, 35–36; Mt 5, 45; 6, 25–26. 31–33. 21). I: „Nie czyńcie tego po to, żeby was widzieli ludzie; w przeciwnym razie nie macie nagrody u waszego Ojca, który jest w niebie” (por. Mt 6, 1).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "powtórne małżeństwa",
+          "text": "nie jest pewne, czy Justyn potępia każde drugie małżeństwo, czy tylko ponowny ślub po oddaleniu współmałżonka, o którym mówi cytat przytoczony wyżej."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 16",
+      "content": "O tym, by cierpliwie znosić krzywdy, być gotowym służyć wszystkim i nie wpadać w gniew, powiedział tak: „Temu, kto cię uderzy w policzek, nadstaw i drugi, a temu, kto zabiera ci tunikę lub płaszcz, nie przeszkadzaj. Kto zaś się gniewa, zasługuje na ogień. Jeśli ktoś cię przymusza, żebyś szedł z nim milę, idź z nim dwie. Niech wasze dobre czyny świecą przed ludźmi, aby widząc je, podziwiali waszego Ojca, który jest w niebie” (por. Łk 6, 29; Mt 5, 22. 41. 16). Nie należy bowiem stawiać oporu. Nie chciał On też, żebyśmy naśladowali złych, lecz zachęcił nas, abyśmy cierpliwością i łagodnością odwodzili wszystkich od hańby i od pożądania zła. Możemy to wykazać na przykładzie wielu, którzy niegdyś należeli do was: z ludzi gwałtownych i despotycznych stali się innymi ludźmi, pokonani, bo albo przyglądali się wytrwałości, z jaką żyli ich sąsiedzi, albo dostrzegli niezwykłą cierpliwość oszukiwanych towarzyszy podróży, albo wypróbowali tych, z którymi prowadzili wspólne interesy.\nO tym, by w ogóle nie przysięgać, lecz zawsze mówić prawdę, polecił tak: „Wcale nie przysięgajcie. Niech wasze «tak» będzie «tak», a «nie» – «nie»; a co ponadto, pochodzi od Złego” (por. Mt 5, 34. 37). A że trzeba oddawać pokłon tylko Bogu, przekonał nas tymi słowami: „Największe przykazanie brzmi: «Panu, Bogu swemu, będziesz oddawał pokłon i Jemu samemu będziesz służył z całego swego serca i z całej swojej mocy», Panu Bogu, który cię stworzył” (por. Mt 22, 37–38; Mk 12, 30; Mt 4, 10). A gdy ktoś podszedł do Niego i powiedział: „Nauczycielu dobry”, odpowiedział: „Nikt nie jest dobry, tylko sam Bóg, który wszystko stworzył” (por. Mk 10, 17–18; Łk 18, 18–19).\nCi zaś, o których się okaże, że nie żyją tak, jak nauczał, niech wiedzą, że nie są chrześcijanami, choćby powtarzali językiem nauki Chrystusa. Powiedział bowiem, że zbawieni będą nie ci, którzy tylko mówią, lecz ci, którzy także spełniają uczynki. Rzekł bowiem tak: „Nie każdy, kto mi mówi: «Panie, Panie», wejdzie do królestwa niebieskiego, lecz ten, kto spełnia wolę mojego Ojca, który jest w niebie. Kto bowiem słucha mnie i czyni to, co mówię, słucha Tego, który mnie posłał. Wielu powie mi: «Panie, Panie, czy nie w Twoim imieniu jedliśmy i piliśmy, i czyniliśmy cuda?». A wtedy powiem im: «Odejdźcie ode mnie, wy, którzy dopuszczacie się nieprawości». Wtedy będzie płacz i zgrzytanie zębów, gdy sprawiedliwi zajaśnieją jak słońce, a niesprawiedliwi zostaną posłani w ogień wieczny. Wielu bowiem przyjdzie w moim imieniu: z zewnątrz przyodziani w owcze skóry, a wewnątrz drapieżne wilki. Poznacie ich po ich czynach. Każde drzewo, które nie wydaje dobrego owocu, zostaje wycięte i wrzucone w ogień” (por. Mt 7, 21; Łk 10, 16; Mt 7, 22; Łk 13, 26; Mt 7, 23; 13, 42–43; 24, 5; 7, 15–16. 19). Prosimy, abyście i wy karali tych, którzy nie żyją zgodnie z Jego naukami, a tylko nazywają się chrześcijanami."
+    },
+    {
+      "title": "Rozdział 17",
+      "content": "Podatki i daniny staramy się wszędzie płacić tym, których wy ustanowiliście, i to przed wszystkimi innymi, tak jak On nas nauczył. W owym czasie bowiem przyszli do Niego jacyś ludzie i pytali, czy należy płacić podatek Cezarowi. A On odpowiedział: „Powiedzcie mi, czyj obraz ma ta moneta?”. Oni zaś rzekli: „Cezara”. On znów im odpowiedział: „Oddajcie więc to, co należy do Cezara, Cezarowi, a to, co należy do Boga, Bogu” (por. Mt 22, 17–21; Mk 12, 14–17; Łk 20, 22–25). Dlatego pokłon oddajemy jedynie Bogu, wam zaś we wszystkim innym chętnie służymy: uznajemy was za cesarzy i władców ludzi i modlimy się, aby obok cesarskiej władzy znaleziono u was także roztropny umysł. Jeśli zaś mimo naszych modlitw i mimo że wszystko jawnie wam przedstawiamy, nie zwrócicie na to uwagi, nam nic to nie zaszkodzi. Wierzymy bowiem, a raczej jesteśmy przekonani, że każdy poniesie karę w ogniu wiecznym według tego, na co zasłużył swoimi czynami, i że każdy zda sprawę na miarę zdolności, które otrzymał od Boga. Oznajmił to Chrystus, mówiąc: „Komu Bóg więcej dał, od tego więcej też będzie się żądać” (por. Łk 12, 48)."
+    },
+    {
+      "title": "Rozdział 18",
+      "content": "Spójrzcie bowiem na koniec każdego z cesarzy, którzy byli przed wami: umarli tą samą śmiercią, która jest wspólna wszystkim. Gdyby śmierć prowadziła do utraty wszelkiej świadomości, byłoby to szczęśliwym trafem dla wszystkich niegodziwych. Ale ponieważ wszyscy, którzy kiedykolwiek żyli, zachowują świadomość i czeka ich kara wieczna, nie zaniedbujcie tego, by dać się przekonać i uwierzyć, że to prawda. Niech was bowiem przekonają o tym, że dusze także po śmierci zachowują świadomość: wywoływanie zmarłych, oglądanie wnętrzności niewinnych dzieci, przyzywanie dusz ludzkich, ci, których magowie nazywają zsyłającymi sny i duchami pomocnikami, i to wszystko, czego dokonują ludzie znający te sztuki. Niech was przekonają ludzie, których chwytają i rzucają o ziemię dusze zmarłych, a których wszyscy nazywają opętanymi przez demony i szaleńcami; niech was przekonają wyrocznie, jak się je u was nazywa, Amfilocha, Dodony i Delf, i wszystkie inne tego rodzaju; nauki pisarzy, Empedoklesa i Pitagorasa, Platona i Sokratesa; dół u Homera[^1] i zejście Odyseusza, by oglądać te dusze; wreszcie nauki tych, którzy mówili to samo co oni. Przyjmijcie więc nas choćby na równi z nimi, bo w Boga wierzymy nie mniej niż oni, ale bardziej: oczekujemy, że odzyskamy nasze własne ciała, nawet gdy umrą i zostaną złożone w ziemi, ponieważ mówimy, że dla Boga nic nie jest niemożliwe.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "dół u Homera",
+          "text": "w XI księdze *Odysei* Odyseusz wykopuje dół i wlewa do niego krew ofiar, aby przywołać dusze zmarłych, a potem z nimi rozmawia."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 19",
+      "content": "Kto się zastanowi, czy uzna coś za bardziej niewiarygodne niż to: gdybyśmy nie byli w ciele, a ktoś mówiłby nam, że z małej kropli ludzkiego nasienia mogą powstać kości, ścięgna i ciało, ukształtowane w taką postać, jaką widzimy? Przyjmijmy to teraz jako założenie. Gdybyście nie byli tacy, jacy jesteście, ani nie pochodzili od takich ludzi, a ktoś, pokazując wam ludzkie nasienie i namalowany obraz, zapewniał, że z tego właśnie powstaje coś takiego, czy uwierzylibyście, zanim zobaczylibyście, jak to powstaje? Nikt nie odważyłby się twierdzić inaczej. Tak samo i was ogarnia niedowiarstwo dlatego, że jeszcze nigdy nie widzieliście zmarłego, który powstał. Ale jak na początku nie uwierzylibyście, że z małej kropli mogą powstać tacy ludzie, a przecież widzicie, jak powstają, tak samo pomyślcie, że nie jest niemożliwe, aby ludzkie ciała, rozłożone i rozsiane w ziemi jak nasiona, w swoim czasie na rozkaz Boga powstały i „przyodziały się w niezniszczalność” (por. 1 Kor 15, 53). Jaką bowiem moc, godną Boga, mają na myśli ci, którzy twierdzą, że każda rzecz wraca do tego, z czego powstała, i że poza tym nawet Bóg nie może niczego innego, tego nie umiemy powiedzieć. Widzimy natomiast jasno, że nie uwierzyliby, iż mogą kiedykolwiek powstać takie istoty, jakimi widzą siebie samych i cały świat, i to z takich początków, z jakich, jak widzą, powstały. Przyjęliśmy zaś naukę, że lepiej wierzyć nawet w to, co niemożliwe dla naszej własnej natury i dla ludzi, niż nie wierzyć jak inni, ponieważ wiemy, że nasz Nauczyciel, Jezus Chrystus, powiedział: „Co niemożliwe u ludzi, możliwe jest u Boga” (por. Mt 19, 26; Łk 18, 27). Powiedział też: „Nie bójcie się tych, którzy was zabijają, a potem nic więcej nie mogą uczynić. Bójcie się raczej Tego, który po śmierci może i duszę, i ciało wrzucić do gehenny” (por. Mt 10, 28; Łk 12, 4–5). Gehenna zaś to miejsce, w którym będą karani ci, którzy żyli niegodziwie i nie wierzą, że spełni się to, czego Bóg nauczył przez Chrystusa."
+    },
+    {
+      "title": "Rozdział 20",
+      "content": "Także Sybilla i Hystaspes[^1] zapowiedzieli, że wszystko, co zniszczalne, zostanie strawione przez ogień. Tak zwani filozofowie stoiccy głoszą, że nawet sam Bóg obróci się w ogień, i mówią, że świat znów powstaje przez przemianę. My zaś pojmujemy Boga, Stwórcę wszystkiego, jako kogoś wyższego niż to, co podlega przemianom. Jeśli więc w niektórych sprawach mówimy podobnie jak czczeni u was poeci i filozofowie, w innych zaś wznioślej i w sposób godny Boga, i jako jedyni z dowodem, to dlaczego jesteśmy niesprawiedliwie znienawidzeni bardziej niż wszyscy? Kiedy mówimy, że wszystko zostało uporządkowane i stworzone przez Boga, wydaje się, że głosimy naukę Platona; kiedy mówimy, że nastąpi spalenie świata – że głosimy naukę stoików; kiedy mówimy, że dusze niegodziwych także po śmierci zachowują świadomość i są karane, a dusze prawych, wolne od kar, żyją szczęśliwie, wydaje się, że mówimy to samo co poeci i filozofowie. Kiedy zaś mówimy, że nie należy oddawać czci dziełom rąk ludzkich, mówimy to samo co komediopisarz Menander i inni, którzy to twierdzili; oświadczyli oni bowiem, że twórca jest większy od tego, co wykonał.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Hystaspes",
+          "text": "pod imieniem Hystaspesa, perskiego króla z VI w. przed Chr., krążyły w czasach Justyna wyrocznie zapowiadające koniec świata w ogniu; podobne proroctwa przypisywano Sybilli."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 21",
+      "content": "Kiedy zaś mówimy, że Logos, który jest pierwszym potomstwem Boga, został zrodzony bez cielesnego zespolenia – Jezus Chrystus, nasz Nauczyciel – i że On, ukrzyżowany, umarły i zmartwychwstały, wstąpił do nieba, nie głosimy niczego nowego w porównaniu z tymi, których u was nazywa się synami Zeusa. Wiecie przecież, ilu synów przypisują Zeusowi czczeni u was pisarze: Hermesa, słowo, które objaśnia, i nauczyciela wszystkich; Asklepiosa, który był także lekarzem, a rażony piorunem wstąpił do nieba; Dionizosa, rozszarpanego na strzępy; Heraklesa, który, uciekając od cierpień, oddał się ogniowi; Dioskurów, synów Ledy, Perseusza, syna Danae, a także Bellerofonta, który pochodził od ludzi, a na koniu Pegazie uniósł się w górę. Cóż mamy mówić o Ariadnie i o tych, o których podobnie jak o niej mówi się, że zostali umieszczeni wśród gwiazd? Cóż o waszych zmarłych cesarzach, których zawsze uznajecie za godnych nieśmiertelności i przyprowadzacie kogoś, kto przysięga, że widział, jak spalony na stosie Cezar wstępuje z płomieni do nieba? A jakie czyny opowiada się o każdym z tak zwanych synów Zeusa, nie trzeba mówić tym, którzy to wiedzą. Dość powiedzieć, że spisano to na zepsucie i zachętę dla wychowywanej młodzieży, wszyscy bowiem uważają, że dobrze jest naśladować bogów. Niech jednak daleko będzie od roztropnego umysłu taka myśl o bogach, jakoby sam Zeus, według nich władca i rodzic wszystkiego, był ojcobójcą i synem takiego ojca; jakoby, ulegając namiętności do złych i haniebnych rozkoszy, chodził do Ganimedesa i do wielu kobiet, które uwiódł, i jakoby pochwalał swoich synów, którzy czynili to samo. Ale, jak już powiedzieliśmy, dokonały tego złe demony. Nas zaś nauczono, że nieśmiertelności dostępują tylko ci, którzy żyją świątobliwie i cnotliwie, blisko Boga; wierzymy też, że ci, którzy żyją niegodziwie i się nie nawracają, będą karani w ogniu wiecznym."
+    },
+    {
+      "title": "Rozdział 22",
+      "content": "Syn Boży zaś, zwany Jezusem, nawet gdyby był tylko zwykłym człowiekiem, ze względu na mądrość byłby godzien nazywać się synem Bożym, bo wszyscy pisarze nazywają Boga „ojcem ludzi i bogów”. Jeśli zaś mówimy, że jako Logos Boży został On zrodzony z Boga w sposób szczególny, inaczej niż wszyscy się rodzą, jak już powiedzieliśmy, niech to będzie wspólne z tym, co mówicie wy, którzy nazywacie Hermesa słowem, które zwiastuje wolę Boga[^1]. Jeśli zaś ktoś zarzuci, że został ukrzyżowany, to i to ma On wspólne z wymienionymi wyżej synami Zeusa, którzy według was cierpieli. O nich bowiem opowiada się, że ponieśli śmierć nie w ten sam sposób, lecz różnymi rodzajami męki; tak więc i On nie wydaje się gorszy z powodu szczególnego rodzaju swojej męki. Przeciwnie, jak obiecaliśmy, w dalszym toku wywodu wykażemy nawet, że jest lepszy, a raczej już to wykazano: kto jest lepszy, okazuje się po czynach. Jeśli zaś twierdzimy, że narodził się z dziewicy, niech i to będzie dla was czymś wspólnym z Perseuszem. A kiedy mówimy, że uzdrowił chromych, sparaliżowanych i ułomnych od urodzenia oraz wskrzeszał umarłych, wyda się, że i to mówimy podobnie do tego, czego, jak opowiadają, dokonał Asklepios.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "słowem, które zwiastuje wolę Boga",
+          "text": "Justyn używa tu tego samego słowa λόγος (*logos*), którym nazywa Chrystusa; Hermesa, posłańca bogów, uważano za uosobienie słowa, a jego imię kojarzono z czasownikiem „objaśniać” (por. rozdz. 21)."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 23",
+      "content": "Chcemy, aby już teraz stało się dla was jasne także to, że wszystko, czego nauczyliśmy się od Chrystusa i od proroków, którzy Go poprzedzili, jako jedyne jest prawdziwe i starsze niż wszyscy pisarze, jacy kiedykolwiek żyli, i że prosimy o przyjęcie nas nie dlatego, że mówimy to samo co oni, ale dlatego, że mówimy prawdę. Chcemy też pokazać, że jedynie Jezus Chrystus w ścisłym sensie został zrodzony jako Syn Boga, będąc Jego Logosem, pierworodnym i mocą, i że stawszy się z Jego woli człowiekiem, nauczył nas tego, aby przemienić rodzaj ludzki i go podźwignąć. Chcemy wreszcie pokazać, że zanim stał się On człowiekiem wśród ludzi, niektórzy Go uprzedzili – mam na myśli wspomniane już złe demony – i przez poetów opowiadali o tym, co sami zmyślili, jakby to się wydarzyło; podobnie jak to oni sprawili, że rozpowiada się o nas haniebne i bezbożne czyny, których nie potwierdza żaden świadek ani dowód. Dlatego przeprowadzimy następujący dowód."
+    },
+    {
+      "title": "Rozdział 24",
+      "content": "Po pierwsze: choć mówimy podobnie jak Grecy, jedynie my jesteśmy znienawidzeni z powodu imienia Chrystusa i choć nie czynimy nic złego, zabija się nas jak złoczyńców. Tymczasem jedni tu, drudzy tam czczą drzewa, rzeki, myszy, koty, krokodyle i wiele innych nierozumnych zwierząt; i nie wszyscy czczą te same, lecz w różnych miejscach różne, tak że wszyscy są dla siebie nawzajem bezbożni, bo nie czczą tego samego. Jedyne, co możecie nam zarzucić, to że nie czcimy tych samych bogów co wy i nie przynosimy zmarłym ofiar z płynów ani dymu z tłuszczu ofiarnego, nie składamy też na grobach wieńców ani ofiar. Dobrze przecież wiecie, że te same stworzenia u jednych uchodzą za bogów, u drugich za dzikie zwierzęta, a u innych za zwierzęta ofiarne."
+    },
+    {
+      "title": "Rozdział 25",
+      "content": "Po drugie: my, ludzie z każdego narodu, którzy niegdyś czciliśmy Dionizosa, syna Semele, i Apollina, syna Leto – a o tym, co uczynili z miłości do mężczyzn, wstyd nawet mówić – albo Persefonę i Afrodytę, które szalały z namiętności do Adonisa i których misteria obchodzicie, albo Asklepiosa, albo któregoś z innych tak zwanych bogów, przez Jezusa Chrystusa wzgardziliśmy nimi, choć grozi nam za to śmierć, a oddaliśmy się Bogu niezrodzonemu i wolnemu od namiętności. Nie wierzymy, by On w szale namiętności przychodził do Antiopy i podobnie do innych kobiet ani do Ganimedesa; ani by został uwolniony, otrzymawszy przez Tetydę pomoc od owego storękiego[^1]; ani by, troszcząc się z tego powodu o Achillesa, syna Tetydy, wygubił wielu Greków z powodu nałożnicy Bryzeidy. Nad tymi, którzy w to wierzą, litujemy się, a wiemy, że sprawcami tego są demony.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "owego storękiego",
+          "text": "według *Iliady* Tetyda sprowadziła storękiego olbrzyma Briareusa, gdy inni bogowie chcieli związać Zeusa; w zamian Zeus wspierał jej syna Achillesa, obrażonego o odebranie mu branki Bryzeidy, i dopuszczał do klęsk Greków."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 26",
+      "content": "Po trzecie: także po wstąpieniu Chrystusa do nieba demony wysuwały pewnych ludzi, którzy mówili, że są bogami. Ci nie tylko nie byli przez was prześladowani, ale nawet uznano ich za godnych czci. Taki był pewien Szymon, Samarytanin z wioski zwanej Gitta, który za cesarza Klaudiusza dokonywał magicznych cudów dzięki sztuce działających w nim demonów. W waszym cesarskim mieście, Rzymie, uznano go za boga, a wy uczciliście go jak boga posągiem. Posąg ten wzniesiono na Tybrze, między dwoma mostami, z takim oto łacińskim napisem: SIMONI DEO SANCTO[^1]. Niemal wszyscy Samarytanie, a nieliczni także w innych narodach, uznają go za pierwszego boga i oddają mu pokłon. Mówią też, że pewna Helena, która w owym czasie wędrowała razem z nim, a wcześniej była nierządnicą, to pierwsza Myśl, która z niego wyszła. Wiemy też, że pewien Menander, również Samarytanin, z wioski Kapparetaja, uczeń Szymona, także poruszany przez demony, przebywał w Antiochii i zwiódł wielu sztuką magiczną. Przekonał on swoich zwolenników, że nawet nie umrą, i do dziś są tacy, którzy wywodzą się od niego i to wyznają. Jest też pewien Marcjon z Pontu, który jeszcze teraz naucza tych, którzy dają mu posłuch, by uważali, że istnieje jakiś inny bóg, większy od Stwórcy. Za sprawą demonów nakłonił on wielu ludzi z każdego narodu do bluźnierstw: do wyparcia się Boga, Stwórcy tego wszechświata, i do wyznawania, że jakiś inny, jako większy, dokonał dzieł większych niż On. Wszyscy, którzy od nich wychodzą, nazywani są, jak powiedzieliśmy, chrześcijanami, podobnie jak wśród filozofów także ci, którzy nie podzielają tych samych nauk, noszą wspólną nazwę filozofii. Czy zaś dopuszczają się owych haniebnych czynów, o których krążą bajki – przewracania lampy[^2], bezwstydnego obcowania wszystkich ze wszystkimi i spożywania ludzkiego mięsa – tego nie wiemy. Wiemy natomiast, że nie są przez was ani prześladowani, ani zabijani, przynajmniej z powodu swoich nauk. Mamy też ułożone dzieło przeciw wszystkim herezjom, jakie powstały; jeśli zechcecie je przeczytać, damy je wam.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "SIMONI DEO SANCTO",
+          "text": "„Szymonowi, świętemu bogu”. W 1574 roku na wyspie na Tybrze znaleziono podstawę posągu z napisem SEMONI SANCO DEO FIDIO, poświęconym sabińskiemu bóstwu Semo Sancus; Justyn najpewniej błędnie odczytał podobny napis."
+        },
+        {
+          "n": 2,
+          "lemma": "przewracania lampy",
+          "text": "poganie oskarżali chrześcijan, że na nocnych zebraniach gaszą lampę, przewracając ją, a potem w ciemności oddają się kazirodczej rozpuście, i że jedzą ludzkie mięso; Justyn odpiera te zarzuty."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 27",
+      "content": "My zaś zostaliśmy pouczeni, że porzucanie nawet nowo narodzonych dzieci jest czynem ludzi złych, abyśmy nikogo nie skrzywdzili i nie dopuścili się bezbożności. Przede wszystkim dlatego, że widzimy, jak niemal wszystkich porzuconych, nie tylko dziewczęta, ale i chłopców, prowadzi się do nierządu. Jak o dawnych ludziach mówi się, że hodowali stada wołów, kóz, owiec albo pasących się koni, tak teraz wychowuje się dzieci wyłącznie po to, aby haniebnie ich używać. Podobnie też w każdym narodzie mnóstwo kobiet, zniewieściałych mężczyzn i ludzi oddających się rzeczom niegodnym nazwania stoi gotowych do tej ohydy. A wy pobieracie od nich opłaty, daniny i podatki, choć należałoby wyplenić ich z waszego świata. Zdarza się też, że ktoś z tych, którzy z nich korzystają, oprócz bezbożnego, niegodziwego i rozwiązłego współżycia łączy się z własnym dzieckiem, krewnym albo bratem. Inni stręczą nawet własne dzieci i żony. Niektórzy jawnie dają się kastrować dla rozpusty i odnoszą te misteria do matki bogów[^1], a przy każdym z tych, których uważacie za bogów, wąż jest przedstawiany jako wielki symbol i misterium. To, co wy jawnie czynicie i czcicie, przypisujecie nam, jakby u nas przewracano boskie światło i jakby go wśród nas zabrakło. Nam jednak, którzy jesteśmy wolni od czynienia czegokolwiek z tych rzeczy, nie przynosi to szkody, lecz raczej tym, którzy to czynią i fałszywie świadczą.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "matki bogów",
+          "text": "Kybele, frygijska Wielka Matka czczona także w Rzymie; jej kapłani, galli, w czasie obrzędów sami się kastrowali."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 28",
+      "content": "U nas bowiem wodza złych demonów nazywa się wężem, szatanem i diabłem, czego możecie się dowiedzieć, jeśli zbadacie nasze pisma. Chrystus zapowiedział, że zostanie on wtrącony w ogień razem ze swoim wojskiem i z ludźmi, którzy za nim idą, aby ponosić karę przez nieskończone wieki (por. Mt 25, 41). Bóg zaś jeszcze tego nie uczynił i zwleka z tym ze względu na rodzaj ludzki. Wie bowiem z góry, że niektórzy zostaną zbawieni przez nawrócenie, a wśród nich i tacy, którzy może jeszcze się nie narodzili. Na początku zaś stworzył rodzaj ludzki rozumnym i zdolnym wybierać prawdę i dobrze czynić, tak aby żaden człowiek nie miał przed Bogiem wymówki. Ludzie zostali przecież stworzeni jako istoty rozumne i zdolne do poznania. Jeśli zaś ktoś nie wierzy, że Bóg troszczy się o te sprawy, ten okrężną drogą przyzna, że Boga nie ma, albo powie, że wprawdzie jest, lecz cieszy się złem albo trwa bez ruchu jak kamień; że cnota i występek są niczym, a ludzie tylko w swoim mniemaniu uważają jedno za dobre, a drugie za złe. To zaś jest największa bezbożność i niesprawiedliwość."
+    },
+    {
+      "title": "Rozdział 29",
+      "content": "Ponadto nie porzucamy dzieci także po to, aby któreś z porzuconych, jeśli nikt go nie przygarnie, nie umarło i abyśmy nie stali się zabójcami. Albo więc od początku zawieramy małżeństwo tylko po to, aby wychowywać dzieci, albo, rezygnując z małżeństwa, zachowujemy całkowitą wstrzemięźliwość. Już nawet ktoś z naszych, aby was przekonać, że rozwiązłe współżycie nie jest naszym misterium, złożył w Aleksandrii pismo do sprawującego tam władzę namiestnika Feliksa z prośbą, by pozwolił lekarzowi go wykastrować. Tamtejsi lekarze mówili bowiem, że bez zgody namiestnika nie wolno im tego robić. A gdy Feliks w żaden sposób nie chciał tego podpisać, młodzieniec pozostał sam, bez żony, i poprzestał na świadectwie własnego sumienia oraz sumienia tych, którzy myśleli tak jak on. Uznaliśmy też, że nie od rzeczy będzie wspomnieć przy tym o Antinousie[^1], który żył niedawno. Wszyscy pospieszyli oddawać mu cześć jak bogu, ze strachu, choć wiedzieli, kim był i skąd pochodził.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Antinousie",
+          "text": "młody ulubieniec cesarza Hadriana, który utonął w Nilu w 130 roku; cesarz ogłosił go bogiem i kazał budować mu świątynie i posągi. Justyn aluzją przypomina o charakterze ich związku."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 30",
+      "content": "Aby zaś nikt nam nie zarzucił: „Co przeszkadza przyjąć, że ten, którego nazywacie Chrystusem, będąc człowiekiem zrodzonym z ludzi, dokonał cudów, o których mówicie, dzięki sztuce magicznej i dlatego wydał się Synem Bożym?”, przedstawimy teraz dowód. Nie ufamy w nim tym, którzy tylko coś twierdzą, lecz z konieczności dajemy wiarę tym, którzy prorokowali, zanim się to stało. Widzimy bowiem na własne oczy, że to, co zostało zapowiedziane, stało się i dzieje się nadal. Taki dowód, jak sądzimy, także wam wyda się największy i najprawdziwszy."
+    },
+    {
+      "title": "Rozdział 31",
+      "content": "Wśród Żydów byli pewni ludzie, prorocy Boga, przez których Duch Prorocki zapowiadał to, co miało się stać, zanim się stało. Ich proroctwa, tak jak zostały wypowiedziane, gdy prorokowali, spisane przez samych proroków w księgach, w ich własnym języku hebrajskim, królowie panujący kolejno nad Żydami nabywali i otaczali troskliwą opieką. Kiedy zaś Ptolemeusz, król Egiptu, zakładał bibliotekę i starał się zgromadzić pisma wszystkich ludzi, dowiedział się także o tych proroctwach. Wysłał więc posłów do Heroda[^1], ówczesnego króla Żydów, z prośbą, by przesłano mu księgi proroctw. Król Herod przesłał je, spisane we wspomnianym języku hebrajskim. Ponieważ jednak Egipcjanie nie mogli zrozumieć, co w nich napisano, Ptolemeusz znów wysłał posłów i poprosił Heroda, by przysłał mu ludzi, którzy przełożą je na język grecki. Tak też się stało, a księgi pozostały u Egipcjan aż do dziś. Są one także wszędzie u wszystkich Żydów, którzy jednak, choć je czytają, nie rozumieją tego, co jest w nich powiedziane. Uważają nas za nieprzyjaciół i wrogów i tak jak wy zabijają nas i karzą, ilekroć mogą, o czym możecie się przekonać. W niedawnej bowiem wojnie żydowskiej Bar Kochba[^2], przywódca żydowskiego powstania, kazał wydawać na straszliwe kary tylko chrześcijan, jeśli nie zapierali się Jezusa Chrystusa i nie bluźnili. Otóż w księgach proroków znaleźliśmy zapowiedź, że Jezus, nasz Chrystus, przyjdzie, narodzi się z dziewicy, dorośnie, będzie leczył wszelkie choroby i wszelkie słabości i wskrzeszał umarłych; że spotka Go zawiść, że nie zostanie rozpoznany i zostanie ukrzyżowany, że umrze, zmartwychwstanie i wstąpi do nieba; że jest Synem Bożym i tak będzie nazwany; że pośle On niektórych do całego rodzaju ludzkiego, aby to głosili, i że uwierzą w Niego raczej ludzie spośród pogan. Zapowiadano Go zaś, zanim się ukazał, raz pięć tysięcy lat wcześniej, raz trzy tysiące, raz dwa tysiące, znów tysiąc, a jeszcze innym razem osiemset lat wcześniej. Z biegiem bowiem pokoleń pojawiali się coraz to inni prorocy.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Heroda",
+          "text": "Justyn myli czasy: przekład Pisma na grecki (Septuaginta) powstał za Ptolemeusza II Filadelfosa w III wieku przed Chr., długo przed panowaniem Heroda Wielkiego (37–4 przed Chr.)."
+        },
+        {
+          "n": 2,
+          "lemma": "Bar Kochba",
+          "text": "Szymon Bar Kochba, przywódca powstania żydowskiego przeciw Rzymowi w latach 132–135, stłumionego przez Hadriana."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 32",
+      "content": "Mojżesz, który był pierwszym z proroków, powiedział dosłownie tak: „Nie zabraknie władcy z Judy ani wodza z jego bioder, dopóki nie przyjdzie Ten, dla którego jest to zachowane. I On będzie oczekiwaniem narodów, On, który przywiązuje do winorośli swoje źrebię i pierze we krwi winogron swoją szatę” (Rdz 49, 10–11). Do was zatem należy dokładnie zbadać i dowiedzieć się, do kiedy Żydzi mieli własnego władcę i króla. Mieli go aż do ukazania się Jezusa Chrystusa, naszego Nauczyciela i wykładawcy niezrozumianych proroctw, tak jak boski, święty Duch Prorocki zapowiedział przez Mojżesza, że nie zabraknie władcy spośród Żydów, dopóki nie przyjdzie Ten, dla którego zachowane jest królestwo. Juda bowiem jest praojcem Żydów i od niego wzięli swoją nazwę. A wy po Jego ukazaniu się zaczęliście panować nad Żydami i zawładnęliście całą ich ziemią. Słowa: „On będzie oczekiwaniem narodów” wskazywały, że ze wszystkich narodów będą oczekiwać Jego ponownego przyjścia. Możecie to zobaczyć na własne oczy i przekonać się o tym z faktów, bo ludzie ze wszystkich narodów oczekują Tego, który został ukrzyżowany w Judei. Zaraz po Nim ziemia żydowska, zdobyta orężem, została wam wydana. Słowa zaś: „Przywiązuje do winorośli swoje źrebię i pierze swoją szatę we krwi winogron” były znakiem zapowiadającym to, co miało spotkać Chrystusa i czego On miał dokonać. U wejścia do pewnej wsi stało bowiem przywiązane do winorośli źrebię oślicy. Kazał On wtedy swoim uczniom przyprowadzić je do siebie, a gdy je przyprowadzono, dosiadł go i wjechał do Jerozolimy, gdzie była największa świątynia Żydów, później przez was zburzona (por. Mt 21, 1–9). Potem zaś został ukrzyżowany, aby spełniła się reszta proroctwa. Słowa bowiem: „Pierze swoją szatę we krwi winogron” zapowiadały mękę, którą miał wycierpieć, oczyszczając swoją krwią tych, którzy w Niego wierzą. To, co boski Duch nazwał przez proroka szatą, to ludzie wierzący w Niego, w których mieszka zarodek pochodzący od Boga, Logos. Wspomniana zaś krew winogron oznacza, że Ten, który miał się ukazać, będzie miał krew, ale nie z ludzkiego nasienia, lecz z mocy Bożej. Pierwszą zaś mocą po Bogu, Ojcu wszechrzeczy i Władcy, jest Syn, Logos. Jak On, wcielony, stał się człowiekiem, powiemy w dalszym ciągu. Jak bowiem krwi winorośli nie uczynił człowiek, lecz Bóg, tak i tu zapowiedziano, że ta krew będzie pochodzić nie z ludzkiego nasienia, lecz z mocy Boga, jak już powiedzieliśmy. Także Izajasz[^1], inny prorok, zapowiadając to samo innymi słowami, powiedział tak: „Wzejdzie gwiazda z Jakuba i wyrośnie kwiat z korzenia Jessego, a w Jego ramieniu narody będą pokładać nadzieję” (por. Lb 24, 17; Iz 11, 1. 10; 51, 5). Jasną gwiazdą, która wzeszła, i kwiatem, który wyrósł z korzenia Jessego, jest właśnie Chrystus. Został On bowiem zrodzony mocą Bożą z dziewicy z potomstwa Jakuba. Jakub był ojcem Judy, o którym powiedzieliśmy, że jest ojcem Żydów. Jesse zaś, według tego proroctwa, stał się Jego praojcem, a sam był potomkiem Jakuba i Judy według następstwa pokoleń.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Izajasz",
+          "text": "Justyn łączy w jeden cytat proroctwo Balaama z Księgi Liczb (gwiazda z Jakuba) ze słowami Izajasza i całość przypisuje Izajaszowi."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 33",
+      "content": "Posłuchajcie znowu, jak dosłownie Izajasz zapowiedział, że On narodzi się z dziewicy. Powiedziano bowiem tak: „Oto dziewica pocznie w łonie i porodzi syna, a o Jego imieniu powiedzą: «Bóg z nami»” (Iz 7, 14; por. Mt 1, 23). To bowiem, w co trudno było uwierzyć i co ludzie uważali za niemożliwe, Bóg zapowiedział przez Ducha Prorockiego jako to, co ma się stać, aby gdy się stanie, nie spotkało się z niewiarą, lecz zyskało wiarę dzięki temu, że zostało zapowiedziane. Aby zaś niektórzy, nie rozumiejąc przytoczonego proroctwa, nie zarzucili nam tego samego, co my zarzucaliśmy poetom, którzy mówili, że Zeus przychodził do kobiet dla rozkoszy cielesnej, spróbujemy wyjaśnić te słowa. Otóż słowa: „Oto dziewica pocznie w łonie” oznaczają, że dziewica poczęła bez współżycia. Gdyby bowiem z kimkolwiek współżyła, nie byłaby już dziewicą. To moc Boża zstąpiła na dziewicę, osłoniła ją i sprawiła, że będąc dziewicą, stała się brzemienną (por. Łk 1, 35). A posłany wtedy do samej dziewicy anioł Boży zwiastował jej dobrą nowinę, mówiąc: „Oto poczniesz w łonie z Ducha Świętego i porodzisz Syna, i będzie nazwany Synem Najwyższego. Nadasz Mu imię Jezus, On bowiem zbawi swój lud od jego grzechów” (por. Łk 1, 31–32; Mt 1, 20–21). Tak nauczali ci, którzy spisali wspomnienia o wszystkim, co dotyczy naszego Zbawiciela, Jezusa Chrystusa, a my im uwierzyliśmy, ponieważ także przez wspomnianego już Izajasza Duch Prorocki powiedział, że On tak się narodzi, jak wskazaliśmy wcześniej. Przez Ducha zaś i moc pochodzącą od Boga nie wolno rozumieć niczego innego niż Logos[^1], który jest też pierworodnym Boga, jak wskazał wspomniany już prorok Mojżesz. To On zstąpił na dziewicę, osłonił ją i sprawił, że stała się brzemienną, nie przez współżycie, lecz mocą. Hebrajskie imię Jezus oznacza po grecku „Zbawiciel”. Dlatego anioł powiedział do dziewicy: „Nadasz Mu imię Jezus, On bowiem zbawi swój lud od jego grzechów” (Mt 1, 21). Że zaś prorokujący są natchnieni nie przez kogo innego, jak tylko przez boski Logos, przyznacie, jak sądzę, i wy.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "nie wolno rozumieć niczego innego niż Logos",
+          "text": "Justyn utożsamia „Ducha Świętego” i „moc Najwyższego” z Łk 1, 35 z Logosem, czyli z samym Synem; to utożsamienie bywa omawiane w dyskusjach o jego teologii."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 34",
+      "content": "Posłuchajcie też, w jakim miejscu ziemi miał się narodzić, jak zapowiedział inny prorok, Micheasz. Powiedział on tak: „A ty, Betlejem, ziemio Judy, wcale nie jesteś najmniejsza wśród książąt Judy, z ciebie bowiem wyjdzie wódz, który będzie pasł mój lud” (por. Mi 5, 1; Mt 2, 6). Jest to wieś w kraju żydowskim, oddalona o trzydzieści pięć stadiów od Jerozolimy. W niej narodził się Jezus Chrystus, o czym możecie się dowiedzieć ze spisów sporządzonych za Kwiryniusza, waszego pierwszego namiestnika w Judei."
+    },
+    {
+      "title": "Rozdział 35",
+      "content": "Posłuchajcie również zapowiedzi tego, że Chrystus po narodzeniu miał pozostać nieznany innym ludziom, aż dojdzie do wieku męskiego – co też się stało. Brzmią one tak: „Dziecię narodziło się nam i młodzieniec został nam dany; na Jego ramionach jest władza” (por. Iz 9, 5). Wskazuje to na moc krzyża, do którego przyłożył ramiona, gdy Go krzyżowano, co w dalszym toku wywodu ukażemy jaśniej. I znowu ten sam prorok Izajasz, natchniony przez Ducha Prorockiego, powiedział: „Wyciągnąłem ręce do ludu nieposłusznego i opornego, do tych, którzy chodzą drogą niedobrą. Domagają się teraz ode mnie sądu i ośmielają się zbliżać do Boga” (Iz 65, 2; 58, 2). I znowu, innymi słowami, mówi przez innego proroka: „Przebili moje nogi i ręce[^1], a o moją szatę rzucili los” (Ps 22, 17. 19). Otóż Dawid, król i prorok, który to powiedział, niczego takiego nie wycierpiał. Natomiast Jezus Chrystus miał wyciągnięte ręce, gdy ukrzyżowali Go Żydzi, którzy Mu się sprzeciwiali i twierdzili, że nie jest Chrystusem. Bo – jak powiedział prorok – szydząc z Niego, posadzili Go na trybunale i mówili: „Osądź nas!”. A słowa: „Przebili moje ręce i nogi” odnosiły się do gwoździ, które na krzyżu wbito w Jego ręce i nogi. A po ukrzyżowaniu Go ci, którzy Go ukrzyżowali, rzucili los o Jego szatę i podzielili ją między siebie. Że tak się stało, możecie się dowiedzieć z akt sporządzonych za Poncjusza Piłata[^2]. A że wyraźnie zapowiedziano, iż usiądzie na źrebięciu oślicy i wjedzie do Jerozolimy, przytoczymy słowa proroctwa innego proroka, Sofoniasza[^3]. Brzmią one tak: „Raduj się bardzo, Córo Syjonu, głoś, Córo Jeruzalem! Oto twój Król przychodzi do ciebie łagodny, dosiadając osła i źrebięcia, syna jucznej oślicy” (por. Za 9, 9).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Przebili moje nogi i ręce",
+          "text": "psalmy podaje się według numeracji Biblii Tysiąclecia; Justyn czytał je w Septuagincie, która liczy większość psalmów o jeden niżej (np. Ps 22 to w niej Ps 21)."
+        },
+        {
+          "n": 2,
+          "lemma": "z akt sporządzonych za Poncjusza Piłata",
+          "text": "Justyn zakłada, że w archiwach rzymskich zachowały się urzędowe akta procesu Jezusa; nie są znane. Późniejsze apokryficzne *Akta Piłata* to inny, wtórny utwór."
+        },
+        {
+          "n": 3,
+          "lemma": "Sofoniasza",
+          "text": "przytoczone słowa pochodzą z Księgi Zachariasza; Justyn, cytując z pamięci, pomylił proroka."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 36",
+      "content": "Kiedy zaś słyszycie słowa proroków wypowiadane jakby przez jakąś osobę, nie sądźcie, że wypowiadają je sami natchnieni, ale poruszający ich boski Logos. Raz bowiem mówi On, zapowiadając to, co ma nastąpić, raz przemawia jakby w osobie[^1] Władcy wszechrzeczy i Ojca, Boga, raz jakby w osobie Chrystusa, a raz jakby w osobie ludów odpowiadających Panu albo Jego Ojcu. Podobnie można zobaczyć u waszych pisarzy: jeden jest ten, który pisze całe dzieło, ale wprowadza osoby rozmawiające ze sobą. Żydzi, którzy mają księgi proroków, nie zrozumieli tego, i dlatego nie poznali Chrystusa nawet wtedy, gdy przyszedł. Co więcej, nienawidzą nas, którzy mówimy, że On już przyszedł, i dowodzimy, że – jak zostało zapowiedziane – został przez nich ukrzyżowany.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "w osobie",
+          "text": "greckie πρόσωπον (*prosōpon*) oznaczało także maskę i rolę aktora w dramacie. Justyn wyjaśnia, że jeden boski Logos mówi przez proroków, użyczając głosu różnym osobom, jak autor, który w dialogu wprowadza wielu rozmówców."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 37",
+      "content": "Aby i to stało się dla was jasne: w osobie Ojca zostały wypowiedziane przez wspomnianego już proroka Izajasza te słowa: „Wół zna swego nabywcę, a osioł żłób swego pana, Izrael zaś mnie nie zna, mój lud nie rozumie. Biada, narodzie grzeszny, ludu pełen grzechów, potomstwo złe, synowie występni! Opuściliście Pana” (Iz 1, 3–4). I jeszcze w innym miejscu, kiedy ten sam prorok mówi podobnie w osobie Ojca: „Jaki dom mi zbudujecie? – mówi Pan. – Niebo jest moim tronem, a ziemia podnóżkiem moich stóp” (Iz 66, 1). I jeszcze w innym miejscu: „Waszych nowiów i szabatów nienawidzi moja dusza, a wielkiego dnia postu i świętego odpoczynku nie znoszę. Nawet gdy przychodzicie, by stanąć przede mną, nie wysłucham was. Wasze ręce są pełne krwi. A choćbyście przynosili najczystszą mąkę i kadzidło – obrzydliwością są dla mnie. Tłuszczu jagniąt i krwi wołów nie chcę. Bo któż tego zażądał z waszych rąk? Raczej rozwiąż wszelkie więzy nieprawości, zerwij pęta wymuszonych umów, bezdomnego i nagiego okryj, łam swój chleb z głodnym” (por. Iz 1, 11–15; 58, 6–7). Możecie więc pojąć, jakie są pouczenia, których przez proroków udziela się w osobie Boga."
+    },
+    {
+      "title": "Rozdział 38",
+      "content": "Kiedy zaś Duch Prorocki mówi w osobie Chrystusa, wypowiada się tak: „Wyciągnąłem ręce do ludu nieposłusznego i opornego, do tych, którzy chodzą drogą niedobrą” (Iz 65, 2). I znowu: „Grzbiet wystawiłem na bicze, a policzki na razy, a twarzy nie odwróciłem od hańby plwocin. Pan stał się moim wspomożycielem, dlatego nie doznałem wstydu, lecz uczyniłem twarz moją jak twardą skałę i wiedziałem, że nie zostanę zawstydzony, bo blisko jest Ten, który mnie usprawiedliwił” (Iz 50, 6–8). I znowu, kiedy mówi: „Oni rzucili los o moją szatę i przebili moje nogi i ręce. Ja zaś zasnąłem i spałem, i powstałem, bo Pan mnie wspomógł” (Ps 22, 19. 17; 3, 6). I znowu, kiedy mówi: „Mówili wargami, kiwali głową, mówiąc: «Niech wybawi samego siebie»” (por. Ps 22, 8). Możecie się dowiedzieć, że wszystko to Żydzi uczynili Chrystusowi. Kiedy bowiem był ukrzyżowany, wykrzywiali wargi, kiwali głowami i mówili: „Ten, który wskrzeszał umarłych, niech wybawi samego siebie” (por. Mt 27, 39–43)."
+    },
+    {
+      "title": "Rozdział 39",
+      "content": "Kiedy zaś Duch Prorocki mówi, przepowiadając to, co ma nastąpić, mówi tak: „Z Syjonu bowiem wyjdzie Prawo i słowo Pana z Jeruzalem. On będzie sądził pośród narodów i karcił liczne ludy. Przekują swoje miecze na pługi, a swoje włócznie na sierpy. Naród nie podniesie miecza przeciw narodowi i nie będą się już uczyć wojowania” (Iz 2, 3–4). A że tak się stało, możecie się przekonać. Z Jerozolimy bowiem wyszło na świat dwunastu mężów. Byli to ludzie prości, nieumiejący przemawiać, a jednak mocą Bożą oznajmili całemu rodzajowi ludzkiemu, że zostali posłani przez Chrystusa, aby wszystkich nauczać słowa Bożego. I my, którzy niegdyś zabijaliśmy się nawzajem, nie tylko nie walczymy z wrogami, ale – aby nie kłamać ani nie oszukiwać tych, którzy nas przesłuchują – z radością umieramy, wyznając Chrystusa. Moglibyśmy przecież postąpić w tej sprawie według powiedzenia: „Język przysiągł, lecz serce nie przysięgało[^1]”. Byłoby doprawdy rzeczą śmieszną, gdyby żołnierze, których werbujecie i wpisujecie na listy, przedkładali przysięgę złożoną wam nad własne życie, nad rodziców, ojczyznę i wszystkich bliskich, choć nie możecie im dać niczego niezniszczalnego, a my, którzy pragniemy niezniszczalności, nie znosilibyśmy wszystkiego, aby otrzymać to, czego pragniemy, od Tego, który może to dać.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Język przysiągł, lecz serce nie przysięgało",
+          "text": "wiersz z *Hipolita* Eurypidesa (w. 612), w starożytności przysłowiowy jako wymówka dla krzywoprzysięstwa."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 40",
+      "content": "Posłuchajcie też, co zapowiedziano o tych, którzy głosili Jego naukę i oznajmiali Jego objawienie się. Wspomniany już prorok i król powiedział o tym przez Ducha Prorockiego tak: „Dzień dniowi przekazuje słowo, a noc nocy oznajmia wiedzę. Nie ma mowy ani słów, których głosów by nie słyszano. Na całą ziemię wyszedł ich dźwięk i aż po krańce świata ich słowa. W słońcu rozbił swój namiot, a On, jak oblubieniec wychodzący ze swej komnaty, rozraduje się jak olbrzym, by przebiec drogę” (Ps 19, 3–6). Uznaliśmy ponadto za słuszne i stosowne przypomnieć także inne słowa, które prorokował ten sam Dawid. Możecie się z nich dowiedzieć, jak Duch Prorocki zachęca ludzi do życia; jak oznajmia zmowę, którą przeciw Chrystusowi zawiązali Herod, król Żydów, sami Żydzi oraz Piłat, wasz namiestnik u nich, ze swoimi żołnierzami; że ludzie z każdego narodu mieli w Niego uwierzyć; że Bóg nazywa Go Synem i obiecał poddać Mu wszystkich wrogów; jak demony, ile tylko mogą, usiłują uciec przed władzą Ojca wszechrzeczy i Władcy, Boga, oraz przed władzą samego Chrystusa; i jak Bóg wzywa wszystkich do nawrócenia, zanim nadejdzie dzień sądu. Słowa te brzmią tak: „Szczęśliwy mąż, który nie poszedł za radą bezbożnych, nie stanął na drodze grzeszników i nie zasiadł na krześle zgubnych ludzi, lecz w Prawie Pana ma upodobanie i nad Jego Prawem rozmyśla dniem i nocą. Będzie jak drzewo zasadzone nad strumieniami wód, które wyda swój owoc we właściwym czasie, a jego liść nie opadnie, i wszystko, co uczyni, pomyślnie się uda. Nie tak bezbożni, nie tak! Są jak pył, który wiatr zmiata z powierzchni ziemi. Dlatego nie ostoją się bezbożni na sądzie ani grzesznicy w zgromadzeniu sprawiedliwych, bo Pan zna drogę sprawiedliwych, a droga bezbożnych zaginie. Czemu wzburzyły się narody, a ludy knuły daremne zamysły? Powstali królowie ziemi i władcy zebrali się razem przeciw Panu i przeciw Jego Pomazańcowi, mówiąc: «Zerwijmy Ich więzy i zrzućmy z siebie Ich jarzmo». Ten, który mieszka w niebie, wyśmieje ich, Pan będzie z nich szydził. Wtedy przemówi do nich w swoim gniewie i w swojej zapalczywości ich przerazi. A ja zostałem przez Niego ustanowiony królem na Syjonie, Jego świętej górze, abym ogłaszał postanowienie Pana. Pan rzekł do mnie: «Ty jesteś moim Synem, ja Ciebie dziś zrodziłem. Proś mnie, a dam Ci narody w dziedzictwo i krańce ziemi w posiadanie. Będziesz ich pasł żelazną laską, jak naczynia garncarza ich pokruszysz». A teraz, królowie, zrozumcie, pouczcie się wszyscy, którzy sądzicie ziemię. Służcie Panu z bojaźnią i radujcie się Nim z drżeniem. Chwyćcie się karności, aby Pan się nie rozgniewał i abyście nie zginęli, zszedłszy z drogi sprawiedliwej, gdy wkrótce zapłonie Jego gniew. Szczęśliwi wszyscy, którzy Mu ufają” (Ps 1, 1–6; 2, 1–12)."
+    },
+    {
+      "title": "Rozdział 41",
+      "content": "I znowu w innym proroctwie Duch Prorocki, oznajmiając przez tego samego Dawida, że Chrystus będzie królował po ukrzyżowaniu, powiedział tak: „Śpiewajcie Panu, cała ziemio, i głoście dzień po dniu Jego zbawienie! Bo wielki jest Pan i godzien wielkiej chwały, groźny ponad wszystkich bogów. Bo wszyscy bogowie narodów to wizerunki demonów, a Bóg uczynił niebiosa. Chwała i uwielbienie przed Jego obliczem, moc i chluba w miejscu Jego świątyni. Oddajcie Panu, Ojcu wieków, chwałę. Przyjmijcie łaskę, wejdźcie przed Jego oblicze i oddajcie pokłon w Jego świętych przedsionkach. Niech zadrży przed Jego obliczem cała ziemia, niech będzie utwierdzona i niech się nie zachwieje. Niech się weselą wśród narodów: Pan zakrólował z drzewa[^1]” (por. 1 Krn 16, 23–31; Ps 96, 1–10).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "z drzewa",
+          "text": "tych słów nie ma ani w tekście hebrajskim, ani w znanych rękopisach Septuaginty; Justyn odczytywał je jako zapowiedź królowania Chrystusa z krzyża, a tę lekcję przejął później hymn „Vexilla regis” („regnavit a ligno Deus”)."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 42",
+      "content": "Kiedy zaś Duch Prorocki mówi o tym, co ma nastąpić, jak o czymś, co już się stało – co można dostrzec także w przytoczonych wyżej słowach – wyjaśnimy i to, aby czytający nie mieli wymówki. Rzeczy, o których wiadomo z całą pewnością, że się staną, zapowiada On jako już dokonane. A żeby zobaczyć, że tak właśnie trzeba to rozumieć, rozważcie uważnie to, co mówimy. Dawid wypowiedział przytoczone wyżej słowa na tysiąc pięćset lat[^1] przedtem, zanim Chrystus, stawszy się człowiekiem, został ukrzyżowany. I nikt z tych, którzy żyli przed nim, ani też nikt z tych, którzy żyli po nim, nie przyniósł narodom radości przez to, że został ukrzyżowany. Lecz nasz Jezus Chrystus, ukrzyżowany i umarły, zmartwychwstał, a wstąpiwszy do nieba, króluje. I z tego, co od Niego zostało ogłoszone przez apostołów wszystkim narodom, radują się ci, którzy oczekują zapowiedzianej przez Niego nieśmiertelności.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "na tysiąc pięćset lat",
+          "text": "według dzisiejszej chronologii Dawid żył około tysiąca lat przed Chrystusem; Justyn przyjmuje dłuższą rachubę."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 43",
+      "content": "Aby zaś ktoś z tego, co powiedzieliśmy wcześniej, nie wywnioskował, że według nas wszystko, co się dzieje, dzieje się z konieczności przeznaczenia, skoro zostało zapowiedziane jako znane z góry, wyjaśnimy i to. Nauczyliśmy się od proroków i głosimy jako prawdę, że kary, męki i dobre nagrody oddaje się każdemu według wartości jego czynów. Gdyby bowiem tak nie było, lecz wszystko działo się według przeznaczenia, w ogóle nie byłoby niczego, co zależy od nas. Jeśli bowiem przeznaczone jest, że ten człowiek ma być dobry, a tamten zły, to ani ten nie zasługuje na uznanie, ani tamten na naganę. I dalej: jeśli rodzaj ludzki nie ma mocy, by z wolnego wyboru unikać tego, co haniebne, i wybierać to, co szlachetne, to nie ponosi winy za nic, cokolwiek by czynił. Że zaś człowiek z wolnego wyboru i postępuje słusznie, i błądzi, dowodzimy tak: widzimy, że ten sam człowiek przechodzi od jednej postawy do przeciwnej. Gdyby zaś było mu przeznaczone, że ma być zły albo prawy, nigdy nie byłby zdolny do przeciwieństw i nie zmieniałby się tak często. Nie byłoby też tak, że jedni są prawi, a drudzy źli. Musielibyśmy bowiem wtedy uznać, że przeznaczenie jest przyczyną zarówno dobra, jak i zła i że działa przeciw samemu sobie, albo przyjąć za prawdę to, o czym wspomnieliśmy wcześniej: że cnota i występek są niczym, a coś uważa się za dobre albo złe tylko według ludzkiego mniemania. To zaś, jak wykazuje prawdziwy rozum, jest największą bezbożnością i niesprawiedliwością. Niezłomnym przeznaczeniem nazywamy natomiast to, że tym, którzy wybierają dobro, przypadną zasłużone nagrody, a tym, którzy tak samo wybierają przeciwieństwo, zasłużona odpłata. Bóg bowiem nie stworzył człowieka tak jak innych istot, na przykład drzew i zwierząt czworonożnych, które niczego nie mogą czynić z wyboru. Nie byłby wtedy godzien nagrody ani pochwały, bo nie sam z siebie wybrałby dobro, lecz takim by został stworzony; a gdyby był zły, nie spotykałaby go słusznie kara, bo nie sam z siebie byłby taki, lecz nie mógłby być niczym innym niż tym, czym się stał."
+    },
+    {
+      "title": "Rozdział 44",
+      "content": "Tego zaś nauczył nas święty Duch Prorocki, który przez Mojżesza oznajmił, że Bóg tak powiedział do pierwszego ulepionego człowieka[^1]: „Oto przed tobą dobro i zło; wybierz dobro” (por. Pwt 30, 15. 19). I znowu przez Izajasza, innego proroka, powiedziano o tym samym, jakby w imieniu Boga, Ojca wszechrzeczy i Władcy: „Obmyjcie się, bądźcie czyści, usuńcie nieprawości ze swoich dusz, uczcie się dobrze czynić, wymierzcie sprawiedliwość sierocie i brońcie praw wdowy. Przyjdźcie i porozmawiajmy, mówi Pan. Choćby wasze grzechy były jak purpura, wybielę je jak wełnę, a choćby były jak szkarłat, wybielę je jak śnieg. Jeśli zechcecie i usłuchacie mnie, będziecie jeść dobra ziemi; jeśli zaś mnie nie usłuchacie, pożre was miecz. Tak bowiem powiedziały usta Pana” (Iz 1, 16–20). Słowa „pożre was miecz” nie znaczą, że nieposłuszni zginą od mieczy. Mieczem Boga jest ogień, którego strawą stają się ci, którzy wybierają czynienie zła. Dlatego mówi: „Pożre was miecz, bo usta Pana to powiedziały”. Gdyby zaś mówił o mieczu, który tnie i od razu kładzie kres życiu, nie powiedziałby „pożre”. Także Platon[^2], mówiąc: „Wina jest po stronie wybierającego, Bóg jest bez winy” (Platon, *Państwo* 617 e), powiedział to, zaczerpnąwszy od proroka Mojżesza; Mojżesz jest bowiem starszy od wszystkich pisarzy greckich. I wszystko, co filozofowie i poeci mówili o nieśmiertelności duszy, o karach po śmierci, o oglądaniu rzeczy niebieskich czy o podobnych naukach, mogli pojąć i wyłożyć dlatego, że punkt wyjścia wzięli od proroków. Stąd wydaje się, że u wszystkich są zarodki prawdy. Okazuje się jednak, że nie zrozumieli ich dokładnie, skoro sami sobie przeczą. Kiedy więc mówimy, że to, co ma nastąpić, zostało przepowiedziane, nie twierdzimy, że dzieje się to z konieczności przeznaczenia. Bóg zna jednak z góry wszystko, co uczynią wszyscy ludzie, i postanowił, że każdemu z ludzi odpłaci według wartości jego czynów. Dlatego przez Ducha Prorockiego zapowiada, że spotka ich od Niego to, na co zasłużą swoimi czynami. Tak nieustannie pobudza rodzaj ludzki do uwagi i pamięci, pokazując, że troszczy się o niego i otacza go opatrznością. Za sprawą złych demonów ustanowiono karę śmierci dla tych, którzy czytają księgi Hystaspesa, Sybilli albo proroków, aby strachem odwieść ludzi od czytania tych ksiąg i od poznania dobra, a trzymać ich w niewoli u siebie. Demonom nie udało się jednak tego ostatecznie dokonać. My bowiem nie tylko bez lęku czytamy te księgi, ale, jak widzicie, przedkładamy je także wam do zbadania, wiedząc, że wszystkim się spodobają. A choćbyśmy przekonali tylko nielicznych, zyskamy bardzo wiele, bo jak dobrzy rolnicy otrzymamy zapłatę od Pana.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "do pierwszego ulepionego człowieka",
+          "text": "przytoczone słowa pochodzą z mowy Mojżesza do Izraela (Pwt 30, 15. 19); Justyn odnosi je do Adama."
+        },
+        {
+          "n": 2,
+          "lemma": "Platon",
+          "text": "zdanie pochodzi z mitu o Erze w *Państwie* (X, 617 e). Justyn, jak wielu pisarzy żydowskich i chrześcijańskich jego czasów, uważa, że greccy filozofowie czerpali z ksiąg Mojżesza, starszych od nich."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 45",
+      "content": "Że zaś Bóg, Ojciec wszechrzeczy, miał po wskrzeszeniu Chrystusa z martwych wziąć Go do nieba i zatrzymać tam, dopóki nie pokona wrogich Mu demonów i nie dopełni się liczba tych, o których wie z góry, że staną się dobrzy i cnotliwi – ze względu na nich jeszcze nie dokonał spalenia świata – posłuchajcie słów wypowiedzianych przez proroka Dawida. Oto one: „Rzekł Pan do mojego Pana: Siądź po mojej prawicy, aż położę Twoich nieprzyjaciół jako podnóżek pod Twoje stopy. Berło mocy pośle Ci Pan z Jeruzalem; panuj pośród swoich nieprzyjaciół. Z Tobą panowanie w dniu Twojej mocy, w blasku Twoich świętych; z łona przed jutrzenką Cię zrodziłem” (Ps 110, 1–3). Słowa „Berło mocy pośle Ci z Jeruzalem” zapowiadają potężne słowo, które Jego apostołowie, wyszedłszy z Jerozolimy, głosili wszędzie. I choć ustanowiono karę śmierci dla tych, którzy nauczają imienia Chrystusa albo w ogóle je wyznają, my wszędzie z miłością przyjmujemy to słowo i go nauczamy. Jeśli zaś i wy przeczytacie te słowa jak wrogowie, nie możecie, jak już powiedzieliśmy, nic więcej, jak tylko zabijać. Nam to nie wyrządza żadnej szkody, wam zaś i wszystkim, którzy niesprawiedliwie żywią wrogość i się nie nawracają, gotuje wieczną karę w ogniu."
+    },
+    {
+      "title": "Rozdział 46",
+      "content": "Niektórzy, wbrew rozumowi, chcąc odwieść ludzi od naszej nauki, mogliby powiedzieć, że według nas Chrystus urodził się sto pięćdziesiąt lat temu, za Kwiryniusza, a tego, czego – jak mówimy – nauczał, nauczał później, za Poncjusza Piłata; i mogliby zarzucać, że w takim razie wszyscy ludzie, którzy żyli wcześniej, nie ponoszą odpowiedzialności. Aby tak nie mówili, uprzedzimy tę trudność i ją rozwiążemy. Nauczono nas, że Chrystus jest pierworodnym Boga, i wyjaśniliśmy już wcześniej, że jest On Logosem, w którym uczestniczy cały rodzaj ludzki. Ci więc, którzy żyli zgodnie z Logosem[^1], są chrześcijanami, nawet jeśli uważano ich za bezbożników. Takimi byli wśród Greków Sokrates, Heraklit i im podobni, a wśród barbarzyńców Abraham, Ananiasz, Azariasz, Miszael, Eliasz i wielu innych; wiemy jednak, że długo byłoby wyliczać ich czyny czy imiona, więc na razie tego zaniechamy. Zatem także ci, którzy dawniej żyli bez Logosu, byli bezużyteczni[^2] i wrodzy Chrystusowi, i zabijali tych, którzy żyli zgodnie z Logosem. Ci zaś, którzy żyli i żyją zgodnie z Logosem, są chrześcijanami, wolnymi od lęku i niepokoju. Dlaczego zaś mocą Logosu, zgodnie z wolą Boga, Ojca wszechrzeczy i Władcy, narodził się On z dziewicy jako człowiek i otrzymał imię Jezus, a ukrzyżowany i umarły zmartwychwstał i wstąpił do nieba – to rozumny człowiek zdoła pojąć z tylu przytoczonych świadectw. My zaś, ponieważ wywód dowodzący tego nie jest teraz konieczny, przejdziemy do dowodów, które są w tej chwili pilniejsze.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "żyli zgodnie z Logosem",
+          "text": "greckie μετὰ λόγου (*meta logou*) znaczy zarazem „rozumnie”, a ἄνευ λόγου (*aneu logou*) „bez rozumu”; Justyn łączy tu życie rozumne z uczestnictwem w Logosie, czyli w Chrystusie."
+        },
+        {
+          "n": 2,
+          "lemma": "bezużyteczni",
+          "text": "greckie ἄχρηστοι (*achrēstoi*) brzmi podobnie jak imię Chrystusa (*Christos*); zestawienie „bezużyteczni i wrodzy Chrystusowi” jest grą słów."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 47",
+      "content": "Posłuchajcie więc, co powiedział Duch Prorocki o tym, że ziemia Żydów miała zostać spustoszona. Słowa te wypowiedziano jakby w imieniu ludów, które dziwią się temu, co się stało. Oto one: „Syjon stał się pustkowiem, Jeruzalem stało się jak pustkowie, dom – przekleństwem. Nasza świątynia i chwała, którą błogosławili nasi ojcowie, spłonęła w ogniu i runęło wszystko, co było jej ozdobą. A Ty przy tym wszystkim zniosłeś to, milczałeś i bardzo nas upokorzyłeś” (Iz 64, 9–11). Jesteście przekonani, że Jerozolima została spustoszona, jak zapowiedziano, że się stanie. O jej spustoszeniu i o tym, że nikomu z nich nie będzie wolno w niej mieszkać, prorok Izajasz powiedział też tak: „Ich ziemia jest pustkowiem, na ich oczach pożerają ją ich nieprzyjaciele i nikt z nich nie będzie w niej mieszkał” (por. Iz 1, 7; Jr 50, 3). Dobrze zaś wiecie, że to wy strzeżecie, by nikt z nich tam nie przebywał, i że ustanowiliście karę śmierci dla Żyda[^1], którego schwytano by przy wejściu do miasta.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "karę śmierci dla Żyda",
+          "text": "po stłumieniu powstania Bar Kochby (132–135) cesarz Hadrian przebudował Jerozolimę jako rzymską kolonię Aelia Capitolina i zakazał Żydom wstępu do niej pod karą śmierci."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 48",
+      "content": "Że zaś przepowiedziano, iż nasz Chrystus będzie uzdrawiał wszystkie choroby i wskrzeszał umarłych, posłuchajcie słów, które o tym powiedziano. Oto one: „Gdy On przyjdzie, chromy skoczy jak jeleń i wyraźnie przemówi język jąkałów; niewidomi przejrzą, trędowaci zostaną oczyszczeni, umarli wstaną i będą chodzić” (por. Iz 35, 5–6; Mt 11, 5). Że zaś tego dokonał, możecie się dowiedzieć z akt sporządzonych za Poncjusza Piłata. A jak Duch Prorocki zapowiedział, że On zostanie zgładzony razem z ludźmi, którzy w Nim pokładają nadzieję, posłuchajcie słów wypowiedzianych przez Izajasza. Oto one: „Patrz, jak zginął sprawiedliwy, a nikt nie bierze tego do serca; zabiera się mężów sprawiedliwych, a nikt tego nie pojmuje. Sprzed oblicza nieprawości zabrano sprawiedliwego, a będzie On w pokoju; Jego grób został usunięty spośród ludzi” (Iz 57, 1–2)."
+    },
+    {
+      "title": "Rozdział 49",
+      "content": "Posłuchajcie znowu, jak przez tego samego Izajasza powiedziano, że ludy pogańskie, które Go nie oczekiwały, oddadzą Mu pokłon, a Żydzi, którzy zawsze Go oczekują, nie poznają Go, gdy przyjdzie. Słowa te wypowiedziano jakby w imieniu samego Chrystusa. Oto one: „Ukazałem się tym, którzy o mnie nie pytali, dałem się znaleźć tym, którzy mnie nie szukali. Powiedziałem: «Oto jestem» do narodu, który nie wzywał mojego imienia. Wyciągnąłem ręce do ludu nieposłusznego i opornego, do tych, którzy chodzą drogą niedobrą, lecz idą za swoimi grzechami. To lud, który mnie drażni na moich oczach” (Iz 65, 1–3). Żydzi bowiem, choć mieli proroctwa i zawsze oczekiwali Chrystusa, nie poznali Go, gdy przyszedł; a nie tylko to – jeszcze Go znieważyli. Natomiast ci z pogan, którzy nigdy nic nie słyszeli o Chrystusie, dopóki Jego apostołowie, wyszedłszy z Jerozolimy, nie ogłosili tego, co Go dotyczy, i nie przekazali proroctw, napełnieni radością i wiarą wyrzekli się bożków i przez Chrystusa oddali się niezrodzonemu Bogu. Że zaś z góry wiedziano, iż te oszczerstwa będą wypowiadane przeciw tym, którzy wyznają Chrystusa, i że nieszczęśni są ci, którzy Go oczerniają i mówią, że dobrze jest zachowywać dawne obyczaje, posłuchajcie tego, co krótko powiedziano przez Izajasza. Oto te słowa: „Biada tym, którzy słodkie nazywają gorzkim, a gorzkie słodkim” (Iz 5, 20)."
+    },
+    {
+      "title": "Rozdział 50",
+      "content": "Posłuchajcie teraz proroctw wypowiedzianych o tym, że stawszy się dla nas człowiekiem, zgodził się cierpieć i doznać zniewagi, a potem znowu przyjdzie w chwale. Oto one: „Ponieważ wydali Jego duszę na śmierć i został zaliczony do przestępców, On wziął na siebie grzechy wielu i przebłaga za przestępców. Oto bowiem mój Sługa zrozumie, zostanie wywyższony i wielce uwielbiony. Jak wielu zdumieje się Tobą, tak pozbawiona chwały u ludzi będzie Twoja postać i Twoja chwała u ludzi; tak zdumieją się liczne narody, a królowie zamkną swoje usta, bo ci, którym nie oznajmiono o Nim, zobaczą, a ci, którzy nie słyszeli, zrozumieją. Panie, kto uwierzył temu, co usłyszał od nas? Komu objawiło się ramię Pana? Ogłosiliśmy przed Nim: jest jak dziecię, jak korzeń w spragnionej ziemi. Nie ma On postaci ani chwały. Widzieliśmy Go, a nie miał postaci ani piękna; Jego postać była wzgardzona i pośledniejsza niż u innych ludzi. Człowiek dotknięty ciosem, który umie znosić cierpienie, bo odwrócono od Niego oblicze, był wzgardzony i nie liczono się z Nim. On dźwiga nasze grzechy i cierpi za nas, a my uważaliśmy, że spotkały Go męka, cios i udręka. Lecz On został zraniony za nasze nieprawości i umęczony za nasze grzechy. Spadła na Niego kara, która przynosi pokój, a Jego raną zostaliśmy uzdrowieni. Wszyscy jak owce zbłądziliśmy, każdy zbłądził na swojej drodze. I wydał Go za nasze grzechy, a On, choć był dręczony, nie otwiera swoich ust. Jak owca na rzeź był prowadzony i jak baranek niemy wobec tego, który go strzyże, tak nie otwiera swoich ust. W Jego uniżeniu odjęto Mu sąd” (Iz 53, 12; 52, 13 – 53, 8). Kiedy więc został ukrzyżowany, opuścili Go nawet wszyscy Jego uczniowie i zaparli się Go. Później jednak, gdy powstał z martwych, ukazał się im i nauczył ich odczytywać proroctwa, w których to wszystko zostało zapowiedziane; oni zaś zobaczyli Go wstępującego do nieba i uwierzyli. Otrzymali też moc, którą On zesłał im stamtąd, poszli do każdego ludzkiego plemienia, nauczali tego wszystkiego i zostali nazwani apostołami."
+    },
+    {
+      "title": "Rozdział 51",
+      "content": "A żeby Duch Prorocki pokazał nam, że Ten, który tak cierpiał, ma pochodzenie, którego nie da się opowiedzieć, i króluje nad swoimi wrogami, powiedział tak: „Kto opowie Jego pochodzenie? Bo odbiera się z ziemi Jego życie, z powodu ich nieprawości idzie na śmierć. Dam niegodziwych w zamian za Jego pogrzeb i bogatych w zamian za Jego śmierć, bo nie popełnił nieprawości ani nie znaleziono podstępu w Jego ustach. Pan chce oczyścić Go z ran. Jeśli złożycie ofiarę za grzech, wasza dusza ujrzy długowieczne potomstwo. Pan chce uwolnić Jego duszę od udręki, ukazać Mu światło i ukształtować Go mądrością, usprawiedliwić Sprawiedliwego, który dobrze służy wielu; On sam poniesie nasze grzechy. Dlatego On weźmie w dziedzictwo wielu i z mocarzami podzieli się łupem, ponieważ Jego dusza została wydana na śmierć i został zaliczony do przestępców; On poniósł grzechy wielu i za ich nieprawości został wydany” (Iz 53, 8–12). Posłuchajcie też, jak było zapowiedziane, że wstąpi do nieba. Powiedziano tak: „Podnieście bramy niebios, otwórzcie się, niech wejdzie Król chwały! Kim jest ten Król chwały? Pan potężny, Pan mocny” (por. Ps 24, 7–8). A o tym, że przyjdzie z nieba w chwale, posłuchajcie słów, które wypowiedziano przez proroka Jeremiasza[^1]. Oto one: „Oto jak Syn Człowieczy przychodzi na obłokach nieba, a z Nim Jego aniołowie” (por. Dn 7, 13; Mt 25, 31).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "przez proroka Jeremiasza",
+          "text": "przytoczone słowa pochodzą z Księgi Daniela (Dn 7, 13), uzupełnione obrazem aniołów z Ewangelii (Mt 25, 31); Justyn przypisuje je Jeremiaszowi, zapewne cytując z pamięci lub ze zbioru proroctw."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 52",
+      "content": "Skoro więc wykazaliśmy, że wszystko, co już się stało, zostało przez proroków ogłoszone, zanim się stało, trzeba też wierzyć, że to, co podobnie zostało przepowiedziane, a ma się dopiero stać, na pewno się stanie. Jak bowiem to, co już się stało, choć było zapowiedziane, a nie rozumiano tego, spełniło się, tak też spełni się to, co jeszcze pozostało, nawet jeśli się tego nie rozumie i w to nie wierzy. Prorocy zapowiedzieli bowiem dwa Jego przyjścia. Jedno, które już nastąpiło, jako człowieka wzgardzonego i podległego cierpieniu. Drugie, kiedy – jak zapowiedziano – przyjdzie w chwale z nieba ze swoim zastępem aniołów. Wtedy wskrzesi też ciała wszystkich ludzi, którzy kiedykolwiek żyli: ciała godnych przyodzieje w niezniszczalność, a niesprawiedliwych, którzy na wieki zachowają zdolność odczuwania, pośle wraz ze złymi demonami w ogień wieczny. Pokażemy, że i to zostało zapowiedziane. Przez proroka Ezechiela powiedziano tak: „Złączy się staw ze stawem i kość z kością, i odrośnie ciało. Każde kolano zegnie się przed Panem i każdy język będzie Go wyznawał” (por. Ez 37, 7–8; Iz 45, 23). A jak będą odczuwać i jaką karę poniosą niesprawiedliwi, posłuchajcie słów wypowiedzianych także na ten temat. Oto one: „Ich robak nie ustanie i ich ogień nie zgaśnie” (Iz 66, 24). I wtedy będą żałować, kiedy już nic im to nie pomoże. Co zaś powiedzą i co uczynią plemiona żydowskie, gdy zobaczą Go przychodzącego w chwale, zostało przepowiedziane przez proroka Zachariasza[^1] tymi słowami: „Rozkażę czterem wiatrom zgromadzić rozproszone dzieci, rozkażę północy przyprowadzić je, a południu nie stawiać przeszkód. I wtedy w Jeruzalem będzie wielki lament, nie lament ust ani warg, lecz lament serca. I nie będą rozdzierać swoich szat, lecz swoje umysły. Będą lamentować pokolenie za pokoleniem, i wtedy spojrzą na Tego, którego przebili, i powiedzą: Dlaczego, Panie, sprawiłeś, że zbłądziliśmy z Twojej drogi? Chwała, którą błogosławili nasi ojcowie, stała się dla nas hańbą” (por. Za 2, 10; Iz 43, 5–6; Jl 2, 13; Za 12, 10–12; Iz 63, 17; 64, 10).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "przez proroka Zachariasza",
+          "text": "Justyn łączy tu w jeden cytat słowa kilku proroków: Zachariasza, Izajasza i Joela, a całość przypisuje Zachariaszowi."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 53",
+      "content": "Moglibyśmy przytoczyć jeszcze wiele innych proroctw, ale na tym poprzestajemy. Uważamy bowiem, że i te wystarczą, aby przekonać tych, którzy mają uszy zdolne słyszeć i pojmować. Sądzimy też, że mogą oni zrozumieć, iż my nie jesteśmy jak ci, którzy wymyślali mity o rzekomych synach Zeusa: nie tylko mówimy, ale potrafimy też dowieść. Na jakiej bowiem podstawie uwierzylibyśmy ukrzyżowanemu człowiekowi, że jest pierworodnym niezrodzonego Boga i że On sam będzie sądził cały rodzaj ludzki, gdybyśmy nie znaleźli świadectw o Nim ogłoszonych, zanim przyszedł i stał się człowiekiem, i gdybyśmy nie widzieli, że tak właśnie się stało? Widzimy spustoszenie ziemi Żydów i ludzi z każdego narodu, którzy przekonani nauką Jego apostołów porzucili dawne obyczaje, w których żyli, błądząc – widzimy to na nas samych. Wiemy też, że chrześcijan z pogan jest więcej i są prawdziwsi niż ci, którzy pochodzą od Żydów i Samarytan. Wszystkie bowiem inne ludzkie plemiona Duch Prorocki nazywa poganami, natomiast plemię żydowskie i samarytańskie nazywa Izraelem i domem Jakuba. Przedstawimy też proroctwa, które zapowiedziały, że wierzących z pogan będzie więcej niż tych z Żydów i Samarytan. Powiedziano tak: „Wesel się, niepłodna, która nie rodzisz, wybuchnij radością i wołaj, która nie znasz bólów rodzenia, bo więcej dzieci ma samotna niż ta, która ma męża” (Iz 54, 1). Samotni bowiem, bez prawdziwego Boga, byli wszyscy poganie, którzy służyli dziełom rąk. Żydzi zaś i Samarytanie, choć mieli słowo od Boga przekazane im przez proroków i zawsze oczekiwali Chrystusa, nie rozpoznali Go, gdy przyszedł, z wyjątkiem nielicznych. O nich święty Duch Prorocki zapowiedział przez Izajasza, że zostaną zbawieni. Powiedział zaś jakby w ich imieniu: „Gdyby Pan nie zostawił nam potomstwa, stalibyśmy się jak Sodoma i Gomora” (Iz 1, 9). Sodoma i Gomora były bowiem, jak opowiada Mojżesz, miastami bezbożnych ludzi. Bóg spalił je ogniem i siarką i zburzył, a nikt z ich mieszkańców nie ocalał oprócz pewnego cudzoziemca, z pochodzenia Chaldejczyka[^2], imieniem Lot; z nim ocalały też jego córki. Kto chce, może zobaczyć całą ich krainę: spustoszoną, spaloną i po dziś dzień bezpłodną. A to, że poganie byli z góry znani jako prawdziwsi i wierniejsi, ukażemy, przytaczając słowa proroka Izajasza[^1]. Powiedział on tak: „Izrael ma nieobrzezane serce, a poganie – ciało” (por. Jr 9, 25). Tak wiele rzeczy, które widać na własne oczy, może rozumnie napełnić przekonaniem i wiarą tych, którzy przyjmują prawdę, nie szukają próżnej chwały i nie dają się rządzić namiętnościom.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "słowa proroka Izajasza",
+          "text": "przytoczone słowa pochodzą z Księgi Jeremiasza (Jr 9, 25), choć Justyn przypisuje je Izajaszowi."
+        },
+        {
+          "n": 2,
+          "lemma": "z pochodzenia Chaldejczyka",
+          "text": "Lot, bratanek Abrahama, wywodził się z Ur chaldejskiego (Rdz 11, 27–31), był więc w Sodomie przybyszem."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 54",
+      "content": "Ci zaś, którzy przekazują mity wymyślone przez poetów, nie dają żadnego dowodu młodym, którzy uczą się ich na pamięć. My zaś wykazujemy, że zostały one opowiedziane za sprawą złych demonów, aby zwieść i sprowadzić na manowce rodzaj ludzki. Gdy bowiem usłyszały, że prorocy zapowiadają przyjście Chrystusa i ukaranie ogniem bezbożnych ludzi, podsunęły opowieści o wielu rzekomych synach Zeusa. Sądziły, że zdołają w ten sposób sprawić, by ludzie uznali to, co dotyczy Chrystusa, za baśń o cudach, podobną do tego, co opowiadali poeci. I opowiadano to zarówno u Greków, jak i u wszystkich narodów, przede wszystkim tam, gdzie – jak słyszały z zapowiedzi proroków – miano uwierzyć w Chrystusa. Wyjaśnimy też, że słysząc słowa proroków, nie rozumiały ich dokładnie, lecz naśladowały to, co dotyczy naszego Chrystusa, jak ci, którzy błądzą. Prorok Mojżesz, jak już powiedzieliśmy, był starszy od wszystkich pisarzy, a przez niego, jak już wskazaliśmy, zostało przepowiedziane tak: „Nie zabraknie władcy z Judy ani wodza z jego bioder, dopóki nie przyjdzie Ten, dla którego jest to zachowane. I On będzie oczekiwaniem narodów, On, który przywiązuje do winorośli swoje źrebię i pierze we krwi winogron swoją szatę” (por. Rdz 49, 10–11). Demony, usłyszawszy te prorocze słowa, powiedziały, że Dionizos był synem Zeusa, przekazały, że był odkrywcą winorośli, wprowadziły osła do jego misteriów i nauczały, że został rozszarpany[^1], a potem wstąpił do nieba. Proroctwo Mojżesza nie mówiło jednak wyraźnie, czy Ten, który ma przyjść, jest Synem Boga i czy jadąc na źrebięciu, pozostanie na ziemi, czy wstąpi do nieba. Słowo „źrebię” mogło też oznaczać zarówno źrebię oślicy, jak i źrebię klaczy. Demony nie wiedziały więc, czy Ten, którego zapowiadano, będzie prowadził źrebię oślicy jako znak swojego przyjścia, czy źrebię klaczy, ani czy jest Synem Boga, jak już powiedzieliśmy, czy człowieka. Dlatego powiedziały, że także Bellerofont[^2], człowiek zrodzony z ludzi, wstąpił do nieba na koniu Pegazie. Kiedy zaś usłyszały, że przez innego proroka, Izajasza, zostało powiedziane, że narodzi się z dziewicy (por. Iz 7, 14) i własną mocą wstąpi do nieba, podsunęły opowieść o Perseuszu. A kiedy dowiedziały się, że – jak już przytoczyliśmy wśród wcześniej przedstawionych proroctw – powiedziano: „Mocny jak olbrzym, by przebiec drogę” (Ps 19, 6), opowiedziały, że Herakles był mocny i przewędrował całą ziemię. Gdy zaś znowu dowiedziały się, że zostało przepowiedziane, iż będzie uzdrawiał wszelką chorobę i wskrzeszał umarłych (por. Iz 35, 5–6), wprowadziły Asklepiosa.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "rozszarpany",
+          "text": "według orfickich mitów Dionizos jako dziecko został rozszarpany przez Tytanów, a potem wrócił do życia; w jego kulcie i orszaku pojawiał się osioł."
+        },
+        {
+          "n": 2,
+          "lemma": "Bellerofont",
+          "text": "bohater mitów greckich, który na skrzydlatym koniu Pegazie próbował wznieść się na Olimp; Justyn widzi w tej opowieści przeróbkę proroctwa o źrebięciu."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 55",
+      "content": "Nigdzie jednak i przy żadnym z tak zwanych synów Zeusa nie naśladowały ukrzyżowania. Nie rozumiały go bowiem, gdyż wszystko, co o tym powiedziano, zostało wypowiedziane w symbolach, jak już wykazaliśmy. A przecież krzyż, jak zapowiedział prorok, jest największym znakiem Jego mocy i władzy, co widać nawet po tym, co mamy przed oczami. Przyjrzyjcie się bowiem wszystkiemu, co jest na świecie: czy cokolwiek może bez tego kształtu działać albo łączyć się z czymś innym? Nie przetnie się morza, jeśli na statku nie ostanie się cało to trofeum, które nazywa się żaglem. Nie zaorze się ziemi bez tego kształtu. Ani kopacze, ani rzemieślnicy nie wykonują swojej pracy inaczej niż za pomocą narzędzi, które mają ten kształt. Także postać ludzka niczym innym nie różni się od nierozumnych zwierząt, jak tylko tym, że człowiek stoi prosto, może rozpostrzeć ręce i ma na twarzy, biegnący w dół od czoła, tak zwany nos, przez który oddycha; a wszystko to ukazuje nie co innego, jak tylko kształt krzyża. Dlatego też przez proroka powiedziano: „Tchnieniem przed naszym obliczem[^1] jest Chrystus Pan” (Lm 4, 20). Także wasze godła ukazują moc tego kształtu, mam na myśli weksyle i trofea[^2], z którymi wszędzie wyruszacie w pochodach; w nich ukazujecie znaki waszej władzy i potęgi, choć czynicie to bez zrozumienia. Także wizerunki waszych zmarłych cesarzy wystawiacie na tym właśnie kształcie i w napisach nazywacie ich bogami. Zachęciliśmy was więc, na ile to możliwe, i słowem, i widocznym kształtem; wiemy, że odtąd nie ponosimy już winy, nawet jeśli wy nie uwierzycie. Nasze zadanie zostało wykonane i dopełnione.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Tchnieniem przed naszym obliczem",
+          "text": "słowa z Lamentacji w przekładzie Septuaginty; greckie πνεῦμα (*pneuma*) znaczy „tchnienie, oddech” i „duch”, dlatego Justyn łączy je z nosem, który wraz z czołem tworzy na twarzy kształt krzyża."
+        },
+        {
+          "n": 2,
+          "lemma": "weksyle i trofea",
+          "text": "weksyl (*vexillum*) był sztandarem wojskowym zawieszonym na poprzeczce drzewca, a trofeum – palem z poprzeczną belką, na której zawieszano zdobytą broń; oba miały kształt krzyża."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 56",
+      "content": "Złym demonom nie wystarczyło, że przed objawieniem się Chrystusa rozgłosiły, iż Zeus miał owych tak zwanych synów. Kiedy bowiem Chrystus się objawił i zamieszkał wśród ludzi, a one dowiedziały się, w jaki sposób zapowiedzieli Go prorocy, i poznały, że wierzy się w Niego i oczekuje Go w każdym narodzie, znowu, jak już mówiliśmy, wysunęły innych: Szymona i Menandra z Samarii, którzy dokonywali czarów, wielu zwiedli i dotąd trzymają ich w błędzie. Jak już bowiem wspomnieliśmy, także u was, w królewskim mieście Rzymie, za cesarza Klaudiusza, przebywał ów Szymon. Tak bardzo zdumiał święty Senat i lud rzymski, że uznano go za boga i uczczono posągiem[^1], jak innych bogów czczonych u was. Dlatego prosimy, abyście święty Senat i wasz lud wzięli za współsędziów tej naszej prośby, aby ten, kto trzyma się jeszcze nauk tamtego, poznał prawdę i mógł uciec od błędu. A posąg, jeśli chcecie, zburzcie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "uczczono posągiem",
+          "text": "zob. wyżej, przypis 1 do rozdz. 26."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 57",
+      "content": "Złe demony nie zdołają nas przekonać, że nie nastąpi spalenie świata na karę dla bezbożnych, tak samo jak nie zdołały sprawić, by Chrystus, gdy przyszedł, pozostał w ukryciu. Mogą sprawić tylko to, że ci, którzy żyją nierozumnie, wychowali się w namiętnościach i złych obyczajach i szukają próżnej chwały, zabijają nas i nienawidzą. My zaś nie tylko ich nie nienawidzimy, ale, jak to widać, litujemy się nad nimi i chcemy ich przekonać, aby się nawrócili. Nie lękamy się bowiem śmierci, skoro wszyscy przyznają, że umrzeć trzeba na pewno, i skoro w tym porządku świata nie ma nic nowego, tylko wciąż to samo. Jeśli więc kogoś, kto w tym uczestniczy, choćby po roku ogarnia przesyt, niech zwróci się ku naszej nauce, aby trwać na zawsze wolnym od cierpień i od wszelkiej potrzeby. A jeśli nie wierzą i twierdzą, że po śmierci nie ma nic, lecz umierający przechodzą w stan bez czucia, to wyświadczają nam dobrodziejstwo, uwalniając nas od cierpień i potrzeb tego życia, sami zaś okazują się źli, nieprzyjaźni ludziom i chciwi próżnej chwały. Zabijają nas bowiem nie po to, aby nas uwolnić, lecz mordują nas, by pozbawić nas życia i przyjemności."
+    },
+    {
+      "title": "Rozdział 58",
+      "content": "Złe demony wysunęły też, jak już wspomnieliśmy, Marcjona z Pontu, który jeszcze teraz uczy, by wyprzeć się Boga, Stwórcy wszystkiego, co w niebie i na ziemi, i zapowiedzianego przez proroków Chrystusa, Jego Syna. Głosi zaś jakiegoś innego boga, obok Stwórcy wszechrzeczy, i podobnie innego syna. Ci, których przekonał – a jest ich wielu – wyśmiewają nas, jakby tylko on znał prawdę, choć na to, co mówią, nie mają żadnego dowodu. Porwani bezrozumnie jak jagnięta przez wilka, stają się łupem bezbożnych nauk i demonów. Tak zwane demony o nic innego bowiem nie zabiegają, jak tylko o to, by odciągnąć ludzi od Boga, który ich stworzył, i od Jego pierworodnego, Chrystusa. Tych, którzy nie potrafią wznieść się ponad ziemię, przygwoździły i wciąż przygważdżają do rzeczy ziemskich i dzieł rąk ludzkich. Tym zaś, którzy dążą do kontemplacji rzeczy Bożych, podstawiają nogę i wtrącają ich w bezbożność, jeśli nie mają oni trzeźwego myślenia oraz czystego i wolnego od namiętności życia."
+    },
+    {
+      "title": "Rozdział 59",
+      "content": "Abyście zaś się przekonali, że Platon od naszych nauczycieli – mamy na myśli Logos, który przemawiał przez proroków – przejął swoją naukę, że Bóg uczynił świat, przekształcając bezkształtną materię, posłuchajcie słów dosłownie wypowiedzianych przez Mojżesza. Był on, jak już wykazaliśmy, pierwszym prorokiem i starszym od pisarzy greckich. Przez niego Duch Prorocki, wskazując, jak na początku i z czego Bóg stworzył świat, powiedział tak: „Na początku Bóg uczynił niebo i ziemię. Ziemia zaś była niewidzialna i nieuporządkowana, i ciemność była nad otchłanią, a Duch Boży unosił się nad wodami. I rzekł Bóg: «Niech stanie się światło». I tak się stało” (Rdz 1, 1–3). Tak więc słowem Boga powstał cały świat z tego, co już istniało i o czym wcześniej powiedział Mojżesz. Tego nauczył się i Platon, i ci, którzy mówią to samo, i my; również wy możecie się o tym przekonać. Wiemy także, że to, co poeci nazywają Erebem, wcześniej opisał Mojżesz."
+    },
+    {
+      "title": "Rozdział 60",
+      "content": "Podobnie od Mojżesza wziął Platon także to, co w *Timajosie*, rozprawiając o naturze, mówi o Synu Bożym słowami: „Umieścił go we wszechświecie na kształt litery X[^1]” (por. Platon, *Timajos* 36 b–c). W pismach Mojżesza zapisano bowiem, że w czasie, gdy Izraelici wyszli z Egiptu i znaleźli się na pustyni, napadły na nich jadowite stworzenia: żmije, kobry i węże wszelkiego rodzaju, które zabijały lud. Wtedy Mojżesz z natchnienia i za sprawą Boga wziął brąz, sporządził figurę krzyża, ustawił ją przy świętym namiocie i powiedział do ludu: „Jeśli będziecie patrzeć na tę figurę i wierzyć, przez nią zostaniecie ocaleni” (por. Lb 21, 6–9). Zapisał też, że gdy tak się stało, węże wyginęły, i przekazał, że w ten sposób lud uniknął śmierci. Platon to przeczytał, lecz nie poznał dokładnie i nie zrozumiał, że była to figura krzyża; wziął ją za literę X i powiedział, że Moc, która jest po pierwszym Bogu, została umieszczona we wszechświecie na kształt litery X. A o trzecim mówi dlatego, że przeczytał, jak już wspomnieliśmy, słowa Mojżesza, iż nad wodami unosił się Duch Boży. Drugie miejsce daje bowiem Logosowi, który jest od Boga i o którym powiedział, że został umieszczony we wszechświecie na kształt litery X, a trzecie – Duchowi, o którym powiedziano, że unosił się nad wodą. Mówi bowiem: „A to, co trzecie, jest wokół trzeciego” (Platon, *List II* 312 e). Posłuchajcie także, jak Duch Prorocki zapowiedział przez Mojżesza, że nastąpi spalenie świata. Powiedział tak: „Zstąpi ogień wiecznie żywy i pochłonie wszystko aż do otchłani w dole” (por. Pwt 32, 22).\nTo nie my więc mamy te same poglądy co inni, lecz wszyscy inni mówią to, naśladując nasze. U nas można tego wysłuchać i tego się nauczyć od ludzi, którzy nie znają nawet kształtu liter, prostych i barbarzyńskich w mowie, lecz mądrych i wiernych umysłem, a niektórych nawet kalekich i pozbawionych wzroku. Można więc zrozumieć, że nie dokonało się to dzięki ludzkiej mądrości, lecz głosi się to mocą Bożą.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "na kształt litery X",
+          "text": "Platon użył czasownika χιάζειν (*chiazein*), „ułożyć na kształt litery χ (chi)”, mówiąc o duszy świata, której pasma przecinają się jak ta litera; Justyn widzi w tym zniekształconą wiadomość o krzyżu."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 61",
+      "content": "Wyjaśnimy teraz, w jaki sposób, odnowieni przez Chrystusa, poświęciliśmy się Bogu, aby nie wydawało się, że pomijając to, postępujemy w naszym wykładzie nieuczciwie. Ci, którzy dali się przekonać i wierzą, że to, czego uczymy i co mówimy, jest prawdą, i przyrzekają, że potrafią tak żyć, uczą się modlić i prosić Boga w poście o odpuszczenie dawniej popełnionych grzechów, a my modlimy się i pościmy razem z nimi. Potem prowadzimy ich tam, gdzie jest woda, i zostają odrodzeni tym samym sposobem odrodzenia, jakim my sami zostaliśmy odrodzeni. Przyjmują bowiem wtedy obmycie w wodzie w imię Boga, Ojca wszechrzeczy i Władcy, i Zbawiciela naszego, Jezusa Chrystusa, i Ducha Świętego. Chrystus powiedział przecież: „Jeśli się nie odrodzicie, nie wejdziecie do królestwa niebieskiego” (por. J 3, 3. 5). A że ci, którzy raz się urodzili, nie mogą ponownie wejść do łona swoich matek, jest dla wszystkich jasne. Przez proroka Izajasza, jak już wcześniej przytoczyliśmy, powiedziano też, w jaki sposób ci, którzy zgrzeszyli i nawracają się, uwolnią się od grzechów. Powiedziano tak: „Obmyjcie się, bądźcie czyści, usuńcie nieprawości ze swoich dusz, uczcie się dobrze czynić, wymierzcie sprawiedliwość sierocie i brońcie praw wdowy. Przyjdźcie i porozmawiajmy, mówi Pan. Choćby wasze grzechy były jak purpura, wybielę je jak wełnę, a choćby były jak szkarłat, wybielę je jak śnieg. Jeśli zaś mnie nie usłuchacie, pożre was miecz. Tak bowiem powiedziały usta Pana” (Iz 1, 16–20).\nUzasadnienie tego poznaliśmy od apostołów, a jest ono takie. Przy pierwszym narodzeniu przyszliśmy na świat bez naszej wiedzy, z konieczności, z wilgotnego nasienia, przez zjednoczenie się naszych rodziców, i wzrastaliśmy wśród złych obyczajów i przewrotnego sposobu życia. Abyśmy więc nie pozostali dziećmi konieczności i niewiedzy, lecz stali się dziećmi wolnego wyboru i poznania, i abyśmy otrzymali odpuszczenie grzechów, które wcześniej popełniliśmy, nad tym, kto postanowił się odrodzić i żałuje za swoje grzechy, wzywa się w wodzie imię Boga, Ojca wszechrzeczy i Władcy. Ten, kto prowadzi do obmycia tego, który ma zostać obmyty, wypowiada tylko to jedno miano. Nikt bowiem nie potrafi nazwać imieniem niewysłowionego Boga; a gdyby ktoś ośmielił się twierdzić, że On ma imię, ten popadł w szaleństwo, z którego nie ma ratunku. To obmycie nazywa się oświeceniem[^1], ponieważ ci, którzy się tego uczą, zostają oświeceni w umyśle. Oświecony zostaje obmyty również w imię Jezusa Chrystusa, ukrzyżowanego za Poncjusza Piłata, i w imię Ducha Świętego, który przez proroków zapowiedział wszystko, co dotyczy Jezusa.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "oświeceniem",
+          "text": "φωτισμός (*phōtismos*), „oświecenie”, było w starożytnym Kościele nazwą chrztu, a ochrzczonych nazywano „oświeconymi”."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 62",
+      "content": "Demony zaś, usłyszawszy o tym obmyciu zapowiedzianym przez proroka, sprawiły, że ci, którzy wchodzą do ich świątyń i mają do nich przystąpić, by składać libacje i palić ofiary, skrapiają się wodą. Sprawiają też, że przychodzący obmywają się całkowicie, zanim wejdą do świątyń, w których one mają swoje siedziby. Także to, że kapłani każą czcicielom zdejmować obuwie, gdy wchodzą do świątyń i do nich przystępują, demony naśladowały, dowiedziawszy się o tym, co spotkało wspomnianego proroka Mojżesza. W czasie bowiem, gdy Mojżesz otrzymał polecenie, by udać się do Egiptu i wyprowadzić stamtąd lud izraelski, pasł on w ziemi arabskiej owce swojego wuja ze strony matki[^1]. Wtedy nasz Chrystus przemówił do niego z krzewu w postaci ognia i powiedział: „Zdejmij swoje sandały, podejdź i słuchaj” (por. Wj 3, 5). On zdjął sandały, podszedł i usłyszał, że ma udać się do Egiptu i wyprowadzić stamtąd lud izraelski. Otrzymał też potężną moc od Chrystusa, który przemówił do niego w postaci ognia, poszedł i wyprowadził lud, dokonawszy rzeczy wielkich i godnych podziwu. Jeśli chcecie je poznać, dokładnie poznacie je z jego pism.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "swojego wuja ze strony matki",
+          "text": "według Księgi Wyjścia Mojżesz pasł owce swojego teścia Jetra; Justyn podaje tu inne pokrewieństwo, być może myląc tę historię z dziejami Jakuba, który pasł owce swojego wuja Labana."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 63",
+      "content": "Wszyscy zaś Żydzi jeszcze dziś nauczają, że to Bóg, który nie ma imienia, przemawiał do Mojżesza. Dlatego Duch Prorocki, karcąc ich przez wspomnianego już proroka Izajasza, jak przytoczyliśmy wcześniej, powiedział: „Wół zna swego nabywcę, a osioł żłób swego pana, Izrael zaś mnie nie zna, mój lud mnie nie rozumie” (Iz 1, 3). Również Jezus Chrystus, ponieważ Żydzi nie poznali, kim jest Ojciec, a kim Syn, tak samo ich karcił i powiedział: „Nikt nie poznał Ojca, tylko Syn, ani Syna, tylko Ojciec i ci, którym Syn objawi” (por. Mt 11, 27; Łk 10, 22). A Logos Boga jest Jego Synem, jak już powiedzieliśmy. Nazywa się Go też Aniołem i Posłańcem[^1], bo to On zwiastuje wszystko, co trzeba poznać, i jest posyłany, aby oznajmić to, co ma być zwiastowane. Sam nasz Pan powiedział: „Kto mnie słucha, słucha Tego, który mnie posłał” (por. Łk 10, 16; Mt 10, 40). Okaże się to jasne także z pism Mojżesza. Napisano w nich tak: „I przemówił do Mojżesza Anioł Boży w płomieniu ognia z krzewu, i rzekł: «Ja jestem Ten, który jest, Bóg Abrahama, Bóg Izaaka, Bóg Jakuba, Bóg twoich ojców. Zejdź do Egiptu i wyprowadź mój lud»” (por. Wj 3, 2–10). Jeśli chcecie poznać, co następuje dalej, możecie się tego dowiedzieć z tamtych pism, bo nie sposób tutaj wszystkiego przepisać. Te słowa przytoczyliśmy natomiast na dowód, że Jezus Chrystus jest Synem Boga i Jego Posłańcem. Wcześniej był Logosem i ukazywał się niekiedy w postaci ognia, niekiedy zaś w bezcielesnym obrazie. Teraz zaś z woli Boga stał się człowiekiem dla rodzaju ludzkiego i zgodził się wycierpieć wszystko, czego za sprawą demonów doznał od nierozumnych Żydów. Choć bowiem mają wyraźnie zapisane w księgach Mojżesza: „I przemówił Anioł Boży do Mojżesza w ogniu płomienia z krzewu, i rzekł: «Ja jestem Ten, który jest, Bóg Abrahama, Bóg Izaaka i Bóg Jakuba»” (por. Wj 3, 2. 6. 14), twierdzą, że te słowa wypowiedział Ojciec i Stwórca wszechrzeczy. Dlatego też Duch Prorocki, karcąc ich, powiedział: „Izrael zaś mnie nie zna, mój lud mnie nie rozumie” (Iz 1, 3). I znowu Jezus, jak pokazaliśmy, przebywając wśród nich, powiedział: „Nikt nie poznał Ojca, tylko Syn, ani Syna, tylko Ojciec i ci, którym Syn objawi” (por. Mt 11, 27). Żydzi zatem, którzy zawsze uważali, że do Mojżesza przemawiał Ojciec wszechrzeczy, podczas gdy przemawiał do niego Syn Boży, nazywany też Aniołem i Posłańcem, słusznie zostają skarceni i przez Ducha Prorockiego, i przez samego Chrystusa jako ci, którzy nie poznali ani Ojca, ani Syna. Ci bowiem, którzy twierdzą, że Syn jest Ojcem, dowodzą tym samym, że ani nie znają Ojca, ani nie wiedzą, że Ojciec wszechrzeczy ma Syna. On zaś, będąc Logosem i pierworodnym Boga, jest także Bogiem. Dawniej ukazywał się Mojżeszowi i innym prorokom w postaci ognia i w bezcielesnym obrazie. Teraz zaś, za czasów waszego panowania, jak już powiedzieliśmy, stał się człowiekiem z dziewicy według zamysłu Ojca, dla zbawienia tych, którzy w Niego wierzą, i zgodził się na wzgardę i cierpienie, aby umarłszy i zmartwychwstawszy, zwyciężyć śmierć. Słowa zaś wypowiedziane do Mojżesza z krzewu: „Ja jestem Ten, który jest, Bóg Abrahama i Bóg Izaaka, i Bóg Jakuba, i Bóg twoich ojców” (por. Wj 3, 6. 14–15), wskazują, że tamci, choć umarli, nadal istnieją i należą do samego Chrystusa. Oni bowiem jako pierwsi spośród wszystkich ludzi oddali się szukaniu Boga: Abraham, ojciec Izaaka, i Izaak, ojciec Jakuba, jak to opisał również Mojżesz.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Aniołem i Posłańcem",
+          "text": "grecki ἄγγελος (*angelos*) znaczy „wysłannik”, „zwiastun”, a ἀπόστολος (*apostolos*) „posłany”; Justyn wyprowadza oba tytuły Chrystusa z czasowników „zwiastować” i „posyłać”."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 64",
+      "content": "Z tego, co powiedzieliśmy wcześniej, możecie też zrozumieć, że to demony sprawiły, iż przy źródłach wód stawia się posąg tak zwanej Kore[^1], a mówiąc, że jest ona córką Zeusa, naśladowały to, co zostało powiedziane przez Mojżesza. Mojżesz bowiem powiedział, jak przytoczyliśmy wcześniej: „Na początku Bóg uczynił niebo i ziemię. Ziemia zaś była niewidzialna i nieuporządkowana, a Duch Boży unosił się nad wodami” (Rdz 1, 1–2). Na podobieństwo więc Ducha Bożego, o którym powiedziano, że unosił się nad wodą, ogłosiły Kore córką Zeusa. W podobnie przewrotny sposób ogłosiły córką Zeusa Atenę, i to nie zrodzoną ze związku. Ponieważ wiedziały, że Bóg zamyślił świat i stworzył go przez Logos, nazwały Atenę jakby pierwszą myślą. Uważamy za rzecz najśmieszniejszą przedstawiać obraz myśli w postaci kobiety. Podobnie i innych tak zwanych synów Zeusa obnażają ich własne czyny.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Kore",
+          "text": "„Dziewczyna”, przydomek Persefony, córki Zeusa i Demeter, czczonej m.in. przy źródłach."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 65",
+      "content": "My zaś, gdy w ten sposób obmyjemy tego, kto uwierzył i przyjął naszą naukę, prowadzimy go do tych, których nazywamy braćmi, tam gdzie są zgromadzeni. Zanoszą oni gorliwie wspólne modlitwy za siebie, za tego, który został oświecony, i za wszystkich innych na całym świecie, abyśmy – skoro poznaliśmy prawdę – zostali uznani za godnych tego, by także w czynach okazać się dobrymi obywatelami i strażnikami przykazań, i tak dostąpić wiecznego zbawienia. Po skończonych modlitwach pozdrawiamy się nawzajem pocałunkiem. Następnie przynosi się przewodniczącemu braci chleb i kielich z wodą i rozcieńczonym winem. On zaś, wziąwszy je, zanosi chwałę i uwielbienie Ojcu wszechrzeczy przez imię Syna i Ducha Świętego i długo składa dziękczynienie[^1] za to, że On uznał nas za godnych tych darów. Gdy zakończy modlitwy i dziękczynienie, cały obecny lud odpowiada aklamacją: „Amen”. Słowo „Amen” znaczy po hebrajsku „niech się stanie”. A gdy przewodniczący złoży dziękczynienie i cały lud odpowie aklamacją, ci, których nazywamy u nas diakonami, dają każdemu z obecnych do spożycia chleb oraz wino z wodą, nad którymi złożono dziękczynienie, i zanoszą je nieobecnym.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "dziękczynienie",
+          "text": "po grecku εὐχαριστία (*eucharistia*); tym samym słowem Justyn nazywa w rozdz. 66 pokarm, nad którym złożono dziękczynienie: Eucharystię."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 66",
+      "content": "Ten pokarm nazywa się u nas Eucharystią. Nikomu nie wolno w nim uczestniczyć, jak tylko temu, kto wierzy, że prawdą jest to, czego nauczamy, kto przyjął obmycie na odpuszczenie grzechów i odrodzenie i kto żyje tak, jak przekazał Chrystus. Nie przyjmujemy go bowiem jako zwykłego chleba ani zwykłego napoju. Ale jak Jezus Chrystus, nasz Zbawiciel, wcielony przez Logos Boży, miał ciało i krew dla naszego zbawienia, tak też – jak zostaliśmy pouczeni – pokarm, nad którym przez modlitwę ze słowem pochodzącym od Niego złożono dziękczynienie i którym przez przemianę karmi się nasza krew i ciało, jest Ciałem i Krwią tego wcielonego Jezusa. Apostołowie bowiem w spisanych przez siebie wspomnieniach[^1], które nazywają się Ewangeliami, przekazali, że tak im polecono: Jezus wziął chleb, złożył dziękczynienie i powiedział: „To czyńcie na moją pamiątkę; to jest Ciało moje”. Tak samo wziął kielich, złożył dziękczynienie i powiedział: „To jest Krew moja” (por. Łk 22, 19–20; 1 Kor 11, 24–25; Mt 26, 26–28). I tylko im dał w tym udział. Naśladując to, złe demony przekazały, że ma się to dziać także w misteriach Mitry. Wiecie bowiem albo możecie się dowiedzieć, że podczas obrzędów wtajemniczenia kładzie się chleb i kielich wody, wypowiadając przy tym pewne formuły.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "wspomnieniach",
+          "text": "Justyn nazywa Ewangelie „wspomnieniami apostołów”, podobnie jak Ksenofont zatytułował swoje wspomnienia o Sokratesie; tak też nazywa je w rozdz. 67."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 67",
+      "content": "Odtąd zaś zawsze przypominamy sobie nawzajem o tych sprawach. Ci z nas, którzy mają dostatek, wspierają wszystkich potrzebujących, i zawsze trzymamy się razem. Za wszystko, co spożywamy, błogosławimy Stwórcę wszechrzeczy przez Jego Syna, Jezusa Chrystusa, i przez Ducha Świętego. W dniu zwanym dniem Słońca[^1] odbywa się zgromadzenie w jednym miejscu wszystkich, którzy mieszkają w miastach lub na wsi. Czyta się wspomnienia apostołów lub pisma proroków, jak długo czas pozwala. Potem, gdy lektor skończy, przewodniczący w przemówieniu napomina i zachęca do naśladowania tych pięknych wzorów. Następnie wszyscy razem powstajemy i zanosimy modlitwy. A gdy skończymy modlitwę, jak już powiedzieliśmy, przynosi się chleb, wino i wodę. Przewodniczący zanosi również modlitwy i dziękczynienia, ile tylko ma sił, a lud odpowiada aklamacją: „Amen”. Potem każdemu rozdaje się dary, nad którymi złożono dziękczynienie, i każdy je spożywa, nieobecnym zaś posyła się je przez diakonów. Ci zaś, którzy są zamożni i chcą coś dać, dają, ile kto chce, według własnego uznania. To, co się zbierze, składa się u przewodniczącego, a on wspiera sieroty i wdowy, tych, którzy są w potrzebie z powodu choroby lub z innej przyczyny, uwięzionych i przybyszów z daleka. Krótko mówiąc, opiekuje się wszystkimi, którzy są w potrzebie. W dniu Słońca zaś wszyscy razem się gromadzimy, ponieważ jest to dzień pierwszy, w którym Bóg, przemieniwszy ciemność i materię, stworzył świat, i w tym samym dniu Jezus Chrystus, nasz Zbawiciel, zmartwychwstał. Ukrzyżowano Go bowiem w dniu poprzedzającym dzień Kronosa, a w dniu następującym po dniu Kronosa, który jest dniem Słońca, ukazał się swoim apostołom i uczniom i nauczył ich tego, co również wam przedłożyliśmy do rozważenia.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "dniem Słońca",
+          "text": "rzymska nazwa niedzieli; dzień Kronosa (u Rzymian Saturna) to sobota, a dzień przed nim – piątek."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 68",
+      "content": "Jeśli uznacie, że jest to zgodne z rozumem i prawdą, uszanujcie to. Jeśli zaś wyda się wam niedorzecznością, zlekceważcie to jak brednie, ale nie skazujcie na śmierć jak wrogów tych, którzy nie wyrządzają nikomu krzywdy. Zapowiadamy wam bowiem, że nie unikniecie przyszłego sądu Bożego, jeśli będziecie trwać w niesprawiedliwości. My zaś będziemy wołać: „Niech się stanie to, co miłe Bogu!”. Z listu największego i najdostojniejszego cesarza Hadriana, waszego ojca, moglibyśmy wprawdzie domagać się od was, abyście nakazali prowadzić sądy tak, jak prosiliśmy. Nie prosimy jednak dlatego, że tak rozstrzygnął Hadrian, lecz skierowaliśmy do was to wystąpienie i wyjaśnienie, ponieważ wiemy, że prosimy o rzecz słuszną. Dołączyliśmy też odpis listu Hadriana, abyście i stąd się przekonali, że mówimy prawdę. A oto ten odpis.\n*Do Minucjusza Fundanusa[^1].*\nOtrzymałem list, który napisał do mnie Sereniusz Granianus, mąż najznakomitszy, twój poprzednik. Uważam więc, że nie należy pozostawiać tej sprawy bez zbadania, aby ludzie nie byli niepokojeni i aby donosiciele nie mieli sposobności do nadużyć. Jeśli zatem mieszkańcy prowincji potrafią jasno poprzeć tę swoją prośbę przeciw chrześcijanom, tak by mogli odpowiadać także przed trybunałem, niech tylko na tę drogę wkraczają, a nie posługują się prośbami ani samymi okrzykami. O wiele bardziej bowiem wypada, jeśli ktoś chce wnieść oskarżenie, abyś ty sprawę rozpoznał. Jeśli więc ktoś oskarża i wykazuje, że postępują w czymś wbrew prawu, orzekaj stosownie do wagi przestępstwa. Ale, na Heraklesa, jeśli ktoś wysuwa to dla oszczerstwa, osądź go według ciężaru tej niegodziwości i zatroszcz się o to, by go ukarać.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Minucjusza Fundanusa",
+          "text": "prokonsula Azji około 124/125 r., następcy Sereniusza Granianusa. Grecki tekst reskryptu Hadriana pochodzi z przekładu Euzebiusza, który przytoczył go w *Historii kościelnej*."
+        }
+      ]
+    }
+  ]
+}

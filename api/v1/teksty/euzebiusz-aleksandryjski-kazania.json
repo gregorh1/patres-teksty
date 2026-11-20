@@ -1,0 +1,84 @@
+{
+  "formatVersion": 2,
+  "id": "euzebiusz-aleksandryjski-kazania",
+  "title": "Kazanie o dniu Pańskim",
+  "titleOriginal": "Λόγος περὶ τῆς ἡμέρας κυριακῆς",
+  "author": "Euzebiusz Aleksandryjski",
+  "authorOriginal": "Εὐσέβιος Ἀλεξανδρείας",
+  "era": "VI w.",
+  "yearWritten": "V–VI w.",
+  "category": "patrystyka",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "J. W. Janus, B. Eusebii episcopi vulgo Alexandrini oratio de die dominico, Leipzig 1720; wersja cyfrowa: Patristic Text Archive (CC BY 4.0)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 5 października 2026. Przekład z greki (wyd. Patristic Text Archive, wersja z wydania J. W. Janusa, Leipzig 1720) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Krótkie greckie kazanie ze zbioru homilii noszącego imię Euzebiusza Aleksandryjskiego; autor i czas powstania zbioru są niepewne, zwykle umieszcza się go w V lub VI wieku. Ma postać rozmowy: po niedzielnej liturgii niejaki Aleksander pyta biskupa Euzebiusza, dlaczego w dniu Pańskim trzeba powstrzymać się od pracy. Biskup odpowiada, że to pamiątka Pana, który w tym dniu zaczął stwarzać świat i zmartwychwstał, wzywa do udziału w liturgii i godnego przyjmowania Komunii, a gani tańce, widowiska i procesy w niedzielę oraz odbieranie odpoczynku sługom i najemnikom.",
+  "structureLabel": "6 paragrafów",
+  "structureLabelEn": "6 sections",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "To krótkie kazanie należy do zbioru homilii noszącego imię Euzebiusza Aleksandryjskiego. Autor i czas powstania zbioru są niepewne; zwykle umieszcza się go w V lub VI wieku. Kazanie ma postać rozmowy: po zakończeniu niedzielnej liturgii niejaki Aleksander pyta biskupa Euzebiusza, dlaczego w dniu Pańskim trzeba powstrzymać się od pracy i jaki z tego pożytek.\nBiskup odpowiada, że dzień Pański jest pamiątką Pana, który w nim zaczął stwarzać świat, zmartwychwstał i polecił sprawować święte Tajemnice. Sześć dni Bóg dał do pracy, a jeden na modlitwę, odpoczynek i pokutę. Kaznodzieja wzywa, by rano iść do kościoła, wyznać grzechy, nie wychodzić przed rozesłaniem jak Judasz i przystępować do Komunii z czystym sumieniem. Ostro przeciwstawia to, co wierni widzą w kościele, tańcom i widowiskom w teatrach; gani też procesy w dniu Pańskim i odbieranie odpoczynku sługom i najemnikom. Kończy słowami psalmu: „To jest dzień, który uczynił Pan”.\nW Liturgii Godzin, w lekcjonarzu dwuletnim, czyta się fragmenty kazania (1. 3. 6) w XXIX Niedzielę zwykłą (rok I).\nPodstawą przekładu jest grecki tekst z Patristic Text Archive, oparty na wydaniu J. W. Janusa (Lipsk 1720). Nagłówki z numerami to paragrafy tego tekstu (1–6). Cytaty biblijne przełożono z greki kaznodziei, który Stary Testament czytał w Septuagincie, więc brzmią czasem inaczej niż w polskich wydaniach Biblii; odsyłacze są według Biblii Tysiąclecia.\nTo nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Paragraf 1",
+      "content": "Po rozesłaniu zgromadzenia, w święty dzień Pański, gdy błogosławiony biskup Euzebiusz[^1] siedział, podszedł do niego Aleksander i powiedział: Proszę cię, panie mój, dlaczego musimy święcić dzień Pański i nie pracować, i jaki mamy z tego zysk, że nie pracujemy? A błogosławiony zaczął mówić: Posłuchaj, dziecko, a powiem ci, dlaczego zostało nam przekazane, abyśmy święcili dzień Pański i nie pracowali. Kiedy Pan przekazywał uczniom Tajemnicę, „wziął chleb, pobłogosławił, połamał i dał swoim uczniom, mówiąc: «Bierzcie, jedzcie, to jest moje Ciało, które za was jest łamane na odpuszczenie grzechów». Podobnie dał im też kielich, mówiąc: «Pijcie z niego wszyscy, to jest moja Krew Nowego Przymierza, która za was i za wielu jest wylewana na odpuszczenie grzechów. To czyńcie na moją pamiątkę»” (por. Mt 26, 26–28; Łk 22, 19–20; 1 Kor 11, 24–25). Święty dzień Pański jest więc pamiątką Pana. Dlatego właśnie nazwano go Pańskim – jako pana wszystkich dni[^2]. Przed męką Pańską nie nazywano go bowiem dniem Pańskim, lecz pierwszym dniem. W tym dniu Pan zapoczątkował stworzenie świata i w tym samym dniu obdarzył świat pierwocinami zmartwychwstania; w tym dniu, jak powiedzieliśmy, polecił też sprawować święte Tajemnice. Ten dzień stał się więc dla nas początkiem wszelkiego dobra: początkiem stworzenia świata, początkiem zmartwychwstania, początkiem tygodnia. A skoro ma trzy początki, wskazuje na Początek, którym jest Trójca Przenajświętsza.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "błogosławiony biskup Euzebiusz",
+          "text": "kazanie należy do zbioru homilii noszącego imię Euzebiusza Aleksandryjskiego; autor i czas powstania zbioru są niepewne (zwykle V–VI w.), a rama rozmowy biskupa z Aleksandrem jest literackim sposobem podania nauki."
+        },
+        {
+          "n": 2,
+          "lemma": "jako pana wszystkich dni",
+          "text": "gra słów: niedziela to po grecku κυριακή *kyriakē* („Pańska”), a autor łączy tę nazwę ze słowem κυρία *kyria*, „pani, władczyni”: dzień Pański jest „panem dni”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 2",
+      "content": "Tydzień ma siedem dni: sześć z nich dał nam Bóg do pracy, a jeden dał nam na modlitwę i odpoczynek, na uwolnienie od zła, a także po to, abyśmy – jeśli w ciągu sześciu dni popełniliśmy grzechy – w dniu Pańskim przebłagali za nie Boga. Wstań więc rano i idź do Bożego kościoła, przystąp do Władcy, wyznaj Mu swoje grzechy, czyń pokutę w modlitwie i ze skruszonym sercem, pozostań na boskiej i świętej liturgii, dopełnij swojej modlitwy i w żadnym razie nie wychodź przed rozesłaniem[^1]. Patrz, jak twój Władca jest łamany i rozdzielany, a jednak się nie wyczerpuje. Jeśli masz czyste sumienie, przystąp i przyjmij Komunię Ciała i Krwi Pańskiej. Jeśli jednak sumienie oskarża cię o złe i niegodziwe czyny, powstrzymaj się od Komunii, dopóki nie poprawisz się przez pokutę, ale pozostań na modlitwie i nie wychodź z kościoła, dopóki nie zostaniesz rozesłany. Pamiętaj o Judaszu zdrajcy. Początkiem jego zguby było to, że nie pozostał na modlitwie razem ze wszystkimi. Wziąwszy bowiem chleb, wyszedł pierwszy ze wszystkich i zaraz wszedł w niego Szatan, a on pośpieszył, by wydać Pana (por. J 13, 27. 30). Jeśli więc wychodzisz przed rozesłaniem, stajesz się naśladowcą Judasza. Czyż z powodu krótkiej chwili masz zostać potępiony razem z Judaszem? Nic ci nie zaszkodzi, że zostaniesz. W kościele nie ma śniegu ani ognia, ani żadnej innej kaźni; potrzeba tylko cierpliwości na jedną chwilę, a twoja modlitwa jest dopełniona.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "przed rozesłaniem",
+          "text": "rozesłanie to uroczyste zakończenie liturgii, po którym wierni rozchodzą się do domów."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 3",
+      "content": "Dzień Pański święcimy nie dla czego innego, jak tylko po to, by powstrzymać się od pracy i oddać się modlitwie. Jeśli zaś powstrzymujesz się od pracy, a do kościoła nie przychodzisz, niczego nie zyskałeś, przeciwnie – niemało sobie zaszkodziłeś. Wielu czeka na niedzielę, ale nie wszyscy w tym samym celu. Bojący się Boga czekają na dzień Pański, aby zanosić Bogu modlitwę i zakosztować czcigodnego Ciała i Krwi; leniwi zaś i niedbali czekają na niedzielę, aby wolni od pracy oddawać się złu. A że nie kłamię, świadczą o tym fakty. Wyjdź na ulicę w jakikolwiek inny dzień, a niczego takiego nie znajdziesz. Wyjdź w dzień Pański, a znajdziesz jednych grających na kitarze, innych klaszczących i tańczących, innych, którzy siedzą, drwią z bliźniego i obrzucają go obelgami, innych mocujących się, jeszcze innych bijących się nawzajem, innych, którzy porozumiewają się skinieniami w złym zamiarze; a gdzie tylko jest kitara i taniec, tam wszyscy biegną. Herold wzywa do kościoła, a wszyscy wymawiają się ociężałością i słabością. Rozlega się dźwięk kitary albo aulosu czy rytm tańca – i wszyscy jak na skrzydłach zjawiają się tam pierwsi. Co oglądają ci, którzy przychodzą do kościoła? Ja ci powiem: Władcę Chrystusa, który spoczywa na świętym stole; śpiewany tam hymn serafinów „Trzykroć Święty”; obecność i zstąpienie Ducha Świętego; proroka i króla Dawida, którego pieśni rozbrzmiewają; błogosławionego apostoła Pawła, który swoją naukę wlewa w uszy wszystkich; hymn aniołów, nieustanne Alleluja; słowa Ewangelii, przykazania Pana; napomnienia i zachęty świętych biskupów i prezbiterów – wszystko duchowe, wszystko niebieskie, wszystko przynoszące zbawienie i królestwo. To słyszy, to ogląda ten, kto przychodzi do kościoła. A co oglądają ci, którzy biegną do teatrów? Kobiety uprawiające nierząd, diabelskie piosenki, głosy pełne bezwstydu i rozwiązłości, kobiety tańczące, a raczej opętane. Bo cóż robi tancerka? Nic innego, jak tylko z własnej woli oddaje się w moc demona. Podobnie i kitarzysta, niczym jakiś demon, zmaga się z kawałkiem drewna. Wszystkie te widowiska teatralne są demoniczne, wszystkie prowadzą do zguby, wszystkie są wymysłem demonów. Dlatego i zapłata za nie jest zła. Taka była uczta Heroda: weszła Herodiada[^1], zatańczyła, ścięła głowę Jana Chrzciciela i odziedziczyła podziemne otchłanie Hadesu. Ci więc, którzy kochają jej przewrotny taniec, dzielą z nią los i potępienie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Herodiada",
+          "text": "w Ewangeliach (Mt 14, 6; Mk 6, 22) przed Herodem tańczy córka Herodiady, w części rękopisów Ewangelii Marka również nazwana Herodiadą; autor nazywa tancerkę tym imieniem."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 4",
+      "content": "Poprzestań więc, umiłowany, na tym, że przez sześć dni zajmujesz się sprawami doczesnymi, a w dniu Pańskim zaprzestań złych czynów. Znam wielu, którzy wiodą ze sobą spory i kłócą się, a mówią: Przyjdzie niedziela, to będziemy się procesować. Nieszczęsny nędzniku! W dniu Pańskim nakazano ci się modlić – czy także urządzać sądy? A jednak przychodzi niedziela i ten, kto ma proces, przez całą noc obmyśla coś przeciw swemu bliźniemu, a gdy tylko zaświta, zbroi się przeciw niemu. U wielu zakorzenił się taki zwyczaj, że gdy wyjdą z kościoła, zasiadają na zewnątrz – a często pierwszy robi to prezbiter – i wytaczają jedni przeciw drugim swoje sprawy, kłótnie, zniewagi, obelgi i wszystko, co tego rodzaju, a nawet rzeczy jeszcze gorsze. Potem znów wchodzą do kościoła i patrzą na siebie spode łba, zgrzytając zębami jak dzikie zwierzęta. Biada prezbiterowi, który wszczyna takie rzeczy albo sądzi w dniu Pańskim, a nie oddaje Panu modlitw o wyznaczonej godzinie. Jeśli zaś ktoś ze świeckich skosztuje czegoś przed rozesłaniem[^1], podlega wielkiemu sądowi i karze. A jeśli po skosztowaniu przystąpi do Komunii świętych Tajemnic, ma swój udział z Judaszem zdrajcą. Znam wielu, którzy w dniu świętej Paschy jedli, a potem przystępowali do Komunii. Biada ich duszy, zwłaszcza jeśli są w wieku dojrzałym, bo zamiast zmyć grzechy, jeszcze bardziej się nimi obciążają. Ale i ten, kto jest świadom swoich złych czynów, a przystępuje do Komunii, zanim obmyje je pokutą, podlega temu samemu potępieniu. Im bowiem większy dzień, tym większy grzech. Ci zaś, którzy są bez zarzutu, powinni wytrwać do rozesłania i tak przystępować do Komunii. Biada tym, którzy w dniu Pańskim grają na kitarze albo tańczą, procesują się albo sądzą, pracują, przysięgają albo każą przysięgać, bo zostaną skazani na ogień nieugaszony, i podzielą los obłudników (por. Mk 9, 43; Mt 24, 51). Ten dzień został nam bowiem dany na modlitwę i uwolnienie od zła, na pokutę i zbawienie, na odpoczynek najemników i sług.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "skosztuje czegoś przed rozesłaniem",
+          "text": "chodzi o post przed Komunią: kto miał ją przyjąć, przystępował do niej na czczo, a autor żąda, by nikt ze świeckich nie jadł przed końcem liturgii."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 5",
+      "content": "„To jest bowiem dzień, który uczynił Pan: radujmy się i weselmy się w nim” (Ps 118, 24). Weselmy się jednak nie zamroczeni obżarstwem i pijaństwem (por. Łk 21, 34), lecz znajdując radość w rozważaniu Bożych Pism. Bóg dał nam ten dzień, w którym zaczął stwarzać świat i w którym zniszczył władzę śmierci, i nazwał go dniem Pańskim, abyśmy choćby przez szacunek dla samej nazwy tego dnia zachowywali przykazania Pana. Przychodzi do twojego domu najemnik i najmuje się do pracy u ciebie. Przez sześć dni nie śmie podnieść głowy i spojrzeć na słońce, skąd wschodzi i dokąd zmierza, lecz harując przy twojej robocie, ten nieszczęśnik ze łzami wyniszcza się w pocie i znoju. W żaden sposób nie wolno mu ani podnieść głowy, ani odpocząć, jak powiedzieliśmy; czeka tylko na niedzielę, aby choć otrząsnąć kurz ze swego ciała – a ty często mu na to nie pozwalasz. Jakąż więc będziesz miał obronę, powiedz mi? Są też tacy, którzy niby dla dobrego uczynku mówią w dniu Pańskim: Chodźcie, pomóżmy dziś ubogim w ich pracach. A nie wiedzą, że właśnie tym, czym chcą czynić dobro, jeszcze bardziej grzeszą. Chcesz pomóc ubogim? Nie kradnij Bogu Jego dnia, lecz ofiaruj ubogim swoją pracę w te dni, które otrzymałeś do pracy, gdy masz wykonywać własne zajęcia. Wtedy pomagaj ubogim. Ty zaś wtedy, gdy twoi słudzy, twoi najemnicy i twoje woły powinni odpoczywać, odbierasz im odpoczynek i dajesz go ubogim. Bóg wie, czyj to trud. Nie przekraczaj przykazania Pana, nie kradnij Jego dnia, nie odbieraj sługom i najemnikom odpoczynku, nie odłączaj się od modlitwy, nie odchodź od Kościoła. Nic bowiem nie przewyższa Kościoła: jest wyższy niż niebo, jaśniejszy niż słońce, bardziej świetlisty niż księżyc i gwiazdy, cenniejszy niż cały świat. Znam wielu, którzy przez cały tydzień nie przychodzą do kościoła, a często nie przychodzą wcale. A gdy z powodu ich złych czynów spotka ich jakieś nieszczęście, obwiniają Boga, a nie siebie, i mówią: Dlaczego Bóg pozwolił, żeby to się stało? Nie wiedzą zaś, że o ile oni oddalają się od kościoła, o tyle i Bóg oddala się od nich, jak mówi prorok: „Ci, którzy oddalają się od Ciebie, zginą” (Ps 73, 27)."
+    },
+    {
+      "title": "Paragraf 6",
+      "content": "Może to wystarczy, umiłowani, aby wielu napomnieć i wzbudzić w nich bojaźń. Jeśli bowiem to nie wystarcza i nie przekonuje słuchających, to nie posłuchają też niczego więcej. Mówi się bowiem: „Mądremu człowiekowi wystarczy jedno słowo, a głupiemu choćbyś tłumaczył, nie przekonasz jego serca aż do śmierci”. Chcesz, żeby nie spotkało cię nic złego? Nie znieważaj dnia Pańskiego, odstąp od złych czynów, oddaj się modlitwie, powstrzymaj usta od nieprzyzwoitej mowy, gromadź się z pobożnymi ludźmi i razem z nimi dziękuj Bogu, zanoś Mu chwałę. Ten dzień bowiem – jak to już wiele razy powiedziano – został ci dany na modlitwę i odpoczynek. „To jest więc dzień, który uczynił Pan: radujmy się i weselmy się w nim” (Ps 118, 24), i oddajmy chwałę Temu, który w nim zmartwychwstał, z Ojcem i Duchem Świętym, teraz i zawsze, i na wieki wieków. Amen."
+    }
+  ]
+}

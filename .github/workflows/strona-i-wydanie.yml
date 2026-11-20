@@ -1,0 +1,81 @@
+# Builds the project's site (GitHub Pages) from main and, when the texts
+# change, a release with the zip archives. The release's tag holds the date
+# and contentVersion of api/v1/teksty.json, so a push that leaves the texts
+# as they are publishes only the site.
+name: Strona i wydanie
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: strona-i-wydanie
+  cancel-in-progress: false
+
+jobs:
+  zbuduj:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Pliki zgodne z api/v1
+        run: python3 narzedzia/zbuduj.py --sprawdz
+
+      - name: Testy
+        run: python3 -m unittest discover -s narzedzia -v
+
+      - name: Strona i archiwa
+        run: python3 narzedzia/zbuduj.py --wydanie wydanie
+
+      - name: EPUBCheck
+        run: |
+          curl -fsSLo "$RUNNER_TEMP/epubcheck.zip" https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip
+          echo "33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c  $RUNNER_TEMP/epubcheck.zip" | sha256sum -c -
+          unzip -q "$RUNNER_TEMP/epubcheck.zip" -d "$RUNNER_TEMP"
+          ls wydanie/strona/epub/*.epub | xargs -P 4 -n 1 java -jar "$RUNNER_TEMP/epubcheck-5.4.0/epubcheck.jar" -e
+
+      - name: Wydanie
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          tag=$(python3 narzedzia/zbuduj.py --tag)
+          if gh release view "$tag" > /dev/null 2>&1; then
+            echo "Wydanie $tag już istnieje."
+            exit 0
+          fi
+          previous=$(gh release list --limit 1 --json tagName --jq '.[0].tagName // ""')
+          if [ -n "$previous" ]; then
+            git show "$previous:api/v1/teksty.json" > "$RUNNER_TEMP/poprzednie.json"
+            python3 narzedzia/zbuduj.py --notatki "$RUNNER_TEMP/poprzednie.json" > "$RUNNER_TEMP/notatki.md"
+          else
+            python3 narzedzia/zbuduj.py --notatki > "$RUNNER_TEMP/notatki.md"
+          fi
+          gh release create "$tag" wydanie/archiwa/*.zip --target "$GITHUB_SHA" \
+            --title "$(python3 narzedzia/zbuduj.py --tytul)" --notes-file "$RUNNER_TEMP/notatki.md"
+
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        with:
+          path: wydanie/strona
+
+  strona:
+    needs: zbuduj
+    runs-on: ubuntu-24.04
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

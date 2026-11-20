@@ -1,0 +1,423 @@
+{
+  "formatVersion": 2,
+  "id": "klemens-aleksandryjski-ktory-bogacz-moze-byc-zbawiony",
+  "title": "Który bogacz może być zbawiony?",
+  "titleOriginal": "Τίς ὁ σῳζόμενος πλούσιος",
+  "author": "Klemens Aleksandryjski",
+  "authorOriginal": "Κλήμης ὁ Ἀλεξανδρεύς",
+  "era": "II–III w.",
+  "yearWritten": "ok. 200",
+  "category": "patrystyka",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "O. Stählin, Clemens Alexandrinus III (GCS 17), Leipzig 1909, s. 159–191; wersja cyfrowa: OpenGreekAndLatin (First1KGreek) (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 20 października 2026. Przekład z greki (wyd. O. Stählin, Clemens Alexandrinus III (GCS 17), Leipzig 1909, s. 159–191 (tekst cyfrowy First1KGreek)) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Traktat w formie homilii, napisany przez Klemensa Aleksandryjskiego prawdopodobnie w Aleksandrii około 200 roku dla zamożnych chrześcijan, którym słowa Ewangelii o bogaczu i uchu igielnym odbierały nadzieję. Wykładając opowiadanie o bogatym młodzieńcu (Mk 10, 17–31), Klemens dowodzi, że Chrystus każe wyzbyć się namiętności, nie majątku, bo bogactwo jest narzędziem, którym można się dobrze posłużyć. Mówi też o dwóch największych przykazaniach, o miłosiernym Samarytaninie, w którym widzi Chrystusa, o jałmużnie i o nawróceniu po chrzcie pod okiem „człowieka Bożego”. Kończy się opowieścią o apostole Janie i młodym zbójcy, którą przekazuje także Euzebiusz.",
+  "structureLabel": "42 rozdziały",
+  "structureLabelEn": "42 chapters",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "Klemens Aleksandryjski, chrześcijański nauczyciel w Aleksandrii, zmarły przed około 215 rokiem, napisał *Który bogacz może być zbawiony?* prawdopodobnie w Aleksandrii około 200 roku. To traktat w formie homilii, bez imiennego adresata. Klemens zwraca się do zamożnych chrześcijan. Nie schlebia im, jak robią to pochlebcy bogaczy, ale też nie pozwala im wpaść w rozpacz, do której doprowadzają ich słowa Ewangelii o bogaczu i uchu igielnym. Chce pokazać, w jaki sposób bogaty człowiek może osiągnąć zbawienie.\nWe wstępie (rozdz. 1–3) Klemens krytykuje pochlebców bogaczy i wskazuje źródła rozpaczy bogatych. Zbawienie porównuje do zawodów sportowych, w których Słowo jest trenerem, a Chrystus przewodniczącym zawodów. W rozdz. 4 przytacza opowiadanie o bogatym młodzieńcu z Ewangelii według Marka (Mk 10, 17–31) we własnej wersji tekstu i zapowiada, że trzeba je rozumieć duchowo. Młodzieniec wypełnił Prawo, lecz brakuje mu „jednego”: życia, które daje tylko Syn (rozdz. 5–10). Polecenie, by sprzedać mienie, oznacza według Klemensa wyzbycie się namiętności, nie majątku. Bogactwo jest narzędziem i rzeczą obojętną, a Klemens przeciwstawia prawdziwego i fałszywego bogacza oraz prawdziwego i fałszywego ubogiego (rozdz. 11–20). Następnie wykłada słowa o tym, że co niemożliwe u ludzi, możliwe jest u Boga, i słowa o opuszczeniu bliskich i nienawiści do nich. Opisuje spór ojca z Chrystusem przed sądem oraz prześladowanie wewnętrzne i dowodzi, że bogaci nie są wykluczeni ze zbawienia (rozdz. 21–26). Rozdz. 27–38 mówią o dwóch największych przykazaniach i o przypowieści o miłosiernym Samarytaninie, w którym Klemens widzi Chrystusa. Mówią też o jałmużnie, przez którą zjednuje się sobie przyjaciół mamoną, o wojsku modlących się ubogich i o miłości Boga jako wzorze miłości braterskiej. Rozdz. 39–41 dotyczą grzechów popełnionych po chrzcie, prawdziwego nawrócenia i potrzeby przewodnika duchowego, „człowieka Bożego”. Dzieło kończy opowieść o Janie Apostole i młodym zbójcy (rozdz. 42), którą przekazuje także Euzebiusz, oraz doksologia.\nW lekcjonarzu dwuletnim Liturgii Godzin czyta się rozdz. 39–40 jako trzecie czytanie w XXVI niedzielę zwykłą roku A, a rozdz. 5 i 10 jako trzecie czytanie w XXVIII niedzielę zwykłą roku B.\nPodstawą przekładu jest tekst grecki wydania Otto Stählina (Clemens Alexandrinus III, GCS 17, Leipzig 1909, s. 159–191) w wersji cyfrowej projektu First1KGreek. Dzieło dzieli się na 42 rozdziały bez paragrafów, a nagłówki z numerami to rozdziały tego wydania. Rękopis ma ubytki, głównie w rozdz. 1–3; w przekładzie oznacza je znak […]. Uzupełnienia wydawcy przełożono bez zaznaczania, a słowa, które wydawca usunął, pominięto. Cytaty biblijne przełożono z greki Klemensa, który Stary Testament czytał w Septuagincie, a fragment Ewangelii według Marka przytacza we własnej wersji, więc brzmią one czasem inaczej niż w polskich wydaniach Biblii; odsyłacze i numeracja psalmów są według Biblii Tysiąclecia.\nTo nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Rozdział 1",
+      "content": "Ci, którzy przynoszą bogaczom w darze mowy pochwalne, słusznie, jak mi się wydaje, mogą uchodzić nie tylko za pochlebców i ludzi o duszy niewolniczej, bo za wysoką cenę udają, że obdarowują czymś, co żadnym darem nie jest. Są oni także bezbożni i podstępni. Bezbożni, ponieważ zaniechali chwalenia i wielbienia jedynego doskonałego i dobrego Boga, z którego wszystko, przez którego wszystko i ku któremu wszystko (por. Rz 11, 36), a przypisują […][^1] tę cześć ludziom […] tarzającym się w życiu […] rzecz najważniejszą, która podlega sądowi Boga. Podstępni zaś, ponieważ sam dostatek wystarcza, by rozmiękczyć dusze posiadaczy, zepsuć je i odwieść od drogi, którą można dojść do zbawienia, a oni jeszcze bardziej oszałamiają umysły bogaczy. Wynoszą ich bowiem rozkoszą niepomiernych pochwał i doprowadzają do tego, że gardzą wszystkimi sprawami poza bogactwem, za które się ich podziwia. Jak mówi przysłowie, przelewają ogień na ogień, pychę dolewają do pychy[^2]. Do bogactwa, z natury ciężkiego, dokładają cięższy jeszcze ciężar: nadętość, którą raczej trzeba było ująć i obciąć jak niebezpieczną i śmiertelną chorobę. Kto się bowiem wywyższa i wynosi, do tego przylega jako jego odwrotność przemiana w poniżenie i upadek, jak uczy słowo Boże (por. Mt 23, 12; Łk 14, 11). Mnie zaś wydaje się, że o wiele większym wyrazem życzliwości dla ludzi niż schlebiać […] bogaczom […] na ich zgubę, jest pomagać […] im w zbawieniu […] na wszelki możliwy sposób. Z jednej strony trzeba wypraszać je u Boga, który niezawodnie i chętnie udziela takich darów swoim dzieciom. Z drugiej strony trzeba słowem, dzięki łasce Zbawiciela, uzdrawiać ich dusze, oświecać je i prowadzić do posiadania prawdy. Kto ją osiągnie i zajaśnieje dobrymi czynami, ten jedynie zdobędzie nagrodę życia wiecznego. Modlitwa zaś wymaga duszy mocnej i wytrwałej w prośbach, która wytrzyma aż do ostatniego dnia życia. Sposób życia wymaga natomiast usposobienia dobrego i stałego, które wytęża się ku wszystkim przykazaniom Zbawiciela.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "[…]",
+          "text": "w rękopisie ubytek tekstu."
+        },
+        {
+          "n": 2,
+          "lemma": "pychę dolewają do pychy",
+          "text": "gr. τῦφος, *typhos*, oznacza zarówno dym, jak i nadętą pychę. W zestawieniu z „ogniem na ogień” obraz łączy ogień i dym."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 2",
+      "content": "Przyczyna, dla której zbawienie wydaje się trudniejsze dla bogatych niż dla ludzi bez majątku, nie jest, jak się zdaje, prosta, lecz złożona. Jedni bowiem usłyszeli słowo Pana od razu i pobieżnie: że „łatwiej wielbłąd przejdzie przez ucho igielne, niż bogacz wejdzie do królestwa niebieskiego” (por. Mk 10, 25; Mt 19, 24). Stracili więc nadzieję co do siebie, jakby życie nie było im przeznaczone, i wszystko oddali światu. Uczepili się tutejszego życia jako jedynego, jakie im pozostało, i jeszcze bardziej oddalili się od drogi wiodącej tam. Nie dociekali już ani tego, kogo Władca i Nauczyciel nazywa bogaczami, ani tego, jak to, co niemożliwe u ludzi, staje się możliwe. Inni zaś zrozumieli to słusznie i należycie, ale zaniedbali czynów prowadzących do zbawienia i nie przygotowali się tak, jak trzeba, by osiągnąć to, czego się spodziewają. Mówię zaś w obu wypadkach o bogaczach, którzy poznali zarówno moc Zbawiciela, jak i objawione zbawienie. O niewtajemniczonych w prawdę mało się troszczę.\nTrzeba więc, aby ci, którzy z miłości do prawdy i do braci […]"
+    },
+    {
+      "title": "Rozdział 3",
+      "content": "i którzy ani nie występują butnie i zuchwale przeciw bogatym spośród powołanych, ani znowu nie płaszczą się przed nimi z własnej żądzy zysku, najpierw wyrwali z nich słowem próżną rozpacz. Mają też pokazać, przez należyty wykład słów Pana, że dziedzictwo królestwa niebieskiego nie jest dla nich całkiem odcięte, jeśli będą posłuszni przykazaniom. Następnie, gdy bogaci zrozumieją, że lękają się lękiem bez powodu i że Zbawiciel chętnie ich przyjmuje, jeśli tylko chcą, wtedy trzeba im wskazać drogę i wprowadzić ich w tajemnice: jak i przez jakie czyny i postawy mogą zażyć owoców nadziei. Nadzieja ta bowiem ani nie jest dla nich nieosiągalna, ani też, przeciwnie, nie spełnia się bez wysiłku. Jak to bywa z zawodnikami – by porównać rzeczy małe i przemijające z wielkimi i niezniszczalnymi – tak niech rozważy to w odniesieniu do siebie ten, kto jest bogaty według świata. Spośród zawodników ten, kto stracił nadzieję, że zdoła zwyciężyć i zdobyć wieniec, wcale nie zgłosił się do zawodów. Ten zaś, kto wprawdzie przyjął tę nadzieję do serca, ale nie podjął trudów, ćwiczeń ani odpowiedniego pożywienia, pozostał bez wieńca i zawiódł się w swoich nadziejach. Tak też ten, kto okrył się tym ziemskim okryciem, niech ani z góry nie wyklucza się z zawodów Zbawiciela, skoro jest wierny i widzi ogrom miłości Boga do ludzi, ani też, pozostając bez ćwiczeń i bez walki, niech nie spodziewa się otrzymać wieńców niezniszczalności bez kurzu i bez potu[^1]. Niech raczej sam odda się pod opiekę Słowa jako trenera i Chrystusa jako przewodniczącego zawodów. Przepisanym pokarmem i napojem niech mu będzie Nowe Przymierze Pana, ćwiczeniami – przykazania, a ozdobą i strojem – piękne postawy: miłość, wiara, nadzieja, poznanie prawdy […] łagodność, miłosierdzie, powaga. Wtedy, gdy ostatnia trąba da znak końca biegu i odejścia stąd, jak ze stadionu życia, stanie on z dobrym sumieniem przed sędzią przyznającym nagrody jako zwycięzca, uznany za godnego ojczyzny w górze, do której powraca z wieńcami, wśród wołania anielskich heroldów.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "bez kurzu i bez potu",
+          "text": "zapaśnicy posypywali ciało pyłem. Zwycięstwo „bez kurzu” (gr. ἀκονιτί, *akoniti*) oznaczało wygraną bez walki, gdy przeciwnik nie stanął do zawodów."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 4",
+      "content": "Niech nam więc Zbawiciel, gdy od tego miejsca zaczynamy mowę, pozwoli wnieść dla braci to, co prawdziwe, stosowne i zbawienne: najpierw ku samej nadziei, a potem ku temu, co do nadziei przybliża. On sam bowiem udziela tego proszącym, poucza pytających, rozprasza niewiedzę i odpędza rozpacz. Przywołuje znowu te same słowa o bogaczach, które stają się same swoimi tłumaczami i pewnymi wykładowcami. Nic bowiem nie dorówna temu, by jeszcze raz usłyszeć te wypowiedzi, które dotąd niepokoiły nas w Ewangeliach, gdy słuchaliśmy ich bez badania i błędnie, po dziecięcemu. „Gdy wychodził na drogę, ktoś podszedł, upadł na kolana i mówił: «Nauczycielu dobry, co mam czynić, aby odziedziczyć życie wieczne?». Jezus zaś mówi: «Dlaczego nazywasz Mnie dobrym? Nikt nie jest dobry, tylko jeden Bóg. Znasz przykazania: Nie cudzołóż, nie zabijaj, nie kradnij, nie mów fałszywego świadectwa, czcij ojca swego i matkę». On zaś mu odpowiada: «Wszystkiego tego przestrzegałem od młodości». Jezus spojrzał na niego, umiłował go i rzekł: «Jednego ci brakuje: jeśli chcesz być doskonały, sprzedaj, co posiadasz, i rozdaj ubogim, a będziesz miał skarb w niebie; potem przyjdź i chodź za Mną». A on, zasępiony tym słowem, odszedł zasmucony; miał bowiem wielki majątek i pola. Jezus zaś rozejrzał się i mówi do swoich uczniów: «Jak trudno wejdą do królestwa Bożego ci, którzy mają majątek!». Uczniowie zdumiewali się Jego słowami. Jezus zaś znowu im odpowiada: «Dzieci, jak trudno jest tym, którzy ufają majątkowi, wejść do królestwa Bożego! Łatwiej wielbłąd przejdzie przez ucho igielne, niż bogacz wejdzie do królestwa Bożego». Oni zaś jeszcze bardziej się przerazili i mówili: «Kto więc może być zbawiony?». On zaś spojrzał na nich i rzekł: «Co niemożliwe u ludzi, możliwe jest u Boga». Piotr zaczął mówić do Niego: «Oto my opuściliśmy wszystko i poszliśmy za Tobą». Jezus zaś odpowiedział: «Zaprawdę, powiadam wam: kto opuści swoje dobra, rodziców, braci i majątek ze względu na Mnie i ze względu na Ewangelię, otrzyma stokroć więcej. Teraz, w tym czasie, mieć pola, majątek, domy i braci z prześladowaniami – po co? W przyszłym zaś jest życie wieczne. Pierwsi będą ostatnimi, a ostatni pierwszymi»” (Mk 10, 17–31[^1]).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Mk 10, 17–31",
+          "text": "Klemens przytacza tę perykopę we własnej wersji tekstu, która miejscami różni się od znanego dziś brzmienia, np. „i pola”, „ufający majątkowi”, słowa „jeśli chcesz być doskonały” (z Mt 19, 21) czy „z prześladowaniami – po co?”."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 5",
+      "content": "Tak napisano w Ewangelii według Marka. Również we wszystkich pozostałych uznanych Ewangeliach[^1] słowa różnią się może tu i ówdzie nieco, lecz wszystkie ukazują tę samą zgodność myśli. Trzeba jednak dobrze wiedzieć, że Zbawiciel nie uczy swoich niczego po ludzku, lecz wszystkiego uczy Bożą i tajemną mądrością. Nie należy więc słuchać Jego słów cieleśnie, lecz z należytym dociekaniem i zrozumieniem badać i zgłębiać ukryty w nich sens. Nawet to bowiem, co sam Pan, jak się zdaje, wyjaśnił uczniom z tego, co powiedział zagadkowo, okazuje się i teraz wymagać nie mniejszej, lecz jeszcze większej uwagi z powodu przeobfitego bogactwa mądrości, jakie w sobie zawiera. Skoro zaś nawet to, co według powszechnego mniemania On sam odsłonił tym, którzy są wewnątrz, i tym, których sam nazywa dziećmi królestwa (por. Mk 4, 11; Mt 13, 38), wymaga jeszcze większego namysłu, o ileż bardziej to, co wydaje się powiedziane prosto i dlatego słuchacze nawet o to nie pytali. A przecież ma to rozstrzygające znaczenie dla samego celu zbawienia i jest okryte przedziwną, ponadniebiańską głębią myśli. Nie godzi się tego przyjmować powierzchownie, samymi uszami, lecz trzeba skierować umysł na samego ducha Zbawiciela i na niewypowiedzianą tajemnicę Jego myśli.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "uznanych Ewangeliach",
+          "text": "chodzi o cztery Ewangelie przyjęte w Kościele, w odróżnieniu od innych pism ewangelicznych krążących w czasach Klemensa."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 6",
+      "content": "Nasz Pan i Zbawiciel chętnie przyjmuje pytanie, które najbardziej Mu odpowiada. Życie pytają o życie, Zbawiciela o zbawienie, Nauczyciela o najważniejszą z nauczanych prawd, Prawdę o prawdziwą nieśmiertelność, Słowo o słowo Ojca, Doskonałego o doskonały odpoczynek, Niezniszczalnego o trwałą niezniszczalność. Pytają Go o to, dla czego zstąpił, w czym wychowuje, czego naucza i czego udziela, aby ukazał, że treścią Ewangelii jest dar życia wiecznego. Jako Bóg wie On z góry zarówno to, o co Go zapytają, jak i to, co ktoś Mu odpowie. Któż bowiem mógłby to wiedzieć bardziej niż Prorok proroków i Pan wszelkiego ducha prorockiego? Nazwany zaś dobrym, z tego pierwszego słowa bierze pierwszy ton i od niego zaczyna nauczanie. Zwraca ucznia ku Bogu dobremu, pierwszemu i jedynemu szafarzowi życia wiecznego, które Syn daje nam, otrzymawszy je od Niego."
+    },
+    {
+      "title": "Rozdział 7",
+      "content": "Najważniejszą więc i najwyższą z nauk prowadzących do życia trzeba złożyć w duszy od samego początku: poznać Boga wiecznego, dawcę dóbr wiecznych, pierwszego, najwyższego, jedynego i dobrego Boga. Można Go posiąść przez poznanie i pojęcie. Niezmiennym i niewzruszonym początkiem i fundamentem życia jest bowiem wiedza o Bogu, który prawdziwie istnieje i obdarza tym, co istnieje, to jest tym, co wieczne. Od Niego wszystko inne ma i istnienie, i trwanie. Niewiedza o Nim jest śmiercią, a poznanie Go, zażyłość z Nim, miłość do Niego i upodobnienie się do Niego są jedynym życiem."
+    },
+    {
+      "title": "Rozdział 8",
+      "content": "Temu więc, kto ma żyć prawdziwym życiem, nakazuje najpierw poznać Tego, którego „nikt nie zna, tylko Syn i ten, komu Syn objawi” (por. Mt 11, 27; Łk 10, 22). Następnie ma po Nim poznać wielkość Zbawiciela i nowość łaski, ponieważ, jak mówi Apostoł, „Prawo zostało dane przez Mojżesza, łaska i prawda przez Jezusa Chrystusa” (J 1, 17). Nie równa się bowiem to, co dane przez wiernego sługę, temu, czym obdarza prawdziwy Syn (por. Hbr 3, 5–6). Gdyby więc Prawo Mojżesza mogło dać życie wieczne, na próżno przychodziłby sam Zbawiciel i cierpiał za nas, przechodząc ludzkie życie od narodzin aż do krzyża[^1]. Na próżno też ten, który „od młodości” wypełnił wszystkie przykazania Prawa, prosiłby na kolanach kogoś innego o nieśmiertelność. Nie tylko bowiem wypełnił Prawo, ale zaczął to czynić od najwcześniejszej młodości. Cóż bowiem wielkiego czy wspaniałego w starości bezpłodnej w występki, jakie rodzą młodzieńcze żądze, wrzący gniew albo żądza pieniędzy? Jeśli jednak ktoś pośród młodzieńczych porywów, w żarze tego wieku, okazał myśl dojrzałą, starszą niż jego lata, ten jest zawodnikiem godnym podziwu, wybitnym i siwym roztropnością. A jednak taki człowiek jest głęboko przekonany, że wprawdzie niczego mu nie brakuje do sprawiedliwości, lecz życia brakuje mu zupełnie. Dlatego prosi o nie Tego, który jedyny może je dać. Wobec Prawa stoi z ufną śmiałością, lecz błaga Syna Bożego. Przechodzi „od wiary do wiary” (Rz 1, 17). Jak ktoś, kto chwiejnie kołysał się w Prawie i niebezpiecznie stał tam na kotwicy, przenosi się do przystani Zbawiciela.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "aż do krzyża",
+          "text": "Klemens pisze dosłownie „aż do znaku” (gr. σημεῖον, *sēmeion*); słowem tym starożytni chrześcijanie określali krzyż."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 9",
+      "content": "Jezus nie zarzuca mu, że nie wypełnił wszystkiego, czego wymaga Prawo. Przeciwnie, miłuje go i serdecznie mu okazuje uznanie za posłuszeństwo w tym, czego się nauczył. Mówi jednak, że jest niedoskonały, jeśli chodzi o życie wieczne, bo nie wypełnił tego, co doskonałe: jest wykonawcą Prawa, ale bezczynny w sprawie prawdziwego życia. Dobre było więc i tamto. Któż temu przeczy? Wszak „przykazanie jest święte” (Rz 7, 12). Było jednak dobre jako swego rodzaju wychowanie przez bojaźń i wstępne pouczenie, które prowadzi ku najwyższemu prawodawstwu Jezusa i ku łasce. „Pełnią zaś Prawa jest Chrystus, ku sprawiedliwości dla każdego, kto wierzy” (por. Rz 10, 4). On nie czyni niewolników, jak czyni to niewolnik. Tych, którzy wypełniają wolę Ojca, czyni synami, braćmi i współdziedzicami."
+    },
+    {
+      "title": "Rozdział 10",
+      "content": "„Jeśli chcesz stać się doskonały” (Mt 19, 21). Nie był więc jeszcze doskonały, bo nic nie jest doskonalsze od tego, co doskonałe. A słowa „jeśli chcesz” w Boski sposób ukazały wolność wyboru duszy, która z Nim rozmawiała. Wybór należał do człowieka, bo jest wolny, dar zaś do Boga, bo jest Panem. Daje On tym, którzy chcą, którzy usilnie się starają i proszą, aby w ten sposób zbawienie stało się ich własnym. Bóg bowiem nie przymusza, gdyż przemoc jest Bogu wroga. Szukającym pozwala znaleźć, proszącym daje, a kołaczącym otwiera (por. Mt 7, 7–8). Jeśli więc chcesz, jeśli naprawdę chcesz i nie oszukujesz samego siebie, nabądź to, czego ci brak. „Jednego ci brakuje” (Mk 10, 21): tego jednego, tego, co moje, tego, co dobre, tego, co już jest ponad Prawem. Tego Prawo nie daje i tego Prawo nie mieści. To jest właściwe tym, którzy żyją. Ten, który wypełnił wszystko, co nakazuje Prawo, „od młodości” (Mk 10, 20) i pysznił się czymś nadzwyczajnym, nie zdołał dodać do całej reszty tego jednego, wyjątkowego daru Zbawiciela, aby otrzymać życie wieczne, którego pragnie. Odszedł niezadowolony, przygnębiony nakazem dotyczącym życia, o które błagał. Nie chciał bowiem naprawdę życia, jak twierdził, lecz otaczał się tylko sławą dobrego zamiaru. Mógł zajmować się wieloma sprawami, ale tego jednego, dzieła życia, nie był w stanie wykonać: brakło mu chęci i sił. Coś podobnego powiedział Zbawiciel do Marty. Zajmowała się ona wieloma sprawami, była rozrywana i niepokojona posługiwaniem i obwiniała siostrę, że porzuciła posługę i siedzi u Jego stóp, oddając się nauce jak uczennica. „Ty niepokoisz się o wiele, Maria zaś wybrała dobrą cząstkę i nie zostanie jej odebrana” (por. Łk 10, 41–42). Tak samo i temu człowiekowi kazał porzucić krzątaninę wokół wielu spraw, przylgnąć do jednego i przy nim zasiąść, to jest przy łasce Tego, który obdarza życiem wiecznym."
+    },
+    {
+      "title": "Rozdział 11",
+      "content": "Co więc skłoniło go do ucieczki i sprawiło, że zbiegł od Nauczyciela, od błagania, od nadziei, od życia, od trudów już podjętych? „Sprzedaj swoje mienie” (Mt 19, 21). Cóż to znaczy? Pan nie nakazuje, jak niektórzy pochopnie to rozumieją, odrzucić posiadany majątek i wyrzec się pieniędzy. Nakazuje wygnać z duszy przekonania o pieniądzach: przywiązanie do nich, nadmierne ich pożądanie, gorączkowe podniecenie i chorobę, które z nimi się wiążą, troski, ciernie życia, które zagłuszają ziarno życia (por. Mt 13, 7. 22). Nie jest bowiem niczym wielkim ani godnym pozazdroszczenia po prostu nie mieć pieniędzy, jeśli nie dzieje się to ze względu na życie. Gdyby tak było, to ci, którzy nie mają nic, zupełnie nic, opuszczeni, żebrzący o to, czego potrzeba na dzień, ubodzy porzuceni przy drogach, którzy „nie znają” Boga ani „sprawiedliwości Bożej” (por. Rz 10, 3), byliby najbardziej błogosławieni i najbardziej umiłowani przez Boga, i tylko oni mieliby życie wieczne. Byliby nimi jedynie dlatego, że cierpią skrajny niedostatek, nie mają środków do życia i brakuje im rzeczy najmniejszych. Nie jest też niczym nowym wyrzec się bogactwa i podarować je ubogim albo ojczyźnie. Uczyniło tak wielu przed zstąpieniem Zbawiciela: jedni dla wolnego czasu na uczone rozprawy i dla martwej mądrości, inni dla pustej sławy i próżności. Tacy byli Anaksagorasowie, Demokryci i Kratesowie[^1].",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Anaksagorasowie, Demokryci i Kratesowie",
+          "text": "greccy filozofowie, o których opowiadano, że wyrzekli się majątku. Anaksagoras miał porzucić swoje posiadłości, Demokryt wydać dziedzictwo na podróże i naukę, a cynik Krates z Teb rozdać majątek współobywatelom."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 12",
+      "content": "Cóż więc nakazuje jako coś nowego, właściwego Bogu i jedynie dającego życie, skoro samo wyrzeczenie nie zbawiło ludzi dawniejszych? Jeżeli „nowe stworzenie”[^1] (por. 2 Kor 5, 17), Syn Boży, oznajmia i naucza czegoś wyjątkowego, to nie zaleca tego, co widać na zewnątrz i co czynili już inni. Zaleca coś innego, co się przez to oznacza, coś większego, bardziej Boskiego i doskonalszego: obnażyć samą duszę i jej usposobienie z tkwiących w nich namiętności, a to, co obce myśli, wyciąć z korzeniami i wyrzucić. Taka nauka jest właściwa wierzącemu, a takie pouczenie godne jest Zbawiciela. Tamci dawniejsi bowiem, gardząc rzeczami zewnętrznymi, porzucili i zmarnowali posiadłości, namiętności duszy zaś, jak sądzę, jeszcze wzmogli. Popadli w pychę, chełpliwość, próżność i pogardę dla innych ludzi, jakby sami dokonali czegoś ponad ludzką miarę. Jakże więc Zbawiciel miałby doradzać tym, którzy mają żyć na wieki, coś, co szkodzi życiu, które On obiecuje, i je niszczy? Jest przecież i to: ktoś może zrzucić z siebie ciężar posiadania, a mimo to wciąż nosić w sobie pożądanie i żądzę pieniędzy, wrośnięte w niego i żyjące razem z nim. Pozbył się możności korzystania z majątku, a zarazem cierpi niedostatek i tęskni za tym, co roztrwonił. Smuci się więc podwójnie: że zabrakło mu tego, co mu służyło, i że nie brak mu żalu. Kto bowiem nie ma tego, co niezbędne do życia, ten nie może nie upaść na duchu i nie oderwać się od rzeczy wyższych, bo stara się zdobyć to, czego mu trzeba, jakkolwiek i skądkolwiek.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "„nowe stworzenie”",
+          "text": "u Pawła wyrażenie to mówi o człowieku, który jest w Chrystusie. Klemens odnosi je tu do samego Syna Bożego."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 13",
+      "content": "O ileż pożyteczniejsze jest coś przeciwnego: mieć dość, aby samemu nie trapić się zdobywaniem środków, i wspierać tych, których należy wspierać. Jakież bowiem dzielenie się pozostałoby wśród ludzi, gdyby nikt nic nie miał? Jakże taka nauka nie okazałaby się jawnie sprzeczna z wieloma innymi pięknymi naukami Pana i z nimi skłócona? „Zjednujcie sobie przyjaciół mamoną niesprawiedliwości, aby gdy jej zabraknie, przyjęli was do wiecznych przybytków” (Łk 16, 9). „Zdobywajcie skarby w niebie, gdzie ani mól, ani rdza nie niszczy, ani złodzieje nie podkopują” (por. Mt 6, 20). Pan grozi ogniem i ciemnością zewnętrzną tym, którzy nie karmią głodnego, nie poją spragnionego, nie przyodziewają nagiego i nie przyjmują bezdomnego (por. Mt 25, 41–46; 22, 13). Jak jednak ktoś mógłby to czynić, gdyby każdy sam najpierw wyzbył się tego wszystkiego? Przecież On sam gości u Zacheusza, Lewiego i Mateusza[^1], bogaczy i celników. Nie każe im porzucić pieniędzy. Nakazuje im korzystać z nich sprawiedliwie, odbiera niesprawiedliwe ich używanie i ogłasza: „Dziś zbawienie stało się udziałem tego domu” (Łk 19, 9). Tak bardzo pochwala korzystanie z majątku, że nakazuje dzielić się nim, i to z takim dodatkiem: poić spragnionego, dawać chleb głodnemu, przyjmować bezdomnego, przyodziewać nagiego. Jeżeli zaś tych potrzeb nie można zaspokoić bez pieniędzy, a On każe pieniędzy się wyrzec, to cóż innego czyniłby Pan? Zachęcałby do tego samego i do przeciwieństwa: dawać i nie dawać, karmić i nie karmić, przyjmować i zamykać drzwi, dzielić się i nie dzielić się. A to byłoby ze wszystkiego najbardziej niedorzeczne.\nNie należy więc odrzucać pieniędzy, które przynoszą pożytek także bliźnim.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Zacheusza, Lewiego i Mateusza",
+          "text": "w Ewangeliach Marka i Łukasza powołany celnik nosi imię Lewi (Mk 2, 14; Łk 5, 27), w Ewangelii Mateusza – Mateusz (Mt 9, 9). Klemens wymienia oba imiona."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 14",
+      "content": "Posiadłości są bowiem po to, by je posiadać, a pieniądze po to, by ich używać[^1], bo są użyteczne i Bóg przygotował je do użytku ludzi. Leżą one pod ręką i zostały oddane w moc tych, którzy umieją z nich korzystać, jak materiał i narzędzia do dobrego użytku. Narzędzie, jeśli posługujesz się nim umiejętnie, służy sztuce. Jeśli brak ci umiejętności, ponosi skutki twojej nieudolności, choć samo nie jest niczemu winne. Takim narzędziem jest też bogactwo. Możesz posługiwać się nim sprawiedliwie, a wtedy służy sprawiedliwości. Ktoś posługuje się nim niesprawiedliwie, a wtedy okazuje się ono sługą niesprawiedliwości. Z natury bowiem ma służyć, a nie rządzić. Nie należy zatem obwiniać tego, co samo z siebie nie ma ani dobra, ani zła i jest bez winy. Obwiniać należy to, co może posługiwać się tymi rzeczami i dobrze, i źle, zależnie od tego, co wybierze, i właśnie dlatego jest winne. Tym zaś jest umysł człowieka, który ma w sobie wolny osąd i swobodę rozporządzania tym, co mu dano. Niech więc nikt nie niszczy posiadłości, lecz raczej namiętności duszy, które nie pozwalają lepiej korzystać z mienia. Wtedy, stawszy się człowiekiem szlachetnym i dobrym, będzie mógł dobrze używać także tych posiadłości. Wyrzec się wszystkiego, co się posiada (por. Łk 14, 33), i sprzedać całe swoje mienie trzeba więc rozumieć w ten sposób: jako słowa powiedziane o namiętnościach duszy.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Posiadłości są bowiem po to, by je posiadać, a pieniądze po to, by ich używać",
+          "text": "po grecku jest to gra słów: κτήματα, *ktēmata* („posiadłości”) i κτητά, *ktēta* („to, co można nabyć”), oraz χρήματα, *chrēmata* („pieniądze, majątek”), χρήσιμα, *chrēsima* („użyteczne”) i χρῆσις, *chrēsis* („użytek”)."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 15",
+      "content": "Ja zaś powiedziałbym jeszcze i to. Jedne rzeczy są wewnątrz duszy, inne na zewnątrz. Jeśli dusza używa tych zewnętrznych dobrze, one również wydają się dobre, jeśli źle – złe. Czy więc Ten, który każe pozbyć się mienia, odrzuca rzeczy, po których usunięciu namiętności nadal trwają, czy raczej tamte, po których usunięciu nawet posiadłości stają się pożyteczne? Kto więc odrzucił światową zamożność, może nadal być bogaty w namiętności, nawet gdy nie ma już dla nich materii. Usposobienie bowiem działa po swojemu: dusi rozum, przygniata go i rozpala pożądaniami, które z nim wyrosły. Nic mu więc nie pomogło, że jest ubogi w pieniądze, skoro jest bogaty w namiętności. Odrzucił bowiem nie to, co należy odrzucić, lecz rzeczy obojętne[^1]. Pozbawił się tego, co mu służyło, a brakiem rzeczy zewnętrznych rozniecił tkwiące w nim paliwo zła. Trzeba więc wyrzec się mienia, które szkodzi, nie zaś tego, które może przynosić pożytek, jeśli ktoś umie właściwie z niego korzystać. Pożytek przynosi to, czym zarządza się z roztropnością, umiarem i pobożnością. Odtrącić trzeba to, co szkodliwe, rzeczy zewnętrzne zaś nie szkodzą.\nTak więc Pan uznaje także korzystanie z rzeczy zewnętrznych. Każe odrzucić nie to, co służy życiu, lecz to, co źle się tym posługuje. A tym są",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "rzeczy obojętne",
+          "text": "termin stoicki: rzeczy same w sobie ani dobre, ani złe."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 16",
+      "content": "choroby i namiętności duszy. Bogactwo w nie, gdy jest obecne, przynosi śmierć wszystkim, gdy przepada, przynosi zbawienie. Trzeba przedstawić duszę od niego czystą, to znaczy ubogą i nagą, i dopiero wtedy usłyszeć Zbawiciela, który mówi: „Przyjdź i chodź za Mną” (Mk 10, 21). On sam bowiem staje się wtedy drogą dla człowieka czystego sercem (por. J 14, 6; Mt 5, 8), do duszy nieczystej zaś łaska Boża się nie wkrada. Nieczysta jest dusza bogata w pożądania, która w bólach nosi wiele światowych żądz. Kto bowiem ma posiadłości, złoto, srebro i domy jako dary Boga i z nich pełni służbę Bogu, który je daje, dla zbawienia ludzi; kto wie, że posiada je bardziej dla braci niż dla siebie, i góruje nad ich posiadaniem; kto nie jest niewolnikiem tego, co posiada, nie nosi tego w duszy ani nie ogranicza tym i nie zamyka w tym swojego życia, lecz zawsze trudzi się nad jakimś dobrym i Bożym dziełem; kto, jeśli kiedyś przyjdzie mu to utracić, potrafi z pogodnym sercem znieść utratę tak samo jak dostatek – ten jest tym, którego Pan nazywa błogosławionym i ubogim w duchu (por. Mt 5, 3), gotowym dziedzicem królestwa niebieskiego, a nie bogaczem, który nie może dostąpić życia;"
+    },
+    {
+      "title": "Rozdział 17",
+      "content": "Kto zaś nosi bogactwo w duszy i zamiast Ducha Bożego nosi w sercu złoto albo pole, kto bez końca powiększa swoje posiadanie i zawsze wypatruje, gdzie zdobyć więcej, kto jest pochylony ku ziemi i spętany sidłami świata, kto jest ziemią i do ziemi powróci (por. Rdz 3, 19), skąd miałby zapragnąć królestwa niebieskiego i o nie zabiegać? Taki człowiek nosi w sobie nie serce, lecz pole albo kopalnię i z konieczności zostanie znaleziony w tym, co sobie wybrał. „Gdzie bowiem umysł człowieka, tam i jego skarb” (por. Mt 6, 21; Łk 12, 34).\nPan zna zaś dwa rodzaje skarbów. Jeden jest dobry, bo „dobry człowiek z dobrego skarbu serca wydobywa dobro”. Drugi jest zły, bo „zły ze złego skarbu wydobywa zło, gdyż z obfitości serca mówią usta” (Łk 6, 45; por. Mt 12, 34–35). U Niego nie ma więc jednego tylko skarbu, podobnie jak i u nas. Jest skarb, który przy znalezieniu daje nagle wielki zysk. Jest jednak i drugi: bez zysku, niegodny pożądania, uciążliwy w posiadaniu i przynoszący szkodę. Tak samo jedno bogactwo jest bogactwem dóbr, a drugie bogactwem zła, skoro wiemy, że bogactwo i skarb nie są ze swej natury od siebie oddzielone. Jedno bogactwo jest godne nabycia i zatrzymania, drugie niegodne nabycia i do odrzucenia. W ten sam sposób i ubóstwo: błogosławione jest ubóstwo duchowe. Dlatego Mateusz dodał[^1]: „Błogosławieni ubodzy” – w jaki sposób? – „w duchu” (Mt 5, 3). I znowu: „Błogosławieni, którzy łakną i pragną sprawiedliwości Bożej” (Mt 5, 6). Nieszczęśliwi są zatem ubodzy przeciwnego rodzaju: nie mają udziału w Bogu, a jeszcze mniejszy w ludzkim posiadaniu, i nie zakosztowali sprawiedliwości Bożej.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Mateusz dodał",
+          "text": "u Łukasza błogosławieństwo brzmi po prostu „Błogosławieni ubodzy” (Łk 6, 20). Klemens zwraca uwagę na dopowiedzenie „w duchu”, które ma Mateusz."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 18",
+      "content": "Słowa o bogaczach, którzy z trudem wejdą do królestwa, trzeba więc rozumieć tak, jak przystoi uczniom[^1], a nie niezgrabnie, prostacko ani cieleśnie, bo nie w tym sensie zostały powiedziane. Zbawienie nie zależy od rzeczy zewnętrznych. Nie zależy od tego, czy jest ich wiele, czy mało, czy są małe, czy wielkie, sławne czy niesławne, cenione czy pogardzane. Zależy od cnoty duszy: od wiary, nadziei, miłości, miłości braterskiej, poznania, łagodności, wolności od pychy i prawdy, a nagrodą za nie jest zbawienie. Nikt przecież nie będzie żył dzięki urodzie ciała ani nie zginie z powodu jej braku. Kto używa danego mu ciała w czystości i według woli Bożej, będzie żył, a kto niszczy świątynię Bożą, zostanie zniszczony (por. 1 Kor 3, 17). Także brzydki może żyć rozpustnie, a piękny może żyć w czystości. Ani siła i rosłość ciała nie dają życia, ani słabość członków nie gubi; to dusza, która się nimi posługuje, jest przyczyną jednego i drugiego. „Znoś – mówi Pan – gdy cię biją w twarz” (por. Mt 5, 39). Temu słowu może być posłuszny ktoś silny i krzepki, a może je przekroczyć ktoś słabowity, bo brak mu panowania nad wolą. Tak samo ktoś biedny i pozbawiony środków do życia może się okazać pijany pożądaniami. A bogaty w majątek może być trzeźwy i ubogi w przyjemności, posłuszny, rozumny, czysty i karny. Jeśli więc tym, co ma żyć, jest przede wszystkim i najpierw dusza i jeśli cnota, która w niej wyrasta, zbawia, a występek uśmierca, to jest już zupełnie jasne, że dusza zostaje zbawiona, gdy jest uboga w to, przez co bogactwo kogoś deprawuje. Zostaje zaś uśmiercona, gdy jest bogata w to, czym bogactwo niszczy. Nie szukajmy już zatem przyczyny ostatecznego losu nigdzie indziej, jak tylko w stanie i usposobieniu duszy: albo ku posłuszeństwu Bogu i czystości, albo ku przekraczaniu przykazań i gromadzeniu zła.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "tak, jak przystoi uczniom",
+          "text": "gr. μαθηματικῶς, *mathēmatikōs*, od μάθημα (nauka) i μαθητής (uczeń). Klemens nie myśli tu o matematyce, lecz o rozumieniu właściwym tym, którzy uczą się od Chrystusa."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 19",
+      "content": "Prawdziwie i pięknie bogaty jest więc ten, kto jest bogaty w cnoty i potrafi korzystać z każdego losu pobożnie i wiernie. Fałszywym bogaczem jest zaś ten, kto jest bogaty według ciała i przeniósł swoje życie w zewnętrzne posiadanie. A ono przemija i niszczeje, raz należy do jednego, raz do drugiego, a w końcu do nikogo. W ten sam sposób jest ubogi prawdziwy i jest inny ubogi, fałszywy, który tylko nosi to imię. Jeden jest ubogi w duchu, czyli w tym, co własne; drugi jest ubogi według świata, czyli w tym, co obce. Temu, kto według świata nie jest ubogi, a jest bogaty w namiętności, Ten, który w duchu nie jest ubogi, lecz jest bogaty w Bogu, mówi: „Odstąp od obcych posiadłości, które są w twojej duszy, abyś stawszy się czystego serca, oglądał Boga (por. Mt 5, 8), co innymi słowami znaczy: wejść do królestwa niebieskiego. A jak masz od nich odstąpić? Sprzedając je. Cóż więc? Masz wziąć pieniądze w zamian za posiadłości, wymieniając bogactwo na bogactwo i zamieniając widzialny majątek na srebro? Bynajmniej. Lecz w miejsce tego, co przedtem mieszkało w twojej duszy, którą pragniesz zbawić, wprowadź inne bogactwo, które przebóstwia[^1] i udziela życia wiecznego: usposobienia zgodne z przykazaniem Bożym. W zamian za nie przypadnie ci zapłata i cześć, nieustające zbawienie i wieczna niezniszczalność. Tak dobrze sprzedajesz swoje mienie – liczne, zbędne i zamykające ci niebo – gdy wymieniasz je na to, co może zbawić. Tamto niech mają ubodzy cieleśnie, którzy tego potrzebują. Ty zaś, otrzymawszy w zamian bogactwo duchowe, będziesz miał już skarb w niebie (por. Mk 10, 21)”.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "przebóstwia",
+          "text": "gr. θεοποιός, *theopoios*, dosł. „czyniący bogiem”. Klemens często opisuje cel życia chrześcijańskiego jako upodobnienie do Boga."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 20",
+      "content": "Bogaty i przestrzegający Prawa człowiek nie zrozumiał tego właściwie. Nie pojął też, jak ten sam człowiek może być zarazem ubogi i bogaty, mieć majątek i go nie mieć, korzystać ze świata i z niego nie korzystać (por. 1 Kor 7, 29–31). Odszedł więc zasępiony i przygnębiony (por. Mk 10, 22). Opuścił szeregi życia, którego mógł tylko pragnąć, ale którego nie mógł osiągnąć, bo to, co trudne, sam uczynił dla siebie niemożliwym. Trudno było bowiem, by dusza nie dała się zwieść ani olśnić wykwintnym i kwitnącym urokom, które towarzyszą widocznemu bogactwu. Nie było jednak niemożliwe, by nawet w nim osiągnąć zbawienie. Trzeba tylko, by ktoś przeniósł się od bogactwa dostrzegalnego zmysłami do bogactwa poznawanego umysłem, którego naucza Bóg, i nauczył się używać rzeczy obojętnych dobrze i właściwie, tak by zmierzać ku życiu wiecznemu. Także uczniowie najpierw sami się przestraszyli i osłupieli. Dlaczego, gdy to usłyszeli? Czyżby i oni mieli wielki majątek? Przecież już dawno porzucili nawet swoje marne sieci, haczyki i rybackie łódki, a było to wszystko, co mieli. Czego zatem się przelękli, mówiąc: „Kto więc może być zbawiony?” (Mk 10, 26). Dobrze, jak przystało uczniom, zrozumieli to, co Pan powiedział w przypowieści i niejasno, i odczuli głębię Jego słów. Co do majątku, dzięki swemu nieposiadaniu mieli dobrą nadzieję zbawienia. Byli jednak świadomi, że nie wyzbyli się jeszcze całkowicie namiętności, bo dopiero zaczęli się uczyć i niedawno Zbawiciel ich zwerbował. Dlatego „bardzo się zdumiewali” (Mk 10, 26) i tracili nadzieję co do siebie nie mniej niż ów bogacz, tak kurczowo przywiązany do posiadania, które przedłożył nad życie wieczne. Uczniowie mieli więc wszelki powód do lęku, jeśli zarówno ten, kto posiada majątek, jak i ten, kto jest brzemienny namiętnościami – a w nie byli bogaci i oni sami – mają zostać tak samo odpędzeni od nieba. Zbawienie należy bowiem do dusz wolnych od namiętności i czystych."
+    },
+    {
+      "title": "Rozdział 21",
+      "content": "Pan zaś odpowiada: „Co niemożliwe u ludzi, możliwe jest u Boga” (Mk 10, 27). I to również jest pełne wielkiej mądrości. Człowiek, który sam z siebie ćwiczy się i trudzi, by osiągnąć wolność od namiętności, niczego nie dokona. Jeśli jednak okaże, że gorąco tego pragnie i usilnie o to zabiega, zwycięży dzięki mocy, która przychodzi mu od Boga. Bóg bowiem wspiera swoim tchnieniem dusze, które chcą. Jeśli zaś porzucą gorliwość, cofa się także duch dany im przez Boga. Zbawiać kogoś wbrew jego woli to rzecz tego, kto zadaje przemoc; zbawiać tych, którzy tego chcą, to rzecz tego, kto obdarza łaską. Królestwo Boże nie należy też do śpiących i gnuśnych, lecz „porywają je gwałtownicy” (Mt 11, 12). Jest to bowiem jedyny piękny gwałt: zadać gwałt Bogu i wyrwać od Boga życie. On zaś, gdy rozpozna tych, którzy trzymają się Go gwałtownie, a raczej wytrwale[^1], ustępuje, bo Bóg cieszy się, gdy w takich sprawach zostaje pokonany. Dlatego błogosławiony Piotr, wybrany, wyróżniony, pierwszy z uczniów, za którego jedynego – i za siebie – Zbawiciel płaci podatek[^2] (por. Mt 17, 24–27), usłyszawszy to, szybko uchwycił te słowa i je zrozumiał. I co mówi? „Oto my opuściliśmy wszystko i poszliśmy za Tobą” (Mk 10, 28). Jeśli przez „wszystko” rozumie swoje mienie, to chlubi się, że porzucił – jak to się mówi – może cztery obole[^3]. Nie spostrzegłby nawet, że czyni królestwo niebieskie ich równowartością. Jeśli jednak – o czym właśnie mówimy – uczniowie odrzucili dawne posiadłości umysłu i choroby duszy i idą śladami Nauczyciela, to przysługuje im już to, co przysługuje tym, którzy zostaną zapisani w niebie. To bowiem znaczy naprawdę iść za Zbawicielem: dążyć do Jego bezgrzeszności i doskonałości, przyozdabiać i kształtować duszę, patrząc na Niego jak w zwierciadło, i wszystko pod każdym względem układać na Jego podobieństwo.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "gwałtownie, a raczej wytrwale",
+          "text": "w grece gra słów: βιαίως, *biaiōs* (gwałtownie), i βεβαίως, *bebaiōs* (mocno, wytrwale)."
+        },
+        {
+          "n": 2,
+          "lemma": "podatek",
+          "text": "aluzja do Mt 17, 24–27, gdzie Jezus każe Piotrowi znaleźć w rybie monetę i zapłacić nią podatek na świątynię „za Mnie i za siebie”."
+        },
+        {
+          "n": 3,
+          "lemma": "cztery obole",
+          "text": "obol był drobną monetą, a „cztery obole” to przysłowiowa znikoma suma."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 22",
+      "content": "„Jezus zaś odpowiedział: «Zaprawdę, powiadam wam: kto opuści swoje dobra, rodziców, braci i majątek ze względu na Mnie i ze względu na Ewangelię, otrzyma stokroć więcej»” (Mk 10, 29–30). Niech nas jednak nie niepokoi ani to, ani jeszcze twardsze słowo, wypowiedziane w innym miejscu: „Kto nie ma w nienawiści ojca i matki, i dzieci, a nawet własnego życia, nie może być moim uczniem” (Łk 14, 26). Bóg pokoju nie zaleca przecież nienawiści i zerwania z najbliższymi. To On każe kochać nawet nieprzyjaciół (por. Mt 5, 44). Jeśli zaś trzeba kochać nieprzyjaciół, to idąc od nich w górę, trzeba tym bardziej kochać najbliższych krewnych. A jeśli trzeba nienawidzić krewnych, to rozumowanie idące w dół uczy, że tym bardziej należy odtrącać nieprzyjaciół. W ten sposób te słowa wzajemnie by się znosiły i okazałyby się sprzeczne. Ale wcale się nie znoszą, nawet w przybliżeniu. Z tego samego bowiem nastawienia i usposobienia, i w tej samej mierze, może nienawidzić ojca i kochać nieprzyjaciela ten, kto ani nie mści się na nieprzyjacielu, ani nie czci ojca bardziej niż Chrystusa. W tamtym słowie Pan wykorzenia nienawiść i wyrządzanie zła, w tym zaś uległość wobec bliskich, jeśli szkodzi ona zbawieniu. Jeśli więc ktoś ma bezbożnego ojca, syna albo brata, a ten stałby się przeszkodą dla wiary i zawadą w drodze do życia w górze, niech z nim nie idzie razem ani się z nim nie zgadza. Niech raczej zerwie pokrewieństwo według ciała z powodu wrogości w duchu."
+    },
+    {
+      "title": "Rozdział 23",
+      "content": "Wyobraź sobie, że toczy się spór przed sądem. Niech ci się wydaje, że stoi przy tobie ojciec i mówi: „Ja cię spłodziłem i wychowałem; idź za mną, bądź wspólnikiem mojej nieprawości i nie słuchaj prawa Chrystusa” – i wszystko, co mógłby powiedzieć człowiek bluźnierca, z samej natury martwy. Z drugiej strony słuchaj Zbawiciela: „Ja cię odrodziłem, gdy przez świat na nieszczęście zostałeś zrodzony dla śmierci. Uwolniłem cię, uleczyłem, wykupiłem. Ja dam ci życie nieustające, wieczne, przewyższające świat. Ja ukażę ci oblicze Boga, dobrego Ojca. «Nie nazywaj nikogo na ziemi swoim ojcem» (por. Mt 23, 9). «Niech umarli grzebią umarłych, ty zaś pójdź za Mną» (Mt 8, 22; por. Łk 9, 60). Zaprowadzę cię bowiem do odpoczynku i do radowania się dobrami niewypowiedzianymi i niewysłowionymi, «których ani oko nie widziało, ani ucho nie słyszało, ani nie wstąpiły do serca ludzkiego, w które aniołowie pragną wejrzeć i ujrzeć dobra, jakie Bóg przygotował świętym i dzieciom, które Go kochają» (por. 1 Kor 2, 9; 1 P 1, 12). Ja jestem twoim żywicielem: daję ci Siebie jako chleb, a kto go skosztuje, nie zazna już śmierci (por. J 6, 50–51). Daję ci też codziennie napój nieśmiertelności. Ja jestem nauczycielem nauk, które przewyższają niebiosa. Za ciebie stoczyłem walkę ze śmiercią i spłaciłem twoją śmierć, którą byłeś winien za dawne grzechy i za niewiarę wobec Boga”. Wysłuchawszy tych słów obu stron, rozsądź we własnej sprawie i oddaj głos za swoim zbawieniem. Choćby podobnie mówił brat, dziecko, żona czy ktokolwiek inny, ponad wszystko niech w tobie zwycięża Chrystus, bo to On walczy za ciebie."
+    },
+    {
+      "title": "Rozdział 24",
+      "content": "Czy potrafisz stać ponad majątkiem? Powiedz, a Chrystus nie odciągnie cię od posiadania: Pan nie jest zazdrosny. Widzisz jednak, że majątek cię pokonuje i powala? Porzuć go, odrzuć, znienawidź, wyrzecz się go, uciekaj. „Jeśli nawet twoje prawe oko jest dla ciebie powodem do grzechu, szybko je wyłup” (por. Mt 5, 29; 18, 9). Lepsze jest dla jednookiego królestwo Boże niż dla całego ogień (por. Mk 9, 47). Czy to ręka, czy noga, czy dusza – znienawidź ją. Jeśli bowiem tutaj zginie dla Chrystusa, tam będzie zbawiona."
+    },
+    {
+      "title": "Rozdział 25",
+      "content": "Tej samej myśli trzymają się także dalsze słowa: „A teraz, w tym czasie, mieć pola, majątek, domy i braci z prześladowaniami – po co?” (Mk 10, 30). Wzywając do życia, nie żąda On bowiem, by ludzie byli bez majątku, bez domu i bez braci. Powołał przecież i bogatych, ale w taki sposób, o jakim mówiliśmy wyżej. Tak samo powołał braci, jak Piotra z Andrzejem i Jakuba z Janem, synów Zebedeusza, ale zgodnych ze sobą i z Chrystusem. Odrzuca natomiast posiadanie każdej z tych rzeczy „z prześladowaniami”. Jedno prześladowanie przychodzi z zewnątrz, od ludzi, którzy ścigają wiernych z wrogości, z zazdrości, z chciwości albo za sprawą diabła. Najcięższe zaś prześladowanie jest wewnętrzne. Na każdego zsyła je jego własna dusza, niszczona przez bezbożne pożądania, przez różnorakie rozkosze, marne nadzieje i zgubne mrzonki. Dzieje się tak wtedy, gdy dusza wciąż pragnie więcej, wścieka się i płonie dzikimi żądzami, a namiętności, które do niej przylgnęły, ranią ją do krwi jak ościenie albo żądła gzów i pędzą ją ku szaleńczym zabiegom, ku utracie nadziei na życie i ku wzgardzie dla Boga. To prześladowanie jest cięższe i dotkliwsze. Wychodzi z wnętrza i towarzyszy zawsze, a prześladowany nie może nawet przed nim uciec, bo wszędzie nosi wroga w sobie. Tak samo jest z ogniem: ten, który spada z zewnątrz, wypróbowuje, ten zaś, który płonie wewnątrz, sprowadza śmierć. Tak samo z wojną: tę, którą ktoś na nas sprowadza, łatwo zakończyć, ta zaś, która toczy się w duszy, ciągnie się aż do śmierci. Jeśli z takim prześladowaniem masz bogactwo dostrzegalne zmysłami, braci według krwi i inne zastawy[^1], porzuć posiadanie ich wszystkich, które obraca się na twoje zło. Zapewnij sobie pokój, uwolnij się od długiego prześladowania, odwróć się od tamtych rzeczy ku Ewangelii. Ponad wszystko wybierz Zbawiciela, obrońcę i orędownika twojej duszy, władcę życia bez kresu. „Rzeczy bowiem widzialne przemijają, niewidzialne zaś są wieczne” (2 Kor 4, 18). W obecnym czasie wszystko jest krótkotrwałe i niepewne, „w przyszłym zaś jest życie wieczne” (por. Mk 10, 30).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "zastawy",
+          "text": "gr. ἐνέχυρα (*enechyra*): rzeczy oddane w zastaw. Klemens nazywa tak bliskich i dobra, przez które człowiek jest związany ze światem."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 26",
+      "content": "„Pierwsi będą ostatnimi, a ostatni pierwszymi” (Mk 10, 31). Słowo to jest bogate w ukryte znaczenia i możliwe wyjaśnienia, nie wymaga jednak w tej chwili badania. Nie odnosi się bowiem tylko do tych, którzy posiadają wiele, lecz po prostu do wszystkich ludzi, którzy raz na zawsze oddali się wierze. Niech więc na razie zostanie odłożone. To zaś, co sobie założyliśmy, zostało, jak sądzę, wykazane nie gorzej, niż obiecaliśmy. Zbawiciel w żaden sposób nie wykluczył bogaczy z powodu samego bogactwa i rozległych posiadłości ani nie odgrodził ich rowem od zbawienia. Warunek jest jeden: niech mogą i chcą poddać się przykazaniom Bożym, niech swoje życie przedkładają nad rzeczy przemijające i niech patrzą na Pana nieodrywanym wzrokiem. Niech wpatrują się w Niego jak w skinienie dobrego sternika: czego chce, co rozkazuje, co wskazuje, jaki znak daje swoim żeglarzom, gdzie i skąd zapowiada przystań. Cóż bowiem złego czyni ktoś, kto przed przyjęciem wiary, uważny i oszczędny, zgromadził wystarczające środki do życia? Albo jeszcze mniej zasługuje na zarzut ten, kogo od urodzenia Bóg, który rozdziela ludzkie losy, umieścił w domu takich ludzi, w rodzie opływającym w pieniądze i możnym dzięki bogactwu? Jeśli bowiem z powodu urodzenia w bogactwie, którego sam nie wybrał, zostaje odpędzony od życia, to raczej krzywdzi go Bóg, który dał mu życie: obdarzył go przemijającą przyjemnością, a pozbawił życia wiecznego. I po co w ogóle bogactwo miałoby kiedykolwiek wyrastać z ziemi, jeśli dostarcza śmierci i ją sprowadza? Jeśli natomiast ktoś potrafi zawracać, zanim dotrze do granic władzy, jaką daje mu mienie, jeśli potrafi zachować umiar i panować nad sobą, szukać tylko Boga, Bogiem oddychać i żyć jako współobywatel Boga, to staje wobec przykazań jako ubogi: wolny, niepokonany, zdrowy i nietknięty przez majątek. W przeciwnym razie prędzej wielbłąd przejdzie przez ucho igielne, niż taki bogacz wejdzie do królestwa Bożego (por. Mk 10, 25). Niech więc wielbłąd, który wąską i ciasną drogą wyprzedza bogacza (por. Mt 7, 14), oznacza także coś wznioślejszego. Tę tajemnicę Zbawiciela można poznać z wykładu o zasadach i o teologii[^1].",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "wykład o zasadach i o teologii",
+          "text": "dzieło zapowiadane przez Klemensa także w innych jego pismach. Nie zachowało się i być może nigdy nie zostało napisane."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 27",
+      "content": "Niemniej niech przypowieść da nam najpierw to, co jest w niej widoczne od razu i dla czego została wypowiedziana. Niech poucza zamożnych, że nie wolno im zaniedbywać własnego zbawienia, jakby już z góry zostali potępieni. Nie wolno im też z drugiej strony topić bogactwa w morzu ani skazywać go jako wroga, który czyha na życie. Trzeba się natomiast nauczyć, w jaki sposób korzystać z bogactwa i jak zdobyć życie. Nikt bowiem nie ginie nieuchronnie dlatego, że lęka się z powodu swego bogactwa, i nikt nie zostaje na pewno zbawiony dlatego, że pełen ufności wierzy, iż będzie zbawiony. Rozważmy więc, jaką nadzieję zarysowuje im Zbawiciel i jak to, co wydawało się beznadziejne, mogłoby stać się pewne, a to, czego się spodziewano, mogłoby przejść w posiadanie.\nOtóż Nauczyciel zapytany, które przykazanie jest największe, mówi: „Będziesz miłował Pana, Boga twego, z całej swojej duszy i z całej swojej mocy” (por. Mk 12, 30; Pwt 6, 5) i że nie ma przykazania większego od tego. Słusznie, bo nakazuje ono to, co dotyczy Pierwszego i Największego: samego Boga, naszego Ojca, przez którego wszystko powstało i istnieje i do którego wraca to, co zostaje zbawione. Skoro więc On pierwszy nas umiłował i dzięki Niemu zaistnieliśmy, nie godzi się uważać czegokolwiek innego za ważniejsze i cenniejsze. Spłacamy Mu jedynie tę małą wdzięczność za dobrodziejstwa największe, bo nic innego nie potrafimy wymyślić jako odpłaty dla Boga, który niczego nie potrzebuje i jest doskonały. Samą zaś miłością do Ojca zyskujemy niezniszczalność na miarę własnej siły i mocy. Im bardziej bowiem ktoś miłuje Boga, tym głębiej wnika w Boga.\nZa drugie zaś co do kolejności i w niczym nie mniejsze od tego"
+    },
+    {
+      "title": "Rozdział 28",
+      "content": "uznaje przykazanie: „Będziesz miłował swego bliźniego jak siebie samego” (Mk 12, 31). A zatem Boga – bardziej niż siebie samego. Gdy zaś rozmówca zapytał: „Kto jest bliźnim?” (por. Łk 10, 29), nie określił bliźniego tak jak Żydzi: jako krewnego, współobywatela, prozelitę, człowieka tak samo obrzezanego czy żyjącego według jednego i tego samego Prawa. W opowiadaniu prowadzi natomiast kogoś, kto schodzi z góry, z Jerozolimy do Jerycha. Pokazuje go poranionego przez zbójców i porzuconego na wpół żywego przy drodze. Kapłan go mija, lewita nie zwraca na niego uwagi, a lituje się nad nim pogardzany i odtrącony Samarytanin[^1]. Ten nie przechodził tamtędy przypadkiem jak tamci, lecz przybył zaopatrzony we wszystko, czego potrzebował człowiek w niebezpieczeństwie: w wino, oliwę, opatrunki, juczne zwierzę i zapłatę dla gospodarza – część dał od razu, resztę obiecał dodać. „Który z nich – zapytał – okazał się bliźnim dla tego, który doznał tak strasznych rzeczy?”. A gdy tamten odpowiedział: „Ten, który okazał mu miłosierdzie”, rzekł: „Idź więc i ty czyń podobnie” (por. Łk 10, 30–37). Miłość bowiem wydaje z siebie dobroczynność.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "pogardzany i odtrącony Samarytanin",
+          "text": "Żydzi uważali Samarytan za odstępców i unikali kontaktów z nimi (por. J 4, 9)."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 29",
+      "content": "W obu więc przykazaniach zaleca miłość, ale rozdzielił ją według kolejności: w jednym pierwszeństwo miłości przyznaje Bogu, w drugim drugie miejsce wyznacza bliźniemu. Kimże zaś innym byłby ten bliźni, jeśli nie samym Zbawicielem? Albo kto bardziej niż On zlitował się nad nami, gdy władcy tego świata ciemności (por. Ef 6, 12) omal nas nie zabili licznymi ranami: lękami, pożądaniami, gniewem, smutkami, oszustwami, rozkoszami? Jedynym lekarzem tych ran jest Jezus. Wycina On namiętności doszczętnie, z korzeniami. Nie postępuje jak Prawo, które usuwa same tylko skutki, owoce złych roślin, lecz przykłada swoją siekierę do korzeni zła (por. Mt 3, 10). To On wylał na nasze zranione dusze wino, krew winnego krzewu Dawida[^1]. To On przyniósł oliwę, miłosierdzie[^2] płynące z serca Ojca, i obficie nią szafuje. To On założył opatrunki zdrowia i zbawienia, których nic nie rozwiąże: miłość, wiarę, nadzieję. To On polecił aniołom, zwierzchnościom i władzom, aby nam służyli za wielką zapłatą, bo i oni zostaną uwolnieni od marności świata, gdy objawi się chwała synów Bożych (por. Rz 8, 19–21; Hbr 1, 14). Jego więc trzeba miłować na równi z Bogiem. A miłuje Chrystusa Jezusa ten, kto pełni Jego wolę i zachowuje Jego przykazania (por. J 14, 21). „Nie każdy bowiem, kto mówi Mi: «Panie, Panie», wejdzie do królestwa niebieskiego, lecz ten, kto pełni wolę mojego Ojca” (Mt 7, 21). I dalej: „Dlaczego mówicie do Mnie: «Panie, Panie», a nie czynicie tego, co mówię?” (Łk 6, 46). I jeszcze: „Błogosławieni jesteście wy, którzy widzicie i słyszycie to, czego nie dane było ani sprawiedliwym, ani prorokom” (por. Mt 13, 16–17; Łk 10, 23–24) – jeśli czynicie to, co mówię.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "krew winnego krzewu Dawida",
+          "text": "obraz znany z wczesnochrześcijańskiej modlitwy eucharystycznej. W Didache (9, 2) dziękuje się Bogu „za świętą winorośl Dawida”."
+        },
+        {
+          "n": 2,
+          "lemma": "oliwę, miłosierdzie",
+          "text": "w grece gra słów: ἔλαιον (*elaion*) – „oliwa” i ἔλεος (*eleos*) – „miłosierdzie”."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 30",
+      "content": "Pierwszy jest więc ten, kto miłuje Chrystusa. Drugi – ten, kto czci tych, którzy w Niego uwierzyli, i troszczy się o nich. Cokolwiek bowiem ktoś uczyni uczniowi, Pan przyjmuje to jako uczynione Jemu samemu i wszystko uznaje za swoje. „Pójdźcie, błogosławieni Ojca mojego, odziedziczcie królestwo przygotowane dla was od założenia świata. Byłem bowiem głodny, a daliście Mi jeść; byłem spragniony, a daliście Mi pić; byłem przybyszem, a przyjęliście Mnie; byłem nagi, a przyodzialiście Mnie; byłem chory, a odwiedziliście Mnie; byłem w więzieniu, a przyszliście do Mnie. Wtedy odpowiedzą Mu sprawiedliwi: «Panie, kiedy widzieliśmy Cię głodnym i nakarmiliśmy Cię, albo spragnionym i napoiliśmy Cię? Kiedy widzieliśmy Cię przybyszem i przyjęliśmy Cię, albo nagim i przyodzialiśmy Cię? Albo kiedy widzieliśmy Cię chorym i odwiedziliśmy Cię, albo w więzieniu i przyszliśmy do Ciebie?». A Król im odpowie: «Zaprawdę, powiadam wam: wszystko, co uczyniliście jednemu z tych moich braci najmniejszych, Mnie uczyniliście»” (Mt 25, 34–40). I odwrotnie: tych, którzy im tego nie dali, wrzuca w ogień wieczny, ponieważ nie dali tego Jemu (por. Mt 25, 41–46). A w innym miejscu: „Kto was przyjmuje, Mnie przyjmuje; kto was nie przyjmuje, Mną gardzi” (por. Mt 10, 40; Łk 10, 16)."
+    },
+    {
+      "title": "Rozdział 31",
+      "content": "Nazywa ich dziećmi, dziatkami, niemowlętami i przyjaciółmi. Nazywa ich też małymi tu, na ziemi, w porównaniu z wielkością, jaka czeka ich w górze. „Nie gardźcie – mówi – żadnym z tych małych, bo ich aniołowie wciąż oglądają oblicze mojego Ojca, który jest w niebie” (Mt 18, 10). I gdzie indziej: „Nie bójcie się, mała trzódko, bo spodobało się Ojcu przekazać wam królestwo” (Łk 12, 32) – niebieskie. W ten sam sposób mówi, że najmniejszy w królestwie niebieskim, to znaczy Jego uczeń, jest większy od Jana, największego spośród narodzonych z niewiast (por. Mt 11, 11). I jeszcze: „Kto przyjmuje sprawiedliwego albo proroka dlatego, że jest sprawiedliwym albo prorokiem, otrzyma ich nagrodę; a kto poda uczniowi kubek zimnej wody dlatego, że jest uczniem, nie straci swojej nagrody” (por. Mt 10, 41–42). Jest to więc jedyna nagroda, której się nie traci. I znowu: „Zjednujcie sobie przyjaciół mamoną niesprawiedliwości, aby gdy jej zabraknie, przyjęli was do wiecznych przybytków” (Łk 16, 9). Ukazuje w ten sposób, że z natury niesprawiedliwe jest wszelkie posiadanie, które ktoś zatrzymuje dla siebie jako swoją własność i nie składa do wspólnego użytku potrzebujących. Z tej jednak niesprawiedliwości można uczynić także coś sprawiedliwego i zbawiennego: dać pokrzepienie komuś z tych, którzy mają wieczny przybytek u Ojca.\nZauważ najpierw, że nie kazał ci czekać, aż ktoś zacznie się od ciebie domagać i naprzykrzać. Kazał ci samemu szukać tych, którym masz wyświadczyć dobro i którzy są godnymi uczniami Zbawiciela. Piękne jest wprawdzie i słowo Apostoła: „Radosnego dawcę miłuje Bóg” (2 Kor 9, 7), takiego, który cieszy się, że daje, i nie sieje skąpo, aby i nie zbierać skąpo (por. 2 Kor 9, 6), który dzieli się bez szemrania, bez wahania i bez smutku. To jest czyste dobrodziejstwo. Lepsze jest jednak słowo Pana wypowiedziane w innym miejscu: „Każdemu, kto cię prosi, dawaj” (Łk 6, 30), bo taka hojność jest prawdziwie Boża. Słowo zaś, o którym tu mowa, przewyższa wszelką boskość: nie czekać nawet na prośbę, lecz samemu wyszukiwać, kto jest godzien doznać dobra,"
+    },
+    {
+      "title": "Rozdział 32",
+      "content": "a następnie wyznaczyć tak wielką nagrodę za dzielenie się: wieczny przybytek. O piękny handlu, o boski targu! Za pieniądze kupuje się niezniszczalność. Kto oddaje to, co w świecie przemija, otrzymuje w zamian wieczne mieszkanie w niebie. Płyń na ten jarmark, bogaczu, jeśli jesteś rozsądny, a gdy trzeba, obejdź całą ziemię. Nie szczędź niebezpieczeństw i trudów, abyś tu kupił królestwo niebieskie. Dlaczego tak bardzo cieszą cię przejrzyste kamienie i szmaragdy? Dlaczego cieszy cię dom, pokarm ognia, igraszka czasu, łup trzęsienia ziemi albo pastwa zuchwałości tyrana? Zapragnij zamieszkać w niebie i królować z Bogiem. To królestwo da ci człowiek, który naśladuje Boga. Weźmie tu niewiele, a tam na wszystkie wieki uczyni cię swoim współmieszkańcem. Błagaj go, aby przyjął. Spiesz się, zabiegaj o to, lękaj się, by tobą nie wzgardził. Nie jemu bowiem nakazano brać, lecz tobie dawać. Pan nie powiedział przecież: „Daj” albo „Udziel”, „Wyświadcz dobro” albo „Pomóż”, lecz: „Zjednaj sobie przyjaciela”. Przyjaciela zaś nie zyskuje się jednym darem, lecz ustawicznym pokrzepianiem i długim obcowaniem. Ani wiara bowiem, ani miłość, ani wytrwałość nie są sprawą jednego dnia, lecz „kto wytrwa do końca, ten będzie zbawiony” (Mt 10, 22)."
+    },
+    {
+      "title": "Rozdział 33",
+      "content": "Jakże więc człowiek może dać te dobra? Daje je Pan ze względu na to, że człowieka tego czci, sprzyja mu i darzy go bliskością: „Dam bowiem nie tylko przyjaciołom, lecz także przyjaciołom przyjaciół”[^1]. Kto zaś jest tym przyjacielem Boga? Ty nie rozstrzygaj, kto jest godny, a kto niegodny, bo możesz się pomylić w swoim mniemaniu. Skoro nie wiesz i nie masz pewności, lepiej czynić dobro także niegodnym ze względu na godnych, niż strzec się mniej dobrych i przez to nie natrafić nawet na zacnych. Jeśli bowiem będziesz skąpił i udawał, że badasz, kto słusznie zasługuje na otrzymanie, a kto nie, możesz pominąć niektórych umiłowanych przez Boga, a za to grozi wieczna kara ognia. Jeśli zaś rozdajesz wszystkim po kolei, którzy są w potrzebie, z pewnością znajdziesz i kogoś spośród tych, którzy mogą wyjednać ci zbawienie u Boga. „Nie sądź więc, abyś nie był sądzony. Jaką miarą mierzysz, taką i tobie odmierzą. Miarę dobrą, ubitą, utrzęsioną i opływającą oddadzą ci” (por. Mt 7, 1–2; Łk 6, 37–38). Otwórz swoje serce wszystkim, którzy zostali zapisani jako uczniowie Boga. Nie patrz z pogardą na ich ciało, nie bądź obojętny wobec ich wieku. A jeśli ktoś wydaje się ubogi, nędznie odziany, brzydki czy słaby, nie zrażaj się tym w duszy i nie odwracaj się od niego. To jest zewnętrzna postać, w którą nas przyobleczono z racji naszego przejścia przez świat, abyśmy mogli wejść do tej wspólnej szkoły. Wewnątrz zaś mieszka ukryty Ojciec i Jego Syn, który za nas umarł i z nami zmartwychwstał.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "„Dam bowiem nie tylko przyjaciołom, lecz także przyjaciołom przyjaciół”",
+          "text": "tych słów nie ma w Ewangeliach kanonicznych. Klemens przytacza je jako słowa Pana, przekazane poza Pismem."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 34",
+      "content": "Ta widzialna postać zwodzi śmierć i diabła, bo bogactwo i piękno, które są wewnątrz, pozostają dla nich niewidoczne. Szaleją więc wokół biednego ciała, którym gardzą jako słabym. Są ślepi na dobra wewnętrzne i nie wiedzą, jak wielki „skarb w naczyniu glinianym” (2 Kor 4, 7) nosimy, otoczony murem mocy Boga Ojca, krwi Boga Syna i rosy Ducha Świętego. Ty jednak nie daj się zwieść, ty, który zakosztowałeś prawdy i dostąpiłeś wielkiego odkupienia. Przeciwnie niż inni ludzie, zaciągnij dla siebie wojsko bez broni, bez wojny, bez rozlewu krwi, bez gniewu i bez skazy: starców bogobojnych, sieroty umiłowane przez Boga, wdowy uzbrojone w łagodność, mężów ozdobionych miłością. Takich zdobądź swoim bogactwem jako straż przyboczną dla swego ciała i swojej duszy, a ich wodzem jest Bóg. Dzięki nim tonący okręt odzyskuje lekkość, kierowany samymi modlitwami świętych. Choroba w pełni sił zostaje poskromiona, wypędzona przez nakładanie rąk. Napaść zbójców zostaje rozbrojona, złupiona przez pobożne modlitwy. Przemoc demonów zostaje złamana, zdemaskowana przez stanowcze rozkazy."
+    },
+    {
+      "title": "Rozdział 35",
+      "content": "Wszyscy oni są czynnymi żołnierzami i niezawodnymi strażnikami. Nikt z nich nie jest bezczynny, nikt bezużyteczny. Jeden może wyprosić cię u Boga, drugi pocieszyć cię w cierpieniu. Inny może płakać i wzdychać ze współczuciem za tobą do Pana wszechrzeczy, inny nauczyć cię czegoś, co służy zbawieniu. Ktoś może upomnieć cię otwarcie, ktoś inny doradzić ci życzliwie, a wszyscy mogą kochać cię prawdziwie, bez podstępu, bez lęku, bez obłudy, bez pochlebstwa i bez udawania. O słodka posługo tych, którzy kochają! O błogosławione usługi tych, którzy się nie lękają! O szczera wiaro tych, którzy boją się tylko Boga! O prawdo słów u tych, którzy nie potrafią kłamać! O piękno czynów u tych, którzy są przekonani, że służą Bogu, że w ten sposób zjednują sobie Boga i podobają się Bogu! Uważają, że nie twojego ciała dotykają, lecz każdy własnej duszy. Uważają, że nie z bratem rozmawiają, lecz z Królem wieków, który w tobie mieszka."
+    },
+    {
+      "title": "Rozdział 36",
+      "content": "Wszyscy więc wierni są piękni, godni Boga i godni miana, które noszą jak diadem. Są jednak już niektórzy wybrańsi od wybranych, i to tym bardziej, im mniej są widoczni. Niejako wyciągają swoją łódź na ląd z fal świata i chronią ją w bezpiecznym miejscu. Nie chcą uchodzić za świętych, a jeśli ktoś ich tak nazwie, wstydzą się. W głębi myśli ukrywają niewypowiedziane tajemnice i uważają za niegodne siebie, by ich szlachetność była oglądana w świecie. Słowo nazywa ich „światłem świata” i „solą ziemi” (por. Mt 5, 13–14). Oto nasienie, obraz i podobieństwo Boga, Jego prawdziwe dziecko i dziedzic, posłane tutaj jakby na obczyznę zgodnie z wielkim zamysłem i mądrym rozporządzeniem Ojca. Dla niego zostały stworzone rzeczy widzialne i niewidzialne świata: jedne, by mu służyły, drugie, by je ćwiczyły, jeszcze inne, by je pouczały. Wszystko też trwa, dopóki to nasienie tu pozostaje, a gdy zostanie zebrane, wszystko bardzo szybko się rozpadnie."
+    },
+    {
+      "title": "Rozdział 37",
+      "content": "Czegóż jeszcze trzeba? Kontempluj tajemnice miłości, a wtedy ujrzysz[^1] łono Ojca, o którym pouczył jedynie Jednorodzony Bóg (por. J 1, 18). Sam Bóg jest miłością (por. 1 J 4, 8) i z miłości dał się nam oglądać. To, co w Nim niewypowiedziane, jest Ojcem, a to, co współczuje z nami, stało się Matką. Ojciec, umiłowawszy, stał się kobiecy[^2]. Wielkim tego znakiem jest Ten, którego On sam zrodził z siebie, a owocem zrodzonym z miłości jest miłość. Dlatego i On sam zstąpił, dlatego przyoblekł się w człowieka, dlatego dobrowolnie wycierpiał to, co ludzkie. Chciał, dawszy się zmierzyć miarą naszej słabości, zmierzyć w zamian nas, których umiłował, miarą swojej mocy. Mając zaś zostać złożony w ofierze i oddając samego siebie na okup, zostawia nam nowy testament[^3]: „Daję wam moją miłość” (por. J 13, 34; 14, 27). Jaka jest ta miłość i jak wielka? Za każdego z nas oddał swoje życie, równe wartością całemu wszechświatowi. Tego samego żąda od nas w zamian, abyśmy oddawali je jedni za drugich (por. 1 J 3, 16). Jeśli zaś jesteśmy winni braciom nasze życie i zawarliśmy ze Zbawicielem taką umowę, czy nadal mamy zamykać i gromadzić to, co należy do świata, nędzne, cudze i przemijające? Czy mamy zamykać przed sobą nawzajem to, co wkrótce strawi ogień? Bosko i z natchnienia mówi Jan: „Kto nie kocha brata, jest zabójcą” (1 J 3, 15). Jest potomstwem Kaina, wychowankiem diabła. Nie ma Bożego serca, nie ma nadziei na lepsze dobra. Jest bez nasienia i bezpłodny. Nie jest latoroślą wiecznie żyjącego, ponadniebieskiego krzewu winnego. Zostaje odcięty i od razu czeka go ogień (por. J 15, 1–6).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "ujrzysz",
+          "text": "gr. ἐποπτεύσεις *epopteuseis*, termin z języka misteriów. Oznaczał oglądanie świętych rzeczy, dostępne na najwyższym stopniu wtajemniczenia."
+        },
+        {
+          "n": 2,
+          "lemma": "stał się kobiecy",
+          "text": "Klemens posługuje się obrazem macierzyństwa, aby wyrazić współczującą miłość Ojca do ludzi."
+        },
+        {
+          "n": 3,
+          "lemma": "nowy testament",
+          "text": "gr. καινὴ διαθήκη, *kainē diathēkē*, znaczy zarówno „nowe przymierze”, jak i „nowy testament”, czyli ostatnią wolę. Tu, gdy Chrystus idzie na śmierć, chodzi o to drugie znaczenie; w rozdz. 3 to samo wyrażenie oddano jako „Nowe Przymierze”."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 38",
+      "content": "Ty zaś poznaj „drogę jeszcze doskonalszą” (1 Kor 12, 31), którą Paweł wskazuje ku zbawieniu. „Miłość nie szuka swego” (1 Kor 13, 5), lecz wylewa się na brata. O niego się troszczy z przejęciem, dla niego szaleje, a zarazem zachowuje trzeźwość. „Miłość zakrywa mnóstwo grzechów. Doskonała miłość usuwa lęk. Nie przechwala się, nie unosi się pychą, nie cieszy się z niesprawiedliwości, lecz współweseli się z prawdą. Wszystko znosi, wszystkiemu wierzy, we wszystkim pokłada nadzieję, wszystko przetrzyma. Miłość nigdy nie ustaje. Proroctwa się skończą, języki ustaną, uzdrowienia pozostaną na ziemi. Trwają zaś te trzy: wiara, nadzieja, miłość, a z nich największa jest miłość” (1 P 4, 8; 1 J 4, 18; 1 Kor 13, 4–8. 13). I słusznie. Wiara bowiem przemija, gdy ujrzymy Boga i przekonamy się naocznie. Nadzieja znika, gdy otrzymamy to, czego się spodziewaliśmy. Miłość zaś osiąga pełnię i wzrasta jeszcze bardziej, gdy zostanie nam dane to, co doskonałe. Jeśli ktoś wszczepi ją w duszę, może stoczyć walkę na nowo i naprawić swoje upadki, choćby urodził się w grzechach i popełnił wiele rzeczy zakazanych. Musi tylko pomnażać miłość i podjąć czyste nawrócenie. Niech ci bowiem i to nie będzie powodem do rozpaczy i zwątpienia. Nawet jeśli poznałeś, kim jest bogacz,"
+    },
+    {
+      "title": "Rozdział 39",
+      "content": "który nie ma miejsca w niebie, i w jaki sposób ktoś mógłby, korzystając z tego, co posiada, uniknąć złej sławy bogactwa i trudności, jakie ono stwarza w drodze do życia, a także zażyć dóbr wiecznych, a mimo to ktoś po pieczęci i odkupieniu[^1] popadł w jakieś grzechy lub wykroczenia, czy to z niewiedzy, czy ze słabości, czy w niezawinionych okolicznościach, i całkiem się pogrążył, nie sądź, że został on przez Boga całkowicie potępiony. Każdemu bowiem, kto szczerze i z całego serca zwraca się do Boga, drzwi są otwarte, a Ojciec z najwyższą radością przyjmuje syna, który prawdziwie się nawraca (por. Łk 15, 20–24). Prawdziwe zaś nawrócenie polega na tym, by nie być już winnym tych samych grzechów, lecz wykorzenić całkowicie z duszy grzechy, za które człowiek sam siebie osądził na śmierć. Gdy bowiem zostaną usunięte, Bóg znowu w tobie zamieszka. Mówi przecież, że Ojciec i aniołowie mają w niebie wielką i niezrównaną radość i święto, gdy jeden grzesznik zawróci i się nawróci (por. Łk 15, 7. 10). Dlatego też woła: „Miłosierdzia chcę, a nie ofiary. Nie chcę śmierci grzesznika, lecz jego nawrócenia. Choćby wasze grzechy były jak szkarłatna wełna, wybielę je jak śnieg; choćby były czarniejsze od ciemności, obmyję je i uczynię jak białą wełnę” (Oz 6, 6; por. Ez 33, 11; Iz 1, 18). Tylko Bóg bowiem może odpuścić grzechy i nie poczytywać wykroczeń (por. 2 Kor 5, 19), skoro nawet nam Pan nakazuje codziennie przebaczać braciom, którzy się nawracają (por. Łk 17, 3–4). Jeśli zaś my, choć jesteśmy źli, umiemy dawać dobre dary (por. Mt 7, 11), to o ileż bardziej „Ojciec miłosierdzia”, dobry Ojciec „wszelkiej pociechy” (2 Kor 1, 3), pełen litości i wielkiego miłosierdzia, jest z natury cierpliwy. Czeka na tych, którzy zawrócą. Zawrócić zaś to naprawdę porzucić grzechy i nie oglądać się już wstecz (por. Łk 9, 62).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "po pieczęci i odkupieniu",
+          "text": "czyli po chrzcie."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 40",
+      "content": "Za grzechy popełnione wcześniej odpuszczenie daje Bóg, za przyszłe zaś każdy daje je sam sobie. To właśnie znaczy żałować: potępić[^1] to, co minione, i prosić Ojca, aby puścił to w niepamięć. Tylko On jeden ze wszystkich może sprawić, że to, co zostało uczynione, staje się nieuczynione, gdy swoim miłosierdziem i rosą Ducha zmaże dawne grzechy. „W czym was bowiem zastanę – mówi – w tym was też osądzę”[^2]. We wszystkim zaś głośno przemawia koniec. Dlatego temu, kto przez życie czynił najwięcej dobra, a pod koniec osiadł na mieliźnie zła, na nic się zdadzą wszystkie wcześniejsze trudy, bo przy rozwiązaniu dramatu wypadł z zawodów. Temu zaś, kto przedtem żył gorzej i niedbale, a później się nawrócił, wolno w czasie po nawróceniu przezwyciężyć zły sposób życia, choćby trwał długo. Potrzeba jednak wielkiej staranności, tak jak ciała wyniszczone długą chorobą potrzebują diety i większej troski. Złodzieju, chcesz otrzymać odpuszczenie? Już nie kradnij. Cudzołożnik niech już nie płonie żądzą. Rozpustnik niech odtąd żyje w czystości. Grabieżco, oddaj zagrabione i dołóż jeszcze. Fałszywy świadku, ćwicz się w prawdzie. Krzywoprzysięzco, już nie przysięgaj. Utnij też inne namiętności: gniew, pożądanie, smutek, lęk. Wtedy przy odejściu z tego świata okaże się, że już wcześniej, tutaj, pojednałeś się ze swoim przeciwnikiem (por. Mt 5, 25). Może istotnie nie da się od razu odciąć namiętności, z którymi się wyrosło. Udaje się to jednak dzięki mocy Bożej, ludzkiemu błaganiu, pomocy braci, szczeremu nawróceniu i nieustannemu ćwiczeniu.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "żałować: potępić",
+          "text": "w oryginale gra słów μεταγνῶναι *metagnōnai* („zmienić zdanie, żałować”) i καταγνῶναι *katagnōnai* („potępić”)."
+        },
+        {
+          "n": 2,
+          "lemma": "„W czym was bowiem zastanę – mówi – w tym was też osądzę”",
+          "text": "słowa spoza Ewangelii kanonicznych, przypisywane Panu także przez innych pisarzy wczesnochrześcijańskich."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 41",
+      "content": "Dlatego ty, człowiek wyniosły, możny i bogaty, musisz koniecznie ustanowić sobie jakiegoś człowieka Bożego, który będzie twoim trenerem i sternikiem. Szanuj choćby jednego, bój się choćby jednego. Naucz się słuchać choćby jednego, który mówi do ciebie otwarcie, a zarazem szczypie i leczy. Także oczom nie wychodzi na dobre, gdy zawsze im się pobłaża; czasem muszą łzawić i piec, aby odzyskać pełniejsze zdrowie. Tak samo dla duszy nie ma nic zgubniejszego niż nieustanna przyjemność. Rozmiękczona ślepnie bowiem, jeśli pozostanie nieporuszona słowem, które mówi jej prawdę otwarcie. Bój się tego człowieka, gdy się gniewa, zasmuć się, gdy wzdycha, szanuj go, gdy powściąga gniew, a gdy prosi, by oddalona została od ciebie kara, uprzedź go. Niech on czuwa za ciebie przez wiele nocy, wstawiając się za tobą u Boga i ujmując Ojca, jakby zaklinał Go zwykłymi modlitwami błagalnymi. Serce Ojca nie opiera się bowiem Jego dzieciom, gdy Go proszą. Będzie się zaś modlił czystym sercem, jeśli ty będziesz go czcił jak anioła Bożego i jeśli w niczym nie będzie się smucił z twojego powodu, lecz tylko z troski o ciebie. To jest nawrócenie bez obłudy. „Bóg nie da się wyśmiać” (Ga 6, 7) i nie zważa na puste słowa. On jeden bada szpik, nerki i serce (por. Hbr 4, 12; Jr 17, 10). Wysłuchuje tych, którzy są w ogniu, i tych, którzy błagają we wnętrzu wieloryba (por. Dn 3; Jon 2). Jest blisko wszystkich, którzy wierzą, a daleko od bezbożnych, jeśli się nie nawrócą (por. Ps 145, 18[^1]; Prz 15, 29).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Ps 145, 18",
+          "text": "psalmy liczy się według numeracji Biblii Tysiąclecia (hebrajskiej). W Septuagincie, z której korzysta Klemens, jest to Ps 144, 18, bo Septuaginta liczy większość psalmów o jeden niżej."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 42",
+      "content": "Abyś zaś nabrał ufności, że jeśli tak prawdziwie się nawrócisz, pozostaje ci rzetelna nadzieja zbawienia, posłuchaj baśni, która nie jest baśnią[^1], lecz prawdziwą opowieścią o Janie Apostole, przekazaną przez tradycję i zachowaną w pamięci. Kiedy po śmierci tyrana[^2] Jan przeniósł się z wyspy Patmos do Efezu, udawał się na prośby wiernych także do okolicznych krain. Tu ustanawiał biskupów, tam porządkował całe Kościoły, gdzie indziej przyjmował do grona duchownych choćby jednego z tych, których wskazywał Duch. Przybył też do pewnego niedalekiego miasta, którego nazwę niektórzy nawet podają. Pokrzepił braci także w innych sprawach, a na koniec spojrzał na ustanowionego tam biskupa. Zobaczył młodzieńca o silnym ciele, pięknej twarzy i gorącej duszy i rzekł: „Tego tobie powierzam z całą troskliwością, przed Kościołem i Chrystusem jako świadkiem”. Biskup go przyjął i wszystko obiecał, a Jan raz jeszcze z naciskiem powtórzył to samo i wezwał świadków. Potem odjechał do Efezu. Prezbiter zaś zabrał powierzonego sobie młodzieńca do domu, wychowywał go, trzymał przy sobie, otaczał troską, a w końcu go oświecił[^3]. Potem jednak zaniechał większej troski i czujności, jakby dał mu już doskonałą ochronę, pieczęć Pana.\nMłodzieniec przedwcześnie zyskał swobodę. Wtedy przylgnęli do niego, ku jego zgubie, jacyś rówieśnicy, próżniacy i rozpustnicy, przywykli do zła. Najpierw wciągali go kosztownymi ucztami, potem zabierali go ze sobą, gdy nocą wychodzili rabować przechodniów, wreszcie zażądali, by razem z nimi dopuścił się czegoś większego. On zaś przywykał do tego po trochu. Z powodu wielkości swej natury zboczył z prostej drogi niczym silny, narowisty koń, i zagryzłszy wędzidło, tym gwałtowniej pędził ku przepaściom. Zwątpiwszy całkiem w zbawienie w Bogu, nie myślał już o niczym małym. Skoro raz już zginął, chciał dokonać czegoś wielkiego i ponieść ten sam los co inni. Zebrał więc tych samych ludzi, utworzył z nich bandę i stał się zawołanym hersztem zbójców, najgwałtowniejszym, najbardziej krwawym, najokrutniejszym.\nUpłynął czas i gdy zaszła jakaś potrzeba, wezwano znów Jana. Kiedy załatwił inne sprawy, dla których przyszedł, rzekł: „No cóż, biskupie, oddaj nam depozyt, który ja i Chrystus powierzyliśmy ci przed Kościołem, któremu przewodniczysz, jako świadkiem”. Biskup najpierw osłupiał. Sądził, że ktoś fałszywie oskarża go o pieniądze, których nie otrzymał, i nie mógł ani dać wiary oskarżeniu o coś, czego nie miał, ani nie dać wiary Janowi. Gdy jednak Jan powiedział: „Żądam zwrotu młodzieńca i duszy brata”, starzec westchnął z głębi serca, zapłakał i rzekł: „On umarł”. „Jak? Jaką śmiercią?” „Umarł dla Boga – odpowiedział. – Stał się zły i zepsuty do szczętu, a co najgorsze, został zbójcą. Teraz zamiast Kościoła zajął górę wraz ze zbrojną gromadą podobnych do siebie”.\nApostoł rozdarł szatę, z głośnym jękiem uderzył się w głowę i rzekł: „Dobrego stróża duszy brata zostawiłem! Niech mi zaraz dadzą konia i niech ktoś poprowadzi mnie w drogę”. I pojechał, tak jak stał, prosto ze zgromadzenia. Gdy przybył na miejsce, pojmała go straż przednia zbójców. Nie uciekał ani nie prosił o litość, lecz wołał: „Po to przyszedłem! Prowadźcie mnie do waszego wodza!”. Ten czekał tymczasem uzbrojony, jak był. Gdy jednak rozpoznał nadchodzącego Jana, ze wstydu rzucił się do ucieczki. Jan zaś ścigał go z całych sił, zapominając o swoim wieku, i wołał: „Czemu uciekasz przede mną, dziecko, przed własnym ojcem, bezbronnym starcem? Zlituj się nade mną, dziecko, nie bój się! Masz jeszcze nadzieję życia. Ja zdam za ciebie sprawę Chrystusowi. Jeśli trzeba, dobrowolnie poniosę za ciebie śmierć, jak Pan poniósł ją za nas. Oddam za ciebie moje życie. Zatrzymaj się, uwierz: Chrystus mnie posłał”.\nUsłyszawszy to, tamten najpierw stanął ze spuszczonym wzrokiem, potem rzucił broń, potem drżąc, gorzko zapłakał. Gdy starzec podszedł, objął go i jak mógł, usprawiedliwiał się jękami. Łzami został ochrzczony po raz drugi[^4], ukrywał tylko prawą rękę. Jan zaś ręczył mu i przysięgał, że znalazł dla niego przebaczenie u Zbawiciela. Prosił go, padał na kolana, całował właśnie tę prawicę, jako oczyszczoną już przez nawrócenie, i odprowadził go z powrotem do Kościoła. Wypraszał dla niego łaskę obfitymi modlitwami, walczył razem z nim w nieustannych postach, rozmaitymi słowami, jak pieśnią syren, oczarowywał jego umysł. Jak mówią, nie odszedł, dopóki nie przywrócił go Kościołowi. Dał w ten sposób wielki przykład prawdziwego nawrócenia, wielki znak odrodzenia i zwycięski znak zmartwychwstania, które można zobaczyć oczami.\n[…][^5] jaśniejącymi, rozradowani, śpiewając hymny, otwierając niebiosa. Przed wszystkimi zaś wychodzi naprzeciw sam Zbawiciel. Wita, podaje światło bez cienia i bez końca, prowadzi na łono Ojca, do życia wiecznego, do królestwa niebieskiego. Niech każdy w to wierzy, ufając uczniom Boga i Bogu, który za to ręczy, ufając proroctwom, Ewangeliom i słowom Apostołów. Kto z nimi żyje, nadstawia im ucha i wypełnia ich czynami, ten w samej chwili odejścia ujrzy spełnienie i potwierdzenie tego, czego go nauczano. Kto bowiem tutaj przyjmuje anioła nawrócenia[^6], nie będzie żałował wtedy, gdy opuści ciało. Nie dozna też wstydu, gdy ujrzy Zbawiciela nadchodzącego w swojej chwale i ze swoim wojskiem. Nie lęka się ognia. Jeśli zaś ktoś woli trwać w grzechu, wciąż na nowo grzesząc dla przyjemności, przedkłada tutejszą rozkosz nad życie wieczne i odwraca się od Zbawiciela, który daje przebaczenie, niech już nie obwinia ani Boga, ani bogactwa, ani tego, że wcześniej upadł, lecz własną duszę, która dobrowolnie ginie. Temu zaś, kto wypatruje zbawienia, pragnie go i prosi o nie natarczywie i gwałtownie, prawdziwe oczyszczenie i niezmienne życie da dobry Ojciec, który jest w niebie. Jemu przez Syna, Jezusa Chrystusa, Pana żywych i umarłych, i przez Ducha Świętego niech będzie chwała, cześć, moc, wieczna wielkość, teraz i z pokolenia na pokolenie, i na wieki wieków. Amen.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "posłuchaj baśni, która nie jest baśnią",
+          "text": "zwrot przypomina słowa Platona z *Gorgiasza* (523a), który przeciwstawia mit (μῦθος, *mythos*) prawdziwej opowieści (λόγος, *logos*). Opowieść o Janie i młodym zbójcy przytacza także Euzebiusz w *Historii kościelnej* (III, 23)."
+        },
+        {
+          "n": 2,
+          "lemma": "tyrana",
+          "text": "Klemens nie podaje imienia. Chodzi zapewne o cesarza Domicjana, zmarłego w 96 roku, za którego panowania Jan miał przebywać na wygnaniu na Patmos."
+        },
+        {
+          "n": 3,
+          "lemma": "oświecił",
+          "text": "w starożytnym Kościele „oświecenie” było nazwą chrztu, podobnie jak „pieczęć Pana”, o której mowa zaraz potem."
+        },
+        {
+          "n": 4,
+          "lemma": "Łzami został ochrzczony po raz drugi",
+          "text": "łzy skruchy przedstawiono jako drugi chrzest, który obmywa grzechy popełnione po pierwszym."
+        },
+        {
+          "n": 5,
+          "lemma": "[…]",
+          "text": "w rękopisie ubytek tekstu. Zachowany dalszy ciąg opisuje przyjęcie zbawionych w niebie."
+        },
+        {
+          "n": 6,
+          "lemma": "anioła nawrócenia",
+          "text": "zapewne nawiązanie do „anioła pokuty” z *Pasterza* Hermasa. Gra słów μετάνοια (*metanoia*, „nawrócenie”) i μετανοήσει (*metanoēsei*, „będzie żałował”) oznacza, że kto teraz się nawraca, potem nie będzie żałował."
+        }
+      ]
+    }
+  ]
+}

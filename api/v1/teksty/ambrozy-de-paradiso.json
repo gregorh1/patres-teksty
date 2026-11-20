@@ -1,0 +1,651 @@
+{
+  "formatVersion": 2,
+  "id": "ambrozy-de-paradiso",
+  "title": "O raju",
+  "titleOriginal": "De paradiso",
+  "author": "Św. Ambroży z Mediolanu",
+  "authorOriginal": "Ambrosius Mediolanensis",
+  "era": "IV w.",
+  "yearWritten": "lata 70. IV w.",
+  "category": "patrystyka",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "C. Schenkl, Sancti Ambrosii Opera I (CSEL 32.1), Wien–Leipzig 1896; wersja cyfrowa: OpenGreekAndLatin (csel-dev) (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 25 października 2026. Przekład z łaciny (wyd. C. Schenkl, Sancti Ambrosii Opera I (CSEL 32.1), Wien–Leipzig 1896) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Wczesne dzieło Ambrożego, napisane w Mediolanie prawdopodobnie w pierwszych latach biskupstwa, które objął w 374 roku: alegoryczny wykład opowiadania o raju z Księgi Rodzaju. Raj jest w nim płodną duszą, źródło, które go nawadnia – Chrystusem, a cztery rzeki – czterema cnotami kardynalnymi; wiele z tej alegorii, jak odczytanie mężczyzny jako umysłu, a kobiety jako zmysłu, Ambroży przejmuje od Filona Aleksandryjskiego. Omawia drzewo poznania dobra i zła, przykazanie, rozmowę węża z Ewą, upadek i pytanie „Adamie, gdzie jesteś?”, odpierając przy tym zarzuty Apellesa, ucznia Marcjona, który twierdził, że dobry Bóg nie stworzył człowieka.",
+  "structureLabel": "77 paragrafów",
+  "structureLabelEn": "77 sections",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "Ambroży napisał *O raju* w Mediolanie prawdopodobnie w pierwszych latach biskupstwa, które objął w 374 roku. Dzieło nie ma adresata. Autor często zwraca się wprost do czytelnika w drugiej osobie, a zarazem prowadzi go przez trudne miejsca Pisma. Jest to alegoryczny wykład opowiadania o raju z Księgi Rodzaju (Rdz 2–3). Ambroży zaczyna od ostrożności: raj widział tylko Paweł, porwany do niego, a i on nie mógł mówić o tym, co usłyszał, stąd zdanie: „Zostawmy go więc jako tajemnicę Pawła”. Potem jednak wykłada raj jako duszę: „Raj jest więc jakby żyzną ziemią, to znaczy płodną duszą, zasadzoną w Edenie, to znaczy w pewnej rozkoszy”.\nŹródło, które nawadnia raj, to Chrystus, a cztery rzeki to cztery cnoty kardynalne: roztropność, umiarkowanie, męstwo i sprawiedliwość. Są one zarazem obrazem czterech okresów dziejów zbawienia, od Abla aż do czasu Ewangelii. Dalej Ambroży mówi o drzewie poznania dobra i zła, o obecności diabła w raju i o przykazaniu danym Adamowi. Obszernie odpowiada przy tym na zarzuty heretyków, przede wszystkim Apellesa, ucznia Marcjona, który twierdził, że dobry Bóg nie stworzył człowieka i nie dał mu przykazania. W tej części mówi o przyczynie śmierci, o Bożym przewidzeniu, o wrodzonym pojęciu dobra i zła, które jest dla człowieka prawem, i o różnych rodzajach życia i śmierci, które wyprowadza ze słów „śmiercią umrzecie”. Następnie omawia stworzenie kobiety, nadanie nazw zwierzętom i zawiść węża. Szczegółowo czyta rozmowę węża z Ewą, w której do przykazania dodano zakaz dotykania drzewa, a potem upadek, liście figowe i pytanie „Adamie, gdzie jesteś?”. Kończy wyrokami nad wężem, kobietą i mężczyzną, w których widzi figurę Chrystusa i Kościoła oraz drogę duchowego postępu. Wiele z tej alegorii, zwłaszcza odczytanie mężczyzny jako umysłu, a kobiety jako zmysłu, Ambroży przejmuje od Filona Aleksandryjskiego. Raz powołuje się na niego bez imienia, a raz z imienia, i wtedy odróżnia jego wykład moralny od wykładu duchowego.\nW lekcjonarzu dwuletnim Liturgii Godzin czyta się fragment z początku dzieła (rozdz. 1, 2 – 2, 6) we wtorek I tygodnia zwykłego roku II.\nPodstawą przekładu jest tekst łaciński wydania C. Schenkla (Corpus Scriptorum Ecclesiasticorum Latinorum 32.1, Wiedeń–Lipsk 1896) w wersji cyfrowej projektu OpenGreekAndLatin. Tekst pochodzi z OCR i ma błędy liter, które odczytano z kontekstu. W paragrafie 42 jest niewielka luka, oznaczona w przekładzie i objaśniona w przypisie. Numery na początku akapitów to paragrafy wydania (1–77). Cytaty biblijne przełożono z łaciny Ambrożego, który korzystał z dawnych przekładów łacińskich opartych na Septuagincie, więc brzmią one czasem inaczej niż w polskich wydaniach Biblii. Odsyłacze i numeracja psalmów są według Biblii Tysiąclecia.\nTo nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Paragraf 1",
+      "content": "„I zasadził Bóg raj w Edenie na wschodzie, i umieścił tam człowieka, którego ulepił” (Rdz 2, 8).\nMamy podjąć mowę o raju i to budzi w nas niemały niepokój, skoro pragniemy zbadać i wyjaśnić, czym jest raj, gdzie się znajduje i jaki jest. Tym bardziej że Apostoł, choć nie wie, czy był w ciele, czy poza ciałem, mówi jednak, że został porwany aż do trzeciego nieba (por. 2 Kor 12, 2). I znowu: „Znam – mówi – takiego człowieka, czy w ciele, czy poza ciałem – nie wiem, Bóg wie – że został porwany do raju i usłyszał słowa niewypowiedziane, których człowiekowi nie wolno mówić. Z takiego będę się chlubił, z siebie zaś chlubić się nie będę, chyba że ze swoich słabości. Bo jeśli zechcę się chlubić, nie będę głupcem, gdyż mówię prawdę” (2 Kor 12, 3–6). Raj jest więc taki, że za życia mógł go zobaczyć tylko Paweł albo z trudem ktoś do Pawła podobny. A i on nie potrafił sobie przypomnieć, czy widział go w ciele, czy poza ciałem. Usłyszał wprawdzie słowa, ale zabroniono mu rozgłaszać to, co usłyszał. Jakże więc my zdołamy wyjaśnić, gdzie leży raj, skoro nie mogliśmy go zobaczyć, a gdybyśmy nawet mogli, i tak nie wolno by nam było przekazać tego innym? Zarazem skoro Paweł obawiał się, że wzniosłość objawień go wywyższy (por. 2 Kor 12, 7), o ileż bardziej my powinniśmy się strzec, by zbyt skwapliwie nie ogłaszać tego, czego nawet objawienie naraża na niebezpieczeństwo! Nie powinniśmy zatem uważać tego raju za coś pospolitego. Zostawmy go więc jako tajemnicę Pawła."
+    },
+    {
+      "title": "Paragraf 2",
+      "content": "Ponieważ jednak czytamy w Księdze Rodzaju, że Bóg zasadził raj na wschodzie i że umieścił tam człowieka, którego ulepił, możemy już znaleźć Stwórcę tego raju. Któż bowiem mógł ukształtować raj, jeśli nie wszechmocny Bóg, który „rzekł i stały się” (por. Ps 148, 5) i który nigdy nie potrzebował tego, co chciał powołać do istnienia? On więc zasadził raj, o którym mówi Mądrość[^1]: „Każda roślina, której nie zasadził mój Ojciec, zostanie wykorzeniona” (Mt 15, 13). Dobrą roślinę stanowią aniołowie, dobrą stanowią święci. O świętych bowiem powiedziano, że w owym przyszłym czasie pokoju będą pod figowcem i winoroślą (por. Mi 4, 4), a w tych drzewach jest figura aniołów.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "mówi Mądrość",
+          "text": "Ambroży przypisuje słowa Jezusa z Mt 15, 13 Mądrości, czyli Chrystusowi jako Mądrości Bożej (por. 1 Kor 1, 24)."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 3",
+      "content": "Raj ma więc bardzo wiele drzew, ale są to drzewa owocodajne, drzewa pełne soku i mocy. O nich powiedziano: „Rozradują się wszystkie drzewa leśne” (Ps 96, 12)[^1]. Są to drzewa zawsze kwitnące zielenią zasług, jak owo drzewo zasadzone nad strumieniami wód, którego liść nie opadnie (por. Ps 1, 3), bo cały owoc obficie w nim dojrzewa. Taki więc jest raj.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "(Ps 96, 12)",
+          "text": "psalmy podaje się według numeracji Biblii Tysiąclecia. Łacińskie przekłady, z których korzystał Ambroży, idąc za Septuagintą, liczą większość psalmów o jeden niżej (tu Ps 95, 12)."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 4",
+      "content": "Miejsce zaś, w którym został zasadzony, nazywa się rozkoszą[^1]. Dlatego i święty Dawid mówi: „i potokiem swojej rozkoszy ich napoisz” (Ps 36, 9). Czytałeś bowiem, że „źródło wypływa z Edenu i nawadnia raj” (Rdz 2, 10). Drzewa zasadzone w raju są więc nawadniane jakby wypływem potoku Ducha. O nim też mówi gdzie indziej: „Nurt rzeki rozwesela miasto Boże” (Ps 46, 5). Tym zaś miastem jest owo górne Jeruzalem, wolne (por. Ga 4, 26), w którym wyrosły różnorakie zasługi świętych.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "rozkoszą",
+          "text": "hebrajskie słowo *eden* kojarzono z „rozkoszą”, a łacińskie przekłady Księgi Rodzaju mówią o „raju rozkoszy”. Na tym utożsamieniu Ambroży opiera cały wykład."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 5",
+      "content": "W tym więc raju Bóg umieścił człowieka, którego ulepił. Zrozum już, że umieścił tam nie tego człowieka, który jest na obraz Boga, lecz tego, który jest według ciała, bo to, co bezcielesne, nie przebywa w miejscu. Umieścił go zaś w raju jak słońce na niebie, aby oczekiwał królestwa niebieskiego, tak jak stworzenie oczekuje objawienia synów Bożych (por. Rz 8, 19)."
+    },
+    {
+      "title": "Paragraf 6",
+      "content": "Jeśli więc raj jest miejscem, w którym wyrosły krzewy, rajem wydaje się dusza. To ona pomnaża przyjęte nasienie, w niej zasadza się każdą cnotę i w niej było też drzewo życia, to znaczy Mądrość. Jak bowiem powiedział Salomon, Mądrość nie zrodziła się z ziemi, lecz z Ojca: jest bowiem „odblaskiem wiecznej światłości i wypływem chwały Wszechmocnego” (por. Mdr 7, 25–26)."
+    },
+    {
+      "title": "Paragraf 7",
+      "content": "W raju było też drzewo poznania dobra i zła. Masz bowiem tak: „Bóg wyprowadził drzewo piękne z wyglądu i dobre do jedzenia, i drzewo życia w raju, i drzewo poznania dobra i zła” (Rdz 2, 9). Później zobaczymy, czy i to drzewo było, jak pozostałe, piękne z wyglądu i dobre do jedzenia. Stosowniej bowiem rozważymy to w miejscu, gdzie czytamy, że człowiek, kosztując z niego, został zwiedziony. Tymczasem nie ma tu nic, co powinniśmy teraz ganić, choć przyczyny poznać nie możemy. Także w tym stworzeniu, jakim jest świat, jeśli coś wydaje się nam trudne do zrozumienia i niepojęte dla naszego umysłu, jak stworzenie węży czy jakiegoś jadowitego zwierzęcia, nie powinniśmy tego potępiać pochopnym sądem. My bowiem, ludzie, nie możemy jeszcze zrozumieć ani poznać, w jakim celu powstała każda rzecz z osobna. Tak samo więc i w Bożym Piśmie nie gańmy pochopnie niczego, czego nie możemy zrozumieć. Jest bowiem bardzo wiele rzeczy, których nie należy mierzyć naszym umysłem, lecz trzeba je oceniać według głębi Bożego zamysłu i słowa."
+    },
+    {
+      "title": "Paragraf 8",
+      "content": "Przyjmij bowiem, nie przesądzając jednak tego, co powiemy później, że to drzewo poznania dobra i zła nie podoba ci się dlatego, że ludzie, skosztowawszy z niego, poznali, że są nadzy (por. Rdz 3, 7). Mimo to powiem ci, że i to drzewo wyrosło w raju dla dopełnienia Bożego dzieła i że Bóg dopuścił je po to, abyśmy mogli poznać wyższość dobra. Jakże bowiem, gdyby nie było poznania dobra i zła, nauczylibyśmy się w ogóle odróżniać dobro od zła? Nie moglibyśmy przecież wskazać, że złe jest to, co było złe, gdyby nie istniało poznanie dobra – a poznanie dobra nie mogłoby istnieć, gdyby nie istniało też dobro. Nie wiedzielibyśmy też, że dobre jest to, co było dobre, gdyby nie istniało poznanie zła. Weź przykład z samej budowy ludzkiego ciała. Jest w nim przecież także pewna gorycz żółci, która okazuje się pożyteczna dla zdrowia człowieka, jeśli spojrzysz na całość. A więc i to, co uważamy za złe, często nie jest złe pod każdym względem, lecz pożyteczne dla całości. Jak bowiem żółć znajduje się w jednej części ciała, a jednak przynosi pożytek całemu ciału, tak Bóg, wiedząc, że poznanie dobra i zła przyniesie pożytek wszystkim, umieścił je w jednej części, aby służyło całości."
+    },
+    {
+      "title": "Paragraf 9",
+      "content": "W końcu znajdujesz w raju węża, który z pewnością nie powstał bez woli Bożej. W postaci węża jest zaś diabeł. Że bowiem diabeł był w raju, uczy też prorok Ezechiel, który mówi o władcy Tyru: „Byłeś – mówi – w rozkoszy raju” (Ez 28, 13). Władcę Tyru rozumiemy zaś jako figurę diabła. Czy i z tego powodu będziemy oskarżać Boga, że nie możemy ogarnąć skarbów Jego głębi i wiedzy, ukrytych i zakrytych w Chrystusie (por. Rz 11, 33; Kol 2, 3), poza tymi, które On sam raczył objawić? Objawił jednak, abyśmy wiedzieli, że nawet złość diabła służy ludziom ku zbawieniu. Nie dlatego, że diabeł chce pomagać, lecz dlatego, że Pan obraca jego złość nam ku zbawieniu, choć on się temu sprzeciwia. W końcu jego złość sprawiła, że cnota i cierpliwość świętego męża Hioba zajaśniały mocniej. Jego złość ćwiczyła sprawiedliwość Hioba, aby walczył i zwyciężył, a za zwycięstwem przyszedł wieniec, bo nikt nie otrzymuje wieńca, jeśli nie walczył zgodnie z przepisami (por. 2 Tm 2, 5). Również czystość Józefa nigdy nie dotarłaby do naszej pamięci, gdyby żona jego pana, podżegana rozpalonymi strzałami diabła (por. Ef 6, 16), nie kusiła jego serca i gdyby w końcu nie dążyła do jego zguby. Tym jaśniejsza stała się przez to czystość męża, który dla czystości wzgardził śmiercią. Chcesz poznać zamysł Boży? Przecież to za sprawą diabła, jak się wydaje, gotuje się sprawiedliwym ludziom śmierć i dochodzi nawet do zabijania własnych synów. A jednak Pan i tym sposobem wystawił Abrahama na próbę: zażądał od niego, aby złożył Mu w ofierze syna (por. Rdz 22, 1–2). W tej próbie Abraham okazał się wierny Panu, bo nawet litość nad umiłowanym synem nie odwiodła go od oddanego posłuszeństwa. Tak więc i drzewo poznania dobra i zła w raju, które było piękne z wyglądu i dobre do jedzenia, wydawało się dobre tylko z wyglądu. Nie było bowiem dobre do jedzenia, gdy z niego jedzono, skoro, jak widać, spożycie go zaszkodziło ludziom. Jest więc coś, co szkodzi poszczególnym, a przynosi pożytek ogółowi. Tak diabeł zaszkodził Judaszowi, ale poza nim przysporzył wieńca wszystkim apostołom, którzy przezwyciężyli pokusy jego złości."
+    },
+    {
+      "title": "Paragraf 10",
+      "content": "Dlatego nie należy ani wątpić w to, że diabeł był w raju, ani tego ganić. Nie mógł przecież zamknąć świętym drogi, tak by nikt nie wstąpił w górę. Nie odebrał też sprawiedliwym, jak gdyby był właścicielem, siedziby, w której mają zamieszkać. Przyjmijmy bowiem, że niektórych gnuśnych i występnych odwiódł od zamieszkania w niebiańskiej posiadłości. O wiele wspanialsze i piękniejsze jest to, że modlitwy świętych go stamtąd wykluczą, gdy wypełni się owo słowo: „Widziałem szatana spadającego z nieba jak błyskawica” (Łk 10, 18). Nie bójmy się więc tego, kto jest tak słaby, że i sam ma spaść na ziemię. Otrzymał wprawdzie pozwolenie, by kusić, ale nie otrzymał mocy, by obalić, chyba że ktoś o słabym usposobieniu upadnie z własnej woli, bo nie umie przywołać sobie pomocy. Dlatego trzeba poznać, jakim podstępem kusił pierwszego człowieka, co w człowieku uznał za warte kuszenia, w jakim porządku i jakim sposobem to czynił, abyśmy mogli się strzec."
+    },
+    {
+      "title": "Paragraf 11",
+      "content": "Wielu jednak chce, aby diabła w raju nie było, choć czytamy, że stał w niebie wśród aniołów (por. Hi 1, 6). Aby nie wydawało się, że potykają się o to słowo, niech rozumieją wykład tego czytania wedle swojej woli. Był bowiem przed nami ktoś[^1], kto mówił, że człowiek popełnił przestępstwo przez rozkosz i zmysł. W postaci węża widział on figurę przyjemności, a w figurze kobiety umieszczał zmysł duszy i umysłu, który Grecy nazywają αἴσθησις (*aisthēsis*). Twierdził też, że gdy zmysł został zwiedziony, przestępstwa dopuścił się, według dosłownego opowiadania, umysł, który Grecy nazywają νοῦς (*nous*). Słusznie więc w grece νοῦς przyjął figurę mężczyzny, a αἴσθησις[^2] figurę kobiety. Dlatego też niektórzy objaśniali imię Adam jako „ziemski νοῦς”[^3]. Pan zaś w Ewangelii owymi pannami, które z zapalonymi albo zgasłymi pochodniami czekają na przyjście oblubieńca, przedstawił zmysły: nieskażone u mądrych i zepsute u nierozsądnych (por. Mt 25, 1–13). Gdyby bowiem Ewa, to znaczy zmysł pierwszej kobiety, miała zapalone pochodnie, nigdy nie spętałaby nas więzami swojego przestępstwa i nie spadłaby z owej nieśmiertelności cnoty.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Był bowiem przed nami ktoś",
+          "text": "chodzi o Filona Aleksandryjskiego, żydowskiego egzegetę z I wieku, który w alegorycznym wykładzie Księgi Rodzaju odczytywał mężczyznę jako umysł, kobietę jako zmysł, a węża jako przyjemność. Ambroży nie podaje jego imienia."
+        },
+        {
+          "n": 2,
+          "lemma": "νοῦς… αἴσθησις",
+          "text": "w grece *nous* („umysł”) jest rodzaju męskiego, a *aisthēsis* („zmysł, postrzeganie”) rodzaju żeńskiego. Dlatego pierwszy wyraz odpowiada mężczyźnie, drugi kobiecie."
+        },
+        {
+          "n": 3,
+          "lemma": "„ziemski νοῦς”",
+          "text": "imię Adam łączono z hebrajskim *adamah*, „ziemia”. Stąd objaśnienie Adama jako umysłu ziemskiego."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 12",
+      "content": "Raj jest więc jakby żyzną ziemią, to znaczy płodną duszą, zasadzoną w Edenie, to znaczy w pewnej rozkoszy albo w uprawnej ziemi, w której dusza znajduje radość. Jest w niej też νοῦς jako Adam i zmysł jako Ewa. A żebyś nie miał czego zrzucać na słabość natury albo na kondycję wystawioną na niebezpieczeństwa, które trzeba znosić, zważ, jakie wsparcie ma ta dusza."
+    },
+    {
+      "title": "Paragraf 13",
+      "content": "Było źródło, które nawadniało raj. Jakież to źródło, jeśli nie Pan Jezus Chrystus, źródło życia wiecznego, tak jak Ojciec? Napisano bowiem: „U Ciebie jest źródło życia” (Ps 36, 10), a w końcu: „Z jego wnętrza popłyną rzeki wody żywej” (J 7, 38). Czytamy i o źródle, i o rzece, która nawadnia owocodajne drzewo raju, aby wydawało owoc na życie wieczne. Oto więc źródło, jak czytałeś: „źródło – mówi – wypływa z Edenu” (Rdz 2, 10). To znaczy: w twojej duszy jest źródło. Dlatego i Salomon mówi: „Pij wodę z własnych naczyń i ze źródeł swoich studni” (Prz 5, 15). Oto źródło, które wypływa z owej uprawnej i pełnej rozkoszy duszy. Oto źródło, które nawadnia raj, to znaczy cnoty duszy, wyrastające z najwyższej zasługi."
+    },
+    {
+      "title": "Paragraf 14",
+      "content": "„I dzieli się – mówi – źródło na cztery początki[^1]. Jednemu na imię Piszon; on okrąża całą ziemię Chawila, gdzie jest złoto. A złoto tej ziemi jest dobre; tam jest karbunkuł i kamień zielony. Drugiemu na imię Gichon; on okrąża całą Etiopię. Rzeka trzecia to Tygrys; on płynie naprzeciw Asyryjczyków. A rzeka czwarta to Eufrat” (Rdz 2, 10–14). Są to więc cztery rzeki. Pierwsza to Piszon, który płynie ku Indiom; tak go nazywają Hebrajczycy, Grecy zaś nazywają go Gangesem. Gichon to Nil, który okrąża ziemię Egiptu albo Etiopię. Mezopotamią zaś nazywa się krainę, którą otoczyły Tygrys i Eufrat, ponieważ leży między tymi dwiema rzekami. Wyrażają to nawet dla mieszkających daleko sama nazwa i powszechne mniemanie. Ale w jaki sposób źródłem nazywa się Mądrość Bożą? Jest Ona źródłem według Ewangelii, gdzie mówi: „Jeśli ktoś jest spragniony, niech przyjdzie do Mnie i pije” (J 7, 37). Jest źródłem także według proroka, który mówi: „Przyjdźcie, jedzcie z moich chlebów i pijcie wino, które wam zmieszałam” (Prz 9, 5). Jak więc Mądrość jest źródłem życia, źródłem łaski duchowej, tak jest też źródłem pozostałych cnót, które kierują nas na drogę życia wiecznego. Z tej zatem duszy, która jest uprawiona, a nie z tej, która leży odłogiem, wypływa to źródło, aby nawadniać raj, to znaczy jakby gaj różnych cnót. Mają one cztery początki, na które dzieli się ta Mądrość. Czymże są te cztery początki cnót, jeśli nie jednym – roztropności, drugim – umiarkowania, trzecim – męstwa, czwartym – sprawiedliwości? Mędrcy tego świata przejęli je od nas i przenieśli do swoich ksiąg. Jak więc Mądrość jest źródłem, tak te cztery rzeki są strumieniami cnót, które wypływają z owego źródła.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "cztery początki",
+          "text": "łaciński przekład, którym posługuje się Ambroży, ma za Septuagintą *initia*, „początki”. Pozwala mu to mówić o „czterech początkach cnót”; BT mówi w tym miejscu o „czterech odnogach”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 15",
+      "content": "Piszon jest więc roztropnością i dlatego ma dobre złoto, lśniący karbunkuł i kamień zielony[^1]. Przez złoto bowiem często rozumiemy roztropne myśli. Dlatego i Pan mówi przez proroka: „Dałem im złoto i srebro” (por. Oz 2, 10). Dawid zaś mówi o roztropnych: „Jeśli zaśniecie pośród działów dziedzictwa, skrzydła gołębicy są posrebrzane, a jej grzbiet ma barwę złota” (Ps 68, 14). Kto bowiem przylgnie do Starego i do Nowego Testamentu, ten dzięki bogactwu wykładu może dojść aż do samych tajemnic Bożej mądrości. To złoto wolno więc nazwać dobrym, a nie złoto monet, które jest zniszczalne i ziemskie. Ma też – mówi – lśniący karbunkuł, w którym żyje jakby iskierka naszej duszy. Ma i kamień zielony, który swoją barwą zdaje się ukazywać coś zielonego i żywego. Zielenieją bowiem krzewy, które żyją, usychają zaś wszystkie, które umierają; zielenieje ziemia, gdy kwitnie, zielenieją i nasiona, gdy kiełkują. I słusznie na pierwszym miejscu postawiona jest ta rzeka, Piszon, którą Hebrajczycy nazywają Pheison, to znaczy „zmiana ust”[^2]. Opływa ona bowiem nie jeden tylko lud, ale płynie także przez Lidię. Roztropność nie jest bowiem czymś ciasnym, lecz bogata jest w pożytki, aby służyć wielu. Dlatego jest pierwsza: kto wyszedłby z raju, tego ma przyjąć jakby rzeka roztropności, aby szybko nie usechł, ale przez nią łatwo wrócił do raju. Nad tę rzekę ciągnie wielu ludzi, a słynie ona z wielkiej piękności i urodzajności. Dlatego w jej postaci rozumie się roztropność, która przyniosła najwięcej owoców, gdy przyszedł Pan Zbawiciel. I płynie ona aż po krańce ziemi, ponieważ przez Mądrość wszyscy ludzie zostali odkupieni. Dlatego też powiedziano: „Na całą ziemię wyszedł ich głos i aż po krańce świata ich słowa” (Ps 19, 5).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "karbunkuł … kamień zielony",
+          "text": "tak brzmi łaciński tekst Ambrożego, oparty na Septuagincie; BT ma „bdelium i czysty onyks”. *Carbunculus* znaczy dosłownie „węgielek”, stąd mowa o żyjącej w nim „iskierce”."
+        },
+        {
+          "n": 2,
+          "lemma": "„zmiana ust”",
+          "text": "objaśnienie imienia rzeki wywiedzione z hebrajskiego. „Usta” oznaczają tu mowę, dlatego Ambroży łączy to imię z tym, że rzeka płynie przez wiele ludów."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 16",
+      "content": "Druga rzeka to Gichon. Nad nią Izraelici, gdy przebywali w Egipcie, otrzymali prawo, aby wyjść z Egiptu i z przepasanymi biodrami jeść baranka (por. Wj 12, 11). Jest to znak umiarkowania, bo Paschę Pańską powinni obchodzić czyści i uświęceni. Dlatego nad tą rzeką po raz pierwszy ustanowiono obrzęd nakazany przez Prawo, ponieważ jej imię oznacza jakąś rozpadlinę ziemi. Jak bowiem rozpadlina pochłania ziemię i wszelkie nieczystości czy brud, jakie na niej są, tak czystość zwykła usuwać wszystkie namiętności ciała. Słusznie więc tam najpierw ustanowiono obrzęd, bo przez Prawo zostaje pochłonięty grzech cielesny. Dobrze więc mówi się, że Gichon, w którym jest figura czystości, okrąża ziemię Etiopii, aby obmyć wzgardzone ciało i zgasić żar najpodlejszego ciała. Etiopia bowiem w przekładzie łacińskim oznacza „wzgardzona i podła”. A cóż jest bardziej wzgardzone od naszego ciała, cóż tak podobne do Etiopii, skoro i ono jest czarne jakimiś ciemnościami grzechów?"
+    },
+    {
+      "title": "Paragraf 17",
+      "content": "Trzecia rzeka to Tygrys, który płynie naprzeciw Asyryjczyków; do nich Izrael, który dopuścił się przestępstwa, został uprowadzony w niewolę. Mówi się, że rzeka ta jest najszybsza ze wszystkich. Nad nią mieszkają Asyryjczycy, to znaczy „kierujący”, bo to oznacza przekład tego imienia. Kto więc męstwem ducha weźmie w niewolę występne wady ciała, kierując się ku temu, co w górze, ten uchodzi za podobnego do tej rzeki. Dlatego także męstwo wypływa z owego źródła, które jest w raju. Męstwo zaś jakby rwącym nurtem przebija się przez wszystko, co mu się przeciwstawia, a jego bieg nie grzęźnie na żadnych przeszkodach."
+    },
+    {
+      "title": "Paragraf 18",
+      "content": "Czwarta rzeka to Eufrat, którego nazwa po łacinie oznacza płodność i obfitość owoców. Nosi on jakby znamię sprawiedliwości, która karmi każdą duszę. Żadna bowiem cnota nie wydaje się mieć obfitszych owoców niż słuszność i sprawiedliwość. Przynosi ona korzyść bardziej innym niż sobie i zaniedbuje własne pożytki, przedkładając nad nie dobro wspólne. Wielu sądzi, że nazwa Eufrat pochodzi od słowa εὐφραίνεσθαι (*euphrainesthai*), to znaczy od „radowania się”, ponieważ rodzaj ludzki niczym nie raduje się bardziej niż sprawiedliwością i słusznością. Przy innych rzekach opisano, którędy płyną, a przy Eufracie nie opisano krain, przez które płynie. Przyczynę tego widzimy w tym, że jego woda uchodzi za życiodajną, za taką, która krzepi i pomnaża. Dlatego mędrcy Hebrajczyków i Asyryjczyków nazwali go Auxe[^1], podczas gdy o wodzie innych rzek mówi się co innego. Druga przyczyna jest taka: gdzie jest roztropność, tam i przewrotność; gdzie męstwo, tam gniew; gdzie umiarkowanie, tam często nieumiarkowanie i inne wady; gdzie zaś sprawiedliwość, tam zgoda wszystkich pozostałych cnót. Dlatego nie poznaje się jej po miejscach, przez które płynie, czyli po części; sprawiedliwość bowiem nie jest częścią, lecz jakby matką wszystkich. W tych więc czterech rzekach wyrażone są cztery cnoty główne, które jakby objęły sobą okresy tego świata.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Auxe",
+          "text": "od greckiego αὔξη (*auxē*), „wzrost”. Nazwa nawiązuje do wody, która „pomnaża”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 19",
+      "content": "Pierwszy okres, od początku świata aż do potopu, był więc okresem roztropności. W tym czasie do sprawiedliwych zalicza się Abla, którego Pan tak nazwał[^1], i Enosza, to znaczy człowieka stworzonego na obraz Boga, który miał nadzieję wzywać imienia Pana Boga (por. Rdz 4, 26). Należy do nich Henoch, którego imię po łacinie znaczy „łaska Boża”, a który został porwany do nieba, oraz Noe, który i sam jest „Sprawiedliwym”, i jakby „skierowaniem ku odpoczynkowi”.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "którego Pan tak nazwał",
+          "text": "czyli nazwał sprawiedliwym: Jezus mówi o „krwi sprawiedliwego Abla” (Mt 23, 35). Imię Noego Rdz 5, 29 łączy z odpoczynkiem i pokrzepieniem."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 20",
+      "content": "Drugi okres to Abraham, Izaak i Jakub oraz pozostali patriarchowie; w nich zajaśniało czyste i nieskalane umiarkowanie pobożności. Niepokalany był bowiem Izaak, dany Abrahamowi jako syn na mocy obietnicy, który ukazywał w sobie nie tyle owoc cielesnego porodu, ile dar Bożej łaskawości. W nim poprzedziła figura Tego, który jest naprawdę Niepokalany, jak uczy Apostoł, gdy mówi: „Abrahamowi zostały dane obietnice i jego potomkowi. Nie mówi: «i potomkom», jakby o wielu, lecz jak o jednym: «i twemu potomkowi», którym jest Chrystus” (Ga 3, 16)."
+    },
+    {
+      "title": "Paragraf 21",
+      "content": "Trzeci okres to Prawo Mojżesza i pozostali prorocy. „Zabraknie mi bowiem czasu, gdybym chciał opowiadać o Gedeonie, Baraku, Samsonie, Dawidzie i Samuelu oraz o pozostałych prorokach: o Ananiaszu, Azariaszu, Miszaelu, Danielu, Eliaszu i Elizeuszu. Oni przez wiarę pokonali królestwa, pełnili sprawiedliwość, dopełnili obietnic, zamknęli paszcze lwom, zgasili moc ognia, uszli ostrzu miecza, z niemocy odzyskali siły, byli mężni na wojnie, zdobywali obozy obcych” (por. Hbr 11, 32–34). Nie bez racji więc jest w nich postać męstwa. Byli bowiem, jak czytasz dalej, przerzynani piłą, wystawiani na próby, ginęli od miecza. „Chodzili w kozich skórach, w niedostatku, w ucisku i w cierpieniach. Świat nie był godny ich zasług. Błąkali się po pustkowiach i po górach, w jaskiniach i w jamach ziemi” (por. Hbr 11, 37–38). Słusznie więc w nich umieszczamy postać męstwa."
+    },
+    {
+      "title": "Paragraf 22",
+      "content": "Czas zaś według Ewangelii jest godną figurą sprawiedliwości, ponieważ Ewangelia jest mocą ku zbawieniu dla każdego wierzącego (por. Rz 1, 16). Wreszcie sam Pan mówi: „Pozwól nam wypełnić całą sprawiedliwość” (Mt 3, 15). Ona to jest płodną matką pozostałych cnót. W kim jednak przeważa któraś z cnót, o których mówiliśmy, w tym obecne są również pozostałe, bo cnoty są ze sobą połączone i zespolone. Wszak Abel był sprawiedliwy, Abraham najmężniejszy i najcierpliwszy, prorocy najroztropniejsi. Mojżesz zaś, wykształcony we wszelkiej mądrości Egipcjan (por. Dz 7, 22), za większy zaszczyt niż skarby Egiptu uznał hańbę Chrystusa (por. Hbr 11, 26). I któż mądrzejszy od Daniela (por. Ez 28, 3)? Także Salomon prosił o mądrość i zasłużył na nią (por. 1 Krl 3, 9–12). Powiedzieliśmy więc o czterech rzekach cnót, z których picie jest pożyteczne. A ponieważ o Piszonie powiedziano, że ma dobre złoto ziemi, karbunkuł i kamień zielony, rozważmy także, co to znaczy."
+    },
+    {
+      "title": "Paragraf 23",
+      "content": "Wydaje się nam bowiem, że jakby dobrym złotem jest Enosz, który roztropnie zapragnął poznać imię Boże. Henoch zaś, który został przeniesiony i nie oglądał śmierci (por. Hbr 11, 5), jest jakby karbunkułem, kamieniem o miłej woni. Złożył go Bogu święty Henoch swoimi dziełami, gdy tchnął jakimś wdziękiem czynów i obyczajów. Noe natomiast niczym kamień zielony ukazał barwę życia, skoro w czasie potopu tylko on został zachowany w owej arce jakby życiodajne nasienie przyszłego ładu świata. Słusznie więc raj, nawadniany przez wiele rzek, jest „na wschodzie”, czyli według wschodu, a nie naprzeciw wschodu. Jest według owego Wschodu, któremu na imię Wschód[^1] (por. Za 6, 12), to znaczy według Chrystusa, który rozlał blask wiecznego światła. I jest „w Edenie”, to znaczy w rozkoszy.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Wschód",
+          "text": "w łacińskim przekładzie Za 6, 12, opartym na Septuagincie, mesjańskie imię brzmi „Wschód” (BT: „Odrośl”); por. też Łk 1, 78."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 24",
+      "content": "„I wziął Bóg człowieka, którego uczynił, i umieścił go w raju, aby go uprawiał i strzegł” (Rdz 2, 15). Widzisz, że zostaje wzięty ten, który już był; był zaś na ziemi, z której go ulepiono. Wzięła go więc moc Boża, tchnąc w niego postęp i wzrost cnoty. Wreszcie Bóg umieścił go w raju, abyś wiedział, że został wzięty, czyli jakby owiany Bożą mocą. W tym miejscu zwróć uwagę, że mężczyzna został stworzony poza rajem, a kobieta w raju. Masz z tego poznać, że każdy zyskuje sobie łaskę nie szlachetnością miejsca ani pochodzenia, lecz cnotą. Wreszcie mężczyzna, stworzony poza rajem, czyli w niższym miejscu, okazuje się lepszy, a ta, która została stworzona w lepszym miejscu, czyli w raju, okazuje się gorsza. Kobieta bowiem pierwsza dała się zwieść i sama zwiodła mężczyznę. Dlatego apostoł Piotr przypomniał, że święte niewiasty, poddane silniejszemu naczyniu, były posłuszne swoim mężom jak panom (por. 1 P 3, 1–6). A Paweł mówi, że „Adam nie został zwiedziony, lecz kobieta, zwiedziona, popadła w przestępstwo” (1 Tm 2, 14). Trzeba też zauważyć, że nikt nie powinien łatwo polegać na sobie. Oto bowiem ta, która została stworzona mężczyźnie do pomocy, potrzebuje męskiej obrony, ponieważ mężczyzna jest głową kobiety (por. 1 Kor 11, 3). Ten zaś, który sądził, że będzie miał w żonie pomoc, upadł przez żonę. Dlatego nikt nie powinien łatwo powierzać się drugiemu, jeśli nie wypróbował jego cnoty. Kto zaś sądzi, że został przybrany do pomocy, niech nie przypisuje sobie wyższości. Jeśli raczej przekona się, że silniejszy jest ten, dla kogo – jak sądził – miał być obroną, niech od niego zapożycza łaski. Tak też apostoł Piotr nakazuje mężczyznom okazywać kobietom szacunek, gdy mówi: „Mężowie, podobnie we wspólnym pożyciu postępujcie rozumnie, okazując szacunek kobiecie jako słabszemu naczyniu, jako współdziedziczce łaski życia, aby nie doznawały przeszkód wasze modlitwy” (1 P 3, 7)."
+    },
+    {
+      "title": "Paragraf 25",
+      "content": "A więc w raju został umieszczony mężczyzna, a w raju stworzona została kobieta. Lecz także wtedy, zanim kobieta została zwiedziona przez węża, miała łaskę mężczyzny, ponieważ z mężczyzny została wzięta. Jest to wprawdzie tajemnica wielka, jak powiedział Apostoł (por. Ef 5, 32), i dlatego z niego wzięła początek swego życia. Dlatego też Pismo tylko o mężczyźnie powiedziało, że umieścił go w raju, „aby go uprawiał i strzegł” (Rdz 2, 15). Uprawiać i strzec to nie to samo. W uprawianiu jest pewien postęp w cnocie, w strzeżeniu dostrzega się pewne dopełnienie dzieła, bo strzeże się tego, co jest już niejako dokonane. Od człowieka wymaga się tych dwóch rzeczy: aby swoją pracą szukał tego, co nowe, i strzegł tego, co zdobył. To jest wykład ogólny. Filon[^1] natomiast, ponieważ swoim żydowskim usposobieniem nie pojmował rzeczy duchowych, trzymał się wykładu moralnego i mówił, że wymaga się tu dwóch rzeczy: pracy w polu i strzeżenia domu. A chociaż raj, jak mówi, nie potrzebował prac rolnych, to jednak pierwszy człowiek miał być prawem dla potomnych. Dlatego nawet w raju przyjął na siebie obraz przepisanej pracy, aby zobowiązać nas do pracy i do strzeżenia, jako do należnej powinności i do zadania przechodzącego w dziedzictwie z pokolenia na pokolenie. Tych dwóch rzeczy wymaga się więc od ciebie, czy to w sensie moralnym, czy duchowym. Uczy cię tego także prorocki psalm, bo napisano: „Jeżeli Pan nie zbuduje domu, na próżno trudzą się ci, którzy go budują; jeżeli Pan nie będzie strzegł miasta, na próżno czuwają ci, którzy go strzegą” (Ps 127, 1). Widzisz, że trudzą się ci, którzy są w toku pracy i budowy, czuwają zaś ci, którym powierzono już strzeżenie ukończonego dzieła. Dlatego i Pan powiedział do apostołów jako do bardziej już doskonałych: „Czuwajcie i módlcie się, abyście nie ulegli pokusie” (Mt 26, 41). Pouczał, że trzeba strzec daru doskonałej natury i łaski pełnej cnoty i że nikt, choćby nawet bardziej doskonały, nie powinien być pewny siebie, jeśli nie czuwa.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Filon",
+          "text": "Filon Aleksandryjski, żydowski filozof i egzegeta z I wieku, autor alegorycznych komentarzy do Księgi Rodzaju, z których Ambroży wiele czerpie. Tu wymienia go z imienia i od jego wykładu, czysto moralnego, odróżnia wykład duchowy."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 26",
+      "content": "„I dał Pan Bóg Adamowi przykazanie, mówiąc: Z każdego drzewa, które jest w raju, będziesz jadł jako pokarm, z drzewa zaś poznania dobra i zła nie będziecie jedli. W dniu bowiem, w którym z niego zjecie, śmiercią umrzecie[^1]” (Rdz 2, 16–17). Dlaczego tam, gdzie nakazał jeść z każdego drzewa, powiedział w liczbie pojedynczej „będziesz jadł”, a tam, gdzie mówił o drzewie poznania dobra i zła, powiedział w liczbie mnogiej „nie będziecie jedli”? Nie jest to pytanie jałowe. Jeśli jednak uważnie się przyjrzysz, można je rozwiązać na podstawie powagi Pism. Co bowiem dobre, to także trzeba czynić; a to, co dobre i co trzeba czynić, jest zgodne i spójne. Co zaś haniebne, jest niezgodne, bezładne i rozproszone. Dlatego Pan, który zawsze dąży do jedności, wydał przykazanie zgodnie z jednością. Wreszcie jedność sprawia Ten, który „obie części uczynił jednym” (Ef 2, 14), i nie tylko obie, lecz wszystkich uczynił jednym. Wszystkim bowiem nam polecił być „jednym ciałem i jednym duchem” (por. Ef 4, 4). We wszystkim zaś Pierworodny (por. Kol 1, 15. 18), będąc w jedności z Ojcem, jest zawsze z Ojcem najściślej złączony, ponieważ „Słowo było u Boga” (J 1, 1). Wreszcie mówi: „Ja i Ojciec jedno jesteśmy” (J 10, 30), aby pokazać, że ma z Ojcem jedność majestatu i Bóstwa. Ale i nam polecił być jednym i przez łaskę przybrania przelał na nas podobieństwo swojej natury i jedności, mówiąc: „Ojcze, jak Ja i Ty jedno jesteśmy, tak i oni niech będą w nas jedno” (por. J 17, 21–22). A zatem tam, gdzie nakazuje dobro, nakazuje jak jednemu, mówiąc: „będziesz jadł”; jedność bowiem nie może przekroczyć przykazania. Tam zaś, gdzie mówi, że nie wolno kosztować z drzewa poznania dobra i zła, mówi jakby do wielu: „nie będziecie jedli”; to bowiem, co jest zakazem, nakazuje się jakby wielu. Ja jednak sądzę jeszcze inaczej i to, co miało nastąpić, odnajduję już w samym słowie Boga. Kosztowanie z każdego drzewa nakazał samemu Adamowi, o którym wiedział, że będzie przestrzegał przykazania. O tym zaś, że nie wolno kosztować z drzewa poznania dobra i zła, mówi już nie w liczbie pojedynczej, lecz w mnogiej. Wiedział bowiem, że kobieta przekroczy przykazanie, i dlatego przez liczbę mnogą pokazuje, że nie będą go przestrzegać, ponieważ zdanie wielu jest podzielone.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "śmiercią umrzecie",
+          "text": "Ambroży czyta dosłownie hebrajskie podwojenie (w Septuagincie „śmiercią umrzecie”), które zwykle tłumaczy się jako „niechybnie umrzecie”. Na tym podwojeniu opiera się jego dalszy wykład."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 27",
+      "content": "Jeśli chodzi o przekład Siedemdziesięciu[^1], rozwiązana została trudność, która nas niepokoiła. Ponieważ jednak Symmachus oddał oba zwroty w liczbie pojedynczej, rozumiemy, że poszedł za tym, iż także w Prawie Bóg, gdy zwraca się do ludu, mówi w liczbie pojedynczej, jak masz: „Słuchaj, Izraelu, Pan, Bóg twój, jest Panem jedynym. I będziesz miłował Pana, Boga twego” (Pwt 6, 4–5). Nie przesądza o mojej sprawie przekład Symmachusa, który nie umiał dostrzec jedności Ojca i Syna, choć niekiedy w słowach i Akwila, i on sam ją wyznali. Niech też nikt nie sądzi, że naszemu wcześniejszemu wywodowi sprzeciwia się to, iż do ludu, który miał przekroczyć przykazania, Bóg zwraca się ze swoimi przykazaniami w liczbie pojedynczej, skoro lud żydowski pogwałcił nakazy dane mu także w liczbie pojedynczej. „Prawo bowiem jest duchowe” (Rz 7, 14), dlatego Bóg w swojej Bożej wyroczni zwracał się do ludu inaczej w słowach, a inaczej w przeznaczeniu. Wreszcie mówi: „Nie ugotujesz owcy w mleku jej matki” (por. Wj 23, 19).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Siedemdziesięciu",
+          "text": "chodzi o Septuagintę, grecki przekład Starego Testamentu, który według tradycji sporządziło siedemdziesięciu tłumaczy. Akwila i Symmachus to autorzy późniejszych przekładów greckich z II wieku. Symmachusa uważano za ebionitę, który nie uznawał bóstwa Chrystusa."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 28",
+      "content": "Dalszy ciąg niebieskich przykazań wydawałby się odtąd łatwy, gdyby bardzo wielu nie podnosiło trudności, na które musimy odpowiedzieć, aby złośliwym wykładem nie zwiedli prostych umysłów. Wielu bowiem, a ich przywódcą jest Apelles[^1], jak masz w trzydziestym ósmym tomie jego dzieła, stawia takie pytania: Jak to możliwe, że drzewo życia działa, jak się wydaje, na rzecz życia bardziej niż tchnienie Boga? Dalej: Jeśli Bóg nie uczynił człowieka doskonałym, a każdy własnym wysiłkiem zdobywa dla siebie doskonałość cnoty, czyż nie wydaje się, że człowiek zdobywa dla siebie więcej, niż dał mu Bóg? Jako trzecie zarzucają: Jeśli człowiek nie zakosztował śmierci, to z pewnością nie mógł znać tego, czego nie zakosztował. A więc jeśli nie zakosztował, nie znał; jeśli nie znał, nie mógł się bać.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Apelles",
+          "text": "uczeń Marcjona z II wieku, który odrzucał to, że dobry Bóg stworzył człowieka i dał mu przykazanie. Swoje zarzuty wobec Księgi Rodzaju zebrał w wielotomowym dziele, znanym jako *Sylogizmy*. Do niego odnosi się wzmianka o „trzydziestym ósmym tomie”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 29",
+      "content": "Na próżno więc Bóg postawił przed nimi śmierć jako postrach, skoro ludzie się jej nie bali. Dowiedzmy się zatem, że tam, gdzie było drzewo życia, Bóg wyprowadził także drzewo poznania dobra i zła. Masz bowiem, że wyprowadził drzewo życia ἐν μέσῳ τοῦ παραδείσου (*en mesō tou paradeisou*), to znaczy pośrodku raju. Mówi […], rozumie się bowiem, że wyprowadził je pośrodku. A zatem pośrodku raju było i życie, i przyczyna śmierci. Zrozum, że człowiek nie stworzył życia, lecz mógł je znaleźć, uprawiając raj albo strzegąc przykazań Bożych. Życie zaś było, jak powiedział Apostoł, „ukryte z Chrystusem w Bogu” (Kol 3, 3). Człowiek więc był albo w cieniu życia, ze względu na figurę, bo cieniem jest to nasze obecne życie na ziemi, albo miał pewien zadatek życia, bo miał tchnienie Boga. Miał zatem zadatek nieśmiertelności, ale umieszczony w cieniu życia, nie mógł zwykłym dotykiem i wzrokiem zobaczyć ani uchwycić życia ukrytego z Chrystusem w Bogu. Choć nie był jeszcze grzesznikiem, nie miał jednak natury nienaruszalnej i niezniszczalnej, skoro potem upadł przez grzech; wtedy jednak wcale jeszcze nie był grzesznikiem. Wreszcie był w cieniu życia, a ci, którzy są grzesznikami, są w cieniu śmierci. Lud grzeszników bowiem, jak uczy Izajasz, siedział w cieniu śmierci, a światło wzeszło mu z łaski Bożej, nie z zasługi jego własnej cnoty (por. Iz 9, 1). A zatem nie ma różnicy między tchnieniem Boga a pokarmem z drzewa życia. Nikt też nie może powiedzieć, że człowiek może zdobyć dla siebie więcej, niż otrzymał z Bożej hojności. Obyśmy umieli zachować to, co otrzymaliśmy! Nasz trud bowiem do tego zmierza, abyśmy odzyskali to, co nam dano. Trzecia rzecz, którą postawiono, że kto nie zakosztował śmierci, nie mógł się jej bać, łatwo znajduje rozwiązanie w tym, co zwyczajnie dzieje się w naturze. Natura bowiem wszczepiła wszystkim istotom żywym, że lękają się jako szkodliwego nawet tego, czego jeszcze nie doświadczyły jako szkodzącego. Skąd bowiem u gołębia zaraz po wykluciu lęk na widok jastrzębia? Skąd owce boją się wilków, a pisklęta kani? Jeśli więc u istot żywych pozbawionych rozumu jest naturalny lęk przed wrogim im gatunkiem zwierząt, tak że nawet istoty bezrozumne mają poczucie, że trzeba uciekać przed śmiercią, to o ileż bardziej w pierwszym człowieku, z pewnością najpełniej obdarzonym rozumem, musiało być jakieś naturalne pojęcie, że śmierci trzeba unikać!"
+    },
+    {
+      "title": "Paragraf 30",
+      "content": "Znowu stawiają inne pytania, w ten sposób: Nie zawsze złem jest nie usłuchać przykazania. Jeśli bowiem przykazanie jest dobre, posłuszeństwo jest godziwe; jeśli zaś przykazanie jest niegodziwe, pożyteczne jest nie usłuchać. A więc nie zawsze złem jest nie usłuchać przykazania, lecz niegodziwe jest nie usłuchać dobrego przykazania. Dobre zaś jest drzewo sprawiające poznanie dobra i zła, skoro i Bóg zna dobro i zło. Wreszcie mówi: „Oto Adam stał się jak jeden z nas” (Rdz 3, 22). Jeśli więc dobrze jest mieć poznanie dobra i zła, a dobre jest to, które ma także Bóg, to wydaje się, że Ten, kto go ludziom zakazuje, zakazuje niesłusznie. I to właśnie stawiają. Gdyby jednak zrozumieli, co znaczy poznać i jaką moc ma to słowo, gdyby rozumieli je tak, jak należy – „poznał bowiem Pan tych, którzy są Jego” (2 Tm 2, 19), poznał oczywiście tych, którzy z wielu stali się jednym, w których mieszka i wśród których się przechadza (por. 2 Kor 6, 16) – to poznanie nie polegałoby jedynie na powierzchownej wiedzy, lecz na czynieniu tego, co trzeba czynić. A trzeba było, żeby człowiek usłuchał przykazania; nie usłuchawszy zaś, przekroczył je. Kto więc nie usłuchał, zbłądził, ponieważ przestępstwo jest grzechem. Ale nawet jeśli chcą pomniejszyć moc poznania, sądząc, że zakazane zostało powierzchowne poznanie dobra i zła, to i w tym wypadku wina przestępstwa polega na tym, że nie usłuchano przykazania, bo Pan Bóg uznał, że trzeba zakazać nawet pobieżnego poznania dobra i zła."
+    },
+    {
+      "title": "Paragraf 31",
+      "content": "Inne pytanie: Kto nie zna dobra i zła, niczym nie różni się od dziecka, a dziecko u sprawiedliwego sędziego nie ma żadnej winy. Sprawiedliwy zaś twórca świata nigdy nie pociągnąłby dziecka do winy za to, że nie znało dobra i zła, ponieważ dziecko jest wolne od wszelkiego oskarżenia o przestępstwo i od winy. Ponieważ jednak powiedzieliśmy wyżej, że poznanie dobra i zła można rozumieć dwojako, to jeśli przyjmiemy poznanie powierzchowne, z pewnością fałszywe jest twierdzenie, że kto nie poznał dobra i zła, niczym nie różni się od dziecka. Jeśli zaś fałszywe jest, że niczym nie różni się od dziecka, to Adam nie był dzieckiem. Jeśli nie był dzieckiem, z pewnością przypisuje mu się grzech jako temu, kto nie jest dzieckiem. Jeśli przypisuje mu się grzech, za grzechem idzie kara, bo kary godny okazuje się ten, kto nie ustrzegł się grzechu. Może się też zdarzyć, że nawet ten, kto nie ma poznania dobra i zła, nie jest dzieckiem, ponieważ „zanim chłopiec poznał dobro i zło, nie zawierzył złu[^1]” (por. Iz 7, 16). I znowu masz: „Zanim chłopiec będzie umiał wołać «ojcze» i «matko», weźmie moc Damaszku i łupy Samarii” (Iz 8, 4). Doskonały jest więc ten, kto czyni dobro, nawet jeśli nie osiągnął poznania dobra i zła, tak jak wielu, zanim poznają Prawo, sami są dla siebie prawem (por. Rz 2, 14). Cóż powiedzieć o tym, że Apostoł, zanim się nauczył: „Nie będziesz pożądał”, nie wiedział, że pożądanie jest złem? Wreszcie sam mówi: „Nie poznałem grzechu inaczej, jak tylko przez Prawo; nie wiedziałbym bowiem, czym jest pożądanie, gdyby Prawo nie mówiło: Nie będziesz pożądał” (Rz 7, 7). W tym zakresie nawet dziecko może być doskonałe z prawa natury, zanim się dowie, że pożądanie jest występkiem, albo zanim popełni występek pożądania. A zatem Bóg chciał, aby człowiek wiedział w sensie powierzchownego poznania, co jest złem, aby nie był jakby niedoskonały i niezdolny tego unikać. Nie słuchając zaś przykazania, popadamy w winę; przyznajemy więc, że jest wina. Jeśli z kolei mówimy o wysokim i głębokim poznaniu dobra i zła – a to głębokie poznanie czyni doskonałym – […]. Ten zaś, kto nie zdołał dojść do wysokiego i głębokiego poznania, nie jest przez to od razu dzieckiem i słusznie zostaje potępiony jako ten, kto dzieckiem nie jest.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "nie zawierzył złu",
+          "text": "Ambroży cytuje Iz 7, 16 według Septuaginty, gdzie chłopiec, jeszcze przed poznaniem dobra i zła, „nie jest posłuszny złu”. Polskie przekłady z hebrajskiego mówią o odrzucaniu zła i wybieraniu dobra."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 32",
+      "content": "Znowu podsuwają pytania. „Kto nie zna – mówią – dobra i zła, ten nie wie nawet, że złem jest nie zachować przykazania. Nie zna też samego dobra, jakim jest posłuszeństwo przykazaniu. Skoro więc nie wiedział, ten, kto nie był posłuszny, zasłużył – mówią – na przebaczenie, a nie na potępienie”. To pytanie znajduje rozwiązanie w tym, co powiedzieliśmy wcześniej. Człowiek mógł bowiem pojąć z tego, czym Bóg go już obdarzył, że Stwórcy należy się najwyższe posłuszeństwo: otrzymał przecież tchnienie Boże i został umieszczony w raju rozkoszy. Dlatego nawet jeśli nie znał istoty dobra i zła, to skoro Dawca tak wielkich darów powiedział, że z drzewa poznania dobra i zła nie wolno kosztować, powinien był dochować wierności Temu, który dał przykazanie. Nie wymagano od niego bowiem biegłości, lecz wierności. Rozumiał oczywiście, że Bóg przewyższa wszystko, a więc powinien był mieć na względzie osobę Tego, który rozkazuje. Choć nie rozumiał istoty i natury tego, co mu nakazano, wiedział jednak, że Temu, który dał przykazanie, należy się cześć. To pojęcie miał w swojej naturze, choć nie umiał rozeznawać dobra i zła. Wreszcie i kobieta mówi do węża: „Ze wszystkich drzew raju będziemy jeść, ale o owocu drzewa, które jest pośrodku raju, Bóg powiedział: Nie będziecie z niego jeść” (Rdz 3, 2–3). Wiedziała więc, że trzeba być posłusznym przykazaniu. Dlatego powiedziała: „Ze wszystkich owoców będziemy jeść”, bo tak nakazał Pan. O drzewie zaś, które jest pośrodku raju, mówi, że Bóg nakazał go nie kosztować, żeby nie umarli śmiercią. A zatem, skoro wiedziała, że przykazaniu należy się posłuszeństwo, wiedziała z pewnością i to, że złem jest przekroczyć przykazanie. Dlatego słusznie zostaje potępiona, kiedy je przekroczyła."
+    },
+    {
+      "title": "Paragraf 33",
+      "content": "Posłuchaj czegoś innego. Spożycie owocu z drzewa poznania dobra i zła miało taką moc, że poznawało się dobro i zło. Zdaje się to pokazywać Pismo, gdy mówi, że gdy oboje zjedli, „otworzyły się ich oczy i poznali, że są nadzy” (Rdz 3, 7), to znaczy otworzyły się oczy serca i poznali, że chodzić nago jest czymś haniebnym. Jeśli tak, to bez wątpienia kobieta, gdy skosztowała z drzewa poznania dobra i zła, zgrzeszyła i poznała, że zgrzeszyła. Skoro więc poznała, że zgrzeszyła, przynajmniej męża nie powinna była zapraszać do wspólnictwa w grzechu. Tymczasem nakłaniając męża i dając mu to, czego sama skosztowała, nie uniknęła grzechu, lecz go powtórzyła. Jeśli bowiem rozważysz rzecz zgodnie z prawdą, tego, którego kochała, nie powinna była wciągać we wspólnictwo kary. Raczej powinna była odwieść go, choćby nieświadomego, od tego, co sama poznała jako grzech. Wydaje się jednak, że ta kobieta wiedziała, że po winie nie będzie mogła pozostać w raju, i bała się, że zostanie z raju wygnana sama. W końcu po winie oboje się ukryli (por. Rdz 3, 8)."
+    },
+    {
+      "title": "Paragraf 34",
+      "content": "Wiedząc więc, że ma zostać wykluczona, nie chciała utracić towarzystwa męża, którego kochała. Posłuchaj znowu: złem nie jest poznanie zła, lecz dopiero czyn, który dopełnia nieprawości. Kto zna zło, ten nie czyni przez to od razu zła. Czyni je ten, kto wykonuje to, o czym wie, że jest złe. Bodźcem do czynienia zła bywa zwykle albo gniew, albo pożądanie. Kto ma poznanie zła, nie musi od razu czynić tego, o czym wie, że jest niegodziwe, chyba że ulegnie gniewowi albo pożądaniu. Dlatego, jak powiedzieliśmy, bodźcem do grzechu jest gniew albo pożądanie, a często też strach. Ze strachu jednak rodzi się pożądanie, skoro każdy chce uniknąć tego, czego się boi. Słusznie więc uznaliśmy gniew i pożądanie za dwa bodźce pozostałych wad. Rozważmy zatem, czy te ościenie popchnęły Ewę do występku. Otóż nie gniewała się na męża ani nie uległa pożądaniu, przynajmniej w drugim błędzie, kiedy dała mężowi do jedzenia to, czego sama już skosztowała. Za pierwszym razem sprawcą błędu było pożądanie, tak że sama zjadła. Co jednak było przyczyną następnego grzechu? Nie mogła przecież pożądać tego, czego już skosztowała, a kosztując, osiągnęła poznanie zła. Zła więc, które dostrzegła, nie powinna była przenosić na męża ani czynić własnego małżonka przestępcą Bożego przykazania. Zgrzeszyła zatem świadomie i rozmyślnie, świadomie wciągnęła męża w swój błąd. W przeciwnym razie słowo o drzewie poznania dobra i zła okazałoby się fałszywe, skoro nawet po zjedzeniu z tego drzewa nie mogłaby mieć poznania zła. Jeśli zaś to słowo jest prawdziwe, przyczyną nie mogło być pożądanie. Wielu jednak uważa, że należy ją usprawiedliwić tym, iż kochając męża, bała się z nim rozłączyć. Jako przyczynę pożądania podają to, że chciała być z mężem."
+    },
+    {
+      "title": "Paragraf 35",
+      "content": "Znowu wkrada się inne pytanie: skąd przyszła na Adama śmierć? Z natury tego drzewa czy od Boga? Jeśli przypisujemy to naturze drzewa, wydaje się, że owoc tego drzewa przewyższa ożywiające tchnienie Boże, skoro tego, którego ożywiło tchnienie, owoc tego drzewa pociągnął ku śmierci. A jeśli mówimy, że sprawcą śmierci jest Bóg, twierdzą, że oskarżamy Go podwójnie. Albo jest tak nieubłagany, że nie chciał przebaczyć, choć mógł. Albo nie mógł przebaczyć, a wtedy wydaje się słaby. Zobaczmy więc, jak odeprzeć ten zarzut. Jeśli się nie mylę, przyczyną śmierci było nieposłuszeństwo. Człowiek sam jest więc dla siebie przyczyną śmierci, a Bóg nie jest sprawcą jego śmierci. Przypuśćmy, że lekarz przepisał choremu, czego powinien się wystrzegać, a ten uznał, że nie musi powstrzymywać się od tego, co zakazane. Wtedy przyczyną jego śmierci nie jest lekarz, lecz on sam odpowiada za własną śmierć. Tak też Bóg jak dobry lekarz zabronił Adamowi kosztować tego, co miało mu zaszkodzić."
+    },
+    {
+      "title": "Paragraf 36",
+      "content": "Posłuchaj znowu: lepiej znać dobro, niż go nie znać. A temu, kto zna dobro, dobrze jest wiedzieć, co jest złe, aby umiał wystrzegać się zła i roztropnie zachowywał czujność. Z drugiej strony nie wystarczy znać tylko to, co złe, abyś znając zło, nie zaczął tracić wiedzy o dobru. Piękniej jest więc znać jedno i drugie: znając dobro, uciekać od zła, a poznając zło, przedkładać nad nie piękno dobra. Masz jednak znać jedno i drugie tak, żebyś znał głęboko, wypełniał to, co znasz, i żeby twoje czyny zgadzały się z twoją wiedzą. W przeciwnym razie, jak wskazuje Pismo, łagodniej zostanie potraktowany ten, kto nie zna ani jednego, ani drugiego, niż ten, kto poznał jedno i drugie powierzchownie. Ciąży bowiem wiedza o tym, czego nie umiesz ani wypełnić, ani uniknąć. Ciąży wiedza, która nie przechodzi w praktykę i w czyn wypływający z głębokiego poznania. Lekarzowi szkodzi na dobrym imieniu to, że wie, co choremu pomaga, a co szkodzi, jeśli nie korzysta z tej wiedzy tak, jak należy. Dlatego wiedza nie jest dobra, jeśli nie korzystasz z niej, jak należy."
+    },
+    {
+      "title": "Paragraf 37",
+      "content": "Posłuchaj też tego: drzewo poznania dobra i zła nie na próżno wyrosło pośrodku raju. Gdyby jednak wyrosło dla kogokolwiek z ludzi, zakaz byłby zbędny. Ale ani nie powstało na próżno, ani nie powstało dla nikogo innego niż dla człowieka, który otrzymał przykazanie, aby korzystał z niego nie samego, lecz razem z innymi. Jeśli bowiem rozpatrzysz wiele rzeczy, znajdziesz ich bardzo dużo, wprost niezliczone, które mogą zaszkodzić temu, kto nie umie z nich korzystać. Nawet same bogactwa nie okażą się pożyteczne, jeśli bogacz, który ma środki na hojność, odmawia ubogim pożywienia, odpędza pozbawionego pomocy nędzarza i wydziera cudze, bo przewyższa innych władzą. Sama uroda i wdzięczniejszy kształt ciała częściej niż brzydota pociąga do występku. Czy jednak ktoś pragnie mieć raczej brzydkie dzieci niż piękne albo chce, by jego dzieci były raczej ubogie niż bogate? Jest wiele takich rzeczy, za które nie wolno winić nierozwagi dawcy, lecz błąd tego, kto źle z nich korzysta. Dlatego oskarżać należy raczej korzystającego niż dającego."
+    },
+    {
+      "title": "Paragraf 38",
+      "content": "Znowu pytanie: czy Bóg wiedział, że Adam przekroczy Jego przykazania, czy nie wiedział? Jeśli nie wiedział – nie przystoi to Bożej potędze. Jeśli zaś wiedział, a mimo to świadomie dał przykazania, które miały zostać zlekceważone – nie godzi się Bogu nakazywać czegoś zbędnego. Zbędnie więc przykazał Adamowi, pierwszemu ulepionemu człowiekowi[^2], to, o czym wiedział, że on wcale tego nie zachowa. Bóg zaś nic nie czyni zbędnie. A zatem to Pismo nie pochodzi od Boga. Taki zarzut stawiają ci, którzy nie przyjmują Starego Testamentu[^1] i wplatają takie pytania. Ale ich trzeba pokonać ich własnym zdaniem i mniemaniem. Skoro bowiem nie odrzucają wiary Nowego Testamentu, trzeba im to wykazać na przykładzie, aby uwierzyli Staremu. Skoro bowiem Boże przykazania i czyny w obu się zgadzają, jasne jest, że oba Testamenty należy uznać za dzieło jednego Autora. Niech się więc nauczą, że przykazanie dane nawet temu, kto miał je przekroczyć, nie było ani zbędne, ani niesprawiedliwe. Przecież sam Pan Jezus wybrał Judasza, choć wiedział, że będzie zdrajcą. Jeśli sądzą, że wybrał go przez nierozwagę, umniejszają Bożą potęgę. Nie mogą jednak tak sądzić, skoro Pismo mówi, że „Jezus wiedział, kto miał Go wydać” (J 6, 64). Niech więc zamilkną ci przeciwnicy Starego Testamentu.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "ci, którzy nie przyjmują Starego Testamentu",
+          "text": "chodzi o zwolenników Marcjona (II w.) i jego ucznia Apellesa, którzy odrzucali Stary Testament jako dzieło innego boga niż Bóg Jezusa Chrystusa."
+        },
+        {
+          "n": 2,
+          "lemma": "pierwszemu ulepionemu człowiekowi",
+          "text": "łac. *primoplastus*, z greckiego πρωτόπλαστος (*prōtoplastos*), „pierwszy ulepiony”; nawiązuje do ulepienia człowieka z prochu ziemi (Rdz 2, 7)."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 39",
+      "content": "Wydaje się jednak, że trzeba odpowiedzieć także poganom, gdyby może postawili ten zarzut. Oni nie przyjmują przykładu, lecz domagają się uzasadnienia. Niech więc i oni usłyszą, dlaczego Syn Boży dał przykazanie[^1] temu, kto miał je przekroczyć, i wybrał tego, kto miał Go wydać. Pan Jezus przyszedł zbawić wszystkich grzeszników (por. 1 Tm 1, 15). Musiał więc okazać swoją wolę także wobec bezbożnych. Dlatego nie mógł pominąć nawet tego, kto miał Go wydać, aby wszyscy zauważyli, że wybierając nawet swego zdrajcę, daje znak, iż chce wszystkich zbawić. Nie doznał przez to krzywdy ani Adam przez to, że otrzymał przykazanie, ani Judasz przez to, że został wybrany. Bóg bowiem nie narzucił ani tamtemu konieczności przestępstwa, ani temu konieczności zdrady. Każdy z nich mógł powstrzymać się od grzechu, gdyby strzegł tego, co otrzymał. Wreszcie wiedział też, że nie wszyscy Żydzi uwierzą, a mimo to powiedział: „Zostałem posłany tylko do owiec, które poginęły z domu Izraela” (Mt 15, 24). A zatem wina nie leży w tym, kto przykazuje, lecz grzech jest w tym, kto przykazanie przekracza. To zaś, co zależało od Boga, ukazał wszystkim: że chciał wszystkich wyzwolić. Nie mówię jednak, że nie wiedział o przyszłym przestępstwie; przeciwnie, twierdzę, że wiedział. Nie musiał jednak z tego powodu ściągać na siebie odium za ginącego zdrajcę, tak by Bogu przypisywano upadek ich obu. Teraz zaś obaj zostają skarceni i przekonani o winie. Tamten otrzymał przykazanie, aby nie upadł. Ten został nawet powołany do apostolskiej posługi, aby przynajmniej dobrodziejstwo odwiodło go od zamiaru zdrady, a zarazem aby to, że inni zostają przekonani o winie, przyniosło pożytek wszystkim. Nie istniałby bowiem grzech, gdyby nie było zakazu. A gdyby nie istniał grzech, nie byłoby może nie tylko nieprawości, ale i cnoty. Cnota nie mogłaby bowiem ani istnieć, ani się wyróżniać, gdyby nie było jakichś zarodków nieprawości. Czym bowiem jest grzech, jeśli nie przekroczeniem Bożego prawa i nieposłuszeństwem wobec niebieskich przykazań? O niebieskich przykazaniach nie sądzimy uszami ciała. Ponieważ jednak istniało słowo Boże, wyrosły w nas pewne pojęcia dobra i zła. Z natury rozumiemy, że zła należy unikać, i z natury rozumiemy, że dobro jest nam nakazane. W tym więc zdajemy się słyszeć głos Pana, że jedno zakazuje, a drugie nakazuje. Kto nie byłby posłuszny temu, co raz uznaliśmy za nakazane przez Boga, zostaje uznany za winnego kary. Przykazania Bożego nie czytamy wypisanego atramentem jakby na kamiennych tablicach, lecz mamy je wyryte w naszych sercach Duchem Boga żywego (por. 2 Kor 3, 3). A zatem nasze pojęcie[^2] samo staje się dla siebie prawem. „Jeśli bowiem poganie, którzy nie mają Prawa, z natury czynią to, co należy do Prawa, to oni, nie mając Prawa, sami dla siebie są prawem. Pokazują oni, że dzieło Prawa jest zapisane w ich sercach” (Rz 2, 14–15). Ludzkie pojęcie jest więc dla siebie jakby prawem Bożym.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Syn Boży dał przykazanie",
+          "text": "Ambroży przypisuje przykazanie dane Adamowi w raju Synowi Bożemu. Wielu dawnych autorów chrześcijańskich uważało, że to Syn objawiał się i przemawiał w wydarzeniach Starego Testamentu."
+        },
+        {
+          "n": 2,
+          "lemma": "pojęcie",
+          "text": "łac. *opinio*, tu wrodzone, naturalne poczucie dobra i zła, dzięki któremu człowiek, także bez spisanego Prawa, rozpoznaje, co jest nakazane, a co zakazane."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 40",
+      "content": "Stąd znowu stawiają inne pytanie. W miejsce owego przykazania, które, jak powiedzieliśmy, polega na pojęciu obecnym w człowieku, oskarżają samo to pojęcie, wyciśnięte w nas przez Boga jako nakaz Bożego prawa. „Czy Ten – mówią – kto stworzył człowieka i wycisnął w nim te pojęcia dobra i zła, wiedział, że człowiek zgrzeszy, czy nie wiedział?” Jeśli powiesz, że nie wiedział, twoje mniemanie będzie obce majestatowi Boga. Jeśli zaś powiesz, że Bóg, choć wiedział, że człowiek zgrzeszy, mimo to wycisnął w nim wspólne pojęcia dobra i zła, tak że z powodu domieszki zła człowiek nie mógł zachować nieprzemijającego życia, to wyjdzie na to, że w pierwszym przypadku Bóg nie przewiduje przyszłości, a w drugim nie jest dobry. Stąd dowodzą, że stworzenie człowieka nie pochodzi od Boga. Jak bowiem pokazaliśmy wyżej, że twierdzą, iż przykazanie nie jest od Boga, tak i tutaj mówią: „A więc stworzenie człowieka nie jest od Boga, bo Bóg nie uczynił zła, człowiek zaś otrzymał pojęcie zła, skoro nakazuje mu się powstrzymywać od złego”. W ten sposób usiłują dowieść, że kim innym jest dobry Bóg, a kim innym twórca człowieka[^1].\nTrzeba im od razu odpowiedzieć według ich własnego zdania. Nie chcą, żeby człowiek był uczyniony przez Boga, ponieważ człowiek jest grzesznikiem. Wzbraniają się przed tym, żeby nie wyglądało, że dobry Bóg uczynił grzesznika, bo nie uważają za dobrego tego, kto uczynił grzesznika. Niech więc powiedzą, czy sądzą, że twórca człowieka został uczyniony przez Boga. Jeśli bowiem ów twórca człowieka, jak mówią, został uczyniony przez Boga, to jak dobry Bóg mógł uczynić twórcę zła? Z pewnością nie byłby dobry. Jeśli bowiem nie jest dobry ten, kto uczynił grzesznika, to trzeba zważyć, czy nie jest czymś jeszcze cięższym uczynić twórcę grzesznika. Dobry Bóg powinien był przecież zapobiec narodzinom tego, kto miał wprowadzić samą istotę grzechu. Jeśli zaś mówią, że ów twórca nie został zrodzony, trzeba zapytać, czy dobry Bóg mógł w jakikolwiek sposób powstrzymać zło, gdy się zaczynało, czy nie mógł. Jeśli nie mógł – jest słaby; jeśli mógł, a nie uczynił – nie jest dobry. Skoro więc to się ze sobą nie zgadza i poglądy heretyków nie są nawet ze sobą zgodne, poszukajmy, czy przypadkiem nie było jakiejś racji, dla której Bóg pozwolił, by zło owego twórcy, czy zrodzonego, czy niezrodzonego, weszło na ten świat, choć mógł je powstrzymać.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "twórca człowieka",
+          "text": "heretycy, z którymi spiera się Ambroży (Apelles i inni uczniowie Marcjona), odróżniali najwyższego, dobrego Boga od niższej istoty, która uczyniła człowieka i dała mu przykazanie."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 41",
+      "content": "Zachowując zatem jednego i tego samego Boga jako dobrego i jako twórcę, wykażmy, jeśli potrafimy, to, co przystoi Mu w obu tych przymiotach. Nie uchylajmy się też od przykrego zarzutu tych, którzy mówią tak: „Jak może być dobry Bóg, który nie tylko pozwolił, by zło weszło na ten świat, ale dopuścił nawet, by doszło do tak wielkiego zamętu?” Ten zarzut miałby jednak podstawę wtedy, gdyby zło tak zatruwało siłę duszy i najgłębsze tajniki umysłu, że w żaden sposób nie dałoby się go usunąć, i gdyby jad nieuleczalnych ran osiadał w naszym umyśle i w naszej duszy. Wtedy bowiem ta skarga byłaby bardziej na miejscu: że Bóg, choć wszystko może, pozwolił jednak człowiekowi zginąć. Skoro jednak Bóg w swoim miłosierdziu dla nas zachował środki, by odrzucić błąd, i nie usunął możności usunięcia wszelkiej zarazy, to jak może być nierozumne albo niesprawiedliwe to, że pozwolił, by to, co w nas materialne, zostało wystawione na próbę przez pewne zachwianie ludzkiej słabości? Uczynił tak, aby łaska, jakby pomnożona o odsetki, wróciła potem przez pokutę za przewinienia do serca człowieka. Uczynił tak również, aby człowiek, świadomy swojej słabości, bo tak łatwo się zachwiał, zbaczając z porządku Bożych przykazań, lękał się utracić niebieskie przykazania niczym ster duszy miotanej falami. Przypisywałby wtedy Bożemu miłosierdziu większą część, bo odzyskał to, co utracił, a sobie przyznawał nieco uznania za to, że powrócił."
+    },
+    {
+      "title": "Paragraf 42",
+      "content": "Teraz rozważmy, jaka jest owa racja. Co to znaczy, że Bóg, dając człowiekowi przykazanie, w którym wyznaczał mu zasady owego przedziwnego i szczęśliwego życia, aby postępując przeciwnie, nie umarł śmiercią, uznał, że należy wydać przykazanie o jedzeniu i niejedzeniu? Są bowiem tacy, którzy sądzą, że takie przykazanie zupełnie nie przystoi Stwórcy nieba i ziemi, i wszystkiego, i że jest zupełnie niegodne mieszkańców raju, ponieważ tamto życie jest podobne do życia aniołów. Dlatego możemy sądzić, że tam nie ten ziemski i zniszczalny pokarm służył do jedzenia, bo ci, którzy nie piją ani nie jedzą, „będą jak aniołowie w niebie” (por. Mt 22, 30). W pokarmie nie ma przecież nagrody, bo „pokarm nie poleca nas Bogu” (1 Kor 8, 8), ani wielkiego niebezpieczeństwa, bo „nie to, co wchodzi do ust, kala człowieka, ale to, co z ust wychodzi” (Mt 15, 11). Wydawałoby się więc bez wątpienia, że przykazanie tak wielkiego Autora […][^1], chyba że odniesiesz ten pokarm do owego pokarmu z proroctwa, który Pan obiecuje swoim świętym jako wielką nagrodę: „Oto ci, którzy Mi służą, będą jedli, a wy będziecie głodni” (Iz 65, 13). To jest bowiem pokarm, w którym zawiera się życie wieczne. Kto zostanie go pozbawiony, śmiercią umrze, ponieważ żywym i niebieskim chlebem jest sam Pan, który daje życie temu światu (por. J 6, 33. 51). Dlatego sam mówi: „Jeśli nie będziecie jedli mojego ciała i nie będziecie pili mojej krwi, nie będziecie mieli życia wiecznego” (J 6, 53). Był więc jakiś chleb, o którym Bóg nakazał mieszkańcom raju, że mają go jeść. Jaki to chleb? Posłuchaj, o jakim chlebie mówi Pismo: „Chleb aniołów – mówi – jadł człowiek” (Ps 78, 25). Jest to bowiem dobry chleb, jeśli pełnisz wolę Boga. Chcesz wiedzieć, jak dobry to chleb? Sam Syn spożywa ten chleb, o którym mówi: „Moim pokarmem jest pełnić wolę mojego Ojca, który jest w niebie” (por. J 4, 34).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "[…]",
+          "text": "w tekście jest luka. Z kontekstu wynika sens: przykazanie dotyczące jedzenia wydaje się niegodne tak wielkiego Autora."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 43",
+      "content": "Zobaczmy też, z jakiego powodu Pan Bóg powiedział Adamowi: „Śmiercią umrzecie[^1]” (Rdz 2, 17), i jaka jest różnica, czy ktoś powie „umrzecie”, czy doda „śmiercią umrzecie”. Musimy bowiem wykazać, że w Bożym przykazaniu nie ma niczego zbędnego. Uważam więc tak. Śmierć i życie są sobie przeciwne. W prostej mowie od życia tworzymy „żyć”, a od śmierci „umierać”. Jeśli zaś chcesz jedno i drugie podwoić, to ponieważ życie sprawia życie, mówi się „życiem żyć będzie”[^2], jak masz w Prawie (por. Ez 18, 9), a ponieważ śmierć sprawia śmierć, mówi się „śmiercią umrze”. To podwojenie nie jest jednak zbędne. Jest bowiem życie ku śmierci i jest śmierć ku życiu, gdyż każdy, kto żyje, żyjąc umiera, a umierając żyje. Powstają więc cztery rozróżnienia: żyć życiem, umierać śmiercią, umierać życiem, żyć śmiercią.\nSkoro tak się rzeczy mają, musimy odsunąć uprzedzenie, jakie rodzi zwyczajowy sposób mówienia. Zwyczaj sprawia bowiem, że powszechnie mówi się „żyje” zarówno o tym, kto żyje życiem, jak i o tym, kto żyje śmiercią, i powszechnie mówi się „umiera” zarówno o tym, kto umiera śmiercią, jak i o tym, kto umiera życiem. Z owych czterech wyraża on więc tylko dwa: mówi, że żyjący żyje, i nie odróżnia lepszego od gorszego, oraz mówi, że umierający umiera, i nie widać w tym rozróżnienia między złą a dobrą śmiercią. Oznacza się w ten sposób jakieś nierozróżnione życie, takie, jakie mają istoty nierozumne albo także małe dzieci, i tak samo nierozróżnioną śmierć.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Śmiercią umrzecie",
+          "text": "zob. wyżej, przypis do fragmentu 26."
+        },
+        {
+          "n": 2,
+          "lemma": "„życiem żyć będzie”",
+          "text": "w łacińskim i greckim tekście Ezechiela (np. Ez 18, 9) zwrot ten ma tę samą podwójną budowę co „śmiercią umrzecie”. W polskich przekładach brzmi on zwykle „z pewnością żyć będzie”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 44",
+      "content": "Odłożywszy więc na bok potoczny sposób mówienia, rozważmy, co znaczy żyć życiem, co znaczy umierać śmiercią, co znaczy żyć śmiercią i umierać życiem. Sądzę bowiem, że według Pisma „żyć życiem” oznacza owo przedziwne i szczęśliwe życie. Zdaje się też ono ukazywać to nasze zwykłe życie i dar oddychania jakby połączone z łaską szczęśliwego życia i przez pewne uczestnictwo z nią zespolone. Żyć życiem to bowiem żyć cnotą, mieć w życiu tego ciała czyny szczęśliwego życia. Czym natomiast jest umierać śmiercią, jeśli nie tym, że wraz ze śmiercią ciała ukazuje się szpetota umierającego, którego ciało zostaje pozbawione wspólnego wszystkim daru życia, a dusza nie może mieć udziału w życiu wiecznym? Jest też ktoś, kto umiera życiem: ten, kto żyje ciałem, ale umiera przez własne postępowanie. Tacy są ci, którzy, jak mówi prorok, „żywi schodzą do otchłani” (Ps 55, 16), i ta, o której Apostoł mówi, że „za życia umarła” (1 Tm 5, 6). Pozostaje czwarte: są tacy, którzy żyją nawet śmiercią, jak święci męczennicy, którzy przecież umierają, aby żyć. Umiera ciało, lecz żyje łaska umarłych. Niech więc będzie od nas daleko, byśmy żyli jako uczestnicy śmierci. Przeciwnie, umierajmy jako uczestnicy życia. Święty bowiem nie chce mieć udziału nawet w tym życiu, jak mówi: „Odejść i być z Chrystusem, to bowiem o wiele lepsze” (Flp 1, 23). A inny mówi: „Biada mi, że przedłuża się moje przebywanie na obczyźnie” (Ps 120, 5). Boleje przecież, że choć ma nadzieję na wspólnotę życia wiecznego, więzi go kruchość tego życia.\nDlatego mogę z drugiej strony powiedzieć, że choć żyć życiem jest dobrem, to żyć dla życia[^1] jest jednak czymś dwuznacznym. Można bowiem powiedzieć, że ktoś żyje dla życia, to znaczy, że życiem tego ciała pełni służbę dla życia wiecznego. Można też powiedzieć, że ktoś żyje dla życia, to znaczy, że ktokolwiek, a nawet święty, pragnie tego cielesnego życia. Dzieje się tak na przykład wtedy, gdy ktoś uważa, że należy żyć uczciwie po to, by dobrymi czynami osiągnąć długie życie. Takich jest wielu wśród słabszych, którzy znajdują przyjemność w tym życiu.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "żyć dla życia",
+          "text": "Ambroży odróżnia „żyć życiem” (*uita uiuere*, życie jako sposób istnienia) od „żyć dla życia” (*uitae uiuere*, życie jako cel). Analogicznie we fragmencie 45 odróżnia „umierać śmiercią” od „umrzeć dla śmierci”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 45",
+      "content": "Jak więc poznaliśmy, co znaczy żyć dla życia, poznajmy, co znaczy umrzeć dla śmierci albo żyć dla śmierci. Mogą bowiem być tacy, którzy umierają dla śmierci, i tacy, którzy żyją dla życia. Kto bowiem nie żyje tak, by żyć według śmierci swojej duszy, ten umiera dla śmierci. Nie podlega już śmierci, to znaczy wypuściły go z uścisku więzy nędznej śmierci, więc nie krępują go okowy śmierci wiecznej. Umarł dla śmierci, to znaczy umarł dla grzechu, umarł dla kary. Przeciwieństwem tego jest żyć dla kary, to znaczy wtedy, gdy ten, kto żyje ku karze, żyje ku śmierci. Kto zaś umiera ku karze, umiera ku śmierci. Jest też ktoś, kto pozostając w tym życiu, umiera ku życiu, jak ten, który mówi: „Żyję zaś już nie ja, lecz żyje we mnie Chrystus” (Ga 2, 20). Umarł bowiem dla grzechu, żyje dla Boga (por. Rz 6, 10–11), to znaczy śmierć w nim umarła, a żyje Życie, którym jest Pan Jezus. Dobre jest więc życie tych, którzy żyją dla Boga, złe zaś życie tych, którzy żyją dla grzechu.\nJest też życie pośrednie, jak życie pozostałych istot żywych, o którym masz napisane: „Niech ziemia wyda istotę żywą według rodzaju” (Rdz 1, 24). Jest także życie umarłych, jak w słowach: „Bóg Abrahama, Bóg Izaaka i Bóg Jakuba”, bo „nie jest On Bogiem umarłych, lecz żywych” (Mt 22, 32). Są też tacy, którzy mają jakąś wspólnotę śmierci i życia. O nich mówi Apostoł: „Jeśli razem umarliście, razem też będziecie żyć” (por. 2 Tm 2, 11). „Jeśli bowiem – mówi – zostaliśmy wszczepieni w podobieństwo Jego śmierci, będziemy też razem w podobieństwie zmartwychwstania, wiedząc, że nasz stary człowiek został razem z Nim przybity do krzyża, aby zostało zniszczone ciało grzechu, abyśmy już nie służyli grzechowi; kto bowiem umarł, został usprawiedliwiony z grzechu” (Rz 6, 5–7).\nJak zaś wymieniliśmy wiele postaci życia, tak znajdziemy też wiele postaci śmierci. Mówi się bowiem o złej śmierci według owego słowa: „Dusza, która grzeszy, ona umrze” (Ez 18, 4). Mówi się o śmierci w zwykłym znaczeniu, jak masz na przykład w słowach, że żył tyle a tyle lat i umarł[^1], i został przyłączony do swoich przodków (por. Rdz 25, 7–8). Mówi się też o śmierci przez sakrament chrztu, jak masz: „Zostaliśmy bowiem razem z Nim pogrzebani przez chrzest w śmierć” (Rz 6, 4), i gdzie indziej: „Jeśli zaś umarliśmy z Chrystusem, wierzymy, że razem z Nim też żyć będziemy” (Rz 6, 8). Widzisz, że nazywa się to wprawdzie śmiercią, lecz jest to nasze życie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "żył tyle a tyle lat i umarł",
+          "text": "są to słowa o Abrahamie (Rdz 25, 7–8). W przekazanym tekście dopisano imię Adama, które wydawca uznał za wtręt."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 46",
+      "content": "Znów inne zagadnienie: Pan powiedział, że nie jest dobrze, aby człowiek był sam (por. Rdz 2, 18). Przede wszystkim zauważ, że wcześniej, tam gdzie Bóg ulepił człowieka z mułu ziemi (por. Rdz 2, 7), nie dodał: „Widział Bóg, że jest dobre” (por. Rdz 1, 10), jak przy każdym ze swoich dzieł. Gdyby bowiem powiedział tam, że to dobrze, iż człowiek został uczyniony, wyszłaby sprzeczność: tu mówiłby, że nie jest dobrze, skoro wcześniej powiedział, że jest dobrze. Zważ jednak, że tak jest tam, gdzie uczynił samego Adama. Tam natomiast, gdzie obejmuje łącznie uczynienie mężczyzny i kobiety (por. Rdz 1, 27), choć i tam nie powiedział tego osobno, to jednak dalej jest napisane: „Widział Bóg wszystko, co uczynił, a oto było bardzo dobre” (Rdz 1, 31). Zostało więc wyraźnie ogłoszone, że dobre jest to, iż uczyniony został i mężczyzna, i kobieta."
+    },
+    {
+      "title": "Paragraf 47",
+      "content": "Z tego zagadnienia wyłoniło się jednak kolejne. Jak to możliwe, że gdy uczyniony został sam Adam, nie powiedziano, że dobrze się stało, iż Adam został uczyniony, a gdy z niego uczyniona została także kobieta, wtedy stwierdzono, że wszystko jest dobre? Choć tam pochwalił całe stworzenie i uznał za dobre stworzenie wszechrzeczy, skoro w człowieku ogłoszona została wspólnota natury, to jednak nie wydaje się rzeczą bez znaczenia, dlaczego tam, gdzie uczyniony został sam Adam, nie tylko nie dodano do upodobanego dzieła pochwały, że jest dobre, ale nawet powiedziano, że nie jest dobrze, aby człowiek był sam. Wiemy przecież, że zanim powstała kobieta, Adam nie zbłądził. Gdy zaś kobieta została uczyniona, ona pierwsza przekroczyła Boże przykazanie, wciągnęła w błąd także swego męża i stała się dla niego podnietą. Jeśli więc kobieta jest dla mężczyzny sprawczynią winy, jak może się wydawać, że została dodana dla dobra? Jeśli jednak zważysz, że Bóg troszczy się o całość, przekonasz się, że Panu bardziej musiało się podobać to, z czego miała wziąć początek ta całość, niż zasługiwać na potępienie to, z czego wziął się grzech. A ponieważ z samego mężczyzny rodzaj ludzki nie mógł się rozmnażać, Pan oznajmił, że nie jest dobrze, aby człowiek był sam. Bóg wolał bowiem, aby było wielu, których mógłby zbawić i którym mógłby odpuścić grzech, niż jednego tylko Adama, wolnego od winy. W końcu, ponieważ ten sam jest Sprawcą obu dzieł, przyszedł na ten świat, aby zbawić grzeszników (por. 1 Tm 1, 15). Wreszcie nawet Kaina, winnego bratobójstwa, nie pozwolił zgładzić, zanim ten zrodził synów. A więc ze względu na rodzenie kolejnych pokoleń ludzkich trzeba było dodać kobietę mężczyźnie. Wreszcie to samo wyrażają słowa Boga, który mówi, że nie jest dobrze, aby człowiek był sam. Bo choć kobieta miała zgrzeszyć pierwsza, to jednak, skoro miała zrodzić sobie odkupienie, nie należało jej wyłączać z Bożego dzieła. Choć bowiem „Adam nie został zwiedziony, lecz kobieta, zwiedziona, popadła w przestępstwo”, to jednak – mówi Apostoł – „będzie zbawiona przez rodzenie dzieci” (1 Tm 2, 14–15). Wśród nich zrodziła także Chrystusa[^1].",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "zrodziła także Chrystusa",
+          "text": "Ambroży mówi o kobiecie jako o całej płci: z rodu Ewy, przez Maryję, narodził się Chrystus."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 48",
+      "content": "Nie bez znaczenia jest też to, że kobieta została uczyniona nie z tej samej ziemi, z której ulepiony został Adam, lecz z żebra samego Adama. Mieliśmy przez to wiedzieć, że mężczyzna i kobieta mają jedną naturę ciała i że jedno jest źródło rodzaju ludzkiego. Dlatego na początku nie uczyniono dwojga, mężczyzny i kobiety, ani dwóch mężczyzn, ani dwóch kobiet, lecz najpierw mężczyznę, a potem z niego kobietę. Bóg, chcąc ustanowić jedną naturę ludzi, zaczął od jednego początku tego stworzenia i odebrał możliwość istnienia wielu różnych natur. „Uczyńmy mu – mówi – pomoc podobną do niego” (Rdz 2, 18). Rozumiemy tu pomoc w rodzeniu, przez które powstaje ród ludzki, i jest to pomoc naprawdę dobra. Jeśli bowiem przyjmujesz, że pomoc pochodzi od kogoś lepszego, to w sprawie rodzenia większy okazuje się udział kobiety, podobnie jak udział ziemi, która przyjęte najpierw nasiona zatrzymuje w sobie, swoim ciepłem pozwala im stopniowo rosnąć i wydaje je jako plon. W tym więc kobieta jest dobrą pomocą, choć pomocnika nazywa się też niższym, jak widzimy i w ludzkim zwyczaju: ci, którzy przewyższają godnością, zwykle biorą sobie do pomocy kogoś niższego rangą."
+    },
+    {
+      "title": "Paragraf 49",
+      "content": "Spójrz teraz, dlaczego Bóg ulepił jeszcze z ziemi wszystkie zwierzęta polne i wszystkie ptaki niebieskie i przyprowadził je do Adama, aby zobaczył, jak je nazwie (por. Rdz 2, 19). Dlaczego tak się stało, skoro Bóg przyprowadził do Adama tylko zwierzęta polne i ptaki niebieskie? Było przecież także bydło według swego rodzaju. Dalej czytasz bowiem, że Adam nadał nazwy wszelkiemu bydłu i wszystkim zwierzętom polnym, „ale dla Adama nie znalazła się pomoc podobna do niego” (Rdz 2, 20). Jakie jest więc rozwiązanie, jeśli nie to, że dzikie zwierzęta i ptaki niebieskie zostają przyprowadzone do człowieka mocą Bożą? Natomiast nad gromadzeniem oswojonego bydła władzę miał także człowiek. Pierwsze było więc dziełem Bożym, drugie ludzkiej zapobiegliwości. Zrozum zarazem, dlaczego wszystko zostało przyprowadzone do Adama: aby u wszystkich istot zobaczył, że istota natury składa się z obu płci, to jest z samca i samicy, i aby sam z doświadczenia i z przykładu poznał, że dodana mu wspólnota z kobietą jest dla niego konieczna."
+    },
+    {
+      "title": "Paragraf 50",
+      "content": "„I zesłał Bóg – mówi – sen na Adama, i Adam zasnął” (Rdz 2, 21). Czym jest ten sen, jeśli nie tym, że gdy kierujemy myśl ku zawarciu małżeństwa, jakbyśmy na chwilę odwracali oczy wpatrzone w królestwo Boże i skłaniali je ku jakiemuś snowi tego świata, i na chwilę zasypiali dla spraw Bożych, odpoczywając w sprawach doczesnych i światowych? Wreszcie: gdy zesłał – mówi – sen na Adama i ten zasnął, wtedy „Pan Bóg zbudował z żebra, które wyjął z Adama, kobietę” (Rdz 2, 22). Słusznie powiedział „zbudował”, gdy mówił o stworzeniu kobiety, bo w mężczyźnie i kobiecie zdaje się tkwić pełna doskonałość domu. Kto jest bez żony, uchodzi niejako za kogoś bez domu. Jak bowiem mężczyznę uważa się za sprawniejszego w obowiązkach publicznych, tak kobietę w posługach domowych. Zważ, że wziął żebro z ciała, a nie cząstkę z duszy, to znaczy:"
+    },
+    {
+      "title": "Paragraf 51",
+      "content": "nie „dusza z duszy”, lecz „kość z moich kości i ciało z mego ciała; ta będzie nazwana kobietą” (por. Rdz 2, 23). Poznaliśmy więc przyczynę ludzkiego rodzenia. Wielu jednak, którzy przyglądają się temu uważniej, niepokoi pewna rzecz. Najpierw wielkim darem Bożym dla ludzi było to, że zostali umieszczeni w raju, a później nagrodą za wielkie zasługi wydaje się to, że każdy sprawiedliwy zostaje porwany do raju. Jak to więc możliwe, że według Pisma w raju były także zwierzęta, bydło polne i ptaki niebieskie? Dlatego wielu uznało[^1], że raj to dusza człowieka, w której wyrosły jakby kiełki cnót, a człowiek umieszczony w raju, aby go uprawiał i strzegł (por. Rdz 2, 15), to umysł człowieka. Jego moc uprawia duszę, a nie tylko uprawia, lecz także, gdy ją uprawi, strzeże jej. Zwierzęta polne zaś i ptaki niebieskie, które zostają przyprowadzone do Adama, to nasze nierozumne poruszenia: zwierzęta i bydło to różne namiętności ciała, bądź gwałtowniejsze, bądź bardziej ospałe. A czym innym są według nas ptaki niebieskie, jeśli nie pustymi myślami, które na sposób ptaków krążą wokół naszej duszy i zmiennym lotem często przenoszą ją tu i tam? Dlatego dla naszego umysłu nie znalazła się żadna pomoc podobna do niego oprócz zmysłu, czyli αἴσθησις (*aisthēsis*). Tylko ją nasz νοῦς (*nous*) mógł znaleźć jako podobną do siebie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "wielu uznało",
+          "text": "Ambroży powołuje się tu na wcześniejszych wykładowców Pisma. Alegorię, według której raj to dusza, człowiek to umysł, a pomoc podobna do niego to zmysł, znamy przede wszystkim z pism Filona Aleksandryjskiego."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 52",
+      "content": "Może jednak zarzucisz, że skoro Bóg umieścił w takim raju także to – namiętności ciała i jakąś marność chwiejnych czy pustych myśli – to On sam był sprawcą naszego błędu. Zważ, co mówi: „Panujcie nad rybami morskimi i nad ptakami niebieskimi, i nad wszystkimi płazami, które pełzają po ziemi” (por. Rdz 1, 28). Widzisz, że dał ci władzę, abyś to ty osądzał wszystko i trzeźwym rozstrzygnięciem swego sądu rozróżniał rodzaje poszczególnych istot. Bóg przywołał do ciebie wszystko, abyś poznał, że twój umysł stoi ponad wszystkim. Dlaczego chciałeś przyjąć i związać ze sobą to, w czym nie znalazłeś niczego podobnego do siebie? Dał ci przecież zmysł, abyś przez niego wszystko poznawał i o tym, co poznałeś, wydawał sąd. Słusznie więc zostałeś wyrzucony z owej żyznej ziemi raju, bo nie zdołałeś zachować przykazania. Bóg wiedział bowiem, że jesteś słaby, wiedział, że nie potrafisz sądzić. Dlatego powiedział jak do słabszych: „Nie sądźcie, abyście nie byli sądzeni” (Mt 7, 1). A ponieważ wiedział, że nie masz siły, by sądzić, chciał, abyś był posłuszny przykazaniu; dlatego dał przykazanie. Gdybyś go nie przekroczył, nie mógłbyś popaść w niebezpieczeństwo niepewnego sądu. Ponieważ zatem chciałeś sądzić, dodał: „Oto Adam stał się jak jeden z nas, tak że zna dobro i zło” (Rdz 3, 22). Chciałeś przywłaszczyć sobie sąd – nie możesz więc odrzucać kary za przewrotny sąd."
+    },
+    {
+      "title": "Paragraf 53",
+      "content": "Umieścił cię jednak naprzeciw raju[^1] (por. Rdz 3, 24), abyś nie mógł zatrzeć o nim pamięci. W końcu sprawiedliwi zostają porwani do raju, jak Paweł został porwany do raju i usłyszał słowa niewypowiedziane (por. 2 Kor 12, 4). Także ty, siłą swego umysłu, możesz zostać porwany z pierwszego nieba do drugiego, a z drugiego do trzeciego, bo najpierw każdy człowiek jest cielesny, potem zmysłowy[^2], w końcu duchowy. Jeśli zostaniesz tak porwany do trzeciego nieba, że ujrzysz blask duchowej łaski – „człowiek zmysłowy” bowiem „nie zna tego, co należy do Ducha” (por. 1 Kor 2, 14), dlatego musisz wstąpić do trzeciego nieba, aby zostać porwanym do raju – to zostaniesz porwany już bez niebezpieczeństwa i będziesz mógł osądzać wszystko, ponieważ „człowiek duchowy osądza wszystko, a sam przez nikogo nie jest osądzany” (1 Kor 2, 15). Być może jednak, jako ktoś jeszcze słaby, usłyszysz „słowa niewypowiedziane, których człowiekowi nie wolno mówić” (2 Kor 12, 4). Wtedy zachowaj to, co otrzymałeś, i strzeż tego, co usłyszałeś. Apostoł Paweł tego strzegł, aby nie upaść albo przynajmniej nie wprowadzić innych w błąd. A może Paweł dlatego powiedział: „których człowiekowi nie wolno mówić”, że był jeszcze w ciele, to znaczy widział namiętności tego ciała, widział, że prawo jego ciała walczy z prawem jego umysłu (por. Rz 7, 23). Wolę bowiem tak to rozumieć, aby nie wydawało się, że roztaczamy postrach jakiegoś niebezpieczeństwa, które ma dopiero nadejść. Niech przynajmniej po tym życiu będzie bezpieczeństwo, abyśmy odtąd nie lękali się żadnych sideł przyszłego przestępstwa. Kto więc wstępując drogą cnoty znajdzie się w raju, usłyszy owe tajemne i ukryte misteria Boże, usłyszy Pana, który powie mu to, co owemu łotrowi, gdy od zbrodni zwrócił się ku wyznaniu, a od rozboju ku wierze: „Dziś ze Mną będziesz w raju” (Łk 23, 43).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "naprzeciw raju",
+          "text": "Ambroży idzie za Septuagintą, według której Bóg po wygnaniu osiedlił człowieka naprzeciw raju (Rdz 3, 24). W tekście hebrajskim i w Biblii Tysiąclecia mowa o wygnaniu człowieka i o cherubach postawionych na wschód od ogrodu."
+        },
+        {
+          "n": 2,
+          "lemma": "zmysłowy",
+          "text": "tak polska Biblia oddaje *animalis* (gr. ψυχικός, *psychikos*) z 1 Kor 2, 14: chodzi o człowieka żyjącego tylko naturalnym życiem duszy, w przeciwieństwie do człowieka duchowego, a nie o zmysł z alegorii we fragmencie 51."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 54",
+      "content": "„Wąż zaś był mądrzejszy[^1] od wszystkich zwierząt, które były na ziemi, a które uczynił Pan Bóg. I rzekł wąż do kobiety: Czy rzeczywiście Bóg powiedział: «Nie jedzcie z żadnego drzewa, które jest w raju»?” (Rdz 3, 1). Gdy mówi o wężu „mądrzejszy”, rozumiesz, o kim mówi: o owym naszym przeciwniku, który ma przecież mądrość tego świata. Ale także rozkosz i przyjemność trafnie nazywa się mądrą, bo mówi się również o mądrości ciała. Czytasz przecież, że „mądrość tego ciała jest wroga Bogu” (por. Rz 8, 7), a ci, którzy łakną rozkoszy, są przebiegli w wyszukiwaniu różnych rodzajów przyjemności. Jeśli więc rozumiesz tu przyjemność, jest ona przeciwna Bożemu przykazaniu i wroga naszemu rozumowi. Dlatego święty Paweł mówi: „Widzę inne prawo w moich członkach, które walczy z prawem mego umysłu i bierze mnie w niewolę pod prawo grzechu” (Rz 7, 23). Jeśli zaś odniesiesz to do diabła, jest on prawdziwym wrogiem rodzaju ludzkiego. A co jest przyczyną wrogości, jeśli nie zawiść? Jak mówi Salomon, „przez zawiść diabła śmierć weszła na okrąg ziemi” (Mdr 2, 24). Przyczyną zawiści było zaś szczęście człowieka umieszczonego w raju. Ponieważ sam diabeł nie zdołał zachować otrzymanej łaski, pozazdrościł człowiekowi, że on, ulepiony z mułu, został wybrany, aby mieszkać w raju. Diabeł zważał bowiem, że on sam, choć był wyższej natury, upadł w te sprawy doczesne i ziemskie, człowiek zaś, stworzenie niższe, ma nadzieję na to, co wieczne. To właśnie znaczy, że pozazdrościł, mówiąc: „Ten niższy ma osiągnąć to, czego ja nie zdołałem zachować? Ten ma przejść z ziemi do nieba, podczas gdy ja spadłem z nieba na ziemię? Mam wiele dróg, którymi mogę zwieść człowieka. Został uczyniony z mułu, ziemia jest jego matką, jest spowity w to, co zniszczalne. Choć jego dusza jest wyższej natury, to jednak i ona, zamknięta w więzieniu ciała, może ulec upadkowi, skoro nawet ja nie zdołałem uniknąć upadku. Pierwsza droga jest więc taka: niech zostanie zwiedziony, gdy będzie pragnął więcej, niż daje mu jego położenie. Jest w nim bowiem jakiś pęd ambitnego dążenia. Dalej: właściwością ciała jest pragnąć tego, czego się nie ma. Wreszcie: w czym okażę się mądrzejszy od wszystkich, jeśli nie podejdę człowieka i nie będę walczył przebiegłością i podstępem?”. Ukartował więc, by nie napaść najpierw na Adama, lecz spróbować podejść Adama przez kobietę. Nie napadł na tego, kto osobiście otrzymał niebieskie przykazanie, lecz na tę, która dowiedziała się o nim od męża, a nie od Boga otrzymała to, czego miała przestrzegać. Nie czytasz bowiem, że Bóg powiedział to kobiecie, lecz że powiedział Adamowi. Trzeba więc przyjąć, że kobieta poznała przykazanie przez Adama.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "mądrzejszy",
+          "text": "Ambroży czyta Rdz 3, 1 według łacińskiego przekładu opartego na Septuagincie (*sapientior*), na tym słowie opiera swój wykład o mądrości tego świata i mądrości ciała. W Biblii Tysiąclecia wąż jest „najbardziej przebiegły”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 55",
+      "content": "Skoro poznałeś w tym miejscu jeden rodzaj pokusy, w innych miejscach znajdziesz jeszcze wiele innych. Jedne pokusy przychodzą przez władcę tego świata, który wypluł na ten świat jakby trucizny mądrości. Chciał, aby ludzie uważali za prawdziwe to, co fałszywe, i aby ich uczucia dawały się pochwycić jakimś pozorem. Nie zawsze bowiem wkracza jak jawny wróg. Są też pewne moce, które udają miłość i okazują przychylność, aby stopniowo wlewać w nasze myśli truciznę swojej nieprawości. Od nich biorą początek te grzechy, które rodzą się bądź z przyjemności, bądź z jakiejś lekkomyślności umysłu. Są także inne moce, które jakby mocują się z nami. Dlatego Apostoł mówi: „Nie toczymy bowiem zapasów przeciw ciału i krwi, lecz przeciw zwierzchnościom i mocom, przeciw rządcom tego świata, tych ciemności, przeciw nieprawości duchów, które są na wyżynach niebieskich” (Ef 6, 12). Chcą one bowiem w tym zmaganiu nas złamać i jakby rzucić o ziemię ciało naszej duszy. Dlatego Paweł, jak dobry zawodnik, umiał nie tylko unikać ciosów wrogich mocy, ale także zadawać ciosy przeciwnikom. Dlatego mówi: „Zadaję ciosy pięściami, nie jak ten, kto bije powietrze” (1 Kor 9, 26). I dlatego jako dobry zawodnik zasłużył, by dojść do wieńca. Pokusy diabła są więc rozmaite. Dlatego wąż uchodzi za stworzenie o rozdwojonym języku[^1] i śmiercionośne: sługa diabła co innego mówi językiem, a co innego knuje w sercu. Są też inni słudzy, którzy miotają strzały swoich słów, zatrute jadem i serca, i głosu. Do nich Pan mówi: „Plemię żmijowe! Jak możecie mówić dobrze, skoro jesteście źli?” (Mt 12, 34).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "o rozdwojonym języku",
+          "text": "łacińskie *bilinguis* oznacza zarówno rozdwojony język węża, jak i dwulicowość człowieka, który mówi co innego, niż myśli. Na tym podwójnym znaczeniu opiera się zdanie."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 56",
+      "content": "„I rzekł wąż do kobiety: «Czy rzeczywiście Bóg powiedział: Nie jedzcie z żadnego drzewa, które jest w raju?». I rzekła kobieta do węża: «Z każdego drzewa raju będziemy jeść, ale o owocu drzewa, które jest w środku raju, Bóg powiedział: Nie będziecie z niego jeść ani go dotykać, abyście nie umarli»” (Rdz 3, 1–3). Skoro słyszałeś, że wąż jest mądrzejszy od wszystkich zwierząt, szukaj tutaj jego przebiegłości. Udaje, że powtarza słowa Boga, a wplata w nie własne podstępy. Bóg bowiem powiedział: „Z każdego drzewa, które jest w raju, będziecie jeść na pokarm, ale z drzewa poznania dobra i zła nie jedzcie; a w dniu, w którym z niego zjecie, śmiercią umrzecie” (Rdz 2, 16–17). Bóg więc powiedział: „Z każdego drzewa, które jest w raju, będziecie jeść, ale z jednego drzewa nie jedzcie”. Wąż natomiast, niby pytając kobietę, wtrącił kłamstwo i powiedział: „Z żadnego drzewa nie jedzcie”, choć Bóg nakazał nie kosztować tylko z jednego drzewa, z drzewa poznania dobra i zła. Nic dziwnego, że w ten sposób oszukał, bo ci, którzy próbują kogoś usidlić, mają zwyczaj kłamać. Pytanie węża nie było więc bez celu. Abyś zaś wiedział, że w przykazaniu nie mogło być żadnej wady, posłuchaj odpowiedzi kobiety: „Z każdego drzewa raju będziemy jeść, ale o owocu drzewa, które jest w środku raju, Bóg powiedział: Nie będziecie z niego jeść ani go dotykać, abyście śmiercią nie umarli”. Wady nie ma w samym przykazaniu, lecz w tym, jak je przytoczono. Jak bowiem uczy to czytanie, nie powinniśmy niczego dodawać do przykazania, nawet przez ostrożność. Jeśli bowiem coś dodasz albo ujmiesz, jest to już jakby przekroczenie przykazania. Trzeba zachować czystą i prostą formę przykazania, podobnie jak świadectwo trzeba przekazać dokładnie w jego brzmieniu. Często świadek, dodając coś od siebie do przebiegu wydarzeń, kłamstwem w jednej części plami wiarygodność całego świadectwa. Nie należy więc dodawać niczego, nawet tego, co wydaje się dobre. Cóż bowiem na pierwszy rzut oka jest złego w tym, co dodała kobieta: „ani nie dotykajcie niczego z niego”? Bóg przecież nie powiedział „nie dotykajcie”, lecz „nie jedzcie”. A jednak to staje się początkiem upadku. Dodając to, kobieta albo dodała coś zbędnego, albo, dorzucając coś od siebie, uznała Boże przykazanie za niepełne. Tok tego czytania uczy nas więc, że nie wolno ani niczego ujmować z Bożych przykazań, ani niczego do nich dodawać. Skoro bowiem Jan grozi w odniesieniu do swoich pism: „Jeśli ktoś coś do tego dołoży – mówi – Bóg dołoży mu plag zapisanych w tej księdze, a jeśli ktoś ujmie coś ze słów tego proroctwa, Bóg wymaże jego udział z księgi życia” (Ap 22, 18–19), to o ileż bardziej nie wolno niczego ujmować z Bożych przykazań! Stąd więc wzięło początek pierwsze przekroczenie przykazania. Wielu jednak uważa, że nie była to wina kobiety, lecz Adama. Adam miał bowiem, chcąc uczynić ją ostrożniejszą, powiedzieć jej, że Bóg nakazał także to: „ani nie dotykajcie niczego z niego”. Czytamy przecież, że przykazanie otrzymał od Boga Adam, a nie Ewa, bo kobieta nie była jeszcze utworzona. Wprawdzie tekst nie przytacza samych słów, którymi Adam przekazał kobiecie brzmienie i treść przykazania, ale rozumiemy, że jego treść przeszła do kobiety przez mężczyznę. Niech jednak inni sądzą, jak chcą. Mnie wydaje się, że wina zaczęła się od kobiety i że to ona zapoczątkowała kłamstwo. Choć bowiem może się wydawać niepewne, które z dwojga zawiniło, to płeć zdradza, kto mógł zbłądzić pierwszy. Dodaj i to, że przemawia przeciw niej to, co nastąpiło potem, bo i później jej błąd okazał się pierwszy. To kobieta była dla mężczyzny sprawczynią błędu, a nie mężczyzna dla kobiety. Dlatego i Paweł mówi: „Adam – mówi – nie został zwiedziony, lecz kobieta, zwiedziona, popadła w przestępstwo” (1 Tm 2, 14)."
+    },
+    {
+      "title": "Paragraf 57",
+      "content": "Zobaczmy teraz, czy dodane słowa zaszkodziły czymś jeszcze poza samym tym, że dołączono je do przykazania. Jeśli bowiem słowa „ani nie dotykajcie z niego” są naprawdę czymś dobrym i służyły ostrożności, dlaczego Bóg tego nie zakazał, a nawet, nie zakazując, zdaje się na to pozwalać? Trzeba więc zbadać jedno i drugie: dlaczego ani nie pozwolił, ani nie zakazał. Są bowiem tacy, którzy pytają: dlaczego nie kazał dotykać tego, co uczynił, aby było oglądane? Skoro jednak słyszysz, że w tym drzewie była natura poznania dobra i zła, można sądzić, że nie chciał, abyś dotykał zła. Wystarczy nam bowiem widzieć szatana, który według słów Pana spada z nieba jak błyskawica (por. Łk 10, 18) i zostaje dany na pokarm nie synom światła, lecz synom nocy i ciemności, bo napisano: „Dał go na pokarm ludom Etiopii[^1]” (Ps 74, 14). Tyle o tym, że nie kazał dotykać. A posłuchaj, jak rozumiem to, że tego nie zabronił. Wiele jest rzeczy, które szkodzą, jeśli zechcemy je spożyć, zanim poznamy, czym są. Tak często bywa z pokarmami i napojem. Jeśli wcześniej poznasz, że coś jest gorzkie, przyobleczesz się w cierpliwość. A jeśli zrozumiesz, że to, co gorzkie, przynosi pożytek, przyobleczesz się w wytrwałość, aby nie zraziła cię nagła gorycz i abyś nie zaczął odrzucać tego, co ci posłuży. Pożyteczne jest więc poznać wcześniej, abyś wiedząc, że coś ci posłuży, nie brzydził się nawet tym, co gorzkie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "ludom Etiopii",
+          "text": "Ambroży cytuje Ps 74, 14 według przekładu opartego na Septuagincie. W tekście hebrajskim (i w BT) smok zostaje dany „na żer ludom pustyni”. Etiopów, jako ludzi ciemnoskórych, Ambroży odczytuje jako obraz „synów nocy i ciemności”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 58",
+      "content": "Ale te rzeczy mogą szkodzić mniej. Zważ na to, co może zaszkodzić bardziej, jeśli się temu nie zapobiegnie. Oto ktoś jest poganinem i zmierza do wiary. Jest katechumenem[^2] i chce pełniej przyjąć naukę i wiarę. Niech się strzeże, aby chcąc się uczyć, nie nauczył się źle: aby nie uczył się od Fotyna, od Ariusza, od Sabeliusza[^1] i nie oddał się w ręce takich nauczycieli, których powaga go pociąga. Niech się strzeże, aby zwiedziony pewnością siebie nauczycieli, odciśniętą w jego niewyrobionym jeszcze umyśle, nie stracił zdolności rozeznania. Niech więc najpierw oczami umysłu przejrzy, za czym idzie. Niech zobaczy, gdzie jest życie. Niech wreszcie dotknie tego, co w Bożych czytaniach daje życie, aby nie potknął się o żadnego przewrotnego wykładacza. Sabeliusz czyta mu: „Ja jestem w Ojcu, a Ojciec we Mnie” (J 14, 10), i mówi, że jest jedna osoba. Fotyn czyta: „Pośrednik między Bogiem a ludźmi, człowiek Chrystus Jezus” (1 Tm 2, 5), a gdzie indziej: „Dlaczego chcecie zabić Mnie, człowieka?” (por. J 7, 19; 8, 40). Ariusz zaś czyta, że On powiedział: „Ojciec większy jest ode Mnie” (J 14, 28). Czyta się wprawdzie to, co jasno napisane, ale katechumen powinien najpierw sam rozważyć, w jakim sensie zostało to powiedziane, aby mógł pojąć, dlaczego tak powiedziano. Tymczasem prowadzi go powaga nauczycieli i lepiej by mu było nie szukać nauczyciela, niż znaleźć takiego. Także poganin, jeśli weźmie do rąk Pisma, czyta: „Oko za oko, ząb za ząb” (Wj 21, 24). Czyta też: „Jeśli twoja prawa ręka jest dla ciebie powodem grzechu, odetnij ją” (Mt 5, 30). Nie rozumie sensu, nie dostrzega tajemnic Bożego słowa i upada gorzej, niż gdyby nie czytał wcale. Dlatego pouczył[^3], jak należy badać słowo Boże: nie powierzchownie, nie nierozważnie, lecz pilnie i z troską. „Co było od początku – mówi – cośmy usłyszeli i cośmy ujrzeli naszymi oczami, na co patrzyliśmy i co zbadały nasze ręce, o Słowie życia: i widzieliśmy, i świadczymy, i głosimy wam” (1 J 1, 1–2). Widzisz, że najpierw jakby rękami zbadał słowo Boże, a potem je głosił. Dlatego słowo to być może w niczym nie zaszkodziłoby Adamowi i Ewie, gdyby najpierw je dotknęli, pilnie je badając jakby rękami umysłu. Słabi bowiem, rozważając i pilniej dociekając, mogą zbadać naturę każdej rzeczy, której nie rozumieją. Z pewnością ci słabi powinni byli najpierw zbadać, jak mają dotknąć tego drzewa, o którym wiedzieli, że jest w nim poznanie zła. Często bowiem i poznanie zła może nam pomóc. Dlatego czy to w tym czytaniu, czy w proroctwie czytamy o podstępach diabła, abyśmy się nauczyli, jak strzec się jego sztuczek. Trzeba bowiem poznać jego pokusy nie po to, by za nimi iść, lecz abyśmy pouczeni i przygotowani mieli się przed nimi na baczności.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "od Fotyna, od Ariusza, od Sabeliusza",
+          "text": "twórcy nauk zwalczanych w czasach Ambrożego. Sabeliusz (III w.) uważał Ojca i Syna za jedną osobę. Ariusz (zm. 336) uważał Syna za stworzenie niższe od Ojca. Fotyn, biskup Sirmium (IV w.), uważał Chrystusa jedynie za człowieka. Stąd dobór wersetów, które każdy z nich „czyta”."
+        },
+        {
+          "n": 2,
+          "lemma": "katechumenem",
+          "text": "kandydat do chrztu, przygotowywany przez naukę wiary."
+        },
+        {
+          "n": 3,
+          "lemma": "Dlatego pouczył",
+          "text": "podmiot nie jest wyrażony; chodzi o autora Pierwszego Listu św. Jana, z którego pochodzi przytoczony dalej cytat (1 J 1, 1–2)."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 59",
+      "content": "Niektórzy mają w tym miejscu wątpliwość. Czy Bóg powiedział, że należy kosztować z każdego drzewa w ten sposób, by z drzewa poznania dobra i zła kosztować razem ze wszystkimi innymi? Czy też powiedział, że z każdego drzewa należy kosztować, a jedynie z drzewa poznania dobra i zła nie należy? Uważają oni, że niepozbawiona sensu jest i ta myśl: choć owoc tego drzewa był szkodliwy jako pokarm, to jedzony razem z innymi nie mógłby szkodzić. Mówi się przecież, że odtrutkę, teriak[^1], zwykle przyrządza się z ciała węża. Jad i ciało węża przyjęte same szkodzą, a zmieszane z innymi składnikami służą zdrowiu i ocaleniu. Także poznanie dobra i zła wcale nie uchodzi za bezużyteczne, jeśli ktoś ma mądrość, jeśli zawsze dąży do życia, jeśli zdobywa pozostałe rodzaje cnót. Dlatego wielu sądziło, że można to rozumieć i tak, że Bóg zabronił jedynie kosztować z samego drzewa poznania dobra i zła bez innych, a nie zabronił kosztować z niego razem z innymi. Uważają, że taki jest sens tych słów, ponieważ Bóg mówi do Adama: „Kto ci powiedział, że jesteś nagi? Chyba że zjadłeś z drzewa, o którym ci przykazałem, abyś nie jadł z niego samego” (Rdz 3, 11). Dawałoby to jakieś pole do takiej interpretacji, gdyby kobieta nie odpowiedziała wcześniej, gdy wąż mówił: „Czy rzeczywiście Bóg powiedział: Nie jedzcie z żadnego drzewa, które jest w raju?”, tymi słowami: „O drzewie, które jest w środku raju, Bóg powiedział: Nie będziecie z niego jeść”. Choć w tym miejscu słowa kobiety, która miała przekroczyć przykazanie, wydają się mniej wiarygodne, nie odbiorę jednak Adamowi wszystkich cnót. Nie powiem, że w raju nie zdobył żadnej cnoty, nie skosztował niczego z innych drzew i popadł w winę, zanim zebrał jakiekolwiek owoce. Nie ogołocę więc Adama, aby nie ogołocić całego rodzaju ludzkiego, który jest niewinny, zanim zyska rozeznanie, jakie daje poznanie dobra i zła. Nie bez powodu bowiem powiedziano: „Jeśli się nie nawrócicie i nie staniecie jak to dziecko, nie wejdziecie do królestwa niebieskiego” (Mt 18, 3). Dziecko bowiem, gdy mu złorzeczą, nie odpowiada złorzeczeniem; gdy je biją, nie oddaje ciosu; nie zna pokus ambicji ani grabieży.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "teriak",
+          "text": "słynna w starożytności odtrutka złożona z wielu składników, w tym z mięsa żmii; uważano ją za lek na ukąszenia i trucizny."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 60",
+      "content": "Uważam więc za bliższe prawdy, że Bóg przykazał, by z tego drzewa nie jeść nawet razem z innymi owocami. Wiedza jest bowiem dobra dla doskonałego, lecz dla niedoskonałego jest nieużyteczna. Ośmieliłbym się nazwać niedoskonałym każdego człowieka, skoro sam Paweł jako niedoskonały mówi: „Nie mówię, że już otrzymałem albo już jestem doskonały, ale dążę, czy zdołam pochwycić” (Flp 3, 12). Dlatego niedoskonałym Pan mówi: „Nie sądźcie, abyście nie byli sądzeni” (Mt 7, 1). Dla niedoskonałego wiedza jest więc nieużyteczna. W końcu: „Grzechu nie znałem, gdyby Prawo nie mówiło: Nie będziesz pożądał” (Rz 7, 7), a dalej: „Bez Prawa bowiem grzech jest martwy” (Rz 7, 8). Cóż mi bowiem przyszło z wiedzy o tym, czego nie mogłem uniknąć? Cóż mi przyszło z wiedzy, że prawo mojego ciała toczy ze mną walkę? Paweł doznaje tej walki. Widzi, że prawo jego ciała walczy z prawem jego umysłu i że prawo grzechu bierze go w niewolę (por. Rz 7, 23). Nie polega przy tym na swoim sumieniu, lecz ufa, że przez łaskę Chrystusa zostanie wyzwolony z ciała śmierci (por. Rz 7, 24–25). A ty sądzisz, że ktoś, kto ma wiedzę, nie może grzeszyć? Paweł mówi: „Nie czynię bowiem dobra, którego chcę, ale czynię zło, którego nie chcę” (Rz 7, 19). A ty uważasz, że człowiekowi przynosi pożytek wiedza, która tylko pomnaża ciężar przewinienia? Przyjmijmy jednak, że doskonały nie może grzeszyć. Bóg jednak w Adamie przewidywał wszystkich ludzi. Dlatego całemu rodzajowi ludzkiemu, wziętemu bez różnicy, nie wypadało mieć poznania dobra i zła, z którego z powodu słabości ciała nie mógł on korzystać tak, jak należało."
+    },
+    {
+      "title": "Paragraf 61",
+      "content": "Uczmy się więc, że pokusy diabła są pełne kłamstwa. Spośród tego, co obiecał, zaledwie jedno okazuje się prawdą, a resztę zmyślił. Masz bowiem tak: „I rzekł wąż do kobiety: Śmiercią nie umrzecie” (Rdz 3, 4). Oto pierwsze kłamstwo, bo człowiek, który poszedł za obietnicami węża, śmiercią umarł. Potem dodał: „Wiedział bowiem – mówi – Bóg, że w jakimkolwiek dniu zjecie z niego, otworzą się wasze oczy” (Rdz 3, 5). Tylko to jedno jest prawdą, bo dalej masz, że oboje zjedli i otworzyły się ich oczy (por. Rdz 3, 6–7). Była to jednak prawda, która miała szkodzić. Nie wszystkim bowiem jest pożyteczne otworzyć oczy, skoro napisano: „Będą patrzeć, a nie zobaczą” (por. Iz 6, 9; Mt 13, 14). Zaraz też doklejone zostało kłamstwo, bo dodał: „I będziecie jak bogowie, znający dobro i zło” (Rdz 3, 5). Można tu dostrzec, że sprawcą bałwochwalstwa jest wąż, bo wydaje się, że to jakaś przebiegłość węża wprowadziła ludzi w błąd wielu bogów. W tym także oszukał, że człowiek miał być jak bogowie. Ludzie bowiem nie tylko przestali być jak bogowie, lecz nawet ci, którzy byli niejako bogami, do których powiedziano: „Ja rzekłem: Jesteście bogami[^1]” (Ps 82, 6), utracili swoją łaskę.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Ja rzekłem: Jesteście bogami",
+          "text": "w Ps 82 słowa te są skierowane do sędziów. Ambroży odnosi je do ludzi, którzy przez dar Boży byli niejako bogami, a przez grzech utracili ten dar."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 62",
+      "content": "„I zobaczyła kobieta, że drzewo jest dobre do jedzenia, że jest miłe dla oczu, gdy się na nie patrzy, i piękne do oglądania” (Rdz 3, 6). Słabą była sędzią, skoro wydawała sąd o tym, czego nie skosztowała. Dlatego wydaje się, że do żadnego działania nie należy pochopnie brać niczego, czego wcześniej starannie nie zbadaliśmy i nie wypróbowaliśmy wewnętrznym odczuciem. „Wzięła – mówi – z jego owocu, zjadła i dała także swemu mężowi. I zjedli oboje” (Rdz 3, 6). Słusznie pominięto opis tego, jak dał się zwieść Adam, bo upadł nie z własnej winy, lecz z winy żony."
+    },
+    {
+      "title": "Paragraf 63",
+      "content": "„I otworzyły się – mówi – ich oczy, i poznali, że są nadzy” (Rdz 3, 7). Także wcześniej byli nadzy, ale nie bez okrycia cnót. Byli nadzy z powodu prostoty obyczajów i dlatego, że natura nie znała płaszcza podstępu. Teraz zaś umysł ludzki okrywa się wieloma zasłonami udawania. A więc kiedy zobaczyli, że zostali odarci z owej szczerości i prostoty nienaruszonej i nieskażonej natury, zaczęli szukać rzeczy światowych i zrobionych ręką, by nimi okryć nagość swego umysłu. Przyszywali przyjemności do przyjemności i rozkosze tego świata, które są tylko cieniem, jak liście do liści, aby ich cieniem przesłonić tajemne miejsce rodzenia. Jakże bowiem Adam miałby mieć zamknięte oczy ciała, skoro widział wszystkie zwierzęta tak dobrze, że nadał im nawet imiona? Jak więc poznali? Wewnętrzną i głębszą wiedzą poznali, że brak im nie szaty, lecz okrycia cnót."
+    },
+    {
+      "title": "Paragraf 64",
+      "content": "„I zszyli – mówi – liście figowe, i zrobili sobie przepaski” (Rdz 3, 7). W jakim znaczeniu mamy tu rozumieć figowiec, uczy nas ciąg Bożych Pism. Pismo przecież wspomina, że święci są ci, którzy odpoczywają pod winoroślą i figowcem (por. Mi 4, 4), a Salomon powiedział: „Kto sadzi figowiec i nie je z jego owocu?” (por. Prz 27, 18; 1 Kor 9, 7). Także Pan przyszedł do figowca, lecz był niezadowolony, bo nie znalazł owocu, tylko same liście (por. Mt 21, 19). Uczy mnie więc Adam, czym są liście: po grzechu zrobił sobie przepaskę z liści figowca, choć powinien był raczej skosztować jego owoców. Sprawiedliwy wybiera owoc, grzesznik liście. Jaki jest ten owoc? „Owocem Ducha – mówi – jest miłość, radość, pokój, cierpliwość, uprzejmość, skromność, powściągliwość, umiłowanie[^1]” (por. Ga 5, 22–23). Nie miał owocu ten, kto nie miał radości. Nie miał wiary ten, kto przekroczył przykazanie Boże. Nie miał powściągliwości ten, kto skosztował z zakazanego mu drzewa.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "miłość, radość, pokój, cierpliwość, uprzejmość, skromność, powściągliwość, umiłowanie",
+          "text": "lista owoców Ducha w brzmieniu Ambrożego różni się od znanego tekstu Ga 5, 22–23. Autor przytacza go z pamięci albo według dawnego przekładu łacińskiego."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 65",
+      "content": "Każdy więc, kto przekracza przykazanie Boże, zostaje ograbiony i obnażony i sam staje się dla siebie odrażający. Chce się okryć jakimiś liśćmi figowca, może jakimiś pustymi słowami, które są tylko cieniem. Zszywa je ze zmyślonymi kłamstwami, składa słowo do słowa i tka z nich zasłonę, aby okryć swoje sumienie i swój czyn, aby zakryć swój wstyd. Rzuca bowiem na siebie liście ten, kto chcąc zasłonić winę, albo przypomina, że sprawcą przewinienia jest diabeł, albo zasłania się ponętami ciała, albo wskazuje kogoś innego, kto namówił go do błędu. Często też wydobywa z Pism Bożych przykłady, aby dowieść, że i sprawiedliwi popadali w winę. Gdy na przykład zostanie przyłapany na rozpuście, mówi: „Przecież i Abraham obcował ze służącą, i Dawid zapałał miłością do cudzej żony i wziął ją sobie za żonę”. Przyszywa sobie bowiem pewne przykłady z ciągu Pism prorockich, a ich owocu nie uważa za potrzebne szukać."
+    },
+    {
+      "title": "Paragraf 66",
+      "content": "Czy nie wydaje ci się, że i Żydzi przyszywają liście, gdy słowa duchowego Prawa wykładają cieleśnie? Ich wykład traci wszelki owoc zieleni, skazany przekleństwem wiecznego uschnięcia[^1]. Dobry wykład zaś, czyli duchowy figowiec, jest owocny i pod nim odpoczywają sprawiedliwi i święci. Kto zasadzi go w duszach poszczególnych ludzi – jak mówi Paweł: „Ja zasadziłem, Apollos podlał” (1 Kor 3, 6) – ten będzie jadł z niego owoc. Zły zaś wykład nie zdoła ani wydać owocu, ani zachować zieleni.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "przekleństwem wiecznego uschnięcia",
+          "text": "aluzja do figowca, który Jezus przeklął słowami „niech już nigdy nie rodzi się z ciebie owoc” i który uschnął (Mt 21, 19)."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 67",
+      "content": "A co gorsza, Adam przepasał się takim wykładem w tym właśnie miejscu, gdzie powinien był raczej przepasać się owocem czystości. W biodrach bowiem, które przepasujemy, znajdują się podobno nasiona rodzenia[^1]. Dlatego źle przepasał się Adam bezużytecznymi liśćmi właśnie tam, gdzie oznaczał tym nie przyszły owoc przyszłego potomstwa, lecz pewne grzechy, które trwały aż do przyjścia Pana Zbawiciela. Lecz gdy Pan przyszedł, znalazł figowiec nieuprawiony. Poproszony, by nie kazał go wyciąć, pozwolił go uprawiać (por. Łk 13, 6–9). Dlatego przepasujemy się już nie liśćmi, lecz słowem Bożym, bo sam Pan mówi: „Niech będą przepasane wasze biodra i lampy zapalone” (Łk 12, 35). Dlatego też zabrania nosić pieniędzy w naszych pasach (por. Mt 10, 9): nasz pas ma bowiem strzec nie tego, co doczesne, lecz tego, co wieczne.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "nasiona rodzenia",
+          "text": "według ówczesnej fizjologii, za którą idzie także język biblijny, biodra uważano za siedzibę siły rozrodczej. Stąd przepaska na biodrach oznacza dla Ambrożego także przyszłe potomstwo."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 68",
+      "content": "„I usłyszeli – mówi – głos Pana przechadzającego się pod wieczór” (Rdz 3, 8). Na czym polega przechadzanie się Boga, który zawsze jest wszędzie? Myślę, że Bóg przechadza się niejako po ciągu Bożych Pism, w których obecność Boga w pewien sposób przebywa: gdy słyszymy, że On sam ogląda wszystko (por. Hi 28, 24) i że oczy Pana zwrócone są na sprawiedliwych (por. Ps 34, 16); gdy czytamy, że Jezus znał ich myśli (por. Łk 6, 8); gdy czytamy: „Dlaczego złe myśli nosicie w waszych sercach?” (Mt 9, 4). Kiedy więc to rozważamy, poznajemy Boga jakby przechadzającego się. Grzesznik zatem uciekł nie po to, żeby mógł się skryć przed wzrokiem Boga. Pragnął się ukryć we własnym sumieniu i nie chciał, by jego czyny wyszły na światło. Sprawiedliwemu bowiem jest dane oglądać twarzą w twarz, ponieważ umysł sprawiedliwego nie tylko jest obecny przed Bogiem, lecz także rozprawia z Bogiem, jak napisano: „Wymierzcie sprawiedliwość sierocie, oddajcie sprawiedliwość wdowie, a potem przyjdźcie i rozprawmy się, mówi Pan” (Iz 1, 17–18). Gdy więc grzesznik czyta te Pisma, słyszy głos Boga jakby przechadzającego się pod wieczór. Co znaczy „pod wieczór”, jeśli nie to, że późno poznaje swoją winę i późno przychodzi wstyd za popełniony błąd, choć powinien był ten błąd uprzedzić? Dopóki bowiem wina wrze w ciele, a dusza jest miotana namiętnościami ciała, rozum błądzącego nie myśli o Bogu, to znaczy nie słyszy Boga, który przechadza się w Pismach Bożych, który przechadza się w umysłach poszczególnych ludzi. Bóg bowiem mówi: „Zamieszkam w nich i będę chodził wśród nich, i będę ich Bogiem” (2 Kor 6, 16). Gdy więc do świadomości duszy powraca lęk przed Bożą władzą, wtedy się rumienimy, wtedy pragniemy się ukryć. Wtedy, pogrążeni w myślach o naszych grzechach, pośród drzewa raju, gdzie zgrzeszyliśmy, zostajemy przyłapani, gdy chcemy się ukryć i mniemamy, że Bóg nie bada tego, co ukryte. Lecz Ten, który bada dusze i myśli i przenika aż do rozdzielenia duszy (por. Hbr 4, 12), mówi:"
+    },
+    {
+      "title": "Paragraf 69",
+      "content": "„Adamie, gdzie jesteś?” (Rdz 3, 9). W jaki sposób mówi Bóg? Czy głosem cielesnym? Bynajmniej. Wypowiada swoje wyrocznie mocą o wiele wznioślejszą, niż może być głos ciała. Ten Jego głos słyszeli prorocy, ten głos słyszą wierni, bezbożni go nie rozumieją. W Ewangelii masz przecież, że ewangelista słyszał Ojca, który mówił: „I uwielbiłem, i znowu uwielbię” (J 12, 28), ale Żydzi nie usłyszeli. Mówili przecież: „Zagrzmiało” (J 12, 29). Tam więc, podobnie jak wyżej czytasz, że odczuwano przechadzającego się Boga, który się nie przechadzał, tak słyszano mówiącego Boga, który nie mówił."
+    },
+    {
+      "title": "Paragraf 70",
+      "content": "Ale zastanówmy się, co mówi: „Adamie, gdzie jesteś?”. Dla tych, którzy słyszą słowo Boże, jest jeszcze lekarstwo przywracające zdrowie. Żydzi przecież, którzy zamknęli sobie uszy, aby nie słyszeć, także dziś nie zasługują na to, by słyszeć. Następnie lekarstwo mają ci, którzy się ukryli. Kto się bowiem ukrywa, ten się wstydzi, a kto się wstydzi, ten się nawraca, jak napisano: „Niech się zawstydzą i nawrócą wszyscy bardzo szybko” (por. Ps 6, 11). Następnie już samo to, że woła, jest znakiem, że chce uleczyć, ponieważ Pan woła tych, nad którymi się lituje. Mówiąc zaś: „Gdzie jesteś?”, nie pyta o miejsce Ten, który zna to, co tajemne. Bóg nie miał przecież zamkniętych oczu, żeby nie widzieć ukrywającego się. W końcu powiedział: „Adam stał się jednym z nas” (por. Rdz 3, 22) właśnie dlatego, że otworzył oczy. A on otworzył oczy, aby zobaczyć swoją winę, której nie zdołał uniknąć. Nie wiem bowiem jak, ale nasze przewinienia poznajemy raczej wtedy, gdy już zgrzeszyliśmy. Wtedy rozumiemy, że grzechem jest to, czego przed grzechem nie uważaliśmy za grzech, a w każdym razie nie uważaliśmy, że trzeba to potępić jako grzech; gdybyśmy bowiem to potępiali, nie dopuszczalibyśmy się tego. Bóg zaś widzi winy wszystkich i zna przewinienia wszystkich; ma oczy zwrócone na duszę wszystkich i na to, co u wszystkich ukryte. Co więc znaczy: „Adamie, gdzie jesteś?”? To znaczy: nie w jakim miejscu, lecz w jakim położeniu jesteś? Nie jest to więc pytanie, lecz wyrzut. Z jakich – mówi – dóbr, z jakiej szczęśliwości, z jakiej łaski w jaką nędzę popadłeś? Opuściłeś życie wieczne, zostałeś złożony w grobie śmierci, pogrzebany razem z błędem. Gdzie jest twoja dawna ufność, która płynęła z czystego sumienia? Ten lęk wyznaje winę, ta kryjówka wyznaje przestępstwo. Gdzie więc jesteś? To znaczy: nie pytam, w jakim miejscu, lecz w jakim stanie. Dokąd zaprowadziły cię twoje grzechy, że uciekasz od swego Boga, którego przedtem szukałeś? Może ktoś się zdziwi, dlaczego najpierw upomniany zostaje Adam, skoro to kobieta pierwsza skosztowała. Otóż przestępstwo zapoczątkowała płeć słabsza, a wstyd i usprawiedliwianie się płeć mocniejsza. Tak więc kobieta stała się przyczyną błędu, a mężczyzna przyczyną wstydu."
+    },
+    {
+      "title": "Paragraf 71",
+      "content": "„I rzekła kobieta: Wąż mnie zwiódł i zjadłam” (Rdz 3, 13). Wybaczalna jest wina, za którą idzie wyznanie przewinień. Dlatego kobieta nie została pozostawiona bez nadziei: nie zamilkła przed Bogiem, lecz raczej wyznała grzech, i poszedł za nią wyrok, który niesie uleczenie. Dobrze jest zostać potępionym za grzech i wychłostanym za przewinienie, abyśmy byli chłostani razem z ludźmi[^1]. Kain natomiast, ponieważ chciał zaprzeczyć zbrodni, został uznany za niegodnego, by ponieść karę za grzech, i odesłano go bez wyznaczenia kary. Stało się tak być może nie tyle z powodu cięższej zbrodni zabójstwa krewnego, której dopuścił się wobec brata, ile z powodu świętokradztwa. Sądził bowiem, że Boga można okłamać, gdy mówił: „Nie wiem. Czyż jestem stróżem mego brata?” (Rdz 4, 9). Dlatego oskarżenie go zachowano dla diabła oskarżyciela, aby z jego aniołami był chłostany ten, kto nie chciał być chłostany z ludźmi. O takich właśnie powiedziano: „Nie ma dla nich ucieczki od śmierci i nie będą chłostani razem z ludźmi” (Ps 73, 4–5). Inaczej więc rzecz się ma z kobietą. Choć popadła w winę przestępstwa, miała jeszcze z drzew raju pokarm cnoty. Dlatego wyznała swój grzech i poczytano jej to ku przebaczeniu. „Sprawiedliwy bowiem na początku swej mowy oskarża samego siebie” (Prz 18, 17). Nikt przecież nie może zostać usprawiedliwiony z grzechu, jeśli wcześniej nie wyznał grzechu. Dlatego Pan mówi: „Wyznaj swoje nieprawości, abyś został usprawiedliwiony” (Iz 43, 26).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "chłostani razem z ludźmi",
+          "text": "Ambroży czyta słowa Ps 73, 5 o bezbożnych tak, że kara w tym życiu, ponoszona „z ludźmi”, jest lekarstwem. Kto jej uniknie, temu zostaje kara wraz z diabłem i jego aniołami."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 72",
+      "content": "A ponieważ Ewa sama wyznała przewinienie, idzie za tym łagodniejszy i pożyteczny wyrok, który potępia błąd, a nie odmawia przebaczenia: ma ona służyć swemu mężowi, zwrócona ku niemu[^1] (por. Rdz 3, 16). Po pierwsze, aby błądzenie nie sprawiało jej łatwo przyjemności. Po drugie, aby poddana mocniejszemu naczyniu[^2] nie zwodziła męża, lecz raczej sama dawała się prowadzić jego radą. W tym wyraźnie rozpoznaję tajemnicę Chrystusa i Kościoła. Zapowiada się tu bowiem przyszłe zwrócenie się Kościoła ku Chrystusowi i pobożna służba poddana Słowu Bożemu, o wiele lepsza niż wolność tego świata. Napisano przecież: „Panu Bogu swemu będziesz oddawał pokłon i tylko Jemu samemu będziesz służył” (Mt 4, 10; por. Pwt 6, 13). Ta służba jest więc darem Bożym. Posłuszeństwo w tej służbie liczy się nawet do błogosławieństw. Izaak bowiem dał ją swemu synowi Ezawowi jako błogosławieństwo: miał służyć swemu bratu (por. Rdz 27, 40). A tamten właśnie o błogosławieństwo prosił. Choć dowiedział się, że jedno zostało mu odebrane, prosił jednak o inne, mówiąc: „Czy masz tylko jedno błogosławieństwo, ojcze?” (Rdz 27, 38). Wcześniej z łakomstwa sprzedał swoje pierworództwo i z zamiłowania do polowań w polu utracił łaskę błogosławieństwa. Teraz przez tę służbę uwierzył, że sam stanie się lepszy, jeśli w bracie będzie czcił figurę Chrystusa. Tą służbą bowiem silny jest lud chrześcijański, jak i Pan powiedział do swoich uczniów: „Kto chce być wśród was pierwszy, niech będzie sługą wszystkich” (Mk 10, 44). Tę służbę sprawia miłość, która jest większa od nadziei i wiary (por. 1 Kor 13, 13). Dlatego napisano: „Przez miłość służcie sobie wzajemnie” (Ga 5, 13). Oto więc tajemnica, o której Apostoł mówi, że odnosi się do Chrystusa i do Kościoła (por. Ef 5, 32). Ona bowiem rzeczywiście najpierw popadła w przestępstwo, lecz będzie zbawiona przez rodzenie dzieci w wierze, miłości i uświęceniu połączonym z czystością (por. 1 Tm 2, 14–15). Ród ludzki, który przekroczył przykazanie w ojcach, zostaje zbawiony przez synów, aby to, czym zawinił w Żydach, naprawił w chrześcijańskim potomstwie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "zwrócona ku niemu",
+          "text": "Ambroży czyta Rdz 3, 16 za Septuagintą: „ku mężowi twemu zwrócenie twoje”, inaczej niż Biblia Tysiąclecia („ku twemu mężowi będziesz kierowała swe pragnienia”). Na słowie *conuersio* opiera obraz zwrócenia się Kościoła ku Chrystusowi."
+        },
+        {
+          "n": 2,
+          "lemma": "mocniejszemu naczyniu",
+          "text": "nawiązanie do 1 P 3, 7, gdzie kobieta jest nazwana słabszym naczyniem."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 73",
+      "content": "„Wąż – mówi – namówił” (por. Rdz 3, 13). I to wydało się Bogu wybaczalne, ponieważ wiedział, że wąż ma wiele dróg zwodzenia. Przemienia się on bowiem w anioła światłości, a jego słudzy są jak słudzy sprawiedliwości (por. 2 Kor 11, 14–15). Nadaje on każdej rzeczy fałszywe imiona: zuchwałość nazywa cnotą, a chciwości nadaje imię zapobiegliwości. Wąż bowiem zwiódł kobietę, kobieta zaś odwiodła męża od prawdy ku przestępstwu. Figurą węża stała się przyjemność cielesna. Kobieta jest symbolem naszego zmysłu, mężczyzna – umysłu. Przyjemność porusza więc zmysł, a zmysł przelewa na umysł doznanie, które przyjął. Przyjemność jest zatem pierwszym początkiem grzechu. Dlatego nie dziw się, że wyrokiem Bożym najpierw zostaje potępiony wąż, potem kobieta, a na trzecim miejscu mężczyzna. Według porządku błędu zachowano też porządek potępienia: przyjemność bowiem zwykła brać w niewolę zmysł, a zmysł – umysł. A żebyś wiedział, że wąż jest figurą przyjemności, zwróć uwagę na jego potępienie."
+    },
+    {
+      "title": "Paragraf 74",
+      "content": "„Na piersi swojej – mówi – i na brzuchu swoim będziesz chodził” (Rdz 3, 14). Kim są ci, którzy chodzą na swoim brzuchu? Czy nie ci, którzy żyją dla brzucha i łakomstwa, „których bogiem jest brzuch, a chwałą to, czego powinni się wstydzić”, którzy „myślą o tym, co ziemskie” (Flp 3, 19), i obciążeni pokarmem chylą się ku ziemi? Trafnie więc mówi do przyjemności, która zajęta pokarmami zdaje się jeść ziemię: „Na piersi swojej i na brzuchu swoim będziesz chodził i ziemię będziesz jadł po wszystkie dni twego życia” (Rdz 3, 14). Trzeba odebrać diabłu wszelką wymówkę, żeby nie mógł niczym zasłaniać swojej złości. Mógłby bowiem mówić, że jego nieprawość wzięła się z potępienia i dlatego uporczywie dąży do szkodzenia ludziom, bo został potępiony po to, by szkodził. Wydawałoby się to bliskie prawdy, gdybyśmy to orzeczenie rozumieli jako wyrok potępienia. Bóg jednak nie po to potępił węża, aby szkodził, lecz ukazał, co nastąpi. Wykazaliśmy już wyżej, że owa pokusa przynosi ludziom raczej pożytek. Jeśli zaś zważymy, że Bóg mówi w Piśmie: „Tych, którzy Mnie czczą, uczczę, a kto Mną gardzi, zostanie pozbawiony czci” (1 Sm 2, 30), wolno nam z tych słów coś wnioskować. Bóg bowiem sprawia to, co dobre, a nie to, co złe. Niech więc pouczą cię słowa Boże, że On sprawia chwałę, a karę pozostawia. „Tych, którzy Mnie czczą – mówi – uczczę”: oznajmia w ten sposób, że cześć dobrych jest Jego dziełem. „A ci, którzy Mną gardzą” – mówi – i nie powiedział: „pozbawię czci”, lecz: „zostaną pozbawieni czci”. Nie przypisuje ich hańby swemu działaniu, lecz ukazuje, co nastąpi. Tak więc i tu nie powiedział: „Sprawiam, że będziesz chodził na piersi swojej i na brzuchu swoim i jadł ziemię przez wszystkie dni twego życia”, lecz: „Będziesz chodził – mówi – i będziesz jadł”. Widać stąd, że raczej przepowiedział o wężu, co nastąpi, niż nakazał mu, co ma czynić. „Ziemia – mówi – będzie twoim pokarmem”, a nie dusza; i to bowiem wychodzi grzesznikom na pożytek. Dlatego i Apostoł[^1] wydał takiego człowieka na zatracenie ciała, aby duch był zbawiony w dzień Pana naszego Jezusa Chrystusa (por. 1 Kor 5, 5). Mówi zaś, że wąż pełza na piersi i brzuchu, nie tyle ze względu na kształt jego ciała, ile dlatego, że z powodu ziemskich myśli odpadł od owego niebiańskiego błogosławieństwa. Przez pierś bowiem często rozumie się ukrytą siedzibę mądrości. I dlatego apostoł składa głowę na piersi Chrystusa (por. J 13, 25), a nie spuszcza jej ku ziemi. Mądrość diabła porównuje się do najdzikszych zwierząt, które mają pierś między nogami. Także ludzie, którzy myślą o tym, co ziemskie, i nie wznoszą się wewnętrznym pragnieniem ku niebu, zdają się pełzać po ziemi na brzuchu. Skoro tak, to z pewnością powinniśmy brzucha naszej duszy nie napełniać tym, co zniszczalne na tym świecie, lecz raczej sycić go słowem Bożym. Trafnie więc Dawid, przyjmując osobę Adama, mówi: „Dusza moja zniżona jest do prochu, brzuch mój przylgnął do ziemi” (por. Ps 44, 26). Przylgnął bowiem, upodabniając się do węża, który karmi się ziemską nieprawością. Dlatego Apostoł mówi, że powinniśmy upodobnić się do Chrystusa (por. Flp 3, 10), aby moc Chrystusa ukazywała się w nas. Wyrok ten nie uchodzi za ciężki dla węża, skoro nawet Adam, który zgrzeszył lżej, zostaje potępiony podobnym wyrokiem.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "apostoł",
+          "text": "chodzi o Jana, który podczas Ostatniej Wieczerzy spoczywał na piersi Jezusa (J 13, 23–25)."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 75",
+      "content": "Napisano bowiem: „Przeklęta ziemia w twoich dziełach[^1]; w smutku będziesz ją jadł przez wszystkie dni twego życia” (Rdz 3, 17). Wydaje się z pewnością, że wyrok jest w pewien sposób podobny, ale w samym tym podobieństwie zachodzi wielka różnica. Nie jest bowiem obojętne, czy ktoś je ziemię tak, jak powiedziano do węża, że będzie jadł ziemię, czy tak, jak powiedziano do człowieka: „W smutku będziesz jadł”. Ten dodatek „w smutku” stanowi o różnicy. Rozważ, jaką moc ma ta różnica. Lepiej mi jeść ziemię w smutku niż w przyjemności, to znaczy raczej okazywać smutek w jakimś działaniu i doznaniu ciała, niż znajdować przyjemność w grzechu. Wielu bowiem z powodu nadmiaru nieprawości nie przyjmuje świadomości grzechu. Natomiast ten, który mówi: „Poskramiam moje ciało i biorę je w niewolę” (1 Kor 9, 27), smuci się, by pokutować za nasze grzechy, bo sam nie miał tak wielkich przewinień, aby musiał się nad nimi smucić. I nas także przekonuje, że pożyteczny jest ten smutek, który jest według Boga, a nie według świata: „Trzeba – mówi – abyście zasmucili się ku pokucie według Boga. Smutek bowiem według Boga sprawia zbawienie, smutek zaś świata sprawia śmierć” (por. 2 Kor 7, 9–10). Dowiedz się też ze Starego Testamentu, że do łaski doszli ci, którzy smucili się przy pracach cielesnych, ci zaś, którzy w takich pracach znajdowali przyjemność, pozostali skazani na karę. Hebrajczycy, którzy jęczeli przy pracach w Egipcie, otrzymali łaskę sprawiedliwych, a ponieważ jedli chleb w smutku, zostali obdarowani pokarmem duchowym. Egipcjanie zaś, którzy takie prace wykonywali z rozradowaniem, służąc znienawidzonemu królowi, nie dostąpili żadnego przebaczenia.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "w twoich dziełach",
+          "text": "tak brzmi Rdz 3, 17 w Septuagincie i w łacinie Ambrożego; w Biblii Tysiąclecia: „przeklęta niech będzie ziemia z twego powodu”. Na tym brzmieniu opiera się wykład we fragmencie 77 o „dziełach ziemskich”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 76",
+      "content": "Jest jednak i ta różnica, że do węża mówi się, iż będzie jadł ziemię, do Adama zaś: „W smutku – mówi – będziesz jadł trawę polną[^1]” (por. Rdz 3, 17–18). Mamy w tym rozumieć pewien postęp. Kiedy jemy ziemię, okazujemy się pogrążeni w jakiejś złości; kiedy trawę, jesteśmy w pewnym postępie; kiedy zaś chleb, wtedy męstwo osiąga pełnię. Miejmy więc i my postęp w tym życiu, jak miał go i Paweł, który mówi: „Żyję zaś już nie ja – to znaczy nie ja, który przedtem jadłem ziemię, nie ja, który jadłem trawę, bo «wszelkie ciało jest trawą» (Iz 40, 6) – lecz żyje we mnie Chrystus” (Ga 2, 20). To znaczy: żyje ów chleb żywy, który przyszedł z nieba (por. J 6, 51), żyje Mądrość, żyje łaska, żyje sprawiedliwość, żyje zmartwychwstanie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "trawę polną",
+          "text": "Ambroży zestawia trzy pokarmy z wyroku w Rdz 3, 14. 18. 19: ziemię, trawę i chleb. Czyta je jako trzy stopnie drogi duchowej."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 77",
+      "content": "Następnie zważ, że przeklęty nie jest człowiek, lecz przeklęty jest wąż. Także ziemia nie jest przeklęta sama w sobie, a słowa: „Przeklęta – mówi – w twoich dziełach” powiedziano do duszy. Ziemia jest przeklęta wtedy, gdy masz dzieła ziemskie, to jest dzieła doczesne. A i wtedy nie jest przeklęta w ogóle, lecz w ten sposób, że rodzi ciernie i osty (por. Rdz 3, 18), jeśli nie zostanie uprawiona gorliwym trudem człowieka. Jeśli zaś będziemy ją uprawiać, to wprawdzie w trudzie i pocie, ale jednak będziemy jeść chleb (por. Rdz 3, 19). Prawo ciała sprzeciwia się bowiem prawu umysłu (por. Rz 7, 23). Musimy się więc trudzić i pocić, aby poskramiać ciało i brać je w niewolę (por. 1 Kor 9, 27) oraz siać to, co duchowe. Jeśli bowiem będziemy siać to, co cielesne, zbierzemy to, co cielesne; jeśli zaś będziemy siać to, co duchowe, zbierzemy to, co duchowe (por. Ga 6, 8)."
+    }
+  ]
+}

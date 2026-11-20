@@ -1,0 +1,270 @@
+"""Tests of zbuduj.py: python3 -m unittest discover -s narzedzia"""
+import json
+import re
+import tempfile
+import unittest
+import zipfile
+from pathlib import Path
+from xml.etree import ElementTree
+
+import zbuduj as z
+
+XHTML = '{http://www.w3.org/1999/xhtml}'
+OPF = {'opf': 'http://www.idpf.org/2007/opf'}
+
+
+def sample_text() -> dict:
+    return {
+        'id': 'proba', 'title': 'Próba', 'titleOriginal': 'Probatio',
+        'author': 'Św. Autor', 'authorOriginal': 'Auctor', 'era': 'IV w.',
+        'yearWritten': 'ok. 380', 'category': 'patrystyka', 'language': 'pl',
+        'translator': 'Claude (Opus)', 'translationYear': '2026',
+        'source': 'Wydanie & spółka', 'license': 'CC BY-SA 4.0',
+        'colophon': 'Wersja 1.2, 5 października 2026. Przekład z greki '
+                    '(wyd. X) w ramach projektu Patres.',
+        'description': 'Opis *dzieła*.',
+        'chapters': [
+            {'title': 'Wstęp tłumacza', 'intro': True, 'content': 'Wstęp.'},
+            {'title': 'Rozdział 1', 'group': 'Księga 1',
+             'content': '{1} Pierwszy[^1] akapit[^1].\n\n'
+                        '{2} Wers drugi[^2] *',
+             'notes': [{'n': 1, 'lemma': 'Pierwszy',
+                        'text': 'Przypis *pierwszy*.'},
+                       {'n': 2, 'lemma': 'drugi', 'text': 'Drugi.'}]},
+            {'title': 'Rozdział 2', 'group': 'Księga 1',
+             'content': '{3,pr} Trzeci & ostatni, 1 < 2.'},
+        ],
+    }
+
+
+def sample_entry(text: dict) -> dict:
+    raw = json.dumps(text, ensure_ascii=False).encode('utf-8')
+    listed = {'id': 'proba', 'era': 'IV w.', 'status': 'partial',
+              'structureLabel': '2 rozdziały'}
+    return z.index_entry(listed, text, raw, {'Św. Autor': 'autor'})
+
+
+class InlineMarkup(unittest.TestCase):
+    def test_section_labels(self):
+        self.assertEqual(z.section_label('12'), '12')
+        self.assertEqual(z.section_label('1,10'), '1,10')
+        self.assertEqual(z.section_label('2,8,16'), '2,8,16')
+        self.assertEqual(z.section_label('28_29'), '28–29')
+        self.assertEqual(z.section_label('pr'), 'pr.')
+        self.assertEqual(z.section_label('3,pr'), '3 pr.')
+        self.assertEqual(z.section_label('praef,1'), 'praef. 1')
+
+    def test_segments(self):
+        self.assertEqual(z.parse_inline('{5} Ojcze *nasz*[^2]'), [
+            z.Section('5'), z.Run('Ojcze '), z.Run('nasz', italic=True),
+            z.NoteRef(2)])
+
+    def test_unmatched_star_stays(self):
+        self.assertEqual(z.plain('a *b* c * d'), 'a b c * d')
+        self.assertEqual(z.plain('a **b** c ** d'), 'a b c ** d')
+
+    def test_plain_text(self):
+        self.assertEqual(z.plain('{1} Wers drugi[^2].'), 'Wers drugi.')
+
+
+class Markdown(unittest.TestCase):
+    def test_line_starts_are_escaped(self):
+        self.assertEqual(z.md_paragraph('2. Osoby te'), '2\\. Osoby te')
+        self.assertEqual(z.md_paragraph('12) a'), '12\\) a')
+        self.assertEqual(z.md_paragraph('- a'), '\\- a')
+        self.assertEqual(z.md_paragraph('# a'), '\\# a')
+        self.assertEqual(z.md_paragraph('> a'), '\\> a')
+        self.assertEqual(z.md_paragraph('a - b'), 'a\\\n\\- b')
+
+    def test_special_characters_are_escaped(self):
+        self.assertEqual(z.md_text('a_b [c] <d> $e | f'),
+                         'a\\_b \\[c\\] \\<d> \\$e \\| f')
+        self.assertEqual(z.md_text('&amp; & x'), '&amp;amp; & x')
+
+    def test_emphasis(self):
+        self.assertEqual(z.md_inline('a *b c* d'), 'a *b c* d')
+        self.assertEqual(z.md_inline('a **b** d'), 'a **b** d')
+        self.assertEqual(z.md_inline('*a *b'), '*a* b')
+        self.assertEqual(z.md_inline('*a *b *c'), '*a* b \\*c')
+
+    def test_emphasis_that_asterisks_would_break(self):
+        self.assertEqual(z.md_inline('*„Słowo”*a'), '<i>„Słowo”</i>a')
+        self.assertEqual(z.md_inline('x*„Słowo”* a'), 'x<i>„Słowo”</i> a')
+
+    def test_emphasis_next_to_emphasis(self):
+        self.assertEqual(z.md_inline('*virgo*, jakby *virago*', bold=True),
+                         '<b><i>virgo</i></b>**, jakby** ***virago***')
+        self.assertEqual(z.md_inline('*a*{5} b'), '<i>a</i>**5** b')
+
+    def test_numbers_and_references(self):
+        self.assertEqual(z.md_inline('{3,pr} x'), '**3 pr.** x')
+        self.assertEqual(z.md_inline('a[^2] b'), 'a<sup>2</sup> b')
+
+    def test_text(self):
+        text = sample_text()
+        md = z.text_markdown(sample_entry(text), text)
+        self.assertIn('## Wstęp tłumacza\n', md)
+        self.assertIn('## Księga 1\n\n### Rozdział 1\n', md)
+        self.assertIn('**1** Pierwszy<sup>1</sup> akapit<sup>1</sup>.', md)
+        self.assertIn('**2** Wers\\\ndrugi<sup>2</sup> \\*', md)
+        self.assertIn('<sup>1</sup> **Pierwszy** – Przypis *pierwszy*.', md)
+        self.assertIn('Trzeci & ostatni, 1 \\< 2.', md)
+        self.assertIn('- **Wersja:** 1.2, 5 października 2026', md)
+
+
+class Index(unittest.TestCase):
+    def test_entry(self):
+        entry = sample_entry(sample_text())
+        self.assertEqual(entry['version'], '1.2')
+        self.assertEqual(entry['date'], '2026-10-05')
+        self.assertEqual(entry['translatedFrom'], 'grc')
+        self.assertEqual(entry['authorId'], 'autor')
+        self.assertEqual(entry['chaptersCount'], 3)
+        # Wstęp. | Pierwszy akapit. | Wers drugi * | Trzeci ostatni 1 2
+        self.assertEqual(entry['words'], 9)
+        self.assertEqual(entry['files']['epub'],
+                         z.PAGES + '/epub/proba.epub')
+
+    def test_translation_needs_version_and_language(self):
+        text = sample_text()
+        text['colophon'] = 'Przekład z greki.'
+        with self.assertRaises(SystemExit):
+            sample_entry(text)
+
+
+class Order(unittest.TestCase):
+    def test_centuries(self):
+        self.assertEqual(z.century('IV–V w.'), 4)
+        self.assertEqual(z.century('IX w.'), 9)
+        self.assertEqual(z.century('XII w.'), 12)
+        self.assertEqual(z.century('XX w.'), 20)
+        self.assertEqual(z.roman(9), 'IX')
+        self.assertEqual(z.roman(16), 'XVI')
+
+    def test_polish_order_without_honorifics(self):
+        texts = [{'era': 'IV w.', 'author': a, 'title': 't'}
+                 for a in ('Św. Łukasz', 'Lucjan', 'Św. Ambroży', 'Żywot')]
+        self.assertEqual([e['author'] for e in z.ordered(texts)],
+                         ['Św. Ambroży', 'Lucjan', 'Św. Łukasz', 'Żywot'])
+
+    def test_plural(self):
+        words = [z.plural(n, 'tekst', 'teksty', 'tekstów')
+                 for n in (1, 3, 5, 12, 22, 201, 204)]
+        self.assertEqual(words, ['1 tekst', '3 teksty', '5 tekstów',
+                                 '12 tekstów', '22 teksty', '201 tekstów',
+                                 '204 teksty'])
+
+
+class Readme(unittest.TestCase):
+    def test_template_fills(self):
+        texts = [
+            {'id': 'a', 'author': 'A', 'era': 'I w.', 'license': z.CC_BY_SA,
+             'translatedFrom': 'grc', 'words': 4_000_000},
+            {'id': 'b', 'author': 'B', 'era': 'XVI w.',
+             'license': z.PUBLIC_DOMAIN, 'translatedFrom': None,
+             'words': 3_900_000},
+            {'id': next(iter(z.MODERN)), 'author': 'Pius XI', 'era': 'XX w.',
+             'license': z.CC_BY_SA, 'translatedFrom': 'la', 'words': 1000},
+        ]
+        text = z.readme({'texts': texts})
+        self.assertNotIn('$', text)
+        self.assertIn('3 teksty, razem około 7,9 miliona słów', text)
+        self.assertIn('2 autorów od I do XVI wieku', text)
+        self.assertIn('2 teksty to nowe przekłady: 1 dzieło przełożono '
+                      'z łaciny, a 1 z greki', text)
+
+
+class Release(unittest.TestCase):
+    def test_notes(self):
+        a = {'id': 'a', 'author': 'A', 'title': 'Ta', 'era': 'IV w.',
+             'sha256': '1', 'words': 1000}
+        b = dict(a, id='b', title='Tb', sha256='2')
+        c = dict(a, id='c', title='Tc', sha256='3')
+        new = {'updated': '2026-11-20', 'contentVersion': 'x',
+               'texts': [dict(a), dict(b, sha256='9'), c]}
+        notes = z.release_notes(new, {'texts': [a, b]})
+        self.assertIn('Nowe teksty:\n\n- A, *Tc*\n', notes)
+        self.assertIn('Poprawione teksty:\n\n- A, *Tb*\n', notes)
+        self.assertNotIn('Usunięte', notes)
+        self.assertIn('Pierwsza wersja', z.release_notes(new, None))
+        self.assertEqual(z.tag(new), 'v2026.11.20-x')
+        self.assertEqual(z.title(new), 'Teksty z 20 listopada 2026')
+
+
+class Epub(unittest.TestCase):
+    def setUp(self):
+        text = sample_text()
+        self.files = dict(z.epub_files(sample_entry(text), text,
+                                       '2026-11-20'))
+        self.pages = {name[len('EPUB/'):]: ElementTree.fromstring(
+            content.encode('utf-8'))
+            for name, content in self.files.items()
+            if name.endswith('.xhtml')}
+
+    def test_package_lists_every_file_in_reading_order(self):
+        opf = ElementTree.fromstring(
+            self.files['EPUB/content.opf'].encode('utf-8'))
+        items = {i.get('id'): i.get('href')
+                 for i in opf.iterfind('.//opf:item', OPF)}
+        self.assertEqual({'EPUB/' + h for h in items.values()},
+                         set(self.files) - {'META-INF/container.xml',
+                                            'EPUB/content.opf'})
+        spine = [items[r.get('idref')]
+                 for r in opf.iterfind('.//opf:itemref', OPF)]
+        self.assertEqual(spine, ['tytul.xhtml', 'r001.xhtml', 'r002.xhtml',
+                                 'r003.xhtml'])
+        ElementTree.fromstring(self.files['EPUB/toc.ncx'].encode('utf-8'))
+
+    def test_links_reach_their_targets(self):
+        ids = {}
+        for name, root in self.pages.items():
+            found = [e.get('id') for e in root.iter() if e.get('id')]
+            self.assertEqual(len(found), len(set(found)), name)
+            ids[name] = set(found)
+        for name, root in self.pages.items():
+            for a in root.iter(XHTML + 'a'):
+                href = a.get('href')
+                if href.startswith('https://'):
+                    continue
+                path, _, fragment = href.partition('#')
+                target = path or name
+                self.assertIn(target, ids, href)
+                if fragment:
+                    self.assertIn(fragment, ids[target], href)
+
+    def test_repeated_reference_has_its_own_anchor(self):
+        chapter = self.files['EPUB/r002.xhtml']
+        self.assertIn('id="o2-1"', chapter)
+        self.assertIn('id="o2-1-2"', chapter)
+        self.assertIn('<aside epub:type="footnote" id="p2-1">', chapter)
+
+    def test_landmarks_start_after_the_introduction(self):
+        self.assertIn('epub:type="bodymatter" href="r002.xhtml"',
+                      self.files['EPUB/nav.xhtml'])
+
+    def test_mimetype_comes_first_uncompressed(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'proba.epub'
+            z.write_epub(path, [('EPUB/a.css', 'x')], (2026, 11, 20, 0, 0, 0))
+            with zipfile.ZipFile(path) as archive:
+                first = archive.infolist()[0]
+                self.assertEqual(first.filename, 'mimetype')
+                self.assertEqual(first.compress_type, zipfile.ZIP_STORED)
+                self.assertEqual(archive.read('mimetype'),
+                                 b'application/epub+zip')
+
+
+class Html(unittest.TestCase):
+    def test_links_reach_their_targets(self):
+        text = sample_text()
+        page = z.text_html(sample_entry(text), text)
+        ids = re.findall(r' id="([^"]+)"', page)
+        self.assertEqual(len(ids), len(set(ids)))
+        for target in re.findall(r' href="#([^"]+)"', page):
+            self.assertIn(target, ids)
+        self.assertIn('<a href="#g2">Księga 1</a>', page)
+        self.assertIn('1 &lt; 2', page)
+
+
+if __name__ == '__main__':
+    unittest.main()

@@ -1,0 +1,68 @@
+<!-- Ten plik powstaje ze wzoru narzedzia/README.szablon.md. Zmiany wprowadzaj we wzorze, a potem uruchom python3 narzedzia/zbuduj.py. -->
+
+# Patres - teksty
+
+Polskie przekłady pism Ojców Kościoła i dawnych pisarzy chrześcijańskich z aplikacji Patres ([Google Play](https://play.google.com/store/apps/details?id=eu.devgreg.patres), [App Store](https://apps.apple.com/app/id6822321510)).
+
+Repozytorium zawiera 204 teksty, razem około 8,2 miliona słów. To dzieła 80 autorów od I do XVI wieku, a do tego list apostolski Piusa XI z 1926 roku. 201 tekstów to nowe przekłady: 153 dzieła przełożono z łaciny, a 48 z greki. Trzy pozostałe teksty pochodzą z Wikiźródeł. Spis wszystkich tekstów jest w pliku [SPIS.md](SPIS.md), a pliki do pobrania są na stronie projektu: https://gregorh1.github.io/patres-teksty/.
+
+## Kto przełożył te teksty
+
+Nowe przekłady wykonał model językowy Claude (Opus) firmy Anthropic. Podstawą były teksty greckie i łacińskie z wydań, które są w domenie publicznej, albo ich wersje cyfrowe na wolnych licencjach. Metryczka każdego tekstu podaje wydanie, z którego powstał przekład.
+
+Przekładów nie czytał żaden specjalista, patrolog ani filolog klasyczny. Mogą zawierać błędy w rozumieniu oryginału, w imionach i w odsyłaczach do Pisma Świętego. W pracy naukowej korzystaj z wydania krytycznego i z przekładów wydanych drukiem.
+
+Teksty z Wikiźródeł to Bogurodzica, dwa z ośmiu Kazań sejmowych Piotra Skargi i Myśli św. Jana Chryzostoma. Bogurodzica i kazania Skargi powstały po polsku. Myśli to przekład z 1937 roku pod redakcją Józefa Birkenmajera.
+
+## Formaty
+
+Każdy tekst jest dostępny w czterech formatach:
+
+| Format | Do czego | Gdzie |
+| --- | --- | --- |
+| Markdown | czytanie na GitHubie i porównywanie wersji | katalog `teksty/` |
+| EPUB | czytniki e-booków i aplikacje do czytania | strona projektu |
+| HTML | czytanie w przeglądarce i druk | strona projektu |
+| JSON | programy; ten sam format, którego używa aplikacja | katalog `api/v1/` i strona projektu |
+
+Plik EPUB jednego tekstu ma adres `https://gregorh1.github.io/patres-teksty/epub/<id>.epub`, a plik HTML adres `https://gregorh1.github.io/patres-teksty/html/<id>.html`. W miejsce `<id>` wpisz identyfikator tekstu ze spisu, na przykład `didache`.
+
+Archiwa zip ze wszystkimi tekstami w jednym formacie są w zakładce Releases. Najnowsze archiwa mają stałe adresy, na przykład `https://github.com/gregorh1/patres-teksty/releases/latest/download/patres-teksty-epub.zip`. Pozostałe archiwa mają w nazwie `html`, `md` albo `json` zamiast `epub`.
+
+## Dane dla programów
+
+Pliki JSON udostępniamy na stronie projektu, więc program może je pobierać bez klonowania repozytorium:
+
+- `https://gregorh1.github.io/patres-teksty/api/v1/teksty.json` - lista tekstów z autorem, epoką, licencją, wersją i adresami plików,
+- `https://gregorh1.github.io/patres-teksty/api/v1/teksty/<id>.json` - cały tekst,
+- `https://gregorh1.github.io/patres-teksty/api/v1/autorzy.json` - autorzy z datami życia i krótkim życiorysem.
+
+Tekst dzieli się na rozdziały. Rozdział ma tytuł, czasem nazwę księgi, w której się znajduje, treść i przypisy. Akapity w treści są oddzielone znakiem nowej linii i zawierają proste oznaczenia: `*kursywa*`, `**pogrubienie**`, `{12}` numer części według wydania i `[^3]` odsyłacz do przypisu. Znak U+2028 oznacza koniec wersu w tekstach poetyckich. Wszystkie pola są opisane w pliku [FORMAT.md](FORMAT.md).
+
+Pliki są statyczne. Nie ma tu wyszukiwarki ani zapytań o wybrany fragment tekstu.
+
+## Jak wskazać miejsce w tekście
+
+Podawaj identyfikator tekstu i numer części według wydania, na przykład `didache` 9, 2. Te numery się nie zmieniają. Numery akapitów i rozdziałów w plikach mogą się przesunąć po poprawkach przekładu.
+
+## Licencja
+
+Nowe przekłady udostępniamy na licencji [Creative Commons Uznanie autorstwa - Na tych samych warunkach 4.0 Międzynarodowe](https://creativecommons.org/licenses/by-sa/4.0/deed.pl) (CC BY-SA 4.0), takiej samej jak wiele cyfrowych wydań, z których powstały. Możesz je kopiować, zmieniać i rozpowszechniać, także w celach zarobkowych. Podaj wtedy autorstwo i udostępnij zmienioną wersję na tej samej licencji. Pełny tekst licencji po angielsku jest w pliku [LICENSE](LICENSE).
+
+Przykład podpisu: "Didache, przekład: Claude (Opus), projekt Patres, licencja CC BY-SA 4.0, https://github.com/gregorh1/patres-teksty".
+
+Trzy teksty z Wikiźródeł są w domenie publicznej. Metryczka każdego tekstu podaje jego licencję.
+
+## Wersje
+
+Po każdym dodaniu albo poprawieniu tekstów publikujemy nową wersję w zakładce Releases. Jej opis wymienia teksty nowe, poprawione i usunięte. Każdy nowy przekład ma też własny numer wersji i datę w metryczce.
+
+## Błędy
+
+Błąd w przekładzie albo w przypisie zgłoś w zakładce Issues. Podaj identyfikator tekstu, numer części i proponowaną poprawkę.
+
+Pliki w tym repozytorium generujemy skryptem z danych aplikacji, dlatego nie przyjmujemy poprawek przez pull requesty. Poprawiamy przekład w aplikacji i publikujemy go w następnej wersji.
+
+## In English
+
+Polish translations of works of the Church Fathers and other early Christian writers, published with the Patres app: 204 texts in all. Claude (Opus), Anthropic's language model, translated 201 of them from Greek and Latin editions that are in the public domain or under free licenses. No specialist has reviewed these translations, which are licensed under CC BY-SA 4.0. The other three texts come from Polish Wikisource and are in the public domain. Each text is available as Markdown, EPUB, HTML and JSON; the files are on https://gregorh1.github.io/patres-teksty/ and the JSON format is described (in Polish) in `FORMAT.md`.

@@ -1,0 +1,480 @@
+{
+  "formatVersion": 2,
+  "id": "ambrozy-de-fuga-saeculi",
+  "title": "O ucieczce od świata",
+  "titleOriginal": "De fuga saeculi",
+  "author": "Św. Ambroży z Mediolanu",
+  "authorOriginal": "Ambrosius Mediolanensis",
+  "era": "IV w.",
+  "yearWritten": "ok. 391–394",
+  "category": "patrystyka",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "C. Schenkl, Sancti Ambrosii Opera II (CSEL 32.2), Wien–Leipzig 1897; wersja cyfrowa: OpenGreekAndLatin (csel-dev) (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 5 października 2026. Przekład z łaciny (wyd. C. Schenkl, Sancti Ambrosii Opera II (CSEL 32.2), Wien–Leipzig 1897) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Traktat Ambrożego, biskupa Mediolanu, opracowany zapewne około 391–394 roku z wygłoszonych wcześniej kazań. Ambroży odczytuje przepis Prawa o sześciu miastach schronienia dla zabójców mimowolnych jako sześć stopni ucieczki od grzechu, a w arcykapłanie, po którego śmierci zbieg może wrócić do domu, widzi Chrystusa. Dalej ucieczkę ilustrują Jakub, Lot, Zuzanna i Paweł, a autor wzywa: „Możesz uciec duchem, choćbyś był zatrzymany ciałem”. Wiele objaśnień imion i obrazów pochodzi od Filona Aleksandryjskiego i jego dzieła „O ucieczce i odnalezieniu”.",
+  "structureLabel": "58 paragrafów",
+  "structureLabelEn": "58 sections",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "Ambroży (ok. 339–397), biskup Mediolanu, opracował traktat *O ucieczce od świata* z wygłoszonych wcześniej kazań, zapewne ok. 391–394 r. Zaczyna od wyznania, które zna każdy wierzący: „Często mówimy o tym, że trzeba uciekać od tego świata. Obyż nasze serce było równie czujne i troskliwe, jak łatwe są słowa!”. Myśli wciąż ciągną ku temu, co ziemskie, a wznieść się można tylko z pomocą Bożą.\nPierwsza część dzieła wykłada przepis Prawa o sześciu miastach schronienia, które lewici mieli dać zabójcom mimowolnym (Lb 35). Ambroży widzi w nich sześć stopni ucieczki od grzechu: poznanie Słowa, rozważanie dzieła stworzenia, cześć dla królewskiej władzy Boga, ufność w Jego miłosierdzie oraz nakazy i zakazy Prawa. Arcykapłan, po którego śmierci zbieg może wrócić do domu, to Chrystus: „Dla ciebie umarł arcykapłan, dla ciebie został ukrzyżowany, abyś przylgnął do Jego gwoździ”.\nDalej ucieczkę ilustrują postacie biblijne. Jakub ucieka przed Ezawem do domu Labana i wraca stamtąd bogaty w cnoty; Lot bardziej niż kary lęka się występków Sodomy; Zuzanna w ucisku wylewa swoją duszę przed Bogiem; Paweł ucieka, spuszczony w koszu przez okno. Ambroży przestrzega przed złem, które jak wąż czyha na człowieka, i wzywa: „Uciekajmy stąd. Możesz uciec duchem, choćbyś był zatrzymany ciałem”, a także: „Uciekajmy jak jelenie do źródeł wód”. Kończy zachętą, by wznosić się na skrzydłach cnót jak gołębice.\nWiele objaśnień imion i obrazów (Betuel, Charan, Laban, Jordan) Ambroży przejmuje od Filona Aleksandryjskiego i jego dzieła *O ucieczce i odnalezieniu*.\nW Liturgii Godzin fragmenty traktatu czyta się w sobotę II tygodnia Wielkiego Postu; lekcjonarz dwuletni czyta je także w środę III tygodnia Wielkiego Postu (rok I).\nPodstawą przekładu jest krytyczny tekst łaciński C. Schenkla (*Corpus Scriptorum Ecclesiasticorum Latinorum* 32.2, Wiedeń–Lipsk 1897), w wersji cyfrowej projektu OpenGreekAndLatin. Tekst ten pochodzi z automatycznego rozpoznawania druku; oczywiste zniekształcenia poprawiano bez zaznaczania. Nagłówki z numerami to paragrafy wydania (1–58). W paragrafie 16 tekst ma lukę, oznaczoną […]. Cytaty biblijne przełożono z łaciny Ambrożego, więc brzmią czasem inaczej niż w polskich wydaniach Biblii; odsyłacze są według Biblii Tysiąclecia.\nTo nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Paragraf 1",
+      "content": "Często mówimy o tym, że trzeba uciekać od tego świata[^1]. Obyż nasze serce było równie czujne i troskliwe, jak łatwe są słowa! Gorzej jednak, że często wkrada się ponęta ziemskich pożądań, a mgła marności ogarnia umysł, tak że właśnie o tym, czego starasz się unikać, myślisz i to obracasz w duchu. Trudno człowiekowi się przed tym ustrzec, a całkiem się tego pozbyć – niemożliwe. Że jest to raczej rzecz pragnienia niż spełnienia, świadczy prorok, gdy mówi: „Nakłoń moje serce ku Twoim napomnieniom, a nie ku chciwości” (Ps 119, 36). Nie są bowiem w naszej mocy ani nasze serce, ani nasze myśli. Spadają one znienacka, zamącają umysł i ducha i ciągną gdzie indziej, niż sobie zamierzyłeś: przywołują do spraw świata, podsuwają rzeczy światowe, narzucają przyjemności, wplatają to, co ponętne. I nieraz w tej samej chwili, gdy przygotowujemy się, by wznieść umysł, wkradają się puste myśli i strącają nas ku temu, co ziemskie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "uciekać od tego świata",
+          "text": "traktat *O ucieczce od świata* napisał św. Ambroży (ok. 339–397), biskup Mediolanu, ok. 391–394 r., opracowując wcześniej wygłoszone kazania."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 2",
+      "content": "Któż zaś jest tak szczęśliwy, by zawsze wstępować w górę w swoim sercu? Jak mogłoby się to stać bez pomocy Bożej? W żaden sposób. Dlatego wcześniej to samo Pismo mówi: „Szczęśliwy człowiek, którego pomoc pochodzi od Ciebie, Panie: wstępowanie jest w jego sercu” (Ps 84, 6). Prawdziwie szczęśliwy ten, kogo nie zawraca rozkosz, kogo nie nagina przyjemność, kto nie ogląda się na to, co niższe – czego nie zdołała uniknąć nawet żona samego Lota (por. Rdz 19, 26). Pouczony jej przykładem Apostoł, zapominając o tym, co za nim, a sięgając ku temu, co przed nim, spieszył po nagrodę (por. Flp 3, 13–14) i zasłużył, by dobiec do celu, bo widział przed sobą Chrystusa, który wzywał go po wieniec sprawiedliwości (por. 2 Tm 4, 8). Dobiegł zaś ten, kto wyrzekł się samego siebie, aby pozyskać Chrystusa (por. Flp 3, 8). Toteż nie on sam żył, ale żył w nim Chrystus (por. Ga 2, 20)."
+    },
+    {
+      "title": "Paragraf 3",
+      "content": "Któż bowiem wśród tylu doznań tego ciała, wśród tylu ponęt tego świata zdoła zachować krok pewny i nieskalany? Spojrzało oko – i odwróciło uwagę umysłu; usłyszało ucho – i zmieniło kierunek uwagi; owionął zapach – i przeszkodził w rozmyślaniu; skosztowały usta – i przyniosły winę; musnął dotyk – i rozniecił ogień. „Śmierć weszła przez okno” (Jr 9, 20) – powiedział prorok. Twoim oknem jest twoje oko. Jeśli spojrzysz na kobietę, aby jej pożądać, weszła śmierć; jeśli słuchasz rozpustnych mów, weszła śmierć; jeśli rozwiązłość owładnie twoimi zmysłami, wtargnęła śmierć. Dlatego kto chce wstępować w górę, niech nie idzie za tym, co na świecie wesołe, miłe i rozkoszne, lecz za tym, co pełne bólu i płaczu; „lepiej bowiem iść do domu żałoby niż do domu radości” (Koh 7, 2). Wszak i Adam nie zstąpiłby z raju, gdyby go nie zwiodła rozkosz."
+    },
+    {
+      "title": "Paragraf 4",
+      "content": "Pięknie więc Dawid, który doświadczył, jak niebezpieczne bywa dla człowieka już samo spojrzenie, nazywa szczęśliwym tego, kto całą nadzieję pokłada w imieniu Boga (por. Ps 40, 5). Taki bowiem nie ogląda się na marności i szaleństwa, jeśli zawsze zwraca się ku Chrystusowi, jeśli zawsze patrzy na Chrystusa oczami wewnętrznymi. Dlatego też znowu, zwracając się do Niego, mówi: „Odwróć moje oczy, aby nie patrzyły na marność” (Ps 119, 37). Marnością jest cyrk, bo nic nie daje; marna jest szybkość koni, bo „zawodna dla ocalenia” (por. Ps 33, 17); marnością jest teatr, marnością wszelkie igrzyska. „Wszystko – mówi – marność” (Koh 1, 2): tak powiedział Kohelet o tym, co jest na tym świecie. Kto więc chce być zbawiony, niech wstąpi ponad świat, niech szuka Słowa, które jest u Boga (por. J 1, 1), niech ucieka od tego świata, niech opuści ziemię. Nie może bowiem pojąć tego, co jest i trwa zawsze, jeśli wpierw stąd nie ucieknie. Dlatego i Pan, chcąc przybliżyć się do Boga Ojca, powiedział do apostołów: „Wstańcie, chodźmy stąd” (J 14, 31)."
+    },
+    {
+      "title": "Paragraf 5",
+      "content": "Także Prawo uczy cię, że trzeba uciekać od świata, a iść za Bogiem. Czego innego bowiem uczy, gdy mówi: „Wyznaczycie sobie miasta schronienia[^1] i będą wam schronieniem, aby uciekał tam zabójca, każdy, kto zabił człowieka mimowolnie” – i dalej: „Sześć miast schronienia będziecie mieli. Trzy miasta dacie za Jordanem i trzy miasta dacie w ziemi Kanaan” (por. Lb 35, 11–14)? Jawnie wprawdzie ustanowiono te schronienia dla uciekających z powodu zbrodni zabójstwa, ale rozważmy rzecz głębiej. Cztery sprawy przypominają, że ukryte tajemnice tego tekstu należy zgłębić dokładniej. Pierwsza: dlaczego z tych miast, które przypadły lewitom w udziale przez losowanie, sześć dano na schronienie obciążonym zbrodnią zabójstwa, a nie przeznaczono do tego zadania także miast innych pokoleń. Druga: dlaczego jest ich sześć, bo nie bez powodu, jak się zdaje, przepisano tę liczbę – ani więcej, ani mniej miast. Trzecia: dlaczego trzy miasta wyznaczono za Jordanem, a trzy w krainie Kanaan, aby były schronieniem dla grzeszących. Czwarta: dlaczego wyliczono i określono czas, przez który zabójca ma mieszkać w mieście schronienia – aż umrze arcykapłan – a po śmierci arcykapłana zabójca ma powrócić do miasta, w którym mieszkał. Trzeba więc omówić każdą z nich i rozstrzygnąć te pytania w porządku, w jakim je postawiliśmy.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "miasta schronienia",
+          "text": "Prawo Mojżeszowe (Lb 35; Pwt 19; Joz 20) wyznaczało sześć miast lewitów, w których zabójca mimowolny mógł się schronić przed zemstą krewnych zabitego; wolno mu było wrócić do domu dopiero po śmierci arcykapłana."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 6",
+      "content": "Najpierw zatem należy wyjaśnić, dlaczego słusznie na schronienie dano miasta lewitów. Jasne jest, że postanowiono to stosownie, ponieważ lewici uciekają od tego świata: aby podobać się Bogu, opuszczają ojczyznę, rodziców, dzieci i całą rodzinę, by przylgnąć do jedynego Boga. Tak też powiedziano Abrahamowi: „Wyjdź ze swojej ziemi, ze swojej rodziny i z domu swojego ojca” (Rdz 12, 1). Może jednak powiesz: „Nie był lewitą”. Ale nosił Lewiego w swoich lędźwiach, jak czytamy w Liście do Hebrajczyków (por. Hbr 7, 9–10). I Pan mówi do lewitów, gdy mówi do swoich uczniów, czyli do apostołów: „Jeśli kto chce iść za Mną, niech się zaprze samego siebie, niech weźmie swój krzyż i niech Mnie naśladuje” (Mt 16, 24); chociaż teraz powiedziano już do wszystkich: „Wy zaś jesteście rodem wybranym, królewskim kapłaństwem, narodem świętym, ludem przybranym” (por. 1 P 2, 9). Nadeszła pełnia, ustała reszta[^1]. Chrystus bowiem powołał wszystkich, wszystkim otwarta jest droga, aby wszyscy szli za Nim; wszystkim ofiarowano królestwo i życie wieczne.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Nadeszła pełnia, ustała reszta",
+          "text": "nawiązanie do nauki św. Pawła o „reszcie” Izraela wybranej z łaski i o „pełni” pogan (Rz 11, 5. 25): odtąd powołanie nie ogranicza się do części ludu, lecz obejmuje wszystkich."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 7",
+      "content": "Kto więc ma Boga za swój dział, nie powinien troszczyć się o nic poza Bogiem, aby nie krępował go obowiązek innej potrzeby. Co bowiem poświęca się innym zajęciom, to odbiera się czci Bożej i tej naszej posłudze. Prawdziwą ucieczką kapłana jest bowiem wyrzeczenie się domowników i jakby oddalenie się od najdroższych, tak aby ten, kto gorąco pragnie służyć Bogu, wyrzekł się swoich. Słusznie więc postanowienie wiecznego Prawa powierzyło zbiegów zbiegom[^1]: ci, którzy zapomnieli o tym świecie, mają przyjmować tych, którzy potępiając swoje grzechy i uczynki, pragną zapomnieć o dawnym życiu i chcą zgładzić to, co czynili na sposób światowy. Sługa Jego świętego ołtarza jest więc tym, który ucieka od swoich. Dlatego Pan, jako arcykapłan dający lewitom wzór, powiedział w swojej Ewangelii: „Kto jest moją matką i kto są moi bracia?”. To znaczy: nie uznaję matki, nie rozpoznaję braci, nie znam bliskich. „Moją matką i moimi braćmi są ci, którzy słuchają słowa Bożego i wypełniają je” (por. Mt 12, 48–50; Łk 8, 21). Sługa zna więc tylko słowo Boże, skoro zna tylko tych, w których działa słowo Boże. Dlatego jest wygnańcem ze świata: uciekając od ciała, uciekając od namiętności, wyrzeka się wszystkiego, aby pozostać samotnym, jak powiedział Eliasz: „I zostałem sam jeden” (1 Krl 19, 10). Ale nie był sam ten, z którym był Chrystus. Także Pan został sam jeden, ale mówi: „Nie jestem sam, bo Ojciec jest ze Mną” (J 16, 32). Jest też inny powód: lewici są sługami Boga.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "zbiegów zbiegom",
+          "text": "gra słów: lewici, którzy „uciekli” od świata i rodziny, przyjmują w swoich miastach tych, którzy uciekają przed karą za grzech."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 8",
+      "content": "Dlatego właśnie ich miasta Prawo przeznacza dla uciekających zabójców, gdyż do nich należy wykonywanie Bożych nakazów wobec tych, którzy popełnili śmiertelną zbrodnię. Kościół nie ogłasza własnych praw; wie tylko, że kapłan ma być posłuszny rozkazowi Pana. Posłuchaj, jak mówi lewita[^1]: „Wydałem takiego szatanowi na zatracenie ciała, aby duch był zbawiony w dzień Pana naszego Jezusa Chrystusa” (1 Kor 5, 5). Niech więc ugodzone mieczem lewitów umrze w nas myślenie ciała, aby żyła nasza dusza. Jeśli bowiem myślenie ciała nie zostanie zabite, nie może być owocu życia wiecznego.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "lewita",
+          "text": "Ambroży nazywa tak apostoła Pawła, bo widzi w słudze Nowego Przymierza następcę lewitów; przytoczone słowa dotyczą wykluczenia ze wspólnoty grzesznika w Koryncie."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 9",
+      "content": "Sześć zaś miast schronienia jest takich: pierwszym miastem jest poznanie Słowa i kształtowanie życia na Jego obraz. Ktokolwiek bowiem wejdzie w to poznanie, jest bezpieczny od kary, zgodnie z tym, co mówi Pan: „Już wy jesteście czyści dzięki słowu, które wypowiedziałem do was” (J 15, 3), a gdzie indziej: „To jest życie wieczne: aby znali Ciebie, jedynego prawdziwego Boga, oraz Tego, którego posłałeś, Jezusa Chrystusa” (J 17, 3). To miasto jest więc jakby stolicą, wokół której leży pięć innych miast lewitów. Drugim miastem jest rozważanie Bożego działania, przez które został stworzony świat. Trzecim miastem jest kontemplacja królewskiej władzy i wiecznego majestatu. Czwartym miastem – wpatrywanie się w Bożą łaskawość. Piątym miastem – kontemplacja Bożego Prawa, które nakazuje, co należy czynić. Szóstym zaś miastem jest ta część Prawa, która przepisuje, czego czynić nie należy. Jakże obfite jest Boże miłosierdzie, jak wielkie bogactwo Jego dobroci! Zważając na skłonności każdego z nas i na słabości ludzkiej kondycji – przez które nawet wbrew woli i opierając się, dajemy się wciągnąć w winę i, pokonani przez ponęty, często popełniamy grzechy niezamierzone – ofiarował nam różne schronienia, mianowicie sześć miast, aby przeciw występkom tego świata i grożącym w nim rozbiciom przygotować lekarstwo w tej samej liczbie, w jakiej został ukształtowany świat!"
+    },
+    {
+      "title": "Paragraf 10",
+      "content": "Pierwszym więc lekarstwem jest to, aby człowiek dobrej woli, w którego wkradła się wina, jeśli chce mieć całkowite bezpieczeństwo, bez żadnej zwłoki spieszył do samej twierdzy wszechrzeczy, gdzie Słowo Boże przebywa w owym łonie Ojca (por. J 1, 18), czyli w tajemnej głębi Boga, gdzie jest źródło mądrości; stamtąd zamiast śmierci zaczerpnie nieśmiertelnego napoju życia wiecznego. Drugie lekarstwo jest takie: kto nie może zakosztować poznania tamtego Dobra i jest zbyt powolny czy to umysłem, czy w pojmowaniu wiary – do szczytów poznania dąży się bowiem szybką siłą umysłu i bystrością rozumu – niech przynajmniej rozważa dzieła Pana i z tego, co stworzone, niech kontempluje Twórcę tak wielkiego dzieła. Z tych bowiem dóbr, które są w urządzeniu tego stworzenia – a są „bardzo dobre” (Rdz 1, 31), jak powiedział Pan – pojmuje się owo najwyższe i wieczne Dobro. Jakiż ład rzeczy, jaka harmonia, jaki wdzięk! Czyż przez to nawet powolny umysł nie zostaje pobudzony, aby kochać swego Stwórcę? Jeśli bowiem kochamy rodziców, ponieważ nas zrodzili, o ileż bardziej powinniśmy miłować Stwórcę rodziców i naszego Twórcę! Działająca moc Boża, choć jej nie widać, daje się więc poznać po swoich dziełach, a dzieła zdradzają Sprawcę, tak że poznaje się Tego, którego nie można ogarnąć. Dlatego i Pan mówi: „Jeśli Mnie nie wierzycie, wierzcie przynajmniej dziełom” (J 10, 38). Dobre więc jest i to miasto schronienia: świadczy o łaskawości swego Budowniczego i rozbudza nasze pragnienie, abyśmy goręcej pragnęli Tego, który – jak widać – obdarzył nas tak wielkim pięknem tej budowli. Trzeci stopień to kontemplacja władzy królewskiej, abyśmy poddali się Królowi, jeśli nie okazujemy czci Ojcu. Często bowiem z lęku przed zwierzchnikiem staje się posłuszny władzy ten, kto jest niewdzięczny za zbawienie; i tak konieczność trzeźwości uznaje ten, kto nie chciał i nie potrafił uznać łaski ojcowskiej dobroci. Konieczność poprawia więc tego, kogo powinna była poruszyć dobroć."
+    },
+    {
+      "title": "Paragraf 11",
+      "content": "Oto trzy miasta za Jordanem, dane jako schronienie dla doskonalszej roztropności. Najpierw mamy uciekać od winy, kształtując ducha tak, by stać się podobnymi do obrazu Boga. Tak bowiem zostaliśmy stworzeni, gdy Bóg powiedział: „Uczyńmy człowieka na nasz obraz i podobieństwo” (Rdz 1, 26). Takie jest więc prawo owego pierwszego miasta. Następnie, jeśli z powodu słabości ciała i ponęt świata nie możemy tak ukształtować naszego umysłu, podnieśmy go czcią dla Ojca, który nas zrodził, i gorliwością dzieci; „miłość bowiem zakrywa mnóstwo grzechów” (1 P 4, 8). Kto więc nie zdołał być na obraz Boga, niech dorośnie do pełni miłości. Tamto miasto nie dopuszcza winy, to ją zmazuje. Takie jest więc prawo drugiego miasta: „Będziesz miłował Pana, Boga swego, z całego swego serca, z całej swojej duszy i z całej swojej mocy” (Pwt 6, 5). A jeśli znów są ludzie ciasnego i małego ducha, którzy nie mogą przyjąć obfitości miłości i łaski, masz trzecie miasto: niech lęk przed Bożą władzą uczyni cię trzeźwym, a strach cię nagnie. Oto trzecie prawo: „Panu, Bogu swemu, będziesz oddawał pokłon i Jemu samemu będziesz służył” (Pwt 6, 13). Są to więc cnoty szczególne, a przez to właściwe nielicznym, nie wielu; dlatego umieszczono je za Jordanem. Masz w nich odwzorowywać pierwowzór jak obraz, kochać ojca jak syn, oddawać pokłon królowi jak poddany."
+    },
+    {
+      "title": "Paragraf 12",
+      "content": "Ci zaś, którzy przeszli przez Jordan – a Jordan oznacza ich zstąpienie[^1] – ci więc, którzy zstąpili z tamtych wyższych cnót do tych niższych, to znaczy ci, w których zachwiały się nieskazitelność, miłość i pokora, mają schronienia bliższe człowiekowi, do których mogą się udać. Dzięki temu ci, którzy są uwikłani w przewinienia i zgięci pod ciężarem występków popełnionych bez udziału woli, mogą mieć nadzieję, że Pan da się im przejednać, jeśli poproszą o przebaczenie; mogą mieć nadzieję, że zdołają się poprawić, jeśli pójdą za przykazaniami niebieskich Testamentów, które albo kształtują nas do niewinności, albo odwołują od winy. Oto więc następne miasta, po tej stronie Jordanu: abyśmy przebłagali Boga, szli za tym, co nakazuje, i unikali tego, czego zabrania. Niech zatem będzie w nas zabieganie o przebłaganie Bóstwa, posłuszeństwo w wypełnianiu nakazu i czujność wobec zakazanego przestępstwa. Tak oddamy cześć Bożemu miłosierdziu, które daje się przebłagać, i Jego prawodawczej opatrzności: przez uległość wobec tego, co ustanowił, i przez unikanie tego, czego zakazał.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Jordan oznacza ich zstąpienie",
+          "text": "Ambroży, za Filonem Aleksandryjskim, wywodzi nazwę Jordanu od hebrajskiego czasownika „zstępować”; stąd miasta po tej stronie rzeki to schronienia dla tych, którzy z wyżyn cnoty zeszli niżej."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 13",
+      "content": "Pozostaje czwarta sprawa: to, co Prawo mówi o śmierci najwyższego kapłana, mianowicie że ów zabójca będzie przebywał w mieście schronienia aż do czasu, „dopóki nie umrze arcykapłan” (por. Lb 35, 25. 28). Tu wykład według litery napotyka trudność. Po pierwsze, czas samej ucieczki wyznacza bardziej przypadek niż słuszność jakiegoś osądu; po drugie, w jednakowych sprawach wynik jest niejednakowy. Mogło się przecież zdarzyć, że arcykapłan umrze dzień po tym, jak ów zabójca schronił się w mieście. Cóż to za wyrok, który zależy od niepewnego? Skoro więc litera napotyka trudność, szukajmy sensu duchowego. Kimże jest ów arcykapłan, jeśli nie Synem Bożym, Słowem Bożym, którego wstawiennictwo za nami mamy u Ojca (por. 1 J 2, 1), wolnym od wszelkich grzechów, zarówno dobrowolnych, jak i przypadkowych, w którym trwa wszystko, co jest na ziemi i co jest w niebie (por. Kol 1, 16–17)? Wszystko bowiem jest spięte więzią Słowa, ogarnia to Jego moc i w Nim ma trwanie, ponieważ w Nim zostało stworzone i w Nim mieszka cała pełnia (por. Kol 1, 19). Dlatego wszystko trwa, bo On nie pozwala, aby rozpadło się to, co sam spoił, ponieważ wszystko trwa dzięki Jego woli. Jak długo bowiem chce, wszystko powściąga swoją władzą, wszystkim kieruje i wiąże to naturalną zgodą. Słowo Boże więc żyje, a najbardziej żyje w duszach pobożnych, i nigdy nie umiera pełnia Bóstwa. Nigdy bowiem nie umiera wieczne Bóstwo ani odwieczna moc Boża (por. Rz 1, 20). Zaiste jednak umiera dla nas, jeśli oddzieli się od naszej duszy – nie w tym sensie, że niszczy Je śmierć, lecz że nasz umysł zostaje od Niego odłączony i ogołocony z jedności z Nim. Prawdziwą bowiem śmiercią jest rozdzielenie Słowa i duszy. Wtedy dusza od razu zaczyna stać otworem dla grzechów dobrowolnych."
+    },
+    {
+      "title": "Paragraf 14",
+      "content": "Te rodzaje cnót mamy nie naszkicowane, lecz wyraźnie przedstawione u Apostoła, gdy mówi: „Tak więc, ile to ode mnie zależy, gotów jestem głosić Ewangelię także wam, którzy jesteście w Rzymie. Nie wstydzę się bowiem Ewangelii, gdyż jest ona mocą Bożą ku zbawieniu dla każdego, kto wierzy, najpierw dla Żyda, potem dla Greka. W nim bowiem objawia się sprawiedliwość Boża” (Rz 1, 15–17) – to znaczy w tym, który uwierzył. Dalej dodał: „z wiary w wiarę, jak jest napisane: Sprawiedliwy zaś żyje z wiary” (Rz 1, 17). W kim więc objawia się sprawiedliwość Boża, jeśli nie w tym, kto upodobnił się do obrazu Syna Bożego (por. Rz 8, 29)? Masz tu pierwsze przykazanie: być na obraz Boga. Drugie: że „niewidzialne przymioty Boga poznaje się umysłem przez to, co zostało stworzone” (Rz 1, 20), to znaczy, że Jego wieczną moc i Bóstwo poznaje się z Jego dzieł. Jest to moc sprawcza. Trzecie dotyczy władzy królewskiej, ponieważ Słowo Boże jest królewskie i sędziowskie, i pełne kapłańskiej sprawiedliwości: zachowuje nagrodę za dobre czyny i odpłatę za złe dla tych, którzy staną przed Jego sądem. O nich mówi Apostoł: „Wiemy zaś, że sąd Boży według prawdy dosięga tych, którzy takie rzeczy czynią” (Rz 2, 2). Kto więc poznał prawdę i sprawiedliwość Bożą, nie powinien czynić tego, co jest godne śmierci (por. Rz 1, 32). Następuje dobroć Boża, która z pewnością daje się przebłagać. O niej mówi: „Czy gardzisz bogactwem Jego dobroci, cierpliwości i wielkoduszności, nie wiedząc, że dobroć Boża prowadzi cię do nawrócenia?” (Rz 2, 4), to znaczy: powinna cię prowadzić. Zachęca cię to, że Bóg jest dobry, abyś mógł mieć nadzieję na odpuszczenie swoich grzechów; nie chce bowiem karać Ten, kto jest gotów przebaczyć. Dołączył też prawodawstwo, czyli władzę prawodawczą[^1]: jeśli ktoś, patrząc na Bożą dobroć, popada w rozprężenie i zamiast do nawrócenia skłania się raczej do niedbałości, niech idzie za Prawem, ponieważ – jak mówi – „wszyscy, którzy zgrzeszyli bez Prawa, bez Prawa też zginą, a wszyscy, którzy zgrzeszyli w Prawie, przez Prawo będą sądzeni” (Rz 2, 12).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "władzę prawodawczą",
+          "text": "Ambroży używa tu greckiego terminu przejętego od Filona (νομοθετική), oznaczającego władzę stanowienia prawa; odpowiada ona piątemu i szóstemu miastu, czyli nakazom i zakazom Prawa."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 15",
+      "content": "Prawo zaś jest dwojakie: naturalne i spisane; naturalne w sercu, spisane na tablicach. Wszyscy więc są pod prawem, ale pod naturalnym; nie jest jednak dane wszystkim, aby każdy był sam dla siebie prawem. Ten bowiem jest sam dla siebie prawem, kto z własnej woli czyni to, co nakazuje Prawo, i pokazuje, że dzieło Prawa jest wypisane w jego sercu (por. Rz 2, 14–15). Masz więc to, co w Prawie dobre, a tego nie powinniśmy jedynie znać czy pobieżnie słuchać, lecz także wypełniać; „nie ci bowiem są sprawiedliwi u Boga, którzy słuchają Prawa, lecz ci, którzy wypełniają Prawo, zostaną usprawiedliwieni” (Rz 2, 13). Poznałeś też, co złe. Przede wszystkim sama natura uczy dobrego postępowania. Wiesz, że nie wolno kraść, i chłoszczesz swojego sługę, jeśli cię okradł; a jeśli ktoś czyhał na twoją żonę, uważasz, że należy go ścigać. To zaś, co ganisz u innych, sam popełniasz: „ty, który głosisz, że nie wolno kraść, kradniesz; ty, który mówisz, że nie wolno cudzołożyć, cudzołożysz” (Rz 2, 21–22; por. Rz 2, 1). Potem przyszło jeszcze Prawo, „które zostało dane przez Mojżesza” (J 1, 17), a „przez Prawo jest poznanie grzechu” (Rz 3, 20). Otrzymałeś więc także pouczenie, czego masz unikać, a jednak czynisz to, o czym wiesz, że jest zakazane. Cóż zaś sprawia Prawo, jeśli nie to, aby cały świat został poddany Bogu (por. Rz 3, 19)? Nie zostało ono bowiem nadane tylko Hebrajczykowi, lecz wezwało także przybysza, skoro nie wykluczyło prozelity. Ale ponieważ Prawo mogło zamknąć usta wszystkim (por. Rz 3, 19), lecz nie mogło nawrócić umysłu, dlatego po owym ostatnim mieście potrzebne było jeszcze ostateczne lekarstwo, w którym byłoby zbawienne schronienie: aby śmierć najwyższego kapłana uwolniła nas od wszelkiego strachu przed śmiercią i zdjęła z nas lęk (por. Hbr 2, 15)."
+    },
+    {
+      "title": "Paragraf 16",
+      "content": "Kim On jest, jeśli nie Tym, o którym czytamy: „Oto Baranek Boży, oto Ten, który gładzi grzech świata” (J 1, 29)? Tym, którego „Bóg ustanowił jako przebłaganie przez wiarę w Jego krwi, aby okazać swoją sprawiedliwość” (Rz 3, 25). Przyjmij zaś, że On jest wielkim arcykapłanem (por. Hbr 4, 14). Ojciec przysiągł o Nim, mówiąc: „Ty jesteś kapłanem na wieki” (Ps 110, 4; por. Hbr 7, 21). Słusznie „na wieki”, ponieważ wszyscy inni są kapłanami do czasu i podlegają grzechowi, On zaś ma kapłaństwo nieprzemijające. Wszyscy podlegają śmierci, On zaś żyje zawsze (por. Hbr 7, 23–25); bo jakże mógłby sam zginąć Ten, który może zbawiać innych? Mówi bowiem: „Takiego nam było trzeba[^1]” (Hbr 7, 26). Zwrot jest poprawny, skoro u tych, którzy starannie dobierali słowa i wyrażenia, znajdujemy podobny, gdy ktoś pisze: „miejsce wyższe, niż przystało zwycięzcom”. Nie pominąłem tego, abyśmy wiedzieli, że Apostoł używa słów raczej naturalnych niż pospolitych czy wyszukanych według reguł sztuki. Mówi więc: „Takiego nam było trzeba najwyższego kapłana: sprawiedliwego, świętego, niewinnego, nieskalanego, oddzielonego od grzeszników i wywyższonego ponad niebiosa” (por. Hbr 7, 26). Jest to zatem Słowo, które mieszka ponad niebiosami i oświeca wszystko. Dlatego też czytamy, że Bóg Ojciec namaścił Je z natury, ponieważ Słowo jest światłością, „która oświeca każdego człowieka przychodzącego na ten świat” (J 1, 9). To jest Słowo Boże, w którym jest wielkie kapłaństwo; Mojżesz w owej szacie najwyższego kapłana opisuje Jego duchowe szaty[^2]. Słowo to swoją mocą przyodziało się w świat i jakby nim okryte jaśnieje we wszystkim. Przyodziało się także w pokrewieństwo z rodzajem ludzkim przez przyjęcie tego ciała, mówiąc do Pana […]; wlewa też niewysłowioną miłość, udzielając się wszystkim swoim Duchem i pełnią swojego Bóstwa, a „z Jego pełni wszyscy otrzymaliśmy” (J 1, 16), abyśmy poznali „miłość Chrystusa, która przewyższa wszelkie poznanie, i abyśmy zostali napełnieni całą pełnią Boga” (Ef 3, 19). Chrystus jest bowiem Głową wszystkiego, od której całe ciało bierze wzrost i zespala się wzajemną więzią, otrzymując przyrost, aby się budować w miłości (por. Ef 4, 15–16; Kol 2, 19). To jest więc Słowo, które góruje nad wszystkim i które mówi do Mojżesza przy budowie owej arki świadectwa: „Włożysz do arki świadectwa, które ci dam, i położysz na niej przebłagalnię” (por. Wj 25, 16–17), a dalej: „Położysz przebłagalnię na arce, u góry, i włożysz do niej świadectwa, które ci dam, i stamtąd dam ci się poznać, i będę mówił do ciebie z góry” (por. Wj 25, 21–22), to znaczy: stamtąd, gdzie jestem ponad niebiosami, gdzie jestem u Ojca, stamtąd będę do ciebie mówił.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Takiego nam było trzeba",
+          "text": "w łacińskim przekładzie Listu do Hebrajczyków czasownik *decebat* („przystało”) łączy się z celownikiem, co gramatycy uważali za niezwykłe; Ambroży broni tej konstrukcji przykładem z autora klasycznego, zapewne historyka Salustiusza."
+        },
+        {
+          "n": 2,
+          "lemma": "duchowe szaty",
+          "text": "za Filonem Ambroży widzi w szacie arcykapłana opisanej w Księdze Wyjścia obraz świata, w który przyodziewa się Słowo Boże."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 17",
+      "content": "Przystąpmy więc do owego tronu łaski (por. Hbr 4, 16), wsparci pomocą wiary i uniesieni jej wiosłami, uciekając od tego świata i od jego zarazy. A uciekać to znaczy: powstrzymywać się od grzechów, przyjmować kształt cnót na podobieństwo i obraz Boga, wytężać swoje siły, aby naśladować Boga na miarę naszych możliwości. Człowiek doskonały jest bowiem obrazem i chwałą Boga (por. 1 Kor 11, 7). Dlatego też Pan mówi: „Bądźcie doskonali, jak doskonały jest Ojciec wasz, który jest w niebie” (Mt 5, 48). Być podobnym do Boga to więc mieć sprawiedliwość, mieć mądrość i być doskonałym w cnocie. Bóg jest bowiem bez grzechu, a zatem kto ucieka od grzechu, jest na obraz Boga. Nie ma więc wątpliwości, że kto powstrzymuje się od grzechu, ten ucieka. Dlatego też Apostoł woła: „Uciekajcie od rozpusty” (1 Kor 6, 18). Ścigają nas bowiem ponęty grzechów, ściga nas pożądliwość. Ty jednak uciekaj od niej jak od oszalałej władczyni, która, jeśli cię pochwyci, nie pozwala odpocząć ani w dzień, ani w nocy, lecz nęka, pali i rozpala. Uciekaj od chciwości, aby nie opanowała cię od wewnątrz. Uciekaj od wiarołomstwa, aby nie omotała cię swoimi sieciami. Dlatego też Pan mówi: „Gdy będą was prześladować w tym mieście, uciekajcie do innego. Zaprawdę, powiadam wam: nie zdążycie obejść miast Izraela, zanim przyjdzie Syn Człowieczy” (Mt 10, 23). Chociaż bowiem zdaje się doradzać nam ucieczkę ze względu na słabość ciała, to jednak lepiej ucieka ten, kto ucieka od ponęty tego świata, tak że nie zatrzymuje go troska o bogactwa, ani wpatrywanie się w skarb, ani pożądanie tego życia, lecz z duchem prosto ku temu nakierowanym spieszy do chwały królestwa niebieskiego, zdąża po koronę i nie daje się odwieść od cierpienia swego ciała przez spoglądanie na sprawy ziemskie."
+    },
+    {
+      "title": "Paragraf 18",
+      "content": "Ucieczka jest więc śmiercią, dokonaną albo zarysowaną w zapowiedzi. Być może też na owe miasta schronienia ustanowione przez Prawo wskazuje Pan – abyśmy uciekali na szczyty cnót – gdy gdzie indziej rozdaje je jako nagrodę dobremu słudze, który obracał pieniędzmi, mówiąc: „Ponieważ byłeś wierny w niewielkim, będziesz miał władzę nad dziesięcioma miastami” (Łk 19, 17). Prawo zna sześć miast; ale ponieważ Prawo wypełnił Ten, który mógł powiedzieć: „Nie przyszedłem znieść Prawa, lecz wypełnić” (Mt 5, 17), daje On w nagrodę liczbę doskonalszą[^1].",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "liczbę doskonalszą",
+          "text": "dziesięć uchodziło w starożytności za liczbę doskonałą; dziesięć miast z przypowieści przewyższa więc sześć miast schronienia z Prawa."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 19",
+      "content": "Nie wstydźmy się więc uciekać; chwalebna jest bowiem ta ucieczka: uciekać przed obliczem grzechu (por. Syr 21, 2). Tak uciekał Jakub za radą matki; Rebeka bowiem powiedziała: „Wstań i uciekaj do Mezopotamii” (por. Rdz 27, 43). Tak uciekał także Mojżesz przed obliczem faraona (por. Wj 2, 15), aby nie skaził go królewski dwór i nie usidliła władza. Uznał przecież, że zniewaga Chrystusa jest cenniejsza niż bogactwa Egiptu (por. Hbr 11, 26). Tak uciekał również Dawid przed obliczem króla Saula i przed obliczem Absaloma. Uciekając, wzrastał w pobożności: oszczędził tego, który na niego czyhał, a dla ojcobójcy prosił o ocalenie. Tak uciekał lud hebrajski, aby jego wiara i życie otworzyły mu drogę wśród fal. Ta ucieczka była ścieżką niewinności, drogą cnoty, przyjęciem pobożności. Ośmielę się powiedzieć, że tak uciekł także Jonasz do Tarszisz – nie ucieczką ciała, lecz wznoszeniem się ducha. Wzniósł się aż do podobieństwa Chrystusa, tak że stał się Jego zapowiedzią. „Jak bowiem Jonasz był we wnętrzu wieloryba trzy dni i trzy noce, tak – mówi – i Syn Człowieczy będzie w łonie ziemi trzy dni i trzy noce” (Mt 12, 40). Gdyby bowiem tak nie uciekł, nigdy nie zostałby wysłuchany z wnętrza wieloryba (por. Jon 2, 3)."
+    },
+    {
+      "title": "Paragraf 20",
+      "content": "Jeśli zaś masz wątpliwości, niech cię Rebeka pouczy, jak błogosławiona jest ucieczka, którą podjął Jakub. Rebeka mu doradziła: „Uciekaj – powiedziała – do Mezopotamii” (por. Rdz 27, 43). A Izaak mówi: „Wstań, idź do Mezopotamii, do domu Betuela” (Rdz 28, 2). W hymnach i w natchnionych wyroczniach wielu – jak już przed nami napisano – nazywa Betuela mądrością, a w przekładzie na łacinę imię to oznacza „córkę Bożą[^1]”. Jakub zostaje więc posłany do domu mądrości i otrzymuje polecenie, aby wziął sobie żonę spośród córek Labana, który mieszkał w Charanie. Nazwa ta oznacza „jaskinie”, a w nich widać obraz zmysłów, które mieszkają jakby w jaskiniach ciała: wzrok w oczach, słuch w uszach, węch w nozdrzach, smak w ustach. Kto bowiem znajduje upodobanie w tym świecie i swawoli w rozkoszach ciała, ten podlega namiętnościom zmysłów, w nich mieszka i w nich gości. Dlatego Rebeka mówi, że ma zamieszkać u Labana przez kilka dni (por. Rdz 27, 44), a nie przez długi czas, aby nie przybrał barwy cielesnych rozkoszy i nie dał się usidlić ponętom świata.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "córkę Bożą",
+          "text": "objaśnienia imion Betuela („córka Boża”, czyli mądrość) i Charanu („jaskinie”) oraz całą alegorię podróży Jakuba Ambroży przejmuje od Filona Aleksandryjskiego, z jego dzieła *O ucieczce i odnalezieniu*; do niego odnoszą się słowa „jak już przed nami napisano”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 21",
+      "content": "Namawia go jednak, by tam zamieszkał, aby ten, kto gorliwie przykłada się do nauki, poznał moce zmysłów i jakby położenie i krainy ciała; aby poznał samego siebie i zrozumiał gwałtowność ciała: co i w jakim celu zostało stworzone i jak działa każdy ze zmysłów. „Kto patrzy na kobietę – czytamy – aby jej pożądać” (Mt 5, 28). Źle widzi oko, które tak patrzy. Niech więc oko patrzy i spełnia swoje zadanie, ale niech rozkaz niestałego umysłu nie kieruje go ku upadkowi, tak by zamiast powinności przynosiło występek. Na poznanie zmysłów, a raczej na ich doświadczenie, daje się zatem krótki czas, może tylko pierwsze początki wczesnej młodości. Zaraz potem zostaje odwołany, aby nie chwiał się dłużej na śliskim gruncie i aby podwójna niejako powódź – tego ciała i tego świata – nie zatopiła wewnętrznych kroków duszy. Kiedy zaś już doświadczy albo kiedy postoi na niestałej, niepewnej i grząskiej ziemi, odwołuje go matka, czyli cierpliwość albo wytrwałość[^1], która mówi: „Poślę po ciebie i sprowadzę cię stamtąd” (por. Rdz 27, 45). Chodzi o to, abyś i tam, na śliskim gruncie, znalazł bezpieczny port mądrości, która nie pozwoli ci miotać się jak przy rozbiciu okrętu; abyś po powrocie umiał wytrwać w czci Boga i był pośród zgromadzenia narodów (por. Rdz 28, 3). Słowa te zapowiadają, że dzięki jego wierze zostanie zgromadzony Kościół z pogan.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "cierpliwość albo wytrwałość",
+          "text": "za Filonem Ambroży widzi w Rebece obraz wytrwałości; dlatego to ona odsyła Jakuba do Labana i ona go stamtąd odwołuje."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 22",
+      "content": "Pobudzony więc cierpliwością i wyćwiczony w wytrwałości, Jakub postąpił naprzód i pojął z domu mądrości małżonkę, towarzyszkę swego postanowienia, bogatą posagiem roztropności, aby razem z nią przejść czas życia bez żadnego potknięcia. Gdy zaś przybył mu skarb mądrości, utworzył sobie stado pstrych owiec (por. Rdz 30, 32–43), ale stado rozumne, jaśniejące rozmaitością licznych cnót. Dlatego też przycięta została pycha jego ciała – to właśnie oznacza zdrętwienie biodra (por. Rdz 32, 26) – bez uszczerbku dla innego wykładu tej świętej tajemnicy. Po tych cnotach jak po stopniach jego umysł wstąpił do nieba, poznał tajemnice Boże, umocnił się i został napełniony, tak że Laban, przeszukując jego dom, nie znalazł u niego niczego pustego, niczego próżnego, żadnych bożków, żadnej podobizny marności (por. Rdz 31, 33–35). Nie było bowiem u niego obrazu, lecz prawda; nie podobizna gnuśności, lecz trwały kształt sprawiedliwości i dostępny umysłowi wyraz żywej cnoty. Laban przeszukał zatem jego duchowy dom i nie znalazł w nim ubóstwa, był to bowiem dom pełen – nie podobizn, lecz rzeczywistych dzieł."
+    },
+    {
+      "title": "Paragraf 23",
+      "content": "Mógłby zaś znaleźć fundamenty i szczyty cnót, gdyby nie przyniósł ze sobą ślepoty serca i mroku niewiernego umysłu. Tak przecież mieszkańcy Sodomy, których umysł spowijała taka ślepota nieprawości, żadną miarą nie mogli znaleźć drzwi świętego Lota (por. Rdz 19, 11). Jakże bowiem umysł bezbożny mógłby zobaczyć wyjście czy wejście świętego męża? Sam też Pan mówi w Ewangelii: „Nadchodzi bowiem władca tego świata, a we Mnie nie znajduje niczego” (por. J 14, 30). Jakże mógł niczego nie znaleźć w Tym, w którym mieszkała pełnia Bóstwa, i to mieszkała cieleśnie (por. Kol 2, 9), z którego wychodziła moc i uzdrawiała wszystkich (por. Łk 6, 19)? Jakże mógł niczego nie znaleźć w Tym, który jest trwałością mocy, obfitością mądrości, rozumu i sprawiedliwości? Ty sam, Panie, powiedziałeś: „Jestem syty” (por. Iz 1, 11); Ty sam powiedziałeś: „Włóż rękę swoją do mojego boku i nie bądź niedowiarkiem, lecz wierzącym” (J 20, 27). Włożył rękę ten, który nie wierzył, i znalazł w Tobie Pana i Boga (por. J 20, 28). Nie Ty więc byłeś pusty, lecz pusty jest ów ślepy władca tego świata, który umie dostrzegać tylko to, co swoje, umie znajdować tylko to, co swoje, a nie umie rozpoznać tego, co należy do Chrystusa."
+    },
+    {
+      "title": "Paragraf 24",
+      "content": "Albo – jeśli czytać tak, jak czyta wielu: „Nie znalazł we Mnie nicości[^1]” – znaczy to: nie znajdzie we Mnie zła, bo zło jest niczym; nie znajdzie umarłego, bo On nie jest umarły. Jakże zresztą miałby znaleźć umarłego w Tym, który ożywia umarłych i to, czego nie ma, powołuje do istnienia, jakby było (por. Rz 4, 17)? „Nie znajdzie we Mnie – mówi – grzechu, bo Ja zgładziłem grzech świata” (por. J 1, 29). Jakże bowiem miałby nic nie mieć Ten, który ma wszystko, a co więcej, ma wszystko, co ma Ojciec, jak sam mówi: „Wszystko, co ma Ojciec, jest moje” (J 16, 15)?",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "nicości",
+          "text": "Ambroży wykorzystuje odmianę tekstu J 14, 30 z podwójnym przeczeniem: „nie znalazł we Mnie nic” czyta jako „nie znalazł we Mnie owego «nic»”, czyli zła, które według wielu Ojców nie ma własnego istnienia, lecz jest brakiem dobra."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 25",
+      "content": "Uciekajmy więc stąd, gdzie nic nie ma, gdzie puste jest wszystko, co uchodzi za wspaniałe, gdzie nawet ten, kto uważa, że jest czymś, jest niczym i w ogóle go nie ma (por. Ga 6, 3). „Widziałem bezbożnego – mówi – wywyższonego i wyniosłego ponad cedry Libanu; przeszedłem, a oto już go nie było” (Ps 37, 35–36). Ty też przejdź jak Dawid, przejdź jak dobry sługa, aby ci powiedziano: „Przejdź i siądź do stołu” (por. Łk 17, 7). Przejdź jak Mojżesz, abyś ujrzał Boga Abrahama, Izaaka i Jakuba i abyś ujrzał wielkie widzenie (por. Wj 3, 3–6). Oto jest wielkie widzenie. Jeśli jednak chcesz je ujrzeć, rozwiąż obuwie z nóg twoich (por. Wj 3, 5), rozwiąż wszelkie więzy nieprawości (por. Iz 58, 6), rozwiąż więzy świata, zostaw obuwie, które jest ziemskie. Dlatego Jezus posłał apostołów bez obuwia, bez złota i srebra, bez pieniędzy (por. Mt 10, 9–10; Łk 10, 4), aby nie nieśli ze sobą niczego ziemskiego. Kto bowiem szuka dobra, ten zyskuje pochwałę nie za obuwie, lecz za chyżość i piękno nóg, jak mówi Pismo: „Jak piękne są nogi zwiastujących pokój, zwiastujących dobro!” (Rz 10, 15). Rozwiąż więc obuwie z nóg twoich, aby były piękne do zwiastowania Ewangelii. Powiedział: „Rozwiąż”, a nie: „Zwiąż”. Rozwiąż, abyś przeszedł i przekonał się, że ów bezbożny, którego podziwiałeś na ziemi, jest niczym i nic nie może. Przejdź więc, to znaczy: uciekaj z ziemi, gdzie jest zło, gdzie jest chciwość. Dlatego mówi ci Dawid: „Odstąp od zła i czyń dobro” (Ps 34, 15). Odstąpić to przecież uciec; zło zaś jest na ziemi, a dobro w niebie. Dlatego dodał: „Szukaj pokoju i dąż do niego” (Ps 34, 15); pokój jest w niebie. Toteż przychodząc z nieba, Pan powiedział: „Pokój daję wam, pokój mój zostawiam wam” (por. J 14, 27). Skoro więc trzeba uciekać od zła i odstępować od niego, a zło jest na ziemi i na ziemi są nieprawości, uciekajmy od tego, co ziemskie, aby nie dosięgły nas nieprawości. Dosięgły one nawet świętego Dawida, jak sam świadczy, mówiąc: „Dosięgły mnie moje nieprawości, tak że nie mogłem widzieć” (Ps 40, 13), ponieważ dym nieprawości oślepia oko duszy, tak że nie widzi tego, co jasne. Tak też Laban nie mógł zobaczyć dóbr Jakuba, a władca świata – chwały Chrystusa."
+    },
+    {
+      "title": "Paragraf 26",
+      "content": "Może jednak zapytasz: Dlaczego więc Jakub został posłany do Labana, skoro Laban zasługuje na naganę? Jeśli weźmiemy pod uwagę imię, po łacinie znaczy ono „biały”[^1]. Jakub otrzymuje więc polecenie, by wyruszyć ku temu, co jaśniejsze. Ponieważ jednak Laban był człowiekiem cielesnym, lepiej rozumiemy przez to, co jaśniejsze, blaski tego życia. Jakub, jako jeszcze niedoskonały, najpierw idzie do tego, w którego świetle mógł się przez chwilę radować (por. J 5, 35). Laban miał jednak gorsze potomstwo, to znaczy: imię jego było znośniejsze niż jego czyny. Dlatego zostaje opuszczony i porzucony – z rady matki, z Bożego polecenia (por. Rdz 31, 3) i z woli samego Jakuba, miłośnika nauki.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "„biały”",
+          "text": "hebrajskie imię Laban znaczy „biały”; Ambroży wykłada je jako blask, ale tylko blask doczesnego życia."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 27",
+      "content": "Święta Rachel, czyli Kościół albo roztropność, ukryła zaś bożki (por. Rdz 31, 19. 34), ponieważ Kościół nie zna pustych wyobrażeń ani marnych postaci bożków, lecz zna prawdziwą istotę Trójcy. Kościół usunął cień, a ukazał blask chwały (por. Hbr 1, 3). Porzućmy więc cień my, którzy szukamy słońca; opuśćmy dym my, którzy idziemy za światłem. Dym to nieprawość, bo czym dym dla oczu, tym nieprawość dla tych, którzy się nią posługują (por. Prz 10, 26). Cień to życie, bo naszym życiem na ziemi jest cień, jak powiedział Hiob (por. Hi 8, 9). Cóż zaś jest tutaj, jeśli nie pokusy? Każda chwila w trosce, całe życie w utrapieniach. „Będziesz chodził pośród sideł” (por. Syr 9, 13) – mówi Pismo. Inny zaś skarżył się, że na drodze, którą szedł, rozciągnięto na niego sidła, choć ukryte (por. Ps 142, 4). Aby nie został pochwycony i nie upadł, chciał uciec jak wróbel (por. Ps 11, 1), ale sidło jeszcze nie było rozerwane (por. Ps 124, 7). „Przepadła – mówi – ucieczka moja” (Ps 142, 5). Skrzydła miał obciążone ową ciemną wodą w chmurach powietrza (por. Ps 18, 12) i może nie mógł latać. Dlatego pragnął otrzymać takie skrzydła, aby odlecieć i odpocząć, jak napisano: „Któż mi da skrzydła jak gołębicy, a polecę i odpocznę?” (Ps 55, 7). Gdzie bowiem jest lot, tam jest odpoczynek. Toteż gdzie indziej mówi: „Jeśli zaśniecie pośród działów dziedzictwa – skrzydła gołębicy posrebrzane” (Ps 68, 14)."
+    },
+    {
+      "title": "Paragraf 28",
+      "content": "Może jednak zapytasz: Jak to możliwe, że tutaj mówi, iż ucieczka mu przepadła, on, który wcześniej powiedział: „Jeśli wezmę skrzydła moje przed świtem” (Ps 139, 9)? Czy to nie sprzeczność? Bynajmniej. Wiele jest bowiem zmagań sprawiedliwych. Czy zapaśnik walczy tylko raz? Ileż to razy po wielu wieńcach przegrywa w innych zawodach! Ileż to razy ten, kto często zwyciężał, niekiedy się chwieje i trwa w niepewności! Często też bywa, że mocny ściera się z mocnymi i rozgrywają się większe zmagania, w których pokazuje się większe dowody siły. Dawid zatem, kiedy szukał ucieczki, aby wymknąć się przeciwnikowi, a nie znajdował swoich skrzydeł, chwiał się w walce o niepewnym wyniku. Tam bowiem, gdzie ma swoje skrzydła we własnej mocy, tytuł psalmu brzmi: „Na koniec”[^1], czyli ku doskonałości i dopełnieniu zwycięstwa. Dlatego mówi jak zwycięzca: „Panie, doświadczyłeś mnie i poznałeś mnie. Ty poznałeś, kiedy siadam i kiedy powstaję” (Ps 139, 1–2). Słusznie miał możność latania ten, kto otrzymał skrzydła zmartwychwstania. Tutaj zaś jest jeszcze w jaskini, to znaczy w ciele, jakby w jakiejś pieczarze tego ciała, i walczy z królem Saulem, synem twardości[^2], a także z mocą owego władcy, który jest dostępny tylko umysłowi: nie widzi się go, lecz pojmuje rozumem. Dlatego tytuł psalmu brzmi: „Zrozumienie”. Dawid jednak, choć żył w ciele, osaczył tego przeciwnika, a na to, by go osaczyć, zasłużył modlitwą. Toteż zaczął od głosu błagania (por. Ps 142, 1–2).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "„Na koniec”",
+          "text": "łacińska Biblia, za Septuagintą, ma w tytułach wielu psalmów słowa „na koniec” (*in finem*), które Ojcowie odnosili do dopełnienia i do Chrystusa; tytuł Ps 142 (w numeracji Ambrożego 141) brzmi w niej: „Zrozumienie Dawida, gdy był w jaskini – modlitwa”."
+        },
+        {
+          "n": 2,
+          "lemma": "synem twardości",
+          "text": "Saul był synem Kisza, a imię to Ambroży wykłada jako „twardość”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 29",
+      "content": "Dodaj i to, że tamten psalm mówi w osobie Zbawiciela, ten zaś w osobie Dawida, który nie miał zwycięstwa we własnej mocy, lecz spodziewał się go od Chrystusa. A jednak i on, gdy wyciągnął do Boga ręce jak skrzydła swojej duszy (por. Ps 143, 6), uciekł się do Pana (por. Ps 143, 9) i prosił o prowadzenie Ducha Świętego, aby poznać drogę, którą mógłby się wznieść (por. Ps 143, 8. 10), ujrzał, jak niebiosa się nachylają, aby zstąpił Chrystus (por. Ps 144, 5), i prosił, aby On podniósł go swoją ręką (por. Ps 144, 7). A może dlatego nie szukał już własnych skrzydeł, że stawszy się doskonalszym, pragnął ręki Chrystusa."
+    },
+    {
+      "title": "Paragraf 30",
+      "content": "Kto więc chce, aby ręka Chrystusa go podniosła, niech najpierw sam wzleci, niech ma własne skrzydła – a kto ucieka od świata, ma skrzydła. A jeśli nie ma własnych – bo może tylko Ten ma własne, kto ma moc latania – jeśli, powtarzam, nie ma własnych, niech je przyjmie od Tego, który je ma. Kto zatem ucieka od świata, ten leci. „Oto – mówi – oddaliłem się w ucieczce i zamieszkałem na pustkowiu” (Ps 55, 8). Dawid odleciał więc jak sowa w domostwie, jak samotny wróbel w domu (por. Ps 102, 7–8). Jeśli zaś odniesiesz to do Chrystusa, wzleciał w męce ciała, aby w cieniu swoich skrzydeł osłonić ludy pogańskie (por. Ps 17, 8). Wzleciał Bóstwem, pozostał ciałem i zamieszkał na pustkowiu, aby więcej było synów opuszczonej niż tej, która miała męża (por. Iz 54, 1; Ga 4, 27). Pójdźmy więc za tym ciałem, abyśmy i my zmartwychwstali, „gdzie bowiem ciało, tam i orły” (por. Łk 17, 37; Mt 24, 28)."
+    },
+    {
+      "title": "Paragraf 31",
+      "content": "Kto nie może latać jak orzeł, niech fruwa jak wróbel; kto nie może wzlecieć do nieba, niech leci w góry. Niech najpierw ucieka z dolin, które od wilgoci szybko ulegają zepsuciu, i niech przejdzie w góry. Bratanek Abrahama przeszedł na górę Soar[^1] i ocalał, ta zaś, która nie zdołała wstąpić na górę, bo z kobiecego przywiązania obejrzała się wstecz, utraciła ocalenie. „Zbliżcie się do gór wiecznych” – mówi Pan przez proroka Micheasza – „wstańcie stąd, bo nie ma tu dla was wytchnienia z powodu nieczystości. Ulegliście zepsuciu, doznaliście prześladowania” (por. Mi 2, 9–10). Pan także mówi: „Wtedy ci, którzy są w Judei, niech uciekają w góry” (Mt 24, 16) – tam, gdzie jest góra Syjon i Jeruzalem, miasto pokoju, zbudowane nie z ziemskich, lecz z żywych kamieni, i dziesiątki tysięcy aniołów, Kościół pierworodnych, duchy doskonałych, Bóg sprawiedliwych, który swoją krwią przemówił wymowniej niż Abel (por. Hbr 12, 22–24). Tamten bowiem wołał o pomstę, Ten o przebaczenie; tamten oskarżał grzech brata, Ten zgładził grzech świata; tamten ujawnił zbrodnię, Ten ją zakrył, zgodnie z tym, co napisano: „Błogosławieni, których grzechy zostały zakryte” (Ps 32, 1).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "górę Soar",
+          "text": "według Księgi Rodzaju (19, 17–23) Lot, zamiast uciekać w góry, prosił o schronienie w miasteczku Soar (łac. *Segor*); Ambroży nazywa to miejsce ucieczki górą."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 32",
+      "content": "Kto zaś ucieka, niech ucieka szybko, aby go nie pochwycono; niech szybko złupi ten świat, jak Hebrajczyk złupił Egipt[^1]. Kto jest brzemienny, niech porodzi, aby z łonem duszy obciążonym i przygniecionym nieprawościami nie stracił siły do ucieczki. Niech ucieka nie jak ktoś, kto dźwiga niemowlę karmione piersią, lecz jak ktoś wolny od brzemienia; niech nie niesie maleństwa, lecz przedstawia człowieka doskonałego w Chrystusie (por. Kol 1, 28). Niech ucieka nie jak ten, kto w szabat odpoczywa bezczynnie, lecz jak robotnik zajęty pracą; nie jak bezpłodny w zimowym chłodzie, lecz jak bogaty w plony w czasie żniw. Dlatego właśnie powiedziano: „Módlcie się, aby wasza ucieczka nie wypadła w zimie albo w szabat” (Mt 24, 20). Ucieczka ma więc być płodna w cnoty, a nie wyjałowiona z zasług. Ta ucieczka nie zna chłodu lęku, drżenia przed śmiercią, ściśniętego troską serca, bezczynności rozprzężenia, świętowania rozwiązłości ani odrętwienia gnuśności. Potrzebuje natomiast niestrudzonego wędrowca ku życiu niebieskiemu, wytrwałego współzawodnika w ubieganiu się o królestwo w górze, bogatego rolnika, który zbiera swoje plony, a zbierając, zagarnia je jak łup.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "jak Hebrajczyk złupił Egipt",
+          "text": "nawiązanie do Wj 12, 35–36: wychodząc z Egiptu, Izraelici wzięli od Egipcjan srebrne i złote przedmioty oraz szaty."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 33",
+      "content": "Czegóż bowiem innego wymaga się od ciebie, człowiecze, jeśli nie tego, abyś bał się Boga, szukał Go, chodził za Nim i ogarnął Jego drogi? „Czym – mówi – ogarnę Pana? Czy ogarnę Go całopaleniami?” (por. Mi 6, 6). Nie dziesiątkami tysięcy kozłów, nie tysiącami baranów, nie owocami bezbożności jedna się Pana i odkupuje grzechy (por. Mi 6, 7), lecz łaskę Pana ogarnia się dobrym życiem. „Oznajmiono ci – mówi – człowiecze, co jest dobre. Czegóż innego żąda od ciebie Pan, jeśli nie tego, abyś czynił sprawiedliwość, miłował miłosierdzie i był gotów iść ze swoim Panem?” (por. Mi 6, 8). Mówi ci więc Ewangelia: „Wstańcie, chodźmy stąd” (J 14, 31); mówi ci Prawo: „Za Panem, Bogiem twoim, będziesz chodził” (por. Pwt 13, 5). Nauczyłeś się, jak stąd uciekać: czemu zwlekasz? Mówi ci znowu Ewangelia: „Plemię żmijowe, kto wam pokazał, jak uciec przed nadchodzącym gniewem?” (Mt 3, 7). A mówi to do tych, którzy przychodzili na chrzest pokuty."
+    },
+    {
+      "title": "Paragraf 34",
+      "content": "Pokuta jest więc dobrą ucieczką; łaska Boża jest dobrą ucieczką, bo w niej uciekający zostaje przygarnięty; pustynia jest dobrą ucieczką – na nią uciekli Eliasz, Elizeusz i Jan Chrzciciel. Eliasz uciekł przed kobietą Izebel, to jest przed wylewem marności, i uciekł na górę Horeb, co znaczy „wysuszenie”[^1], aby wysechł w nim cielesny wypływ marności i aby pełniej poznał Boga. Przebywał bowiem nad potokiem Kerit, co znaczy „poznanie”, aby tam czerpać płynącą obfitość poznania Boga. Tak uciekał od świata, że nawet pokarmu dla tego ciała nie szukał innego niż ten, który przynosiły mu usługujące ptaki (por. 1 Krl 17, 3–6), choć zresztą jego pokarm najczęściej nie był ziemski. Wreszcie mocą pokarmu, który otrzymał, szedł czterdzieści dni (por. 1 Krl 19, 8). Tak wielki prorok nie uciekał przecież przed kobietą, lecz przed tym światem. Nie bał się też śmierci: sam przecież stanął przed tym, który go szukał (por. 1 Krl 18, 10–15), i mówił do Pana: „Weź moje życie” (por. 1 Krl 19, 4), bo znosił znużenie tym życiem, a nie pożądał go. Uciekał natomiast od ponęt świata, od zarazy splamionego obyczaju i od świętokradztw bezbożnego i odstępczego narodu.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "„wysuszenie”, „poznanie”",
+          "text": "Ambroży objaśnia alegorycznie imiona miejsc: Horeb wywodzi od hebrajskiego słowa oznaczającego suchość, a nazwę potoku Kerit tłumaczy za starożytnymi objaśnieniami imion biblijnych jako „poznanie”."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 35",
+      "content": "Także Salomon pod postacią tamtej kobiety przedstawia zepsucie tego świata i uczy, że trzeba omijać sztuki nierządnicy. To jest ta obca kobieta i nierządnica, przed którą zachęca cię, abyś się strzegł (por. Prz 7, 5) i abyś nie skłaniał swego serca ku drogom świata (por. Prz 7, 25), lecz złożył je w ręku Pana, w którym jest serce króla. Kto bowiem króluje nad samym sobą – a to więcej niż rozkazywać innym – tego serce jest w ręku Boga, a Bóg kieruje je, dokąd chce (por. Prz 21, 1). Nic dziwnego, że kieruje je ku dobru Ten, który jest doskonale dobry. Bądźmy więc w ręku Boga, abyśmy szukali dobra, tego dobra niezniszczalnego i niezmiennego, o którym mówi prorok Amos: „Szukajcie dobra, a nie zła, abyście żyli; a tak będzie z wami Pan, Bóg wszechmogący, jak mówiliście: «Znienawidziliśmy zło i umiłowaliśmy dobro»” (por. Am 5, 14–15). Gdzie więc jest dobry Bóg, tam są dobra, które Dawid pragnął oglądać i wierzył, że je zobaczy, jak sam mówi: „Wierzę, że zobaczę dobra Pana w krainie żyjących” (Ps 27, 13). Tamte bowiem są dobrami, które trwają zawsze i których nie może zniszczyć zmiana czasu ani wieku."
+    },
+    {
+      "title": "Paragraf 36",
+      "content": "Wśród tych dóbr jest ten, kto Boga szukał i znalazł. Gdzie bowiem jest serce człowieka, tam jest i jego skarb (por. Mt 6, 21); Pan przecież nie zwykł odmawiać dobrego daru tym, którzy Go proszą (por. Mt 7, 11). Skoro więc Pan jest dobry, a najbardziej dobry dla tych, którzy na Niego czekają (por. Lm 3, 25), przylgnijmy do Niego, bądźmy z Nim całą naszą duszą, całym sercem, całą mocą (por. Pwt 6, 5), abyśmy byli w Jego świetle, oglądali Jego chwałę i radowali się łaską niebiańskiej rozkoszy. Ku temu więc dobru wznieśmy ducha, w nim bądźmy, w nim żyjmy, do niego przylgnijmy. Ono jest ponad wszelki umysł i wszelkie rozważanie, zażywa nieustannego pokoju i ciszy, a pokój przewyższa wszelki umysł i wszelkie pojmowanie (por. Flp 4, 7). To jest dobro, które przenika wszystko; wszyscy w nim żyjemy i od niego zależymy (por. Dz 17, 28), samo zaś nie ma nic ponad sobą, lecz jest Boże: „Nikt bowiem nie jest dobry, tylko sam Bóg” (Łk 18, 19). Co więc dobre, to Boże, a co Boże, to dobre. Dlatego mówi się: „Gdy otwierasz rękę, wszystko napełnia się dobrocią” (por. Ps 104, 28). Dzięki dobroci Boga otrzymujemy bowiem wszystko, co słusznie zwie się dobrem, bo nie ma w tym żadnej domieszki zła. Te dobra obiecuje Pismo wiernym, mówiąc: „Będziecie jedli to, co dobre w ziemi” (por. Iz 1, 19). Upodobnijmy się więc do tamtego dobra, abyśmy osiągnęli to, co dobre: dobro bez nieprawości, bez podstępu i bez szorstkości, pełne łaski, pobożności, szczerości i życzliwości, miłości i sprawiedliwości. Tak oto dobroć niczym płodna matka ogarnia wszystkie cnoty."
+    },
+    {
+      "title": "Paragraf 37",
+      "content": "Mamy więc niemały powód, by stąd uciekać: abyśmy przeszli od zła do dobra, od tego, co niepewne, do tego, co godne wiary i pełne prawdy, od śmierci do życia. Także sam Pan, mówiąc: „Położyłem przed tobą dobro i zło, życie i śmierć” (por. Pwt 30, 15), pokazał, że dobrem jest życie, ale życie wieczne. Jeśli bowiem to życie podlega światu i jego złośliwości, to z pewnością dobre jest tamto, które nie ulega zepsuciu ani zmianie, nie wyradza się przez żadną wadę i zdobywa się je cnotą. Uciekajmy więc od zła tego świata, w którym – jak mówi Pismo – „same dni są złe” (por. Ef 5, 16), i uciekajmy bez ociągania. Dlatego Izajasz woła: „Nabierzcie sił, ręce opadłe i kolana omdlałe” (por. Iz 35, 3) – to znaczy: nabierzcie sił, kolana nie ciała, lecz duszy, aby krok umysłu, skierowany ku najwyższym wyżynom nieba, mógł się wznieść, aby postępowanie było pewniejsze, życie dojrzalsze, łaska pełniejsza, a roztropność bardziej przezorna."
+    },
+    {
+      "title": "Paragraf 38",
+      "content": "Uciekać bowiem to wiedzieć, dokąd zmierzasz, wznieść się ponad świat, wznieść się ponad ciało – ale tak, by nikt znowu nie wynosił się na próżno; by ludzie nadęci cielesnym myśleniem nie przestali trzymać się Głowy (por. Kol 2, 18–19) i by nie powiedziano o nich: „Uciekli, a nie zobaczyli” (por. Hi 9, 25). Uciekać stąd to umrzeć dla żywiołów tego świata (por. Kol 2, 20), ukryć swoje życie w Bogu (por. Kol 3, 3), omijać to, co zepsute, nie dotykać pożądliwości, nie wiedzieć, co należy do tego świata. Świat ten zadaje nam rozmaite cierpienia: gdy napełni, opróżnia, a gdy opróżni, napełnia. Wszystko to jest czcze i puste, nie ma w tym żadnego trwałego owocu. Bogacz umarł i nic nie ma, bo nie był bogaty w Bogu (por. Łk 12, 20–21), i dlatego jest głupcem; mądrością bowiem jest cześć oddawana Bogu, a nauką – powstrzymywanie się od zła (por. Hi 28, 28)."
+    },
+    {
+      "title": "Paragraf 39",
+      "content": "Któż więc nie uciekłby z siedliska zła, z warsztatu niegodziwości, która nie umie zginąć? Nie bez powodu przecież położono na Kainie znak, aby nikt go nie zabił (por. Rdz 4, 15): miało to oznaczać, że zło nie zostanie wygaszone ani usunięte z ziemi. Kain bał się, że zostanie zabity, bo nie umiał uciekać. Zło bowiem rośnie i narasta przez to samo, że się je popełnia; nie zna miary ani końca, walczy podstępem i oszustwem, a zdradzają je własne czyny i krew zabitych, tak jak zdradzony został Kain. Zło krąży więc po ziemi i tutaj się błąka; dlatego prosimy, aby wola Boża spełniała się na ziemi, jak i w niebie (por. Mt 6, 10), żeby i tu panowała niewinność. Zło, skoro tam nie ma miejsca, tu krąży, tu się sroży i rozlewa: nie zatopił go tamten potop, który ogarnął świat, ani nie spalił ogień Sodomy. Później nawet jeszcze groźniej wybujało ze swoich zarodków, aż podniosło zbrodnicze i świętokradzkie ręce na samego Sprawcę zbawienia wszystkich. Prawo potępia czyn, ale nie usuwa zła. Sam Pan Jezus potępił grzech, a karę dla jego sprawcy odłożył, aby był ktoś, przez kogo sprawiedliwi byliby wypróbowani. Ponieważ bowiem Bóg nie stworzył zła, lecz zasiała je przewrotność diabła, Bóg odłożył pomstę, aby diabeł został pokonany przez tych samych, których zwiódł."
+    },
+    {
+      "title": "Paragraf 40",
+      "content": "Ci, którzy zostali zwiedzeni, są więc poddawani ćwiczeniu, aby zapłacili cenę swojej łatwowierności, a zarazem nabrali zapału do cnoty i pilnej ostrożności. Dlatego mówi: „Bądźcie przebiegli jak węże” (Mt 10, 16). Dlaczego jak węże? Aby i on został ograbiony z tego, co swoje, i aby ten, który chciał innych obedrzeć, utracił to, co do niego należy – nie jad, lecz przymioty natury[^1]. Dlatego on zostaje strącony, kiedy ty wstępujesz w górę. Napisano bowiem: „Widziałem szatana spadającego z nieba jak błyskawica” (Łk 10, 18). Nie mówi: „błyskawica”, lecz: „jak błyskawica”, bo utracił własne światło, które miał, zanim zechciał tobie odebrać twoje. Może jednak przytoczysz to, co czytamy o Zbawicielu: „Jak błyskawica, która lśni spod nieba, tak będzie też z przyjściem Syna Człowieczego” (por. Mt 24, 27; Łk 17, 24). Słusznie i tutaj powiedziano „jak błyskawica”, bo On jest ponad błyskawicą. Błyskawica bowiem jest spod nieba, prawdziwe zaś światło jest ponad niebem. Szatan jest więc „jak błyskawica”, bo utracił to, co miał; ty zaś odzyskałeś to, co utraciłeś.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "nie jad, lecz przymioty natury",
+          "text": "Ambroży rozumie słowa Chrystusa tak, że chrześcijanin odbiera wężowi-diabłu jego naturalną przezorność, a zostawia mu jad zła."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 41",
+      "content": "Wyrok nie został bowiem zdjęty z niego tak jak z ciebie: łaska Chrystusa, która ciebie uwolniła z więzów, jego skrępowała. Trwa bowiem przekleństwo wymierzone w węża za to, że cię zwiódł. Tak bowiem do niego powiedziano: „Przeklęty jesteś przez wszystkie zwierzęta ziemi[^1]” (por. Rdz 3, 14). Ten, kto był wrogiem dobrych, jest bowiem wspólnym nieprzyjacielem wszystkich i zostaje potępiony również za te stworzenia, których jeszcze nie skrzywdził; kto bowiem skrzywdził człowieka, któremu to wszystko jest poddane, skrzywdził wszystko. Złamał przecież wspólne prawo, skoro sam wraz z innymi stworzeniami był poddany człowiekowi. Dlatego przekleństwo, które na nim ciąży, obciąża jeszcze wspólna nienawiść i odraza wszystkich. Jego potępienie nie polega zaś na śmierci, lecz na długotrwałej karze. „Na swojej piersi – mówi – i na brzuchu będziesz chodził” (por. Rdz 3, 14). Trzeba było bowiem przygnieść winne sumienie, zdeptać zło, a podstępną skrytość jakby odsunąć sprzed oblicza Boga. Zarazem pokazuje się tu, że zło jest ziemskie, skoro przygina ku ziemi. Dlatego dodał: „I ziemię będziesz jadł przez wszystkie dni twego życia” (Rdz 3, 14).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "przez wszystkie zwierzęta ziemi",
+          "text": "łaciński tekst Rdz 3, 14 można rozumieć „bardziej niż wszystkie zwierzęta” albo „przez wszystkie zwierzęta”; Ambroży przyjmuje drugie znaczenie i wyprowadza z niego wspólną wrogość wszystkich stworzeń wobec węża."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 42",
+      "content": "Słowa te zdają się wprawdzie opisywać naturę węża, ale jeszcze bardziej opisują wszelkie naczynie zła, każdego węża nieprawości, który pełznie na brzuchu, zamyka w sobie swój jad i obraca go w głębi swojej piersi. Jest śliski w swoich myślach, chodzi po własnych podstępach, sam się oplątuje własnymi oszustwami; wciąż porusza i wzburza swój jad, gdy knuje, i depcze także swój brzuch, to jest zarodek własnego serca. Dlatego pięknie mówi Dawid: „Grzesznicy stali się obcy od łona, zbłądzili od żywota, mówili kłamstwa; ich szał jest podobny do węża, do głuchej żmii, która zatyka sobie uszy, aby nie słyszeć głosu zaklinaczy ani czarownika, który mądrze rzuca zaklęcia” (Ps 58, 4–6). Dlatego pięknie też brzmi to, co czytamy w księdze proroka: „Boli mnie moje wnętrze, moje wnętrze” (Jr 4, 19). Tam bowiem jest zło, gdzie powinna być niewinność; najbardziej się trudzi to, co powinno być w nas najspokojniejsze; a miejsce, w którym jest rodne nasienie wiecznego potomstwa, jest deptane śladami niegodziwości, kłute pazurami, wstrząsane postępem i wzrostem nieprawości. Wydaje się wprawdzie, że należy to odnieść do tego, iż prorok bolał nad zgubą synów, których zrodził i wychował, lecz o wiele bardziej do tego, że w swoim wnętrzu nie miał zarodka słowa. Dlatego mówi „moje wnętrze”, jako o czymś najcenniejszym. Cenne jest bowiem łono umysłu, w którym z nasienia słowa zwykł wyrastać płodny zasiew zamysłów i kształtują się niejako członki całego życia, cnót i karności."
+    },
+    {
+      "title": "Paragraf 43",
+      "content": "Lecz wróćmy do tematu. Bóg uznał, że zło należy na razie powściągnąć, a nie znieść, i dlatego mówi do węża: „Wprowadzę nieprzyjaźń między ciebie a niewiastę, między twoje potomstwo a potomstwo niewiasty. Ona będzie czyhać na twoją głowę, a ty na jej piętę” (Rdz 3, 15). Gdzie jest nieprzyjaźń, tam jest niezgoda i chęć szkodzenia; gdzie jest chęć szkodzenia, tam umieszcza się zło. Jest więc niezgoda między wężem a niewiastą. U podstaw niezgody leży zło; zło więc nie zostało zniesione. Pozostawiono przecież wężowi to, że może czyhać na piętę niewiasty i jej potomstwa, aby jej szkodzić i wlewać swój jad. Nie chodźmy więc po ziemskich sprawach, a wąż nie będzie mógł nam zaszkodzić. Weźmy obuwie Ewangelii, które nie przepuszcza jadu węża i stępia jego ukąszenie, abyśmy mieli stopy obute w Ewangelię (por. Ef 6, 15). Może właśnie dlatego Mojżesz otrzymał polecenie, by zdjął obuwie ze swoich stóp (por. Wj 3, 5), aby przywdział obuwie Ewangelii; albo dlatego, że głoszenie Ewangelii przypadło nie Mojżeszowi, to jest nie prorokom, lecz apostołom. Taki jest wyrok wydany na węża, o którym mówiliśmy wyżej; rozważmy, jaki wyrok skierowano także na człowieka."
+    },
+    {
+      "title": "Paragraf 44",
+      "content": "Przeklęty jest tamten, który jest sprawcą winy, ale nie jest przeklęty ten, który dał się zwieść cudzemu podstępowi. Ponieważ jednak nie zachował Bożego przykazania, zostaje skazany na trud swoich prac – przeklęta jest wprawdzie ziemia, ale w pracach grzesznika (por. Rdz 3, 17) – i jest przeklęty, dopóki nie obróci się w ziemię (por. Rdz 3, 19). Dlatego Jezus przyjął ciało, aby znieść przekleństwo grzesznego ciała, i stał się za nas przekleństwem (por. Ga 3, 13), aby błogosławieństwo pochłonęło przekleństwo, nieskazitelność – grzech, przebaczenie – wyrok, życie – śmierć. Przyjął bowiem także śmierć, aby wypełnił się wyrok i aby stało się zadość orzeczeniu: przekleństwo grzesznego ciała trwa aż do śmierci. Nie stało się więc nic wbrew wyrokowi Bożemu, skoro warunek Bożego wyroku został wypełniony: przekleństwo aż do śmierci, po śmierci łaska. Umarliśmy więc dla świata – czemu jeszcze stanowimy o sprawach świata? (por. Kol 2, 20). Umarliśmy razem z Chrystusem – czemu jeszcze zabiegamy o sprawy tego życia? Nosimy w naszym ciele umieranie Chrystusa, aby i życie Chrystusa objawiło się w nas (por. 2 Kor 4, 10). Nie żyjemy więc już naszym dawnym życiem, lecz życiem Chrystusa: życiem niewinności, życiem czystości, życiem prostoty i wszystkich cnót. Zmartwychwstaliśmy razem z Chrystusem (por. Kol 3, 1): żyjmy w Nim, w Nim wstępujmy w górę, aby wąż nie mógł znaleźć na ziemi naszej pięty, którą mógłby zranić."
+    },
+    {
+      "title": "Paragraf 45",
+      "content": "Uciekajmy stąd. Możesz uciec duchem, choćbyś był zatrzymany ciałem. Możesz być tutaj, a zarazem przebywać u Pana (por. 2 Kor 5, 8), jeśli twoja dusza przylgnie do Niego, jeśli w swoich myślach pójdziesz za Nim, jeśli będziesz kroczył Jego drogami przez wiarę, a nie przez widzenie (por. 2 Kor 5, 7), jeśli do Niego się uciekniesz. On jest bowiem schronieniem i mocą (por. Ps 46, 2), On, do którego mówi Dawid: „Do Ciebie się uciekłem i nie zostałem zawiedziony” (por. Ps 143, 9). Skoro więc Bóg jest schronieniem, a Bóg jest w niebie i ponad niebiosami, to trzeba stąd uciekać właśnie tam, gdzie jest pokój, gdzie jest odpoczynek od prac (por. Hbr 4, 10), gdzie będziemy ucztować w wielki szabat, jak powiedział Mojżesz: „Szabaty ziemi będą dla was pokarmem” (Kpł 25, 6). Ucztą bowiem, pełną radości i pokoju, jest odpoczywać w Bogu i oglądać Jego słodycz (por. Ps 27, 4). Czy więc my, którzy uciekliśmy do Boga, wrócimy do świata? Czy my, którzy umarliśmy dla grzechu (por. Rz 6, 2), znów zaczniemy grzeszyć? Czy my, którzy wyrzekliśmy się świata i korzystania z niego, znów ugrzęźniemy w jego błocie? Uciekajmy stąd, bo czas jest krótki (por. 1 Kor 7, 29)."
+    },
+    {
+      "title": "Paragraf 46",
+      "content": "Posłuchaj, jak masz uciekać: „Ci, którzy mają żony, niech będą tak, jakby ich nie mieli; ci, którzy płaczą, jakby nie płakali; ci, którzy się cieszą, jakby się nie cieszyli; ci, którzy kupują, jakby nie posiadali; ci, którzy używają tego świata, jakby nie używali. Przemija bowiem postać tego świata” (1 Kor 7, 29–31). Niech więc nasze dzieła nie przemijają[^1] razem z przemijającą postacią świata, abyśmy i my sami nie przeminęli, lecz trwajmy w prawdzie. Jeśli trwamy w Chrystusie, trwamy w prawdzie, będziemy trwać razem z Nim i nie przeminiemy, lecz będziemy mówić: „Błogosławieństwo Pańskie nad wami, błogosławimy wam w imię Pańskie” (Ps 129, 8). Ci bowiem, którzy przemijają, nie mogą tego powiedzieć, gdyż „przechodzący drogą nie powiedzieli: Błogosławieństwo Pańskie nad wami”, jak rzekł prorok (por. Ps 129, 8). Jeśli więc chcemy, by nasze dzieła nie przeminęły, nie pomijajmy przykazania Bożego, nie pomijajmy gorliwego szukania Pana Jezusa ani starań, by zasłużyć na Jego łaskę. Nie przeszła obok Niego tamta kobieta, która weszła aż do domu faryzeusza, gdzie Chrystus spoczywał przy stole, i wylała olejek na Jego stopy (por. Łk 7, 36–38).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "przemijają",
+          "text": "Ambroży gra łacińskim czasownikiem *praeterire*, który znaczy „przemijać”, „przechodzić obok” i „pomijać”; po polsku oddano go kilkoma słowami, więc gra częściowo przepada."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 47",
+      "content": "Nie pomijajmy postępu w jakiejkolwiek nauce, jak nie pominął go młodziutki Józef, który szukał swoich braci i spieszył do miejsca, gdzie paśli owce, a gdy się dowiedział, że są w Dotain[^1], poszedł tam (por. Rdz 37, 14–17). Słowo „Dotain” oznacza „wystarczające ustanie”, czyli ustanie próżnych mniemań, i to nie byle jakie, lecz doskonałe i pełne, w którym dokonuje się postęp duszy. Mędrzec bowiem, gdy ujmuje, dodaje; ustają wtedy mniemania światowe, które porównuje się do słabych kobiet. Dlatego, aby pokazać, że Sara osiągnęła postęp i mogła zrodzić śmiech i radość[^2], Pismo pięknie mówi: „Ustały u Sary przypadłości kobiece” (Rdz 18, 11). Dobre jest więc ustanie pożądliwości, ustanie marności, bo jest przyrostem prawdy. Dlatego i święty mówi: „Moja dusza ustaje z tęsknoty za Twoim zbawieniem” (Ps 119, 81). Sara miała bowiem urodzić tego, którego Bóg jej dał, a zarazem obiecał; miała urodzić radość i owo trzeźwe upojenie weselem; miała urodzić, wyprzedzając bystrością umysłu oczekiwany czas porodu, brzemienna mądrością. Także o innych Hebrajkach czytasz, że rodzą, zanim przyjdą położne (por. Wj 1, 19), dlatego że dusze sprawiedliwych nie czekają na umiejętności i nauki, by dochodzić do różnych odkryć, i nie szukają pomocy przy rodzeniu, lecz same z siebie wydają swój płód i wyprzedzają oczekiwanie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Dotain",
+          "text": "objaśnienie nazwy jako „wystarczającego ustania” Ambroży przejmuje od Filona Aleksandryjskiego; na tym słowie opiera grę „ustania” (*defectus*) i „postępu” (*profectus*), do której nawiązuje też wiersz o Sarze."
+        },
+        {
+          "n": 2,
+          "lemma": "zrodzić śmiech i radość",
+          "text": "imię Izaaka, syna Sary, wiąże się w Biblii ze śmiechem (por. Rdz 21, 6)."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 48",
+      "content": "Nie mniej skory do znajdowania niż do wykonywania był Jakub. Gdy matka powiedziała mu, by przyniósł ojcu potrawy, widzimy, że miał pod ręką różne rodzaje określeń. Szybko bowiem znalazł, a za sprawcę tego, co znalazł, uznał Boga; widać w tym zarówno palmę pilności, jak i bogactwo bystrości umysłu. Pierwsze więc określenie dotyczy znajdowania. Co się znajduje, tego się szuka; czego się szuka, to wymaga czasu, a co wymaga czasu, to oczywiście należy do pilności. To zaś, co wyprzedza potrzebę czasu, Bóg wlewa, Bóg daje; a co daje Bóg, należy do natury, nie do pilności. Bystrość umysłu jest więc darem Bożym, a co jest darem Bożym, należy do natury. Bystrość zatem pochodzi z natury, znajdowanie z pilności: pierwsza obywa się bez czasu, drugie potrzebuje czasu. Dlatego pierwsza jest pod ręką od razu, drugiego dochodzi się w ciągu czasu; pierwsza przewyższa nas, drugie odnosi się do nas."
+    },
+    {
+      "title": "Paragraf 49",
+      "content": "Ojciec szukał więc pokarmu słowa – „nie samym bowiem chlebem żyje człowiek, lecz każdym słowem Bożym” (Mt 4, 4; por. Pwt 8, 3); takiego pokarmu szukał Izaak, takiego pokarmu łaknął Piotr, gdy ujrzał tajemnice ludu pogańskiego, który miał uwierzyć (por. Dz 10, 10–16) – a Ezaw nie miał pod ręką pokarmu, jaki daje duchowa i szybsza bystrość umysłu. Gdy tamten poluje, szuka i zamierza podsunąć ojcu mowę twardą i dziką, uprzedza go Jakub szybkim znalezieniem i łagodną, niemal domową odpowiedzią, podając słodkie słowo, aby go ująć i ucieszyć. Dlatego ojciec ze zdumieniem pyta: „Cóż to, że tak szybko znalazłeś, synu?”. Jakub odpowiedział: „To, co Pan, twój Bóg, oddał w moje ręce” (Rdz 27, 20). Pierwsze określenie zawiera się w pytaniu, drugie w odpowiedzi. Ojciec zaś, odnajdując pełnię wszystkiego, co należało czy to do bystrości, czy do pilności, zamknął to dopełnieniem określenia, mówiąc: „Oto woń mojego syna jak woń pola pełnego, które pobłogosławił Pan” (Rdz 27, 27). Pole ma bowiem i wrodzony dar płodności, i rozłożoną w czasie pilność uprawy; słusznie więc pełnia jest w tym, czemu nie brakuje ani jednego, ani drugiego. Dodając zaś: „które pobłogosławił Pan”, zdaje się przedkładać łaskę natury nad trud uprawy. Potwierdził to Ezaw, mówiąc: „Słusznie nazwano go Jakubem[^1], bo już dwa razy podszedł mnie podstępem i zabrał moje pierworództwo” (por. Rdz 27, 36).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "nazwano go Jakubem",
+          "text": "imię Jakuba Biblia łączy ze słowem „pięta” i z podejściem kogoś podstępem (por. Rdz 25, 26; 27, 36)."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 50",
+      "content": "Może jednak zapytasz: dlaczego się spóźnił ten, którego ojciec posłał na polowanie? Zważ jednak, że już ojciec dał do zrozumienia, iż Ezaw nie może mieć pod ręką tego, czego żądano w sensie duchowym. A ponieważ brakowało mu bystrości umysłu, ojciec wymagał, by dołączył przynajmniej pomoc pilności. Przypomina mu też o pośpiechu, mówiąc: „Weź łuk i strzałę” (por. Rdz 27, 3). Owoc pilności otrzymuje jednak i ten, kto uznaje, że wyższy jest dar bystrości."
+    },
+    {
+      "title": "Paragraf 51",
+      "content": "Nie bez racji Jakub przyniósł pokarmy domowe, on, który spośród domowników własnego rodu zdobył sobie związek z mądrością[^1]. Dobra zaś jest pilność połączona z mądrością i znajdowanie połączone z wrodzoną bystrością. Toteż święty Izaak, mając pod ręką związek z mądrością, przechadzał się po polu, a raczej wychodził poza siebie (por. Rdz 24, 63). I my najpierw połączmy się z mądrością, a dopiero potem wyjdźmy na pole, pragnąc szukać i znajdować. Wielu bowiem bez mądrości szuka źle. Dlatego Kain, który nie otrzymał od Boga roztropności, źle szukał i źle wyszedł na pole (por. Rdz 4, 8); Abel zaś dobrze, bo złożył doskonały dar ofiary. Dobra jest bowiem ofiara mądrości, dobrą żertwą jest wiara i wszelka cnota. Mądrość zabiła przecież swoje żertwy i zmieszała w czaszy swoje wino (por. Prz 9, 2). Aby więc niemądrym poganom dać napój wiary, zwołała ich do swojej czaszy, mówiąc: „Kto jest niemądry, niech zawróci do mnie”, a do pozbawionych rozumu powiedziała: „Chodźcie, jedzcie mój chleb i pijcie wino, które wam zmieszałam” (Prz 9, 4–5). Tę czaszę Platon[^2] postanowił przenieść do swoich ksiąg i wezwał dusze, by z niej piły, lecz nie umiał ich nasycić, bo podawał napój nie wiary, lecz niewiary.\nUciekajmy więc stąd, jak uciekł z ojczyzny święty Jakub; wiedział bowiem, że prawdziwa ojczyzna jest w górze.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "związek z mądrością",
+          "text": "aluzja do małżeństw patriarchów: Jakub poślubił córki Labana z rodu swojej matki, a Izaak, przechadzając się po polu, spotkał Rebekę, swoją przyszłą żonę (por. Rdz 24, 63–67)."
+        },
+        {
+          "n": 2,
+          "lemma": "Platon",
+          "text": "chodzi o dialog *Timajos*, w którym Stwórca miesza dusze w czaszy; Ambroży, jak wielu dawnych pisarzy chrześcijańskich, uważa, że Platon zapożyczył ten obraz z Pisma."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 52",
+      "content": "Uciekajmy jak jelenie do źródeł wód (por. Ps 42, 2). Niech nasza dusza pragnie tych źródeł, których pragnął Dawid. Czym jest to źródło? Posłuchaj, jak mówi: „Bo u Ciebie jest źródło życia” (Ps 36, 10). Do tego źródła niech mówi moja dusza: „Kiedy przyjdę i ukażę się przed Twoim obliczem?” (Ps 42, 3). Źródłem bowiem jest Bóg. Kto jednak pragnie tego źródła, niech wyleje nad sobą swoją duszę[^1] (por. Ps 42, 5), tak aby nic nie zostawić we władaniu ciała, lecz by dusza wszędzie się przelewała.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "niech wyleje nad sobą swoją duszę",
+          "text": "w łacińskim i greckim tekście Ps 42, 5 psalmista mówi: „wylałem nad sobą moją duszę”; Ambroży rozumie to tak, że dusza zalewa całego człowieka jak woda i nie zostawia miejsca ciału."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 53",
+      "content": "Pięknie wylała ją Zuzanna, tak że nie mogły jej przeniknąć ani żar ciała, ani lęk przed śmiercią, ani pragnienie życia. Dusza wylana nad nią ugasiła wszelkie cielesne pożądanie i wszelkie światowe zabiegi. Mogłaby nawet ugasić płomienie wyrodnych starców i bezwstydnych starszych ludu, gdyby nie wezbrał w nich potok rozpusty. Gdy grozili jej oszczerstwem, jeśli odmówi zgody na cudzołóstwo, Zuzanna westchnęła i powiedziała: „Ze wszystkich stron ogarnia mnie ucisk. Jeśli bowiem to uczynię, zginę śmiercią wieczną, a jeśli nie, nie ujdę z waszych rąk” (por. Dn 13, 22). Uznała jednak, że lepiej uciec przed grzechem niż przed niebezpieczeństwem. Płakała więc, gdy rzucano na nią oskarżenie; płakała, gdy przywłaszczali sobie prawo do wydania na wstydliwą i czystą kobietę wyroku za cudzołóstwo. Nie śmierć opłakiwała, lecz płakała nad oszczerstwem rzuconym na jej czystość i nad zniewagą wyrządzoną pobożności; i wylała nad sobą nie ciało, lecz duszę. Ciało bowiem by wylała, gdyby uległa żądzom ciała. Wreszcie, gdy skazywano ją na śmierć, zawołała, jakby to ona sądziła winnych i rozstrzygała o oszczercach (por. Dn 13, 42–43). Z powagą niewinnego sumienia wezwała Boga, aby sam rozpoznał jej sprawę, nie wstrząśnięta lękiem przed śmiercią, lecz wyniesiona wysoko mocą wyroku, który demaskował winnych. Zuzanna uciekła więc od świata i powierzyła się Bogu, uciekając do owej twierdzy wiecznego miasta, która ogarnia cały świat, bo wszystko jest w Bogu."
+    },
+    {
+      "title": "Paragraf 54",
+      "content": "Uciekł też Paweł, spuszczony przez okno w koszu, aby się ocalić (por. Dz 9, 25; 2 Kor 11, 33) – wiedział bowiem, że potrójnego sznura[^1] nie da się zerwać (por. Koh 4, 12) – ale uciekł po to, by głosić Ewangelię Pańską na całym świecie; i dlatego został porwany do raju (por. 2 Kor 12, 4). I my uciekajmy przez okno[^2]: słuchajmy przykazań Pańskich i strzeżmy ich trzeźwym spojrzeniem i czystością oczu.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "potrójnego sznura",
+          "text": "kosz (*sporta*), w którym spuszczono Pawła, plótło się z wici trawy esparto (*spartum*); Ambroży gra podobieństwem tych słów i nawiązuje do Koheleta, według którego potrójnego sznura nie da się łatwo zerwać."
+        },
+        {
+          "n": 2,
+          "lemma": "uciekajmy przez okno",
+          "text": "okno jest tu obrazem zmysłów, zwłaszcza wzroku; wcześniej (zob. paragraf 3) Ambroży przytaczał słowa Jeremiasza o śmierci, która wchodzi przez okno."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 55",
+      "content": "Uciekajmy jak Lot, który bardziej lękał się występków Sodomy niż jej kar. Ten pobożny człowiek uciekał bowiem przede wszystkim przed zarazą występków. Zamknął dom przed Sodomitami (por. Rdz 19, 6–10); choć mieszkał wśród nich, nie znał ich, bo nie znał ich występków, i odwracał się od ich bezeceństw; a uciekając, nie obejrzał się na tych, których sposobu życia nie pragnął (por. Rdz 19, 17. 26). Ucieka więc jak Lot ten, kto wyrzeka się wad i wypiera się obyczajów mieszkańców; kto nie ogląda się za siebie; kto wkracza myślami do owego wyższego miasta i nie wychodzi z niego, dopóki nie umrze arcykapłan[^1] (por. Lb 35, 25), który zgładził grzech świata (por. J 1, 29). Umarł On wprawdzie raz jeden (por. Rz 6, 10), ale umiera dla każdego, kto zostaje ochrzczony w śmierć Chrystusa, abyśmy razem z Nim zostali pogrzebani, razem z Nim powstali i postępowali w nowości Jego życia (por. Rz 6, 3–4).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "dopóki nie umrze arcykapłan",
+          "text": "o prawie dotyczącym zabójcy mimowolnego zob. przypis do paragrafu 5; Ambroży widzi w arcykapłanie Chrystusa, który umiera za każdego w chrzcie i w ten sposób uwalnia zbiega."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 56",
+      "content": "Dobrze uciekasz, jeśli twoje serce nie naśladuje rad grzeszników ani ich myśli (por. Ps 1, 1). Dobrze uciekasz, jeśli twoje oko ucieka od kielichów i czar, aby nie zsiniało, gdy zasiedzi się przy winie (por. Prz 23, 29–31). Dobrze uciekasz, jeśli twoje oko odwraca się od cudzej kobiety[^1], aby twój język strzegł prawdy (por. Prz 23, 33). Dobrze uciekasz, jeśli nie odpowiadasz głupiemu według jego głupoty (Prz 26, 4). Dobrze uciekasz, jeśli odsuwasz swoje kroki od ust nierozumnych. Za złymi przewodnikami łatwo bowiem zbłądzić. Jeśli więc chcesz dobrze uciekać, trzymaj swoje drogi z dala od ich słów (por. Prz 5, 8).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "od cudzej kobiety",
+          "text": "Ambroży idzie za greckim przekładem Księgi Przysłów (Prz 23, 33), w którym mowa o oczach patrzących na cudzą kobietę i o ustach, które wtedy mówią przewrotnie."
+        }
+      ]
+    },
+    {
+      "title": "Paragraf 57",
+      "content": "Dla ciebie umarł arcykapłan, dla ciebie został ukrzyżowany, abyś przylgnął do Jego gwoździ. W owym ciele wziął bowiem na siebie ciebie i twoje grzechy. Do Jego krzyża zostały przybite dłużne zapisy twoich przewinień (por. Kol 2, 14), abyś nic już nie był winien światu, którego raz na zawsze się wyrzekłeś. I słusznie nic nie jesteś winien, skoro możesz powiedzieć: „Świat jest ukrzyżowany dla mnie, a ja dla świata” (Ga 6, 14). Nie lękasz się więc już śmierci, jeśli nosisz w sobie Chrystusa, w którym możesz powiedzieć: „Gdzie jest, śmierci, twoje zwycięstwo? Gdzie jest, śmierci, twój oścień?” (1 Kor 15, 55). Kiedy bowiem nasz dawny człowiek został przybity do krzyża, grzech został zniszczony, oścień stępiony, wina unicestwiona, abyśmy już nie służyli występkom (por. Rz 6, 6). Odszedł bowiem dawny człowiek. Teraz zaś nie ma już w nas dawnego człowieka, lecz jest nowe stworzenie (por. 2 Kor 5, 17), które nosi w sobie podobieństwo Chrystusa. Pogrzebani z Nim przez upodobnienie do Jego śmierci, przyjęliśmy obraz Jego życia (por. Rz 6, 4–5) i otrzymaliśmy skrzydła duchowej łaski."
+    },
+    {
+      "title": "Paragraf 58",
+      "content": "Tak więc lećcie, aby mówiono o was: „Kim są ci, którzy lecą jak obłok i jak gołębice ze swymi pisklętami?” (Iz 60, 8). Niech wasze obłoki zraszają sprawiedliwością (por. Iz 45, 8), a gołębice rodzą prostotę (por. Mt 10, 16). Tak żeglujcie, jakbyście przeprawiali się przez świat, a nie błąkali się po nim jak okręty z Tarszisz[^1], abyście kierowali swój bieg ku portom duchowym i zwozili bogactwa morza (por. Iz 60, 5). Tak się spieszcie, aby mówiono o was: „Stali się lżejsi od orłów” (2 Sm 1, 23). Widzicie bowiem, że trzeba uciekać przed nadchodzącym gniewem (por. Mt 3, 7). Unikną go ci, którzy przez pokutę złożyli w sobie nadzieję ocalenia i zaczerpnęli wiary w przyszłe pojednanie, przez Pana naszego Jezusa Chrystusa, do którego należy królowanie od wieków, teraz i zawsze, i na wszystkie wieki wieków. Amen.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "okręty z Tarszisz",
+          "text": "Tarszisz był dalekim portem na zachodzie, do którego płynął także uciekający Jonasz; okręty z Tarszisz są w Piśmie obrazem dalekich wypraw i bogactwa, ale też ludzkiej pychy (por. Iz 2, 12. 16)."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,305 @@
+{
+  "formatVersion": 2,
+  "id": "cyprian-de-dominica-oratione",
+  "title": "O modlitwie Pańskiej",
+  "titleOriginal": "De dominica oratione",
+  "author": "Św. Cyprian z Kartaginy",
+  "authorOriginal": "Thascius Caecilius Cyprianus",
+  "era": "III w.",
+  "yearWritten": "ok. 252",
+  "category": "patrystyka",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "W. Hartel, S. Thasci Caecili Cypriani opera omnia I (CSEL 3.1), Wien 1868; wersja cyfrowa: OpenGreekAndLatin (csel-dev) (CC BY-SA 4.0)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 4 października 2026. Przekład z łaciny (wyd. W. Hartel, S. Thasci Caecili Cypriani opera omnia I (CSEL 3.1), Wien 1868) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Traktat Cypriana, biskupa Kartaginy, napisany zapewne ok. 252 roku, po prześladowaniu za cesarza Decjusza, dla wiernych jego Kościoła. Wzorem był traktat Tertuliana „O modlitwie”, jedyny wcześniejszy łaciński komentarz do modlitwy „Ojcze nasz”. Cyprian uczy modlić się w ciszy i z pokorą, jako jeden lud, który mówi „Ojcze nasz”, a nie „Ojcze mój”, i objaśnia modlitwę prośba po prośbie: chleb powszedni to dla niego zarówno Eucharystia, jak i codzienne pożywienie. Na końcu mówi o skupieniu, o modlitwie popartej postem i jałmużną oraz o porach modlitwy w ciągu dnia.",
+  "structureLabel": "36 rozdziałów",
+  "structureLabelEn": "36 chapters",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "Cyprian był biskupem Kartaginy w Afryce Północnej od około 248 roku do śmierci męczeńskiej w 258 roku. Traktat *O modlitwie Pańskiej* napisał zapewne około 252 roku, po prześladowaniu za cesarza Decjusza, dla wiernych swojego Kościoła, do których zwraca się „najmilsi bracia”. Po traktacie Tertuliana *O modlitwie*, na którym Cyprian się wzorował, to najstarszy zachowany łaciński komentarz do modlitwy „Ojcze nasz”.\nWe wstępie Cyprian mówi, że Chrystus, który dał nam przykazania prowadzące do zbawienia, nauczył nas też, jak się modlić; modlitwa Jego słowami jest najmilsza Ojcu. Potem uczy, jak się modlić: w ciszy i z pokorą, jak Anna, matka Samuela, i jak celnik w świątyni, nie jak faryzeusz. Mówimy „Ojcze nasz”, a nie „Ojcze mój”, bo modlimy się jako jeden lud, w jedności.\nŚrodkowa część objaśnia modlitwę prośba po prośbie. Imię Boga jest święte samo w sobie; prosimy, aby zostało uświęcone w nas. Królestwo Boże to sam Chrystus, na którego przyjście czekamy. Wola Boża ma się dziać w ciele i w duchu. Chleb powszedni to zarówno Eucharystia, chleb życia, jak i pożywienie na każdy dzień, o które prosi się tylko na dziś. Długi to grzechy, a Bóg odpuszcza je pod warunkiem, że i my odpuścimy innym. Pokusa przychodzi tylko za dopuszczeniem Boga, a prośba o wybawienie od złego obejmuje wszystko, czego potrzebujemy.\nW ostatniej części Cyprian mówi o skupieniu podczas modlitwy (kapłan przed modlitwą eucharystyczną woła „W górę serca”), o modlitwie popartej postem i jałmużną, z przykładami Tobiasza i setnika Korneliusza, i o porach modlitwy: o godzinie trzeciej, szóstej i dziewiątej, które zachowywał już Daniel i trzej młodzieńcy, oraz o modlitwie rano i po zachodzie słońca, gdy chrześcijanin modli się o przyjście Chrystusa, prawdziwego słońca.\nW Liturgii Godzin traktat czyta się w XI tygodniu zwykłym i we wtorek I tygodnia Wielkiego Postu, a w lekcjonarzu dwuletnim w XI i XII tygodniu zwykłym roku I.\nPodstawą przekładu jest krytyczny tekst łaciński W. Hartla (CSEL 3.1, Wien 1868) w wersji cyfrowej projektu OpenGreekAndLatin. Nagłówki z numerami to rozdziały wydania (1–36). Cytaty biblijne przełożono z łaciny Cypriana, więc brzmią czasem inaczej niż w polskich wydaniach Biblii; odsyłacze są według Biblii Tysiąclecia.\nTo nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Rozdział 1",
+      "content": "Przykazania Ewangelii, najmilsi bracia, to nic innego jak Boże pouczenia: fundamenty, na których buduje się nadzieję, podpory, które umacniają wiarę, pokarm, który ożywia serce, ster, który kieruje drogą, obrona, która strzeże zbawienia. Kiedy na ziemi kształtują one pojętne umysły wierzących, prowadzą je do królestwa niebieskiego. Bóg zechciał, aby wiele zostało powiedziane i usłyszane także przez proroków, Jego sługi. O ileż jednak większe jest to, co mówi Syn, co własnym głosem poświadcza Słowo Boże, które było w prorokach! Nie poleca już przygotować drogi dla Przychodzącego, lecz samo przychodzi, otwiera nam drogę i ją ukazuje, abyśmy my, którzy wcześniej błądziliśmy w ciemnościach śmierci, nierozważni i ślepi, oświeceni teraz światłem łaski, trzymali się drogi życia pod przewodnictwem i kierownictwem Pana."
+    },
+    {
+      "title": "Rozdział 2",
+      "content": "On to, obok innych zbawiennych upomnień i Bożych przykazań, przez które troszczy się o zbawienie swojego ludu, sam podał nam także wzór modlitwy, sam pouczył nas i nauczył, o co mamy prosić. Ten, który dał nam życie, nauczył nas również modlić się, z tą samą oczywiście dobrocią, z jaką raczył dać nam i użyczyć wszystkiego innego, abyśmy, mówiąc do Ojca prośbą i modlitwą, której nauczył Syn, łatwiej zostali wysłuchani. Już wcześniej zapowiedział, że nadchodzi godzina, kiedy prawdziwi czciciele będą oddawać cześć Ojcu w duchu i prawdzie (por. J 4, 23), i wypełnił, co przedtem obiecał, abyśmy my, którzy przez Jego uświęcenie otrzymaliśmy ducha i prawdę, także według tego, co On nam przekazał, oddawali cześć prawdziwie i duchowo. Jakaż bowiem modlitwa może być bardziej duchowa niż ta, którą dał nam Chrystus, ten sam, przez którego został nam zesłany Duch Święty? Jakaż prośba może być u Ojca prawdziwsza niż ta, którą wypowiedziały usta Syna, który jest Prawdą (por. J 14, 6)? Modlić się inaczej, niż On nauczył, to więc nie tylko niewiedza, ale i wina, skoro On sam to orzekł, mówiąc: „Odrzucacie przykazanie Boże, aby ustanowić waszą tradycję” (Mk 7, 9)."
+    },
+    {
+      "title": "Rozdział 3",
+      "content": "Módlmy się zatem, najmilsi bracia, tak, jak nauczył nas Bóg, nasz Nauczyciel. Przyjazna i serdeczna to modlitwa: prosić Boga Jego własnymi słowami, sprawić, by do Jego uszu wznosiła się modlitwa Chrystusa. Niech Ojciec rozpozna słowa swojego Syna, gdy zanosimy prośbę. Ten, który mieszka wewnątrz, w sercu, niech będzie także w naszym głosie. A skoro mamy Go jako Orędownika u Ojca za nasze grzechy (por. 1 J 2, 1–2), to gdy jako grzesznicy prosimy za nasze przewinienia, wypowiadajmy słowa naszego Orędownika. Skoro bowiem mówi, że cokolwiek poprosimy Ojca w Jego imię, da nam (por. J 16, 23), o ileż skuteczniej otrzymamy to, o co prosimy w imię Chrystusa, jeśli będziemy prosić Jego własną modlitwą!"
+    },
+    {
+      "title": "Rozdział 4",
+      "content": "Niech zaś słowa i prośby modlących się będą pełne karności, niech zachowują spokój i skromność. Pomyślmy, że stoimy przed obliczem Boga. Trzeba podobać się oczom Bożym i postawą ciała, i brzmieniem głosu. Jak bowiem hałaśliwy krzyk jest właściwy człowiekowi bezwstydnemu, tak skromnemu przystoi modlić się powściągliwymi prośbami. Pan w swoim pouczeniu nakazał nam przecież modlić się w ukryciu, w miejscach skrytych i odosobnionych, nawet w izdebkach (por. Mt 6, 6), co bardziej odpowiada wierze. Mamy bowiem wiedzieć, że Bóg jest obecny wszędzie, że wszystkich słyszy i widzi i że pełnią swojego majestatu przenika także to, co skryte i ukryte, jak jest napisane: „Ja jestem Bogiem bliskim, a nie Bogiem z daleka. Jeśli człowiek ukryje się w kryjówkach, czyż Ja go nie zobaczę? Czyż nie Ja napełniam niebo i ziemię?” (Jr 23, 23–24). I jeszcze: „Na każdym miejscu oczy Boga patrzą na dobrych i złych” (Prz 15, 3). Także kiedy gromadzimy się razem z braćmi i z kapłanem Bożym sprawujemy Boże ofiary[^1], powinniśmy pamiętać o skromności i karności. Nie wolno nam rzucać na wiatr naszych modlitw bezładnymi okrzykami ani prośby, którą należy skromnie polecić Bogu, wyrzucać z siebie w hałaśliwym gadulstwie. Bóg bowiem słucha nie głosu, lecz serca, i nie trzeba Mu niczego przypominać krzykiem, skoro On widzi myśli. Dowodzi tego sam Pan, mówiąc: „Dlaczego złe rzeczy myślicie w waszych sercach?” (Mt 9, 4), i w innym miejscu: „I poznają wszystkie Kościoły, że Ja jestem Tym, który przenika nerki i serca” (Ap 2, 23).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "z kapłanem Bożym sprawujemy Boże ofiary",
+          "text": "mowa o Eucharystii sprawowanej przez wspólnotę z biskupem; Cyprian zwykle nazywa „kapłanem” (*sacerdos*) właśnie biskupa."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 5",
+      "content": "Tego właśnie strzeże i przestrzega w pierwszej Księdze Królestw Anna, która jest obrazem Kościoła. Modliła się ona do Boga nie głośną prośbą, lecz w milczeniu i skromnie, w samej głębi serca. Mówiła modlitwą ukrytą, lecz wiarą jawną; mówiła nie głosem, lecz sercem, bo wiedziała, że tak Pan słucha. I skutecznie otrzymała to, o co prosiła, bo prosiła z wiarą. Poświadcza to Pismo Boże, które mówi: „Mówiła w swoim sercu, jej wargi się poruszały, a głosu jej nie było słychać. I Pan ją wysłuchał” (por. 1 Sm 1, 13. 19). Czytamy też w psalmach: „Mówcie w waszych sercach i na waszych posłaniach okazujcie skruchę” (Ps 4, 5). Przez Jeremiasza również Duch Święty podsuwa nam i podaje tę samą naukę, mówiąc: „W myśli zaś należy oddawać cześć Tobie, Panie” (Ba 6, 5)."
+    },
+    {
+      "title": "Rozdział 6",
+      "content": "Kto się modli, najmilsi bracia, niech nie zapomina także i o tym, jak w świątyni obok faryzeusza modlił się celnik. Nie wznosił bezwstydnie oczu ku niebu ani nie podnosił zuchwale rąk, lecz bijąc się w piersi i wyznając zamknięte w sobie grzechy, błagał o pomoc Bożego miłosierdzia. I choć faryzeusz był z siebie zadowolony, to raczej ten, który tak prosił, zasłużył na uświęcenie. Nie oparł bowiem nadziei zbawienia na ufności we własną niewinność – nikt przecież nie jest niewinny – lecz wyznawszy grzechy, modlił się pokornie, a Ten, który przebacza pokornym, wysłuchał jego modlitwy. Pan przedstawia to w swojej Ewangelii, mówiąc: „Dwóch ludzi weszło do świątyni, aby się modlić, jeden faryzeusz, a drugi celnik. Faryzeusz stanął i tak się modlił w duchu: «Boże, dziękuję Ci, że nie jestem jak inni ludzie, niesprawiedliwi, zdziercy, cudzołożnicy, jak i ten celnik. Poszczę dwa razy w tygodniu, daję dziesięcinę ze wszystkiego, co posiadam». Celnik zaś stał z daleka i nie podnosił nawet oczu ku niebu, lecz bił się w piersi, mówiąc: «Boże, miej litość dla mnie, grzesznika». Powiadam wam: ten odszedł do swojego domu usprawiedliwiony bardziej niż tamten faryzeusz. Każdy bowiem, kto się wywyższa, będzie poniżony, a kto się uniża, będzie wywyższony” (Łk 18, 10–14)."
+    },
+    {
+      "title": "Rozdział 7",
+      "content": "Tego, najmilsi bracia, nauczyliśmy się z Bożego czytania. A gdy już poznaliśmy, jak powinniśmy przystępować do modlitwy, poznajmy, ucząc się od Pana, także to, o co mamy się modlić. „Tak – mówi – się módlcie: Ojcze nasz, który jesteś w niebie, święć się imię Twoje, przyjdź królestwo Twoje, bądź wola Twoja w niebie i na ziemi; chleba naszego powszedniego daj nam dzisiaj i odpuść nam nasze długi[^1], jak i my odpuszczamy naszym dłużnikom; i nie dopuść, abyśmy zostali wwiedzeni w pokusę[^2], ale wybaw nas od złego” (Mt 6, 9–13).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "odpuść nam nasze długi",
+          "text": "tak brzmi łacina Cypriana (*debita*); rozumie on długi jako grzechy, w polskim tekście liturgicznym jest „winy”."
+        },
+        {
+          "n": 2,
+          "lemma": "nie dopuść, abyśmy zostali wwiedzeni w pokusę",
+          "text": "tak brzmi ta prośba w łacińskiej Biblii Cypriana (*ne patiaris nos induci*), dosłownie „nie pozwól, abyśmy zostali wprowadzeni”; Cyprian objaśnia ją w dalszej części traktatu."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 8",
+      "content": "Przede wszystkim Nauczyciel pokoju i Mistrz jedności nie chciał, aby modlono się osobno i prywatnie, tak żeby ktoś, kto się modli, modlił się tylko za siebie. Nie mówimy: „Ojcze mój, który jesteś w niebie”, ani: „Chleba mojego daj mi dzisiaj”, i nikt nie prosi, by tylko jemu został odpuszczony dług, ani nie prosi jedynie za siebie samego, by nie został wwiedziony w pokusę i by został wybawiony od złego. Nasza modlitwa jest publiczna i wspólna: kiedy się modlimy, modlimy się nie za jednego, lecz za cały lud, bo my, cały lud, jesteśmy jednym. Bóg pokoju i Nauczyciel zgody, który uczył jedności, chciał, aby jeden modlił się za wszystkich, tak jak On sam w sobie jednym niósł wszystkich. To prawo modlitwy zachowali trzej młodzieńcy zamknięci w ognistym piecu, zgodni w prośbie i zjednoczeni jednomyślnością ducha. Poświadcza to wiarygodne Pismo Boże, a ucząc, jak modlili się tacy ludzie, daje nam przykład, który mamy naśladować w modlitwach, abyśmy mogli stać się tacy jak oni. „Wtedy – mówi – tych trzech jakby jednymi ustami śpiewało hymn i błogosławiło Boga” (Dn 3, 51). Mówili jakby jednymi ustami, a przecież Chrystus jeszcze nie nauczył ich modlitwy. Dlatego słowa ich modlitwy miały moc wyjednania i były skuteczne, bo zjednywała sobie Pana modlitwa pokojowa, prosta i duchowa. Tak samo, jak czytamy, modlili się apostołowie z uczniami po wniebowstąpieniu Pana: „Wszyscy – mówi Pismo – trwali jednomyślnie na modlitwie razem z niewiastami, z Maryją, która była matką Jezusa, i z Jego braćmi” (Dz 1, 14). Trwali jednomyślnie na modlitwie, ukazując zarazem wytrwałość i zgodę w swojej modlitwie. Bóg bowiem, który sprawia, że jednomyślni mieszkają w domu (por. Ps 68, 7), do Bożego i wiecznego domu dopuszcza tylko tych, u których modlitwa jest jednomyślna."
+    },
+    {
+      "title": "Rozdział 9",
+      "content": "Jakież zaś, najmilsi bracia, są tajemnice modlitwy Pańskiej! Jak liczne, jak wielkie, zwięźle ujęte w słowach, a duchowo bogate w moc! Nie pominięto w niej niczego: ten skrót niebieskiej nauki obejmuje wszystko, o co prosimy w naszych modlitwach. „Tak – mówi – się módlcie: Ojcze nasz, który jesteś w niebie”. Człowiek nowy, odrodzony i przywrócony swojemu Bogu przez Jego łaskę, na pierwszym miejscu mówi „Ojcze”, ponieważ już zaczął być synem. „Przyszedł – mówi Pismo – do swojej własności, a swoi Go nie przyjęli. Wszystkim zaś, którzy Go przyjęli, dał moc, aby stali się synami Bożymi, tym, którzy wierzą w Jego imię” (J 1, 11–12). Kto więc uwierzył w Jego imię i stał się synem Bożym, powinien od tego zacząć: niech składa dziękczynienie i wyznaje, że jest synem Bożym, skoro nazywa Boga swoim Ojcem w niebie. Niech też zaświadczy, zaraz wśród pierwszych słów swojego narodzenia[^1], że wyrzekł się ziemskiego i cielesnego ojca, a poznał i zaczął mieć tylko tego Ojca, który jest w niebie, jak jest napisane: „Ci, którzy mówią ojcu i matce: «Nie znam cię», i nie uznali swoich synów, ci strzegli Twoich przykazań i zachowali Twoje przymierze” (Pwt 33, 9). Podobnie Pan w swojej Ewangelii nakazał, abyśmy nikogo na ziemi nie nazywali naszym ojcem, bo przecież jeden jest nasz Ojciec, ten, który jest w niebie (por. Mt 23, 9). A uczniowi, który wspomniał o zmarłym ojcu, odpowiedział: „Pozwól umarłym grzebać swoich umarłych” (Mt 8, 22). Tamten bowiem powiedział, że jego ojciec umarł, podczas gdy Ojciec wierzących żyje.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "pierwszych słów swojego narodzenia",
+          "text": "chodzi o narodzenie z chrztu: modlitwę Pańską przekazywano kandydatom do chrztu, a nowo ochrzczeni po raz pierwszy wypowiadali ją razem ze wspólnotą jako synowie Boży."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 10",
+      "content": "Powinniśmy zauważyć i zrozumieć, najmilsi bracia, nie tylko to, że nazywamy Ojcem Tego, który jest w niebie, lecz także to, że dodajemy i mówimy: „Ojcze nasz”, to znaczy: Ojcze tych, którzy wierzą, tych, którzy przez Niego zostali uświęceni, odnowieni duchowym narodzeniem z łaski i zaczęli być synami Bożymi. To słowo dotyka też i ugadza Żydów[^1]. Chrystusa, który był im zapowiedziany przez proroków i do nich najpierw posłany, nie tylko bez wiary odrzucili, lecz także okrutnie zabili. Nie mogą już nazywać Pana Ojcem, skoro Pan ich zawstydza i karci, mówiąc: „Wy z ojca diabła się narodziliście i chcecie spełniać pożądania waszego ojca. On bowiem był zabójcą od początku i nie wytrwał w prawdzie, bo nie ma w nim prawdy” (J 8, 44). Także przez proroka Izajasza Bóg woła z oburzeniem: „Synów zrodziłem i wywyższyłem, oni zaś Mną wzgardzili. Wół poznał swojego właściciela, a osioł żłób swego pana, Izrael zaś Mnie nie poznał i lud Mój Mnie nie zrozumiał. Biada narodowi grzesznemu, ludowi pełnemu grzechów, plemieniu niegodziwemu, synom występnym! Opuściliście Pana i pobudziliście do gniewu Świętego Izraela” (Iz 1, 2–4). Na ich zawstydzenie my, chrześcijanie, gdy się modlimy, mówimy „Ojcze nasz”, bo stał się już naszym Ojcem, a przestał być Ojcem Żydów, którzy Go opuścili. Lud grzeszny nie może być synem; imię synów przypisuje się tym, którym udziela się odpuszczenia grzechów, i im też obiecuje się wieczność, jak mówi sam Pan: „Każdy, kto popełnia grzech, jest niewolnikiem. Niewolnik zaś nie przebywa w domu na wieki, syn przebywa na wieki” (J 8, 34–35).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "ugadza Żydów",
+          "text": "Cyprian powtarza ostrą polemikę z Żydami, częstą u pisarzy jego epoki."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 11",
+      "content": "Jakże wielka jest łaskawość Pana, jak obfita Jego przychylność i dobroć wobec nas! Zechciał, abyśmy tak zanosili modlitwę przed obliczem Boga, że nazywamy Pana Ojcem i że jak Chrystus jest Synem Bożym, tak i my nazywamy się synami Bożymi. Nikt z nas nie odważyłby się w modlitwie sięgnąć po to imię, gdyby On sam nie pozwolił nam tak się modlić. Powinniśmy więc pamiętać i wiedzieć, najmilsi bracia, że skoro nazywamy Boga Ojcem, powinniśmy postępować jak synowie Boży, aby jak my cieszymy się Bogiem Ojcem, tak i On cieszył się nami. Żyjmy jak świątynie Boga, aby było jasne, że Pan w nas mieszka. Niech nasze postępowanie nie przynosi ujmy Duchowi, abyśmy my, którzy zaczęliśmy być duchowi i niebiescy, myśleli i czynili tylko to, co duchowe i niebieskie. Sam bowiem Pan Bóg powiedział: „Tych, którzy Mnie czczą, uczczę, a ci, którzy Mną gardzą, będą wzgardzeni” (1 Sm 2, 30). Także błogosławiony Apostoł napisał w swoim liście: „Nie należycie do siebie, zostaliście bowiem nabyci za wielką cenę. Czcijcie Boga i noście Go w waszym ciele” (1 Kor 6, 19–20)."
+    },
+    {
+      "title": "Rozdział 12",
+      "content": "Następnie mówimy: „święć się imię Twoje”. Nie życzymy Bogu, aby był uświęcany naszymi modlitwami, lecz prosimy Pana, aby Jego imię było uświęcane w nas. Zresztą przez kogo miałby być uświęcany Bóg, który sam uświęca? Ponieważ jednak On sam powiedział: „Bądźcie świętymi, bo i Ja jestem święty” (Kpł 19, 2), prosimy i błagamy o to, abyśmy my, uświęceni w chrzcie, wytrwali w tym, czym zaczęliśmy być. I o to modlimy się codziennie. Potrzebujemy bowiem codziennego uświęcenia, abyśmy my, którzy codziennie popełniamy przewinienia, oczyszczali je nieustannym uświęceniem. Czym zaś jest uświęcenie, którego udziela nam Bóg w swojej łaskawości, głosi Apostoł, mówiąc: „Ani rozpustnicy, ani służący bożkom, ani cudzołożnicy, ani zniewieściali, ani pożądający mężczyzn, ani złodzieje, ani oszuści, ani pijacy, ani oszczercy, ani grabieżcy nie osiągną królestwa Bożego. I wy byliście takimi, ale zostaliście obmyci, ale zostaliście usprawiedliwieni, ale zostaliście uświęceni w imię Pana Jezusa Chrystusa i w Duchu Boga naszego” (1 Kor 6, 9–11). Mówi, że zostaliśmy uświęceni w imię Pana Jezusa Chrystusa i w Duchu Boga naszego. Modlimy się, aby to uświęcenie w nas trwało. A ponieważ Pan, nasz Sędzia, ostrzega tego, którego uzdrowił i przywrócił do życia, aby już nie grzeszył, żeby mu się nie przydarzyło coś gorszego (por. J 5, 14), zanosimy tę prośbę w nieustannych modlitwach i dniem i nocą prosimy o to, aby uświęcenie i nowe życie, które otrzymujemy z łaski Boga, zostało zachowane pod Jego opieką."
+    },
+    {
+      "title": "Rozdział 13",
+      "content": "Dalej w modlitwie następuje: „przyjdź królestwo Twoje”. Prosimy, aby i królestwo Boże stało się dla nas obecne, tak jak prosimy, aby imię Boże było uświęcane w nas. Kiedyż bowiem Bóg nie króluje? Albo kiedy mogłoby się u Niego zaczynać to, co zawsze było i nie przestaje istnieć? Prosimy o przyjście naszego królestwa, które Bóg nam obiecał, a Chrystus nabył swoją krwią i męką, abyśmy my, którzy przedtem byliśmy na świecie sługami, potem królowali pod panowaniem Chrystusa. On sam to obiecuje, mówiąc: „Pójdźcie, błogosławieni Ojca mego, weźcie królestwo przygotowane dla was od początku świata” (Mt 25, 34). Ale też, najmilsi bracia, królestwem Bożym może być sam Chrystus, którego przyjścia codziennie wyczekujemy, pragnąc, aby Jego nadejście rychło stało się dla nas obecne. Jak bowiem On sam jest zmartwychwstaniem, bo w Nim powstajemy z martwych (por. J 11, 25), tak i królestwo Boże można rozumieć jako Jego samego, bo w Nim będziemy królować. Słusznie zaś prosimy o królestwo Boże, to jest niebieskie, ponieważ istnieje też królestwo ziemskie. Ale kto wyrzekł się już świata, stoi ponad jego zaszczytami i ponad jego królestwem. Dlatego ten, kto oddał się Bogu i Chrystusowi, pragnie nie ziemskich, lecz niebieskich królestw. Potrzeba zaś nieustannej modlitwy i prośby, abyśmy nie odpadli od królestwa niebieskiego, jak odpadli Żydzi, którym ono najpierw zostało obiecane. Pan to ukazuje i potwierdza: „Wielu – mówi – przyjdzie ze wschodu i zachodu i zasiądzie do stołu z Abrahamem, Izaakiem i Jakubem w królestwie niebieskim. Synowie zaś królestwa zostaną wyrzuceni w ciemności zewnętrzne: tam będzie płacz i zgrzytanie zębów” (Mt 8, 11–12). Pokazuje, że Żydzi byli wcześniej synami królestwa, dopóki trwali w tym, że byli też synami Bożymi; kiedy ustało dla nich imię Ojca, ustało i królestwo. Dlatego my, chrześcijanie, którzy zaczęliśmy w modlitwie nazywać Boga Ojcem, modlimy się też o to, aby królestwo Boże przyszło do nas."
+    },
+    {
+      "title": "Rozdział 14",
+      "content": "Dodajemy też i mówimy: „bądź wola Twoja w niebie i na ziemi”. Nie prosimy, aby Bóg czynił to, czego chce, lecz abyśmy my mogli czynić to, czego chce Bóg. Któż bowiem może przeszkodzić Bogu, aby czynił, co chce? Ponieważ jednak diabeł przeszkadza nam w tym, aby nasz umysł i nasze postępowanie były we wszystkim posłuszne Bogu, modlimy się i prosimy, aby w nas spełniała się wola Boża. A żeby się w nas spełniała, potrzeba woli Bożej, to jest Jego pomocy i opieki, bo nikt nie jest mocny własnymi siłami, lecz bezpieczny jest dzięki łaskawości i miłosierdziu Boga. Wreszcie i Pan, ukazując słabość człowieka, którego nosił[^1], mówi: „Ojcze, jeśli to możliwe, niech Mnie ominie ten kielich”, a dając uczniom przykład, aby nie swoją wolę spełniali, lecz Bożą, dodał: „Jednak nie to, co Ja chcę, ale to, co Ty chcesz” (Mt 26, 39). W innym zaś miejscu mówi: „Nie zstąpiłem z nieba, aby czynić swoją wolę, lecz wolę Tego, który Mnie posłał” (J 6, 38). Jeśli więc Syn był posłuszny, aby spełnić wolę Ojca, o ileż bardziej sługa powinien być posłuszny, aby spełnić wolę pana! Tak też Jan w swoim liście zachęca do spełniania woli Bożej i poucza, mówiąc: „Nie miłujcie świata ani tego, co jest na świecie. Jeśli ktoś miłuje świat, nie ma w nim miłości Ojca, ponieważ wszystko, co jest na świecie, jest pożądliwością ciała, pożądliwością oczu i pychą świata, która nie pochodzi od Ojca, lecz z pożądliwości świata. I świat przeminie, i jego pożądliwość, kto zaś spełnia wolę Bożą, trwa na wieki, tak jak i Bóg trwa na wieki” (1 J 2, 15–17). My, którzy chcemy trwać na wieki, powinniśmy spełniać wolę Boga, który jest wieczny.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "słabość człowieka, którego nosił",
+          "text": "Cyprian, jak wielu dawnych autorów, mówi o człowieczeństwie Chrystusa jako o „człowieku”, którego Syn Boży przyjął i „nosił”; chodzi o prawdziwą ludzką naturę Jezusa, zdolną do lęku przed męką."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 15",
+      "content": "Wolą Boga jest zaś to, co Chrystus i czynił, i czego nauczał: pokora w postępowaniu, stałość w wierze, skromność w słowach, w czynach sprawiedliwość, w uczynkach miłosierdzie, w obyczajach karność; nie umieć wyrządzać krzywdy, a umieć znosić krzywdę doznaną; zachowywać pokój z braćmi; miłować Pana całym sercem; kochać w Nim to, że jest Ojcem, i lękać się tego, że jest Bogiem; niczego zgoła nie przedkładać nad Chrystusa, ponieważ i On niczego nie przedłożył nad nas; trwać nierozłącznie przy Jego miłości; stać mężnie i ufnie przy Jego krzyżu; a kiedy toczy się walka o Jego imię i cześć, okazywać w mowie stałość, z jaką Go wyznajemy, na przesłuchaniu[^1] odwagę, z jaką stajemy do walki, w śmierci cierpliwość, dzięki której otrzymujemy koronę. To znaczy chcieć być współdziedzicem Chrystusa, to znaczy wypełniać przykazanie Boga, to znaczy spełniać wolę Ojca.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "na przesłuchaniu",
+          "text": "Cyprian ma na myśli przesłuchanie chrześcijan przed urzędnikiem rzymskim w czasie prześladowania, zwykle połączone z torturami; traktat powstał niedługo po prześladowaniu za cesarza Decjusza (250–251)."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 16",
+      "content": "Prosimy zaś, aby wola Boża spełniała się w niebie i na ziemi. Jedno i drugie służy dopełnieniu naszego ocalenia i zbawienia. Skoro bowiem ciało mamy z ziemi, a ducha z nieba, sami jesteśmy ziemią i niebem i modlimy się, aby wola Boża spełniała się w jednym i drugim, to jest w ciele i w duchu. Między ciałem a duchem toczy się bowiem zmaganie i codzienne starcie, ponieważ są ze sobą skłócone, tak że nie czynimy tego, czego chcemy: duch szuka tego, co niebieskie i Boże, ciało pożąda tego, co ziemskie i światowe. Dlatego prosimy, aby z pomocą i wsparciem Boga nastała między nimi zgoda, aby dzięki temu, że w duchu i w ciele spełnia się wola Boża, ocalała dusza, która przez Niego narodziła się na nowo. Jasno i wyraźnie mówi o tym apostoł Paweł: „Ciało – mówi – pożąda przeciw duchowi, a duch przeciw ciału. Są one bowiem sobie przeciwne, tak że nie czynicie tego, czego chcecie. Jawne zaś są uczynki ciała, a są to: cudzołóstwa, rozpusta, nieczystości, plugastwa, bałwochwalstwa, czary, zabójstwa, wrogości, spory, zazdrości, gniewy, kłótnie, urazy, niezgody, stronnictwa, zawiści, pijaństwa, hulanki i tym podobne. Ci, którzy takich rzeczy się dopuszczają, nie posiądą królestwa Bożego. Owocem zaś ducha jest miłość, radość, pokój, wielkoduszność, dobroć, wiara, łagodność, wstrzemięźliwość, czystość” (Ga 5, 17. 19–23). Dlatego w codziennych, a raczej nieustannych modlitwach prosimy o to, aby wola Boża względem nas spełniała się i w niebie, i na ziemi. Taka jest bowiem wola Boga, aby to, co ziemskie, ustępowało temu, co niebieskie, a górę brało to, co duchowe i Boże."
+    },
+    {
+      "title": "Rozdział 17",
+      "content": "Można to rozumieć i tak, najmilsi bracia: Pan nakazuje i upomina, abyśmy miłowali nawet nieprzyjaciół i modlili się także za tych, którzy nas prześladują (por. Mt 5, 44). Prosimy więc i za tych, którzy jeszcze są ziemią i jeszcze nie zaczęli być niebiescy, aby i względem nich spełniła się wola Boża, którą Chrystus wypełnił, ocalając i odnawiając człowieka. Uczniowie bowiem nie są już przez Niego nazywani ziemią, lecz solą ziemi (por. Mt 5, 13), a Apostoł mówi, że pierwszy człowiek jest z mułu ziemi, drugi zaś z nieba (por. 1 Kor 15, 47). Słusznie więc i my, którzy powinniśmy być podobni do Boga Ojca, który sprawia, że Jego słońce wschodzi nad dobrymi i złymi, i zsyła deszcz na sprawiedliwych i niesprawiedliwych (por. Mt 5, 45), modlimy się i prosimy, jak upomina Chrystus, zanosząc modlitwę o zbawienie wszystkich. Jak bowiem w niebie, to jest w nas, wola Boża spełniła się przez naszą wiarę, abyśmy byli z nieba, tak prosimy, aby i na ziemi, to jest w tych, którzy nie chcą uwierzyć, spełniła się wola Boża, by ci, którzy przez pierwsze narodziny są jeszcze ziemscy, zaczęli być niebiescy, narodziwszy się z wody i z Ducha (por. J 3, 5)."
+    },
+    {
+      "title": "Rozdział 18",
+      "content": "W dalszym ciągu modlitwy prosimy i mówimy: „chleba naszego powszedniego daj nam dzisiaj”. Można to rozumieć i duchowo, i dosłownie, bo jedno i drugie rozumienie przynosi Boży pożytek i prowadzi do zbawienia. Chlebem życia jest bowiem Chrystus, a chleb ten nie jest chlebem wszystkich, lecz naszym. I jak mówimy „Ojcze nasz”, bo jest Ojcem tych, którzy poznają i wierzą, tak też nazywamy chleb naszym, bo Chrystus jest chlebem dla nas, którzy przyjmujemy Jego Ciało. Prosimy zaś, aby ten chleb był nam dawany codziennie, abyśmy my, którzy jesteśmy w Chrystusie i codziennie przyjmujemy Jego Eucharystię[^1] jako pokarm zbawienia, nie zostali oddzieleni od Ciała Chrystusa, gdyby stanął na przeszkodzie jakiś cięższy grzech i gdybyśmy, odsunięci i niedopuszczeni do Komunii[^2], nie mogli przyjmować chleba z nieba. Sam On bowiem głosi i mówi: „Ja jestem chlebem życia, który zstąpiłem z nieba. Jeśli ktoś spożyje z mojego chleba, będzie żył na wieki. A chlebem, który Ja dam, jest moje ciało za życie świata” (J 6, 51). Skoro więc mówi, że kto spożyje z Jego chleba, będzie żył na wieki, to jak jasne jest, że żyją ci, którzy przyjmują Jego Ciało i z prawa wspólnoty otrzymują Eucharystię, tak trzeba się z drugiej strony lękać i modlić, aby nikt, kto zostaje odsunięty i oddzielony od Ciała Chrystusa, nie pozostał z dala od zbawienia. On sam bowiem ostrzega i mówi: „Jeśli nie będziecie jedli ciała Syna Człowieczego i pili Jego krwi, nie będziecie mieli życia w sobie” (J 6, 53). Dlatego prosimy, aby nasz chleb, to jest Chrystus, był nam dawany codziennie, abyśmy my, którzy trwamy i żyjemy w Chrystusie, nie odstępowali od Jego uświęcenia i od Jego Ciała.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "codziennie przyjmujemy Jego Eucharystię",
+          "text": "w Kościele afrykańskim czasów Cypriana wierni przyjmowali Eucharystię codziennie; dlatego Cyprian odnosi prośbę o chleb „powszedni” także do Eucharystii."
+        },
+        {
+          "n": 2,
+          "lemma": "odsunięci i niedopuszczeni do Komunii",
+          "text": "chodzi o pokutników, których za cięższy grzech biskup wyłączał z Komunii na czas pokuty publicznej, aż do ponownego przyjęcia do wspólnoty."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 19",
+      "content": "Można to jednak rozumieć i tak: my, którzy wyrzekliśmy się świata i przez wiarę w duchową łaskę odrzuciliśmy jego bogactwa i przepych, prosimy tylko o pokarm i utrzymanie, skoro Pan poucza i mówi: „Kto nie wyrzeka się wszystkiego, co posiada, nie może być moim uczniem” (Łk 14, 33). Kto zaś stał się uczniem Chrystusa i zgodnie ze słowem swego Mistrza wyrzeka się wszystkiego, powinien prosić o pokarm na dzień i nie rozciągać pragnień swojej prośby na dłuższy czas, bo Pan znowu to nakazuje, mówiąc: „Nie troszczcie się o jutro, jutrzejszy bowiem dzień sam zatroszczy się o siebie. Dosyć ma dzień swojej biedy” (Mt 6, 34). Słusznie więc uczeń Chrystusa, któremu zabroniono troszczyć się o jutro, prosi o utrzymanie na dzień. Byłoby bowiem czymś sprzecznym i niedorzecznym, gdybyśmy my, którzy prosimy, aby królestwo Boże przyszło rychło, starali się długo żyć na tym świecie. Tak też upomina błogosławiony Apostoł, kształtując i umacniając stałość naszej nadziei i wiary: „Niczego – mówi – nie wnieśliśmy na ten świat i niczego też nie możemy wynieść. Mając więc utrzymanie i okrycie, poprzestajemy na tym. Ci zaś, którzy chcą się wzbogacić, wpadają w pokusę i w sidła, i w liczne szkodliwe pożądania, które pogrążają człowieka w zgubie i zatraceniu. Korzeniem bowiem wszelkiego zła jest chciwość; niektórzy, pożądając jej, ponieśli rozbicie w wierze i uwikłali się w wiele cierpień” (1 Tm 6, 7–10)."
+    },
+    {
+      "title": "Rozdział 20",
+      "content": "Uczy, że bogactwami należy nie tylko gardzić, ale że są one także niebezpieczne: tkwi w nich korzeń zła, które pochlebia i ukrytym podstępem zwodzi zaślepiony ludzki umysł. Dlatego też Bóg karci głupiego bogacza, który myślał o ziemskich zasobach i chełpił się obfitością plonów: „Głupcze, tej nocy zażądają twojej duszy. Czyje więc będzie to, co przygotowałeś?” (Łk 12, 20). Głupiec cieszył się plonami, choć tej nocy miał umrzeć; myślał o obfitości zapasów, choć życia już mu brakowało. Pan natomiast uczy, że doskonały i dojrzały staje się ten, kto sprzedawszy wszystko, co ma, i rozdawszy ubogim, gromadzi sobie skarb w niebie (por. Mt 19, 21). Mówi, że może pójść za Nim i naśladować chwałę męki Pańskiej ten, kto wolny od ciężarów i przepasany nie daje się uwikłać w żadne sidła domowego mienia, lecz rozwiązany i wolny sam także podąża za swoim majątkiem, wysłanym wcześniej do Pana. Aby każdy z nas mógł się do tego przygotować, uczy się tak modlić i z prawa modlitwy poznaje, jaki powinien być."
+    },
+    {
+      "title": "Rozdział 21",
+      "content": "Sprawiedliwemu nie może przecież zabraknąć codziennego pokarmu, skoro napisano: „Pan nie zamorzy głodem duszy sprawiedliwego” (Prz 10, 3), i znowu: „Byłem młody i zestarzałem się, a nie widziałem sprawiedliwego opuszczonego ani jego potomstwa szukającego chleba” (Ps 37, 25). Także Pan obiecuje i mówi: „Nie troszczcie się, mówiąc: Co będziemy jeść albo co będziemy pić, albo w co się przyodziejemy? Tego wszystkiego szukają poganie. Wie zaś wasz Ojciec, że tego wszystkiego potrzebujecie. Szukajcie najpierw królestwa i sprawiedliwości Bożej, a to wszystko będzie wam dodane” (Mt 6, 31–33). Tym, którzy szukają królestwa i sprawiedliwości Bożej, obiecuje, że wszystko będzie dodane. Skoro bowiem wszystko należy do Boga, temu, kto ma Boga, niczego nie zabraknie, jeśli tylko on sam nie odejdzie od Boga. Tak Danielowi, zamkniętemu z rozkazu króla w jaskini lwów, z Bożego zrządzenia dostarczono posiłek, i człowiek Boży znajduje pokarm wśród dzikich zwierząt, które są głodne, a jednak go oszczędzają (por. Dn 14, 31–39). Tak Eliasz w ucieczce i na pustkowiu jest karmiony przez usługujące mu kruki, a w prześladowaniu żywią go ptaki, które przynoszą mu pokarm (por. 1 Krl 17, 4–6). I – o, godne potępienia okrucieństwo ludzkiej złości! – dzikie zwierzęta oszczędzają, ptaki karmią, a ludzie czyhają i srożą się!"
+    },
+    {
+      "title": "Rozdział 22",
+      "content": "Następnie modlimy się także za nasze grzechy, mówiąc: „odpuść nam nasze długi[^1], jak i my odpuszczamy naszym dłużnikom”. Po prośbie o pomoc w postaci pokarmu prosimy też o przebaczenie przewinień, aby ten, kogo Bóg karmi, żył w Bogu i miał na względzie nie tylko życie obecne i doczesne, lecz także wieczne. Można do niego dojść, jeśli zostaną darowane grzechy, które Pan nazywa długami, jak mówi w swojej Ewangelii: „Darowałem ci cały dług, bo mnie prosiłeś” (Mt 18, 32). Jak bardzo potrzebnie, jak przezornie i zbawiennie przypomina się nam, że jesteśmy grzesznikami, skoro musimy prosić za nasze grzechy, aby dusza, prosząc Boga o przebaczenie, przypomniała sobie stan swego sumienia! Aby nikt nie podobał się sam sobie jako niewinny i wynosząc się, nie zginął tym bardziej, poucza się go i uczy, że grzeszy codziennie, skoro codziennie każe mu się modlić za grzechy. Tak też upomina Jan w swoim liście, mówiąc: „Jeśli mówimy, że nie mamy grzechu, sami siebie zwodzimy i nie ma w nas prawdy. Jeśli zaś wyznamy nasze grzechy, wierny i sprawiedliwy jest Pan, który odpuści nam grzechy” (1 J 1, 8–9). W swoim liście objął jedno i drugie: że powinniśmy prosić za nasze grzechy i że gdy prosimy, otrzymujemy przebaczenie. Dlatego też nazwał Pana wiernym w odpuszczaniu grzechów, bo dochowuje On wierności swojej obietnicy: Ten, kto nauczył nas modlić się za długi i grzechy, obiecał też ojcowskie miłosierdzie i przebaczenie, które za tym pójdzie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "długi",
+          "text": "zob. przypis do rozdz. 7."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 23",
+      "content": "Dołączył jednak wyraźnie i dodał prawo, wiążąc nas ściśle określonym warunkiem i zobowiązaniem: mamy prosić o odpuszczenie nam długów w takiej mierze, w jakiej sami odpuszczamy naszym dłużnikom, wiedząc, że nie można otrzymać tego, o co prosimy za nasze grzechy, jeśli sami tak samo nie postąpimy z tymi, którzy zgrzeszyli przeciw nam. Dlatego też w innym miejscu mówi: „Jaką miarą mierzyć będziecie, taką wam odmierzą” (Mt 7, 2). Także sługa, któremu pan darował cały dług, a który sam nie chciał darować swemu współsłudze, zostaje wtrącony do więzienia (por. Mt 18, 23–34). Ponieważ nie chciał okazać pobłażliwości współsłudze, utracił to, co pan mu wcześniej darował. Jeszcze mocniej, z większą surowością swego wyroku, Chrystus wykłada to w swoich przykazaniach. „Gdy stajecie do modlitwy – mówi – odpuśćcie, jeśli macie coś przeciw komuś, aby i Ojciec wasz, który jest w niebie, odpuścił wam grzechy. Jeśli zaś wy nie odpuścicie, to i Ojciec wasz, który jest w niebie, nie odpuści wam waszych grzechów” (Mk 11, 25–26). W dniu sądu nie pozostanie ci żadna wymówka, skoro będziesz sądzony według twojego własnego wyroku i sam doznasz tego, co uczyniłeś. Bóg nakazał bowiem, abyśmy w Jego domu żyli w pokoju, w zgodzie i jednomyślności, i jakimi uczynił nas przez powtórne narodzenie, takimi chce, abyśmy jako odrodzeni wytrwali: abyśmy my, którzy jesteśmy synami Bożymi, trwali w Bożym pokoju, a ci, którzy mają jednego Ducha, mieli też jedno serce i jedną myśl. Dlatego Bóg nie przyjmuje ofiary od tego, kto żyje w niezgodzie, i każe mu odejść od ołtarza, by najpierw pojednał się z bratem (por. Mt 5, 23–24), aby i Bóg mógł zostać przejednany modlitwami tych, którzy żyją w pokoju. Większą ofiarą dla Boga jest nasz pokój i braterska zgoda oraz lud zjednoczony jednością Ojca i Syna, i Ducha Świętego[^1].",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "lud zjednoczony jednością Ojca i Syna, i Ducha Świętego",
+          "text": "to określenie Kościoła przytoczył Sobór Watykański II w konstytucji *Lumen gentium* (nr 4)."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 24",
+      "content": "Również w ofiarach, które jako pierwsi złożyli Abel i Kain, Bóg nie patrzył na ich dary, lecz na serca, tak że darem podobał się Mu ten, kto podobał się Mu sercem (por. Rdz 4, 3–5). Abel, człowiek pokoju i sprawiedliwy, składając Bogu ofiarę w niewinności, nauczył także innych, aby przynosząc dar do ołtarza, przychodzili tak jak on: z bojaźnią Bożą, z prostym sercem, z prawem sprawiedliwości, w pokoju i zgodzie. Słusznie ten, który taki był, gdy składał ofiarę Bogu, sam potem stał się ofiarą dla Boga: jako pierwszy ukazał męczeństwo i chwałą swojej krwi zapoczątkował mękę Pańską, bo miał w sobie i sprawiedliwość Pana, i Jego pokój. Takich właśnie Pan wieńczy, tacy w dniu sądu razem z Panem zostaną pomszczeni. Natomiast ten, kto żyje w niezgodzie, w rozłamie i nie ma pokoju z braćmi, nie uniknie winy braterskiego rozłamu, choćby nawet został zabity za imię Chrystusa – jak świadczą błogosławiony Apostoł i Pismo Święte (por. 1 Kor 13, 3). Napisano bowiem: „Kto nienawidzi swego brata, jest zabójcą” (1 J 3, 15), a zabójca nie dochodzi do królestwa i nie żyje z Bogiem. Nie może być z Chrystusem ten, kto wolał naśladować Judasza niż Chrystusa. Jakże wielkie to przewinienie, którego nawet chrzest krwi[^1] nie może obmyć! Jakże wielka to wina, której nawet męczeństwo nie może zgładzić!",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "chrzest krwi",
+          "text": "śmierć męczeńska za Chrystusa, którą od początku uważano za chrzest gładzący wszystkie grzechy. Cyprian pisze tuż po rozłamach w Kościele kartagińskim i rzymskim (251 r.) i odmawia tej mocy męczeństwu poniesionemu poza jednością Kościoła."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 25",
+      "content": "Pan przypomina też, że koniecznie mamy mówić w modlitwie: „i nie dopuść, abyśmy zostali wwiedzeni w pokusę[^1]”. W tej części ukazuje się, że Przeciwnik nie może nic przeciw nam, jeśli Bóg wcześniej na to nie pozwoli. Dlatego cała nasza bojaźń, oddanie i posłuszeństwo mają się zwracać ku Bogu, skoro w pokusach złemu nie wolno niczego, jeśli władza nie zostanie mu dana od Niego. Dowodzi tego Pismo, które mówi: „Przyszedł Nabuchodonozor, król babiloński, do Jerozolimy i oblegał ją, i wydał ją Pan w jego ręce” (por. Dn 1, 1–2). Władza przeciw nam zostaje zaś dana złemu według naszych grzechów, jak napisano: „Kto wydał na łup Jakuba i Izraela tym, którzy go łupili? Czyż nie Bóg, przeciw któremu zgrzeszyli i nie chcieli chodzić Jego drogami ani słuchać Jego prawa? I sprowadził na nich gniew swojego oburzenia” (Iz 42, 24–25). I znowu, gdy Salomon zgrzeszył i odstąpił od przykazań i dróg Pana, zapisano: „I Pan pobudził szatana przeciw samemu Salomonowi” (1 Krl 11, 14).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "nie dopuść, abyśmy zostali wwiedzeni w pokusę",
+          "text": "zob. przypis do rozdz. 7."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 26",
+      "content": "Władzę przeciw nam daje się zaś na dwa sposoby: albo na karę, gdy grzeszymy, albo ku chwale, gdy jesteśmy doświadczani. Widzimy, że tak stało się z Hiobem, gdy Bóg oznajmił: „Oto wszystko, co ma, daję w twoje ręce, ale jego samego nie dotykaj” (Hi 1, 12). Także Pan mówi w Ewangelii w czasie swojej męki: „Nie miałbyś żadnej władzy nade Mną, gdyby nie była ci dana z góry” (J 19, 11). Kiedy zaś prosimy, abyśmy nie popadli w pokusę, ta prośba przypomina nam o naszej słabości i bezsilności. Nikt więc nie powinien się zuchwale wynosić, nikt nie powinien niczego sobie przypisywać w pysze i zarozumiałości, nikt nie powinien uważać chwały wyznania wiary[^1] ani męczeństwa za własną, skoro sam Pan, ucząc pokory, powiedział: „Czuwajcie i módlcie się, abyście nie popadli w pokusę. Duch wprawdzie ochoczy, ale ciało słabe” (Mt 26, 41). Chodzi o to, aby wszystko, o co prosimy pokornie, z bojaźnią i czcią dla Boga, zostało nam udzielone przez Jego dobroć, gdy najpierw złożymy pokorne i uniżone wyznanie i wszystko oddamy Bogu.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "wyznania wiary",
+          "text": "„wyznawcami” nazywano chrześcijan, którzy podczas prześladowania Decjusza (250 r.) wyznali wiarę przed władzami i za to cierpieli więzienie lub tortury; niektórzy z nich wynosili się potem ponad biskupów."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 27",
+      "content": "Po tym wszystkim, na zakończenie modlitwy, przychodzi końcowe zdanie, które zwięźle zbiera i zamyka wszystkie nasze prośby i modlitwy. Na samym końcu mówimy bowiem: „ale wybaw nas od złego”, obejmując tym wszystkie przeciwności, jakie nieprzyjaciel knuje przeciw nam na tym świecie. Przed nimi możemy mieć mocną i pewną osłonę, jeśli Bóg nas wybawi, jeśli udzieli swojej pomocy tym, którzy Go proszą i błagają. Kiedy zaś mówimy: „wybaw nas od złego”, nie pozostaje już nic, o co należałoby jeszcze prosić, skoro raz prosimy o Bożą opiekę przeciw złemu. Gdy ją otrzymamy, stoimy bezpieczni i osłonięci przed wszystkim, co czynią diabeł i świat. Czegóż bowiem może się bać ze strony świata ten, kogo na świecie osłania Bóg?"
+    },
+    {
+      "title": "Rozdział 28",
+      "content": "Cóż dziwnego, najmilsi bracia, że taka jest modlitwa, której nauczył Bóg, skoro On swoim pouczeniem ujął każdą naszą prośbę w krótkie zbawienne słowo? Już wcześniej zapowiedział to prorok Izajasz, gdy pełen Ducha Świętego mówił o majestacie i dobroci Boga: „Słowo dopełniające i skracające w sprawiedliwości – mówi – bo skrócone słowo[^1] uczyni Bóg na całym okręgu ziemi” (Iz 10, 22–23; por. Rz 9, 28). Gdy bowiem nasz Pan Jezus Chrystus, Słowo Boże, przyszedł do wszystkich i gromadząc zarówno uczonych, jak i nieuczonych, ogłosił przykazania zbawienia ludziom każdej płci i każdego wieku, ujął swoje przykazania w wielkim skrócie, aby pamięć uczących się nie trudziła się w niebieskiej nauce, lecz by szybko przyswoili sobie to, co jest konieczne dla prostej wiary. Tak, ucząc, czym jest życie wieczne, ujął tajemnicę życia w wielkiej, Bożej zwięzłości, mówiąc: „A to jest życie wieczne, aby znali Ciebie, jedynego i prawdziwego Boga, oraz Tego, którego posłałeś, Jezusa Chrystusa” (J 17, 3). Podobnie, gdy wybierał z Prawa i Proroków pierwsze i większe przykazania, powiedział: „Słuchaj, Izraelu: Pan, Bóg twój, jest jedynym Panem”, oraz: „Będziesz miłował Pana, Boga twego, z całego serca twego, z całej duszy twojej i z całej mocy twojej. To jest pierwsze, a drugie podobne do niego: Będziesz miłował bliźniego swego jak siebie samego. Na tych dwóch przykazaniach opiera się całe Prawo i Prorocy” (Mk 12, 29–31; Mt 22, 37–40). I znowu: „Wszystko więc, co byście chcieli, żeby ludzie wam czynili dobrego, tak i wy im czyńcie. To bowiem jest Prawo i Prorocy” (Mt 7, 12).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "skrócone słowo",
+          "text": "Izajasz w przekładzie greckim mówi o „słowie skróconym”; Cyprian odnosi to do Chrystusa, Słowa Bożego, który ujął swoją naukę, także modlitwę, w krótkie słowa."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 29",
+      "content": "Bóg nauczył nas modlić się nie tylko słowami, ale i czynami. Sam często się modlił i zanosił prośby, a świadectwem własnego przykładu pokazywał, co my mamy czynić. Jest bowiem napisane: „On zaś usuwał się na pustkowia i modlił się” (Łk 5, 16), i znowu: „Wyszedł na górę, aby się modlić, i spędzał noc na modlitwie do Boga” (Łk 6, 12). Jeśli więc modlił się Ten, który był bez grzechu, o ileż bardziej muszą się modlić grzesznicy! A jeśli On przez całą noc nieustannie czuwał i modlił się w nieprzerwanych prośbach, o ileż bardziej my powinniśmy czuwać nocą, aby często się modlić!"
+    },
+    {
+      "title": "Rozdział 30",
+      "content": "Pan zaś modlił się i prosił nie za siebie – bo o cóż miałby prosić dla siebie Niewinny? – lecz za nasze przewinienia. Sam to oznajmia, gdy mówi do Piotra: „Oto szatan domagał się, aby was przesiać jak pszenicę. Ja zaś prosiłem za tobą, aby nie ustała twoja wiara” (Łk 22, 31–32). A potem modli się do Ojca za wszystkich, mówiąc: „Nie tylko za nimi proszę, ale i za tymi, którzy dzięki ich słowu uwierzą we Mnie, aby wszyscy byli jedno, jak Ty, Ojcze, we Mnie, a Ja w Tobie, aby i oni byli w Nas” (J 17, 20–21). Wielka jest dobroć, a zarazem miłość Boga dla naszego zbawienia: nie poprzestał na tym, że odkupił nas swoją krwią, ale jeszcze ponadto za nami prosił. Zobaczcie, czego pragnął, gdy prosił: abyśmy, jak Ojciec i Syn są jedno, tak i my trwali w tej samej jedności. Stąd też można zrozumieć, jak ciężko grzeszy ten, kto rozdziera jedność i pokój, skoro właśnie o nią prosił Pan, pragnąc oczywiście, aby Jego lud żył, bo wiedział, że niezgoda nie wejdzie do królestwa Bożego."
+    },
+    {
+      "title": "Rozdział 31",
+      "content": "Kiedy zaś stajemy do modlitwy, najmilsi bracia, powinniśmy czuwać i całym sercem przykładać się do modlitwy. Niech odejdzie wszelka myśl cielesna i światowa, a duch niech nie myśli o niczym innym, jak tylko o tym, o co się modli. Dlatego i kapłan przed modlitwą, poprzedzając ją wstępem, przygotowuje umysły braci, mówiąc: „W górę serca”[^1], aby lud, odpowiadając: „Wznosimy je do Pana”, został upomniany, że nie powinien myśleć o niczym innym niż o Panu. Niech serce zamknie się przed Przeciwnikiem, a otworzy się jedynie Bogu; niech w czasie modlitwy nie pozwoli, by wróg Boga do niego przystąpił. On bowiem często się wkrada, przenika do wnętrza i podstępnie zwodząc, odciąga nasze modlitwy od Boga, tak że co innego mamy w sercu, a co innego na ustach. Tymczasem modlić się do Pana z czystą intencją ma nie dźwięk głosu, lecz dusza i umysł. Jakaż to opieszałość dać się oderwać i pochwycić niedorzecznym i przyziemnym myślom, kiedy błagasz Pana, jakby było coś, o czym bardziej powinieneś myśleć niż o tym, że rozmawiasz z Bogiem! Jak możesz domagać się, aby Bóg cię wysłuchał, skoro sam siebie nie słuchasz? Chcesz, aby Pan pamiętał o tobie, gdy prosisz, choć sam o sobie nie pamiętasz? To znaczy zupełnie nie strzec się wroga; to znaczy, modląc się do Boga, obrażać majestat Boży niedbałą modlitwą; to znaczy czuwać oczami, a spać sercem – podczas gdy chrześcijanin, nawet gdy śpi oczami, powinien czuwać sercem. Tak jest napisane w Pieśni nad pieśniami, gdzie mówi Kościół: „Ja śpię, a serce moje czuwa” (Pnp 5, 2). Dlatego Apostoł troskliwie i przezornie napomina, mówiąc: „Trwajcie na modlitwie, czuwając na niej” (Kol 4, 2). Uczy w ten sposób i pokazuje, że mogą otrzymać od Boga to, o co proszą, ci, których Bóg widzi czuwających na modlitwie.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "„W górę serca”",
+          "text": "wezwanie, którym przewodniczący liturgii (u Cypriana „kapłan” to zwykle biskup) rozpoczynał modlitwę eucharystyczną; lud odpowiadał dosłownie „mamy je u Pana”. Cyprian jest jednym z najwcześniejszych świadków tego dialogu, zachowanego do dziś we Mszy przed prefacją."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 32",
+      "content": "Ci zaś, którzy się modlą, niech nie przychodzą do Boga z modlitwami bezowocnymi i gołymi. Prośba nic nie sprawi, gdy błaga Boga modlitwa jałowa. Skoro bowiem każde drzewo, które nie wydaje owocu, zostaje wycięte i wrzucone w ogień (por. Mt 3, 10), to z pewnością i słowo, które nie wydaje owocu, nie może zjednać sobie Boga, bo nie jest płodne żadnym dobrym czynem. Dlatego Pismo Boże poucza, mówiąc: „Dobra jest modlitwa z postem i jałmużną” (Tb 12, 8). Ten bowiem, kto w dniu sądu odda nagrodę za dobre czyny i jałmużny, już dziś łaskawie wysłuchuje tego, kto przychodzi na modlitwę z dobrymi czynami. Tak właśnie setnik Korneliusz, gdy się modlił, zasłużył na wysłuchanie. Dawał on ludowi wiele jałmużn i zawsze modlił się do Boga (por. Dz 10, 2). Gdy modlił się około godziny dziewiątej, stanął przy nim anioł, dając świadectwo o jego czynach i mówiąc: „Korneliuszu, twoje modlitwy i twoje jałmużny wzniosły się przed Boga, aby On o nich pamiętał” (Dz 10, 4)."
+    },
+    {
+      "title": "Rozdział 33",
+      "content": "Szybko wznoszą się do Boga modlitwy, które do Boga zanoszą zasługi naszych czynów. Tak też anioł Rafał stanął przy Tobiaszu[^1], który zawsze się modlił i zawsze czynił dobro, i powiedział: „Wyjawiać i wysławiać dzieła Boże to rzecz chwalebna. Kiedy bowiem modliłeś się ty i Sara, ja zaniosłem pamięć o waszej modlitwie przed oblicze chwały Boga. A gdy ty w prostocie serca grzebałeś umarłych i gdy nie zawahałeś się wstać i zostawić swojego posiłku, lecz poszedłeś i pochowałeś zmarłego, zostałem posłany, aby cię doświadczyć. I znowu posłał mnie Bóg, abym uleczył ciebie i Sarę, twoją synową. Jestem bowiem Rafał, jeden z siedmiu sprawiedliwych aniołów, którzy stoimy i przebywamy przed obliczem chwały Boga” (Tb 12, 11–15). Także przez Izajasza Pan napomina i poucza, potwierdzając to samo: „Rozwiąż – mówi – wszelki węzeł niesprawiedliwości, rozerwij duszące pętle umów wymuszonych przemocą; wypuść zgnębionych, aby zaznali wytchnienia, i podrzyj wszelki niesprawiedliwy zapis. Łam głodnemu swój chleb, a ubogich bez dachu nad głową wprowadź do swego domu. Jeśli zobaczysz nagiego, przyodziej go, i nie gardź domownikami ze swojego rodu. Wtedy wytryśnie twoje poranne światło, szybko wzejdą twoje szaty, przed tobą pójdzie sprawiedliwość, a chwała Boża cię otoczy. Wtedy zawołasz, a Bóg cię wysłucha; gdy jeszcze będziesz mówił, powie: «Oto jestem»” (Iz 58, 6–9). Zapowiada, że będzie przy nich, i mówi, że wysłucha i obroni tych, którzy rozwiązują w sercu węzły niesprawiedliwości i według Jego przykazań dają jałmużny domownikom Boga: skoro słuchają tego, co Bóg każe czynić, sami też zasługują na to, aby Bóg ich wysłuchał. Błogosławiony apostoł Paweł, gdy w ucisku i potrzebie wspomogli go bracia, powiedział, że spełniane dobre czyny są ofiarami dla Boga. „Jestem nasycony – mówi – otrzymawszy od Epafrodyta to, co od was przysłano: miłą woń, ofiarę przyjętą i miłą Bogu” (Flp 4, 18). Kto bowiem lituje się nad ubogim, pożycza Bogu (por. Prz 19, 17), a kto daje najmniejszym, daje Bogu (por. Mt 25, 40); taki człowiek w sposób duchowy składa Bogu ofiarę miłej woni.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "Tobiaszu",
+          "text": "chodzi o starszego Tobiasza, ojca, w Biblii Tysiąclecia nazywanego Tobitem; Sara była żoną jego syna."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 34",
+      "content": "Co do odprawiania modlitw, znajdujemy, że trzej młodzieńcy, mocni w wierze i zwycięscy w niewoli, wraz z Danielem zachowywali godzinę trzecią, szóstą i dziewiątą[^1] – oczywiście jako tajemniczy znak Trójcy[^2], która miała zostać objawiona w czasach ostatecznych. Pierwsza bowiem godzina, dochodząc do trzeciej, ukazuje pełną liczbę trójcy; podobnie czwarta, postępując do szóstej, wskazuje drugą trójcę; a gdy od siódmej dopełnia się dziewiąta, w trzech godzinach trzykrotnie policzonych zostaje odliczona doskonała trójca. Czciciele Boga, którzy już dawno w duchowy sposób wyznaczyli te odstępy godzin, służyli Mu w ustalonych i przepisanych porach modlitwy. Później zaś stało się jasne, że w tym, iż sprawiedliwi dawniej tak się modlili, kryły się tajemnice. O godzinie trzeciej bowiem zstąpił na uczniów Duch Święty, który wypełnił łaskę obietnicy Pana (por. Dz 2, 1–4. 15). Również Piotr, gdy o godzinie szóstej wszedł na dach domu, został pouczony znakiem, a zarazem głosem Boga, który go napominał, aby wszystkich dopuszczał do łaski zbawienia, choć przedtem wahał się, czy poganie mają zostać oczyszczeni (por. Dz 10, 9–16). A Pan, ukrzyżowany o godzinie szóstej, o dziewiątej obmył swoją krwią nasze grzechy i wtedy przez swoją mękę dopełnił zwycięstwa, aby mógł nas odkupić i ożywić (por. Mt 27, 45–50).",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "godzinę trzecią, szóstą i dziewiątą",
+          "text": "według starożytnej rachuby, liczącej godziny od wschodu słońca, około 9, 12 i 15 według dzisiejszego zegara."
+        },
+        {
+          "n": 2,
+          "lemma": "trójcy",
+          "text": "łacińskie *trinitas* oznacza zarówno Trójcę Świętą, jak i po prostu grupę trzech; Cyprian gra tym podwójnym sensem, widząc w trzech odstępach po trzy godziny zapowiedź tajemnicy Trójcy."
+        }
+      ]
+    },
+    {
+      "title": "Rozdział 35",
+      "content": "Ale dla nas, najmilsi bracia, oprócz godzin zachowywanych od dawna przybyło teraz i pór modlitwy, i tajemnic. Trzeba się bowiem modlić także rano, aby poranną modlitwą czcić zmartwychwstanie Pana. Niegdyś zapowiadał to Duch Święty w psalmach, mówiąc: „Królu mój i Boże mój, bo do Ciebie będę się modlił, Panie, rano, a Ty wysłuchasz mego głosu; rano stanę przed Tobą i będę Cię oglądał” (Ps 5, 3–4). I znowu przez proroka mówi Pan: „O świcie będą czuwać, zwróceni ku Mnie, i mówić: «Pójdźmy i wróćmy do Pana, Boga naszego»” (Oz 5, 15 – 6, 1). Również gdy zachodzi słońce i kończy się dzień, trzeba koniecznie znów się modlić. Ponieważ bowiem Chrystus jest prawdziwym słońcem i prawdziwym dniem, to kiedy przy zachodzie słońca i dnia tego świata modlimy się i prosimy, aby znowu przyszło na nas światło, prosimy o przyjście Chrystusa, który ma nam dać łaskę wiecznego światła. Że zaś Chrystus został nazwany dniem, oznajmia w psalmach Duch Święty: „Kamień – mówi – który odrzucili budujący, ten stał się głowicą węgła. Pan to sprawił i jest to cudowne w naszych oczach. Oto dzień, który Pan uczynił: radujmy się w nim i weselmy” (Ps 118, 22–24). A że nazwano Go słońcem, świadczy prorok Malachiasz, mówiąc: „Dla was zaś, którzy boicie się imienia Pana, wzejdzie słońce sprawiedliwości, a w jego skrzydłach jest uzdrowienie” (Ml 3, 20). Jeśli więc w Pismach Świętych Chrystus jest prawdziwym słońcem i prawdziwym dniem, to żadna godzina nie jest dla chrześcijan wyłączona z tego, by często, a nawet zawsze modlić się do Boga. My bowiem, którzy jesteśmy w Chrystusie, to jest w prawdziwym słońcu i dniu, mamy przez cały dzień trwać w prośbach i modlić się. A gdy według praw tego świata, w nieustannej przemianie, powraca znowu noc, nocne ciemności nie mogą modlącym się przynieść żadnej straty, bo dla synów światłości i w nocy jest dzień. Kiedyż bowiem jest bez światła ten, kto ma światło w sercu? Albo kiedy nie ma słońca i dnia ten, dla kogo słońcem i dniem jest Chrystus?"
+    },
+    {
+      "title": "Rozdział 36",
+      "content": "My zaś, którzy zawsze jesteśmy w Chrystusie, to jest w światłości, nie przestawajmy się modlić także nocą. Tak wdowa Anna[^1], prosząc bez przerwy i zawsze czuwając, wytrwale zabiegała o łaskę Boga, jak jest napisane w Ewangelii: „Nie odchodziła od świątyni, służąc Bogu w postach i modlitwach nocą i dniem” (Łk 2, 37). Mniejsza o pogan, którzy jeszcze nie zostali oświeceni, i o Żydów, którzy opuszczeni przez światło pozostali w ciemnościach. My, najmilsi bracia, którzy zawsze jesteśmy w światłości Pana, którzy pamiętamy i strzeżemy tego, czym zaczęliśmy być po przyjęciu łaski, uważajmy noc za dzień. Wierzmy, że zawsze chodzimy w światłości; nie dajmy się zatrzymać ciemnościom, z których uszliśmy. Niech w godzinach nocnych nie będzie żadnych strat w modlitwach ani żadnych leniwych i gnuśnych zaniedbań modlitwy. Odnowieni duchowo i odrodzeni dzięki łaskawości Boga, naśladujmy to, czym będziemy. Skoro w królestwie mamy mieć tylko dzień, bez przerywającej go nocy, czuwajmy nocą tak, jakbyśmy byli w świetle. Skoro tam mamy zawsze się modlić i dziękować Bogu, nie przestawajmy się modlić i dziękować także tutaj.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "wdowa Anna",
+          "text": "prorokini z Łk 2, 36–38, która w świątyni powitała Dzieciątko Jezus; to inna postać niż Anna, matka Samuela, przywołana na początku traktatu."
+        }
+      ]
+    }
+  ]
+}
