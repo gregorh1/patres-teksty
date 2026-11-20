@@ -41,7 +41,14 @@ jobs:
           curl -fsSLo "$RUNNER_TEMP/epubcheck.zip" https://github.com/w3c/epubcheck/releases/download/v5.4.0/epubcheck-5.4.0.zip
           echo "33350c61038e71dfb3d45a76aed04bf5481e6d5500cb780f6e98db8bbd15a28c  $RUNNER_TEMP/epubcheck.zip" | sha256sum -c -
           unzip -q "$RUNNER_TEMP/epubcheck.zip" -d "$RUNNER_TEMP"
-          ls wydanie/strona/epub/*.epub | xargs -P 4 -n 1 java -jar "$RUNNER_TEMP/epubcheck-5.4.0/epubcheck.jar" -e
+          export EPUBCHECK="$RUNNER_TEMP/epubcheck-5.4.0/epubcheck.jar" RAPORTY="$RUNNER_TEMP/epubcheck"
+          mkdir -p "$RAPORTY"
+          # Each EPUB gets a JSON report; raport_epubcheck.py decides the
+          # result and shows it in the run's summary and annotations.
+          find wydanie/strona/epub -name '*.epub' -print0 \
+            | xargs -0 -P 4 -n 1 sh -c 'n=$(basename "$1" .epub); java -jar "$EPUBCHECK" "$1" --json "$RAPORTY/$n.json" > "$RAPORTY/$n.log" 2>&1' sh \
+            || true
+          python3 narzedzia/raport_epubcheck.py "$RAPORTY" wydanie/strona/epub
 
       - name: Wydanie
         env:

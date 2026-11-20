@@ -216,6 +216,12 @@ class Epub(unittest.TestCase):
         ElementTree.fromstring(self.files['EPUB/toc.ncx'].encode('utf-8'))
 
     def test_links_reach_their_targets(self):
+        opf = ElementTree.fromstring(
+            self.files['EPUB/content.opf'].encode('utf-8'))
+        items = {i.get('id'): i.get('href')
+                 for i in opf.iterfind('.//opf:item', OPF)}
+        spine = {items[r.get('idref')]
+                 for r in opf.iterfind('.//opf:itemref', OPF)}
         ids = {}
         for name, root in self.pages.items():
             found = [e.get('id') for e in root.iter() if e.get('id')]
@@ -229,6 +235,9 @@ class Epub(unittest.TestCase):
                 path, _, fragment = href.partition('#')
                 target = path or name
                 self.assertIn(target, ids, href)
+                if path:
+                    # EPUBCheck RSC-011: only documents of the spine.
+                    self.assertIn(target, spine, f'{name}: {href}')
                 if fragment:
                     self.assertIn(fragment, ids[target], href)
 

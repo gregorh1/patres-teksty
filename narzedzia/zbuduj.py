@@ -769,13 +769,14 @@ def epub_files(entry: dict, text: dict, updated: str) -> list:
 
     body_start = next((names[i] for i, chapter in enumerate(chapters)
                        if not chapter.get('intro')), names[0])
+    # A link may lead only to a document of the spine (EPUBCheck RSC-011),
+    # and the spine leaves out nav.xhtml, so no landmark points to it.
     files.append(('EPUB/nav.xhtml', xhtml('Spis treści', (
         f'<nav epub:type="toc" id="toc"><h1>Spis treści</h1>'
         f'{nav_items(tree)}</nav>\n'
         '<nav epub:type="landmarks" id="landmarks" hidden="hidden">'
         '<h2>Punkty orientacyjne</h2><ol>'
         '<li><a epub:type="titlepage" href="tytul.xhtml">Strona tytułowa'
-        '</a></li><li><a epub:type="toc" href="nav.xhtml#toc">Spis treści'
         f'</a></li><li><a epub:type="bodymatter" href="{body_start}">Tekst'
         '</a></li></ol></nav>'))))
 
