@@ -29,7 +29,7 @@
    "sha256": "8e0b4d00c996f226c3a698aa2e6c7d273cc6273a767f228ed94dd753d0d38833",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/didache.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/didache.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/didache.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/didache.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/didache.html"
    }
@@ -60,7 +60,7 @@
    "sha256": "46c141f02137171971b081793a0dc6049370d2760329789f649e174a66a96a76",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/chryzostom-mysli.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/chryzostom-mysli.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/chryzostom-mysli.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/chryzostom-mysli.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/chryzostom-mysli.html"
    }
@@ -91,7 +91,7 @@
    "sha256": "fa25e4f27b55d1f4049d674c302a6c2eeb801d2d60ba6c5cdf0edc9cb0f0cd4a",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/list-do-diogneta.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/list-do-diogneta.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/list-do-diogneta.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/list-do-diogneta.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/list-do-diogneta.html"
    }
@@ -122,7 +122,7 @@
    "sha256": "0a9ee1ce27d995886361164f02bdbcf88d1a8412ee5aed0bc2fc5c002e8bf459",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/bogurodzica.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/bogurodzica.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/bogurodzica.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/bogurodzica.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/bogurodzica.html"
    }
@@ -153,7 +153,7 @@
    "sha256": "ee93a804c9a4292abcd9a3959d04b9b109dfaa30c6854482495ddbefaa3c3082",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/skarga-kazania-sejmowe.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/skarga-kazania-sejmowe.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/skarga-kazania-sejmowe.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/skarga-kazania-sejmowe.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/skarga-kazania-sejmowe.html"
    }
@@ -184,7 +184,7 @@
    "sha256": "44936fb11106f51f40afdda66a47a44372fd675e31e82caff1b297f592ea9147",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/justyn-pierwsza-apologia.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/justyn-pierwsza-apologia.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/justyn-pierwsza-apologia.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/justyn-pierwsza-apologia.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/justyn-pierwsza-apologia.html"
    }
@@ -215,7 +215,7 @@
    "sha256": "6dd42493026048970ca4b8e3bd65e9cd7c9573ba3630f4f291687b795694ec6d",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-zacheta-do-meczenstwa.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-zacheta-do-meczenstwa.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-zacheta-do-meczenstwa.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-zacheta-do-meczenstwa.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-zacheta-do-meczenstwa.html"
    }
@@ -246,7 +246,7 @@
    "sha256": "efd64f68c65b5b7e5b835a837b544303b8ba2434f48a2020f94da71e05c84668",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-o-modlitwie.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-o-modlitwie.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-o-modlitwie.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-o-modlitwie.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-o-modlitwie.html"
    }
@@ -277,7 +277,7 @@
    "sha256": "07bd61708c53ac2029032c6ec4180f7c1dbc69fff47e3b7db379162b47d97d9b",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-przeciw-celsusowi.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-przeciw-celsusowi.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-przeciw-celsusowi.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-przeciw-celsusowi.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-przeciw-celsusowi.html"
    }
@@ -308,7 +308,7 @@
    "sha256": "a68aca152f488558d8c439fff26a231e61f0641f043648d60e58093f171b3e6a",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/klemens-rzymski-list-do-koryntian.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/klemens-rzymski-list-do-koryntian.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/klemens-rzymski-list-do-koryntian.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/klemens-rzymski-list-do-koryntian.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/klemens-rzymski-list-do-koryntian.html"
    }
@@ -339,7 +339,7 @@
    "sha256": "be4b9ba9c49879cf05cd5cbe57a387c84c2505021df66dea43e9c8d53a878f2b",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/pseudo-klemens-ii-list-do-koryntian.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/pseudo-klemens-ii-list-do-koryntian.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/pseudo-klemens-ii-list-do-koryntian.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/pseudo-klemens-ii-list-do-koryntian.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/pseudo-klemens-ii-list-do-koryntian.html"
    }
@@ -370,7 +370,7 @@
    "sha256": "1e533570375b4add6528efe87a8d834abc8c60c006fc51c1ac74541b5d379d5b",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/kosciol-w-smyrnie-meczenstwo-polikarpa.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/kosciol-w-smyrnie-meczenstwo-polikarpa.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/kosciol-w-smyrnie-meczenstwo-polikarpa.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/kosciol-w-smyrnie-meczenstwo-polikarpa.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/kosciol-w-smyrnie-meczenstwo-polikarpa.html"
    }
@@ -401,7 +401,7 @@
    "sha256": "044f5e5c7dac1ac65fdf534ab40213ec9f6133ab77162a466fe18b4583a10860",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/pseudo-barnaba-list-barnaby.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/pseudo-barnaba-list-barnaby.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/pseudo-barnaba-list-barnaby.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/pseudo-barnaba-list-barnaby.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/pseudo-barnaba-list-barnaby.html"
    }
@@ -432,7 +432,7 @@
    "sha256": "1622092e0bf24ec58413e7013f259db53eaf5b79f8d2b808ab7ab6d895cca550",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ignacy-antiochenski-listy.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ignacy-antiochenski-listy.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ignacy-antiochenski-listy.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ignacy-antiochenski-listy.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ignacy-antiochenski-listy.html"
    }
@@ -463,7 +463,7 @@
    "sha256": "04f3e6e115aa26503d3ce0abdc50804ae18fb820361fc49291a77a767bb16af8",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/polikarp-list-do-filipian.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/polikarp-list-do-filipian.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/polikarp-list-do-filipian.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/polikarp-list-do-filipian.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/polikarp-list-do-filipian.html"
    }
@@ -494,7 +494,7 @@
    "sha256": "0aa497a8d155b225f329aec3cde58044bfd8e19d6e3b57e23ce1eb3b493da9c6",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-filokalia.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-filokalia.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-filokalia.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-filokalia.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-filokalia.html"
    }
@@ -525,7 +525,7 @@
    "sha256": "489d8b4f5d864cc7184d5ff8a6f450b014434462c283fc85a2cbb7d4b8fecef0",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-fragmenty-o-ewangeliach-mateusza-i-lukasza.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-fragmenty-o-ewangeliach-mateusza-i-lukasza.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-fragmenty-o-ewangeliach-mateusza-i-lukasza.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-fragmenty-o-ewangeliach-mateusza-i-lukasza.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-fragmenty-o-ewangeliach-mateusza-i-lukasza.html"
    }
@@ -556,7 +556,7 @@
    "sha256": "a009c34532a61a68acd37790be85119b64a7065fc6f57689e58ebe6eafc8d7ec",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-fragmenty-o-ewangelii-jana.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-fragmenty-o-ewangelii-jana.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-fragmenty-o-ewangelii-jana.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-fragmenty-o-ewangelii-jana.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-fragmenty-o-ewangelii-jana.html"
    }
@@ -587,7 +587,7 @@
    "sha256": "46f0d1d1a9c8da8ae5b47cff65b24468db07e82a5e45a385c0de122942e77807",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-fragmenty-o-ksiedze-hioba.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-fragmenty-o-ksiedze-hioba.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-fragmenty-o-ksiedze-hioba.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-fragmenty-o-ksiedze-hioba.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-fragmenty-o-ksiedze-hioba.html"
    }
@@ -618,7 +618,7 @@
    "sha256": "2599f88eea592eb1ad5221dd80a7407738084c19bd46f7508f441c4f02ea9eea",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-fragmenty-o-jeremiaszu-lamentacjach-i-samuelu.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-fragmenty-o-jeremiaszu-lamentacjach-i-samuelu.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-fragmenty-o-jeremiaszu-lamentacjach-i-samuelu.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-fragmenty-o-jeremiaszu-lamentacjach-i-samuelu.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-fragmenty-o-jeremiaszu-lamentacjach-i-samuelu.html"
    }
@@ -649,7 +649,7 @@
    "sha256": "538fba8d6d17763bacd6060c2dfad583b662fcd083e3a25c0117b9379c7de7bd",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ksiedze-samuela.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ksiedze-samuela.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ksiedze-samuela.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ksiedze-samuela.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ksiedze-samuela.html"
    }
@@ -680,7 +680,7 @@
    "sha256": "f75d2447224ea40cfdfcd10eb6e154928b5c74918938811c703f4bc7aed2b2f0",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ewangelii-lukasza.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ewangelii-lukasza.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ewangelii-lukasza.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ewangelii-lukasza.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ewangelii-lukasza.html"
    }
@@ -711,7 +711,7 @@
    "sha256": "c0f4f311e2ca17e291f6ba748b993305024729ea86222169501b402afc586d70",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ksiedze-ezechiela.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ksiedze-ezechiela.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ksiedze-ezechiela.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ksiedze-ezechiela.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ksiedze-ezechiela.html"
    }
@@ -742,7 +742,7 @@
    "sha256": "17000530f0bcb8ad579e2a04d1a5c06f0d19151b523e1a81c6453c92fcee0a2b",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ksiedze-jeremiasza.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ksiedze-jeremiasza.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ksiedze-jeremiasza.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ksiedze-jeremiasza.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ksiedze-jeremiasza.html"
    }
@@ -773,7 +773,7 @@
    "sha256": "da82fee00254d8b24737d79e1cc8fc028903e84bebf037a0bd4994bffb0825ea",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ksiedze-jeremiasza-lacinskie.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ksiedze-jeremiasza-lacinskie.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ksiedze-jeremiasza-lacinskie.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ksiedze-jeremiasza-lacinskie.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ksiedze-jeremiasza-lacinskie.html"
    }
@@ -804,7 +804,7 @@
    "sha256": "cd9edf0f3384719566a70c65b956781bed7354fcf12c4cf0be55a58dfc9982e4",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-komentarz-do-ewangelii-jana.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-komentarz-do-ewangelii-jana.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-komentarz-do-ewangelii-jana.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-komentarz-do-ewangelii-jana.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-komentarz-do-ewangelii-jana.html"
    }
@@ -835,7 +835,7 @@
    "sha256": "2b816147076b6c078c382fc37dedeefb1e1a1e2e106668aa98a88417bf56530d",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-komentarz-do-ewangelii-mateusza.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-komentarz-do-ewangelii-mateusza.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-komentarz-do-ewangelii-mateusza.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-komentarz-do-ewangelii-mateusza.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-komentarz-do-ewangelii-mateusza.html"
    }
@@ -866,7 +866,7 @@
    "sha256": "024ba6722e2dac80fa860f1a1f491b0cd84a56d163fdb1209ecdc48a1e490e44",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-komentarz-do-ewangelii-mateusza-seria-lacinska.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-komentarz-do-ewangelii-mateusza-seria-lacinska.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-komentarz-do-ewangelii-mateusza-seria-lacinska.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-komentarz-do-ewangelii-mateusza-seria-lacinska.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-komentarz-do-ewangelii-mateusza-seria-lacinska.html"
    }
@@ -897,7 +897,7 @@
    "sha256": "70ebe48baaef3abc3ea88cce8d93873872d05baec09f9468933d1ff748dab095",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-list-do-juliusza-afrykana.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-list-do-juliusza-afrykana.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-list-do-juliusza-afrykana.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-list-do-juliusza-afrykana.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-list-do-juliusza-afrykana.html"
    }
@@ -928,7 +928,7 @@
    "sha256": "2d0344c1cccbd0a879d86e566b4bebb13bc3320a6c23cbd245c246c6dc504727",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-fragmenty-o-przyslowiach-piesni-i-ezechielu.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-fragmenty-o-przyslowiach-piesni-i-ezechielu.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-fragmenty-o-przyslowiach-piesni-i-ezechielu.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-fragmenty-o-przyslowiach-piesni-i-ezechielu.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-fragmenty-o-przyslowiach-piesni-i-ezechielu.html"
    }
@@ -959,7 +959,7 @@
    "sha256": "88c494ea46246cd18ae5c8e9985070a1ee96437d626a0e0f4cfe1d92510b9305",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-wybor-objasnien-do-psalmow.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-wybor-objasnien-do-psalmow.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-wybor-objasnien-do-psalmow.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-wybor-objasnien-do-psalmow.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-wybor-objasnien-do-psalmow.html"
    }
@@ -990,7 +990,7 @@
    "sha256": "ead7a91cee0387a10ba2cd4b7abdc936a74805efe85b8bef3a7bbd45434cbde5",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-fragmenty-o-oktateuchu.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-fragmenty-o-oktateuchu.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-fragmenty-o-oktateuchu.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-fragmenty-o-oktateuchu.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-fragmenty-o-oktateuchu.html"
    }
@@ -1021,7 +1021,7 @@
    "sha256": "b3a4f7212f05c867e753bd7c621636c97d08edf89b6db9f461caee0f88f4e7a0",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-prologi-do-psalmow.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-prologi-do-psalmow.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-prologi-do-psalmow.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-prologi-do-psalmow.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-prologi-do-psalmow.html"
    }
@@ -1052,7 +1052,7 @@
    "sha256": "0680fd4157b720112ecfda5be6501a18f57a92de042bef81c12d4c1a54d73ab0",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/tertulian-de-oratione.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/tertulian-de-oratione.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/tertulian-de-oratione.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/tertulian-de-oratione.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/tertulian-de-oratione.html"
    }
@@ -1083,7 +1083,7 @@
    "sha256": "77168dddab1adf290f014297741a44e835cfb6227c63b6a667bc553fca09b691",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyprian-de-bono-patientiae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyprian-de-bono-patientiae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyprian-de-bono-patientiae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyprian-de-bono-patientiae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyprian-de-bono-patientiae.html"
    }
@@ -1114,7 +1114,7 @@
    "sha256": "8db34534d59dfcfc90806318c779fdba656152380a50cc278db183f22f9ff8bb",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyprian-de-dominica-oratione.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyprian-de-dominica-oratione.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyprian-de-dominica-oratione.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyprian-de-dominica-oratione.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyprian-de-dominica-oratione.html"
    }
@@ -1145,7 +1145,7 @@
    "sha256": "0e74863dfcb9d47752405e3927db7a8232b2d3b09cac387c88724b314f507cbd",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyprian-de-zelo-et-livore.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyprian-de-zelo-et-livore.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyprian-de-zelo-et-livore.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyprian-de-zelo-et-livore.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyprian-de-zelo-et-livore.html"
    }
@@ -1176,7 +1176,7 @@
    "sha256": "86ab7b6a3383015a3c944fbd65af929ee528c88464adf66e9c48e88ef1710145",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyprian-de-mortalitate.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyprian-de-mortalitate.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyprian-de-mortalitate.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyprian-de-mortalitate.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyprian-de-mortalitate.html"
    }
@@ -1207,7 +1207,7 @@
    "sha256": "134095baecbe17a643e778a43396f3f8e226f0d387712c31389d95fd0ff9ec67",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/sulpicjusz-sewer-epistulae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/sulpicjusz-sewer-epistulae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/sulpicjusz-sewer-epistulae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/sulpicjusz-sewer-epistulae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/sulpicjusz-sewer-epistulae.html"
    }
@@ -1238,7 +1238,7 @@
    "sha256": "6340a600bdef2e0cf2a870d1002e822f2055e6c87341dc0f1ce4d7ed19d9fefe",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-mysteriis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-mysteriis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-mysteriis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-mysteriis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-mysteriis.html"
    }
@@ -1269,7 +1269,7 @@
    "sha256": "4ab6840728f49e5f5a28cad6a66c3a6655946685c12d3be4d58003b9e46b8131",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-fuga-saeculi.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-fuga-saeculi.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-fuga-saeculi.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-fuga-saeculi.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-fuga-saeculi.html"
    }
@@ -1300,7 +1300,7 @@
    "sha256": "ede6567bd14fe66d349f5da960df03a4cb6f59d228333a681bb76841d66cb4cb",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/atanazy-o-wcieleniu-slowa.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/atanazy-o-wcieleniu-slowa.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/atanazy-o-wcieleniu-slowa.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/atanazy-o-wcieleniu-slowa.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/atanazy-o-wcieleniu-slowa.html"
    }
@@ -1331,7 +1331,7 @@
    "sha256": "4faebf10c65e43b32c3ab779a77d8b54be0efdd054c00ad2001398d225f9afe8",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-expositio-epistulae-ad-galatas.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-expositio-epistulae-ad-galatas.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-expositio-epistulae-ad-galatas.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-expositio-epistulae-ad-galatas.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-expositio-epistulae-ad-galatas.html"
    }
@@ -1362,7 +1362,7 @@
    "sha256": "890a82cc7242c7a31431bd3679c866baba2bb4899bfab9fa08cbe4b0010e38d4",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/euzebiusz-z-vercelli-epistulae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/euzebiusz-z-vercelli-epistulae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/euzebiusz-z-vercelli-epistulae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/euzebiusz-z-vercelli-epistulae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/euzebiusz-z-vercelli-epistulae.html"
    }
@@ -1393,7 +1393,7 @@
    "sha256": "05854c9ab1128f849836be454a453965fc2cfe80eb3d6e6a42149e7dccd1b3bc",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/nicetas-z-remezjany-de-psalmodiae-bono.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/nicetas-z-remezjany-de-psalmodiae-bono.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/nicetas-z-remezjany-de-psalmodiae-bono.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/nicetas-z-remezjany-de-psalmodiae-bono.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/nicetas-z-remezjany-de-psalmodiae-bono.html"
    }
@@ -1424,7 +1424,7 @@
    "sha256": "5e768fa053b48c2baa855e23031564fa53fd4418e74c999ecb99152b25414c4d",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/nicetas-z-remezjany-explanatio-symboli.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/nicetas-z-remezjany-explanatio-symboli.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/nicetas-z-remezjany-explanatio-symboli.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/nicetas-z-remezjany-explanatio-symboli.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/nicetas-z-remezjany-explanatio-symboli.html"
    }
@@ -1455,7 +1455,7 @@
    "sha256": "7f01b57adf9ef49148ffaa936b8c05e538672c311965032ba442db55c08f0b1c",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/pacjan-z-barcelony-de-baptismo.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/pacjan-z-barcelony-de-baptismo.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/pacjan-z-barcelony-de-baptismo.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/pacjan-z-barcelony-de-baptismo.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/pacjan-z-barcelony-de-baptismo.html"
    }
@@ -1486,7 +1486,7 @@
    "sha256": "976744533053314688f55ecc0d437f4416aed50328bff312196618f3d80673f0",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/faustus-z-riez-sermo-de-epiphania.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/faustus-z-riez-sermo-de-epiphania.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/faustus-z-riez-sermo-de-epiphania.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/faustus-z-riez-sermo-de-epiphania.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/faustus-z-riez-sermo-de-epiphania.html"
    }
@@ -1517,7 +1517,7 @@
    "sha256": "cd6e700bdf43f13b4d10dd6aff240fa3fd14175470cc6e3f6f143e558675987e",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/pseudo-ambrozy-kazanie-paschalne-35.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/pseudo-ambrozy-kazanie-paschalne-35.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/pseudo-ambrozy-kazanie-paschalne-35.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/pseudo-ambrozy-kazanie-paschalne-35.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/pseudo-ambrozy-kazanie-paschalne-35.html"
    }
@@ -1548,7 +1548,7 @@
    "sha256": "b0a99c25a56799266f550f35f23ef29fdd793a89c9a9831435ab1978fad06622",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/pseudo-augustyn-kazanie-128.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/pseudo-augustyn-kazanie-128.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/pseudo-augustyn-kazanie-128.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/pseudo-augustyn-kazanie-128.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/pseudo-augustyn-kazanie-128.html"
    }
@@ -1579,7 +1579,7 @@
    "sha256": "4278a809b8c7e97e8ce2300640d66867bb309c8407d619d77fae267f78f0efd5",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/pseudo-chryzostom-o-pocieszeniu-w-obliczu-smierci.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/pseudo-chryzostom-o-pocieszeniu-w-obliczu-smierci.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/pseudo-chryzostom-o-pocieszeniu-w-obliczu-smierci.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/pseudo-chryzostom-o-pocieszeniu-w-obliczu-smierci.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/pseudo-chryzostom-o-pocieszeniu-w-obliczu-smierci.html"
    }
@@ -1610,7 +1610,7 @@
    "sha256": "cd41ef499ecd5567e7ad061ebc9100c41ce5d00b9f88557d508ed6b68c3d0c45",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/sewerian-z-gabali-homilie.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/sewerian-z-gabali-homilie.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/sewerian-z-gabali-homilie.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/sewerian-z-gabali-homilie.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/sewerian-z-gabali-homilie.html"
    }
@@ -1641,7 +1641,7 @@
    "sha256": "b5318f1dcd4e56cc96de4e00c7c0061841d72259ebb977fdf24edb1e10b0669d",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-in-epistulam-iohannis-ad-parthos.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-in-epistulam-iohannis-ad-parthos.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-in-epistulam-iohannis-ad-parthos.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-in-epistulam-iohannis-ad-parthos.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-in-epistulam-iohannis-ad-parthos.html"
    }
@@ -1672,7 +1672,7 @@
    "sha256": "b4f6d972ae90c1294cffc7c4a59de4aa3f55edfd0c3655e95aafda7a92b67090",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-de-catechizandis-rudibus.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-de-catechizandis-rudibus.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-de-catechizandis-rudibus.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-de-catechizandis-rudibus.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-de-catechizandis-rudibus.html"
    }
@@ -1703,7 +1703,7 @@
    "sha256": "5b5da8e48d67ee56049b40e7d9151d8987ae0cd65b287976357ca7fbcfef8ddf",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hieronim-tractatus-in-psalmos.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hieronim-tractatus-in-psalmos.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hieronim-tractatus-in-psalmos.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hieronim-tractatus-in-psalmos.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hieronim-tractatus-in-psalmos.html"
    }
@@ -1734,7 +1734,7 @@
    "sha256": "877a88bcb332319558afa47362f8985765f5b60f064bf97b173e4fddfd0eb24d",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/kwodwultdeus-sermones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/kwodwultdeus-sermones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/kwodwultdeus-sermones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/kwodwultdeus-sermones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/kwodwultdeus-sermones.html"
    }
@@ -1765,7 +1765,7 @@
    "sha256": "a27ecf8acb5473b15dce11ec421a6d85d523ecaf35ed55600eb1298de730fb8f",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/leon-tractatus.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/leon-tractatus.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/leon-tractatus.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/leon-tractatus.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/leon-tractatus.html"
    }
@@ -1796,7 +1796,7 @@
    "sha256": "f5c2cfb5d6674ee1a6e3d5965ceb53ef04729c2d0d8ec97c3792cc3b6329eb0b",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/euzebiusz-aleksandryjski-kazania.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/euzebiusz-aleksandryjski-kazania.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/euzebiusz-aleksandryjski-kazania.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/euzebiusz-aleksandryjski-kazania.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/euzebiusz-aleksandryjski-kazania.html"
    }
@@ -1827,7 +1827,7 @@
    "sha256": "ceecd0b52860a4a07485a6b48648139164ec85f7cab64910ef1c687be4a96458",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/pseudo-augustyn-kazanie-225.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/pseudo-augustyn-kazanie-225.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/pseudo-augustyn-kazanie-225.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/pseudo-augustyn-kazanie-225.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/pseudo-augustyn-kazanie-225.html"
    }
@@ -1858,7 +1858,7 @@
    "sha256": "d5d4583d6eebc8cdc6e7dde7486044612f083fa0bf8d78cd0a3c14dba620d23d",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/pseudo-fulgencjusz-kazanie-8.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/pseudo-fulgencjusz-kazanie-8.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/pseudo-fulgencjusz-kazanie-8.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/pseudo-fulgencjusz-kazanie-8.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/pseudo-fulgencjusz-kazanie-8.html"
    }
@@ -1889,7 +1889,7 @@
    "sha256": "0afdd31dc6d107900d8c8d926d1a2d30fffad6470082170827de843ed7c9ff2c",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/fulgencjusz-z-ruspe-sermones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/fulgencjusz-z-ruspe-sermones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/fulgencjusz-z-ruspe-sermones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/fulgencjusz-z-ruspe-sermones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/fulgencjusz-z-ruspe-sermones.html"
    }
@@ -1920,7 +1920,7 @@
    "sha256": "6ab87f324e57df4fd44703de0b5c4ef005dc9895e92498986aba1a5dec246123",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/marcin-z-bragi-exhortatio-humilitatis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/marcin-z-bragi-exhortatio-humilitatis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/marcin-z-bragi-exhortatio-humilitatis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/marcin-z-bragi-exhortatio-humilitatis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/marcin-z-bragi-exhortatio-humilitatis.html"
    }
@@ -1951,7 +1951,7 @@
    "sha256": "a1cf3a2626aaef451a6652c4d9ef9b6a7c7cc19fefa68a3b5834e259255fe96c",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/kolumban-instructiones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/kolumban-instructiones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/kolumban-instructiones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/kolumban-instructiones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/kolumban-instructiones.html"
    }
@@ -1982,7 +1982,7 @@
    "sha256": "f74ae9aa64153dc63273acc29ccc28984b265cd894d17f3a58f0cf7845922918",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ksiedze-rodzaju.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ksiedze-rodzaju.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ksiedze-rodzaju.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ksiedze-rodzaju.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ksiedze-rodzaju.html"
    }
@@ -2013,7 +2013,7 @@
    "sha256": "93a2f1f803a3e50237403bb17520c907f822b7e8b096a1068093cd7b593b714c",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ksiedze-kaplanskiej.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ksiedze-kaplanskiej.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ksiedze-kaplanskiej.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ksiedze-kaplanskiej.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ksiedze-kaplanskiej.html"
    }
@@ -2044,7 +2044,7 @@
    "sha256": "4e9c6e63389f92a3c9018bb37b2d5b7742a72ac0b1325df5b4171c2e4800231c",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ksiedze-liczb.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ksiedze-liczb.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ksiedze-liczb.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ksiedze-liczb.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ksiedze-liczb.html"
    }
@@ -2075,7 +2075,7 @@
    "sha256": "1cdf63e87e006e2441430e1e230492bcc7cad0f210de10293b1903b645cf048d",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ksiedze-jozuego.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ksiedze-jozuego.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ksiedze-jozuego.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ksiedze-jozuego.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ksiedze-jozuego.html"
    }
@@ -2106,7 +2106,7 @@
    "sha256": "bfc29d745c6a5203b1ca23644db9290b27491dca586923c8aece225329f37a09",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozjaster-commentarius-in-epistulas-paulinas.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozjaster-commentarius-in-epistulas-paulinas.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozjaster-commentarius-in-epistulas-paulinas.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozjaster-commentarius-in-epistulas-paulinas.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozjaster-commentarius-in-epistulas-paulinas.html"
    }
@@ -2137,7 +2137,7 @@
    "sha256": "669df3aacbe4655323295c6e2156519a0a937f3177d56124c7af136f0bfe0d5b",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-apologia-prophetae-david.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-apologia-prophetae-david.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-apologia-prophetae-david.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-apologia-prophetae-david.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-apologia-prophetae-david.html"
    }
@@ -2168,7 +2168,7 @@
    "sha256": "780bcf1dcee78ed26b5312c264b35b692d05ee32da04ef69dd8e8dc512098112",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-cain-et-abel.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-cain-et-abel.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-cain-et-abel.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-cain-et-abel.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-cain-et-abel.html"
    }
@@ -2199,7 +2199,7 @@
    "sha256": "84695234605a02711ab72f697b59184f24c3b2c28a9e95350e7e7f445623768e",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-iacob-et-vita-beata.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-iacob-et-vita-beata.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-iacob-et-vita-beata.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-iacob-et-vita-beata.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-iacob-et-vita-beata.html"
    }
@@ -2230,7 +2230,7 @@
    "sha256": "457c8013a5ca5703f01f2653966bfa6d969e3d334595e25038838f0a8d08338e",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-interpellatione-iob-et-david.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-interpellatione-iob-et-david.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-interpellatione-iob-et-david.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-interpellatione-iob-et-david.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-interpellatione-iob-et-david.html"
    }
@@ -2261,7 +2261,7 @@
    "sha256": "e76858181649d596bee728be9c6f1597189302a3feef43df11c777e3fd5aa97c",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-ioseph.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-ioseph.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-ioseph.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-ioseph.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-ioseph.html"
    }
@@ -2292,7 +2292,7 @@
    "sha256": "6fc02822d7dadf4bce4c49d7396e7b51c27a163d52bc112300319b5225855fac",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-paradiso.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-paradiso.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-paradiso.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-paradiso.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-paradiso.html"
    }
@@ -2323,7 +2323,7 @@
    "sha256": "3c9250f294fca6a622a5d79c698be3e272fe35270f1f7b06e1f88d6eac668fda",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-patriarchis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-patriarchis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-patriarchis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-patriarchis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-patriarchis.html"
    }
@@ -2354,7 +2354,7 @@
    "sha256": "16a4c64e3d58e411c9ee65942b4d28490d4dfe30da9da5947896297b350ab137",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-sacramentis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-sacramentis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-sacramentis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-sacramentis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-sacramentis.html"
    }
@@ -2385,7 +2385,7 @@
    "sha256": "6658eaa934b91c1bf22f33552593e40e7c60ea062bd35d242445f311461bbc9b",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-virginibus.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-virginibus.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-virginibus.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-virginibus.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-virginibus.html"
    }
@@ -2416,7 +2416,7 @@
    "sha256": "1e32c54bce9416bcfbc017c667fdf1e5df1e70992ea9fc48f9b380482a7ca143",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-virginitate.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-virginitate.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-virginitate.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-virginitate.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-virginitate.html"
    }
@@ -2447,7 +2447,7 @@
    "sha256": "c773e1732b4f4cb8275dabb5ee429bda310d0e08080af0351fc3c269af7ffd72",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-expositio-psalmi-cxviii.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-expositio-psalmi-cxviii.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-expositio-psalmi-cxviii.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-expositio-psalmi-cxviii.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-expositio-psalmi-cxviii.html"
    }
@@ -2478,7 +2478,7 @@
    "sha256": "c3c0ed6aab890b63bdf66c911e40b667a1b90bd1447440639c5c02fd495f3b98",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-confessiones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-confessiones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-confessiones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-confessiones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-confessiones.html"
    }
@@ -2509,7 +2509,7 @@
    "sha256": "a8000133984e8cd0082fea481045796429a1941ba7c3eedc18d5d11d7923c865",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-contra-duas-epistulas-pelagianorum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-contra-duas-epistulas-pelagianorum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-contra-duas-epistulas-pelagianorum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-contra-duas-epistulas-pelagianorum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-contra-duas-epistulas-pelagianorum.html"
    }
@@ -2540,7 +2540,7 @@
    "sha256": "c947eb08a5402c9aa1496f03d85d1367c4daf2119e6ba5f95506f8f264d37c46",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-de-natura-et-gratia.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-de-natura-et-gratia.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-de-natura-et-gratia.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-de-natura-et-gratia.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-de-natura-et-gratia.html"
    }
@@ -2571,7 +2571,7 @@
    "sha256": "feaaabf0ce78bef000a05b6031970c51e231912f65f15051326e3f1b639b70a0",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-de-nuptiis-et-concupiscentia.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-de-nuptiis-et-concupiscentia.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-de-nuptiis-et-concupiscentia.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-de-nuptiis-et-concupiscentia.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-de-nuptiis-et-concupiscentia.html"
    }
@@ -2602,7 +2602,7 @@
    "sha256": "4d4e362e4c7b3a9f1f15644ef0cc5a77cdf0c9241b2dd29d3603c08cf53973f8",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-de-peccatorum-meritis-et-remissione.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-de-peccatorum-meritis-et-remissione.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-de-peccatorum-meritis-et-remissione.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-de-peccatorum-meritis-et-remissione.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-de-peccatorum-meritis-et-remissione.html"
    }
@@ -2633,7 +2633,7 @@
    "sha256": "5b906b6535d8f7f2f2520a5784b1b29feb12d2d723090f6ab2a20ec03f111d9e",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-de-praedestinatione-sanctorum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-de-praedestinatione-sanctorum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-de-praedestinatione-sanctorum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-de-praedestinatione-sanctorum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-de-praedestinatione-sanctorum.html"
    }
@@ -2664,7 +2664,7 @@
    "sha256": "533589ac5e0c7741789f9ca07a44e6ae53d919c8a55b47ebd309c82a028ddaf9",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-expositio-quarundam-propositionum-ex-epistula-ad-romanos.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-expositio-quarundam-propositionum-ex-epistula-ad-romanos.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-expositio-quarundam-propositionum-ex-epistula-ad-romanos.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-expositio-quarundam-propositionum-ex-epistula-ad-romanos.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-expositio-quarundam-propositionum-ex-epistula-ad-romanos.html"
    }
@@ -2695,7 +2695,7 @@
    "sha256": "0305ec97187a654867605a569bba41c6d2a62acff987033ccfe318211d5c8546",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-kazania-denisa.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-kazania-denisa.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-kazania-denisa.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-kazania-denisa.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-kazania-denisa.html"
    }
@@ -2726,7 +2726,7 @@
    "sha256": "0bc899321ab316d0e8d0854f83ca47a79124e0b0dff48044de82da10c1bca1ef",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/atanazy-przeciw-poganom.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/atanazy-przeciw-poganom.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/atanazy-przeciw-poganom.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/atanazy-przeciw-poganom.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/atanazy-przeciw-poganom.html"
    }
@@ -2757,7 +2757,7 @@
    "sha256": "04851a21e6c0ec33ebabafa0913ddecc12104051b4b2a4ed9e2e42c00548426f",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyprian-ad-fortunatum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyprian-ad-fortunatum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyprian-ad-fortunatum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyprian-ad-fortunatum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyprian-ad-fortunatum.html"
    }
@@ -2788,7 +2788,7 @@
    "sha256": "c7b0689b8e9d4b10c40eadab8974d6a4627db1762c38c76dcdb11ce3ad51a7bc",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyprian-de-ecclesiae-catholicae-unitate.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyprian-de-ecclesiae-catholicae-unitate.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyprian-de-ecclesiae-catholicae-unitate.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyprian-de-ecclesiae-catholicae-unitate.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyprian-de-ecclesiae-catholicae-unitate.html"
    }
@@ -2819,7 +2819,7 @@
    "sha256": "9df0e2c83273999f56fd180953f2fccc4f891720e6d08bfcfdf5e82e299369f6",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyprian-de-habitu-virginum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyprian-de-habitu-virginum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyprian-de-habitu-virginum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyprian-de-habitu-virginum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyprian-de-habitu-virginum.html"
    }
@@ -2850,7 +2850,7 @@
    "sha256": "a5efc1e8fcb84555bd8c7bed8a2cc2a68b906c3a58fe0f5db1c283102bd8473f",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyprian-de-lapsis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyprian-de-lapsis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyprian-de-lapsis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyprian-de-lapsis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyprian-de-lapsis.html"
    }
@@ -2881,7 +2881,7 @@
    "sha256": "10d19754cf2b5297fcbfc71ac5a7d7914934d8aa8f7a15c82782f866c84cbced",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyprian-de-opere-et-eleemosynis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyprian-de-opere-et-eleemosynis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyprian-de-opere-et-eleemosynis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyprian-de-opere-et-eleemosynis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyprian-de-opere-et-eleemosynis.html"
    }
@@ -2912,7 +2912,7 @@
    "sha256": "996c3333e138a587b4abd85798afae9503d5ee27025f6c18d28c847b0e9ab1df",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyprian-epistulae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyprian-epistulae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyprian-epistulae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyprian-epistulae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyprian-epistulae.html"
    }
@@ -2943,7 +2943,7 @@
    "sha256": "670d5cf924b00bb9f30084227ba1e8a5c82f53905a587e960709894e27786b89",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/fulgencjusz-z-ruspe-ad-monimum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/fulgencjusz-z-ruspe-ad-monimum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/fulgencjusz-z-ruspe-ad-monimum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/fulgencjusz-z-ruspe-ad-monimum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/fulgencjusz-z-ruspe-ad-monimum.html"
    }
@@ -2974,7 +2974,7 @@
    "sha256": "072b545a790b404a97eebd5a2b907e0a0dec67d8b5ef172e1940973fdfb51d43",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/fulgencjusz-z-ruspe-contra-fabianum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/fulgencjusz-z-ruspe-contra-fabianum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/fulgencjusz-z-ruspe-contra-fabianum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/fulgencjusz-z-ruspe-contra-fabianum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/fulgencjusz-z-ruspe-contra-fabianum.html"
    }
@@ -3005,7 +3005,7 @@
    "sha256": "13d8771efea42d16ee6f1375dca12dfc17561fb1f8dd76793571dd6eea56cc01",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/fulgencjusz-z-ruspe-de-fide-ad-petrum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/fulgencjusz-z-ruspe-de-fide-ad-petrum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/fulgencjusz-z-ruspe-de-fide-ad-petrum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/fulgencjusz-z-ruspe-de-fide-ad-petrum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/fulgencjusz-z-ruspe-de-fide-ad-petrum.html"
    }
@@ -3036,7 +3036,7 @@
    "sha256": "ae9a71cc366c6732c984fa76f9526539ea8c63bf3a5fa81fe29393d515e87731",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/fulgencjusz-z-ruspe-de-remissione-peccatorum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/fulgencjusz-z-ruspe-de-remissione-peccatorum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/fulgencjusz-z-ruspe-de-remissione-peccatorum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/fulgencjusz-z-ruspe-de-remissione-peccatorum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/fulgencjusz-z-ruspe-de-remissione-peccatorum.html"
    }
@@ -3067,7 +3067,7 @@
    "sha256": "0aba1f370e62e1b271f0bda0dd26090d1e6ba4f3460e9793975b01a3e7dae88d",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/fulgencjusz-z-ruspe-epistulae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/fulgencjusz-z-ruspe-epistulae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/fulgencjusz-z-ruspe-epistulae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/fulgencjusz-z-ruspe-epistulae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/fulgencjusz-z-ruspe-epistulae.html"
    }
@@ -3098,7 +3098,7 @@
    "sha256": "632f353a700fc3c8708012f173997ce12a16ec6cb9a535b12277df72677277f6",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilia-o-1-ksiedze-samuela-lacinska.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilia-o-1-ksiedze-samuela-lacinska.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilia-o-1-ksiedze-samuela-lacinska.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilia-o-1-ksiedze-samuela-lacinska.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilia-o-1-ksiedze-samuela-lacinska.html"
    }
@@ -3129,7 +3129,7 @@
    "sha256": "a1e9576cd341c7604b5411eff19f1f81a97c78f74164396ff01963babc63f582",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ksiedze-izajasza.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ksiedze-izajasza.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ksiedze-izajasza.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ksiedze-izajasza.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ksiedze-izajasza.html"
    }
@@ -3160,7 +3160,7 @@
    "sha256": "7f66f3e515cb8dd15a35aa0ae498f3c2f7ab5e6d799e577a34368a135dc70a35",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ksiedze-sedziow.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ksiedze-sedziow.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ksiedze-sedziow.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ksiedze-sedziow.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ksiedze-sedziow.html"
    }
@@ -3191,7 +3191,7 @@
    "sha256": "7ba14a5a9f608b486e92c84bf97a44e7da671d93534150ff1e063851f163d582",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-ksiedze-wyjscia.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-ksiedze-wyjscia.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-ksiedze-wyjscia.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-ksiedze-wyjscia.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-ksiedze-wyjscia.html"
    }
@@ -3222,7 +3222,7 @@
    "sha256": "4c40aef60463705c32d22eb67c72ea2c5b262df620af2b1c03315b0f6cfa8e66",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-komentarz-do-piesni-nad-piesniami.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-komentarz-do-piesni-nad-piesniami.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-komentarz-do-piesni-nad-piesniami.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-komentarz-do-piesni-nad-piesniami.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-komentarz-do-piesni-nad-piesniami.html"
    }
@@ -3253,7 +3253,7 @@
    "sha256": "7a76061dd3b83381113c20ed45793855211da0df035864f42d77570556cf1f68",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hieronim-commentarius-in-ioelem.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hieronim-commentarius-in-ioelem.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hieronim-commentarius-in-ioelem.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hieronim-commentarius-in-ioelem.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hieronim-commentarius-in-ioelem.html"
    }
@@ -3284,7 +3284,7 @@
    "sha256": "6128e8b92288776992a02edc352b211b4a8a425eed63138ea831ebe3ec89d4ed",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/klemens-aleksandryjski-ktory-bogacz-moze-byc-zbawiony.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/klemens-aleksandryjski-ktory-bogacz-moze-byc-zbawiony.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/klemens-aleksandryjski-ktory-bogacz-moze-byc-zbawiony.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/klemens-aleksandryjski-ktory-bogacz-moze-byc-zbawiony.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/klemens-aleksandryjski-ktory-bogacz-moze-byc-zbawiony.html"
    }
@@ -3315,7 +3315,7 @@
    "sha256": "74378d5a18cd3c8bb4c4ab8b669db207619b41542777a6df52691d6ed4eb9c92",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/klemens-aleksandryjski-zacheta-do-grekow.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/klemens-aleksandryjski-zacheta-do-grekow.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/klemens-aleksandryjski-zacheta-do-grekow.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/klemens-aleksandryjski-zacheta-do-grekow.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/klemens-aleksandryjski-zacheta-do-grekow.html"
    }
@@ -3346,7 +3346,7 @@
    "sha256": "94df4835c4b136193c0d4bf7df8cdfe2f532bc2bd5ac2765af3735d94c50d9d3",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hipolit-odparcie-wszelkich-herezji.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hipolit-odparcie-wszelkich-herezji.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hipolit-odparcie-wszelkich-herezji.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hipolit-odparcie-wszelkich-herezji.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hipolit-odparcie-wszelkich-herezji.html"
    }
@@ -3377,7 +3377,7 @@
    "sha256": "08d38f2f5be9f5aea9c907ab505d53b3b47bbcc68c3255d3a6f8f9707270f073",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hilary-tractatus-super-psalmos.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hilary-tractatus-super-psalmos.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hilary-tractatus-super-psalmos.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hilary-tractatus-super-psalmos.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hilary-tractatus-super-psalmos.html"
    }
@@ -3408,7 +3408,7 @@
    "sha256": "78c571f0a0ea1962b5f6771fb95e7ccf6416959a9522e728aa38f37ba1f53ea8",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/faustyn-de-trinitate.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/faustyn-de-trinitate.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/faustyn-de-trinitate.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/faustyn-de-trinitate.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/faustyn-de-trinitate.html"
    }
@@ -3439,7 +3439,7 @@
    "sha256": "a88bfe9b1eeb790782c83b9e96218d7dd069106416f2b3a370842e945eb5311a",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/zenon-z-werony-tractatus.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/zenon-z-werony-tractatus.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/zenon-z-werony-tractatus.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/zenon-z-werony-tractatus.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/zenon-z-werony-tractatus.html"
    }
@@ -3470,7 +3470,7 @@
    "sha256": "ac9223eb6f7f7515e9f2bc90536581c26933740912af8e1591424d215bf46203",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/gaudencjusz-z-brescii-tractatus.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/gaudencjusz-z-brescii-tractatus.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/gaudencjusz-z-brescii-tractatus.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/gaudencjusz-z-brescii-tractatus.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/gaudencjusz-z-brescii-tractatus.html"
    }
@@ -3501,7 +3501,7 @@
    "sha256": "b3d134c5e4466227b7928e59402f579cccd26b279e672d37dfaaeaca94ab9d6f",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/chromacjusz-z-akwilei-tractatus-in-matthaeum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/chromacjusz-z-akwilei-tractatus-in-matthaeum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/chromacjusz-z-akwilei-tractatus-in-matthaeum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/chromacjusz-z-akwilei-tractatus-in-matthaeum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/chromacjusz-z-akwilei-tractatus-in-matthaeum.html"
    }
@@ -3532,7 +3532,7 @@
    "sha256": "c9ffa378a2b433bca5ffe9cf150b5a6b15ab806fbee3e775363aa8072e4a449f",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/walerian-z-cimiez-homiliae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/walerian-z-cimiez-homiliae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/walerian-z-cimiez-homiliae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/walerian-z-cimiez-homiliae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/walerian-z-cimiez-homiliae.html"
    }
@@ -3563,7 +3563,7 @@
    "sha256": "604ba1913984ebe9dfd9e8af6bddb56bf3f32f51ba8278da7798686c221cd29e",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/piotr-chryzolog-sermones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/piotr-chryzolog-sermones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/piotr-chryzolog-sermones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/piotr-chryzolog-sermones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/piotr-chryzolog-sermones.html"
    }
@@ -3594,7 +3594,7 @@
    "sha256": "3f785074d973eaf9501a4b3830b71c434311f1c9bbfb0d8c83e40646c936a920",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cezary-z-arles-sermones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cezary-z-arles-sermones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cezary-z-arles-sermones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cezary-z-arles-sermones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cezary-z-arles-sermones.html"
    }
@@ -3625,7 +3625,7 @@
    "sha256": "b16a7dff552625600807adeb3c425854873c69cc0acdc4135ad99d1c74fc04a5",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/grzegorz-dialogi.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/grzegorz-dialogi.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/grzegorz-dialogi.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/grzegorz-dialogi.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/grzegorz-dialogi.html"
    }
@@ -3656,7 +3656,7 @@
    "sha256": "c7ef4fd29dbdeca0998c2a7c519287778b886ed66c126f53420c0582be3fa090",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/grzegorz-homiliae-in-evangelia.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/grzegorz-homiliae-in-evangelia.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/grzegorz-homiliae-in-evangelia.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/grzegorz-homiliae-in-evangelia.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/grzegorz-homiliae-in-evangelia.html"
    }
@@ -3687,7 +3687,7 @@
    "sha256": "a413720bedee670b87c5a29f7021019e680ffecbc61f7dee39d88cda52cdfd40",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/jan-kasjan-collationes.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/jan-kasjan-collationes.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/jan-kasjan-collationes.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/jan-kasjan-collationes.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/jan-kasjan-collationes.html"
    }
@@ -3718,7 +3718,7 @@
    "sha256": "6e6088b05938019fc06a794c317e8fa94fe1bd764d1baedc6b03b2cef27746cc",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/jan-kasjan-de-institutis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/jan-kasjan-de-institutis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/jan-kasjan-de-institutis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/jan-kasjan-de-institutis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/jan-kasjan-de-institutis.html"
    }
@@ -3749,7 +3749,7 @@
    "sha256": "5b17db7f20713419029caf7a41c641c417cc30dbb434587c0ee9206a019c5ede",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/prosper-z-akwitanii-de-vocatione-omnium-gentium.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/prosper-z-akwitanii-de-vocatione-omnium-gentium.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/prosper-z-akwitanii-de-vocatione-omnium-gentium.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/prosper-z-akwitanii-de-vocatione-omnium-gentium.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/prosper-z-akwitanii-de-vocatione-omnium-gentium.html"
    }
@@ -3780,7 +3780,7 @@
    "sha256": "7139bd78113f6425146308919ac9d2180b46ceedccc47b617015f7b16659c580",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/wincenty-z-lerynu-commonitorium.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/wincenty-z-lerynu-commonitorium.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/wincenty-z-lerynu-commonitorium.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/wincenty-z-lerynu-commonitorium.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/wincenty-z-lerynu-commonitorium.html"
    }
@@ -3811,7 +3811,7 @@
    "sha256": "c4cd4229406253a807c6362c6cf7bf44b744a21a44e1d37a113b5b785cfd4bae",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/bernard-z-clairvaux-in-laudibus-virginis-matris.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/bernard-z-clairvaux-in-laudibus-virginis-matris.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/bernard-z-clairvaux-in-laudibus-virginis-matris.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/bernard-z-clairvaux-in-laudibus-virginis-matris.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/bernard-z-clairvaux-in-laudibus-virginis-matris.html"
    }
@@ -3842,7 +3842,7 @@
    "sha256": "5bbd1a0cec35bfaa3a38f6e182e6e001b63d959702f432a3617cdcbada6698a6",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/elred-de-institutione-inclusarum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/elred-de-institutione-inclusarum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/elred-de-institutione-inclusarum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/elred-de-institutione-inclusarum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/elred-de-institutione-inclusarum.html"
    }
@@ -3873,7 +3873,7 @@
    "sha256": "1502f19961c42a1aa35ddab1bec720eb3c85691df54709e86a0258b9734dce82",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/guigo-ii-kartuz-scala-claustralium.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/guigo-ii-kartuz-scala-claustralium.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/guigo-ii-kartuz-scala-claustralium.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/guigo-ii-kartuz-scala-claustralium.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/guigo-ii-kartuz-scala-claustralium.html"
    }
@@ -3904,7 +3904,7 @@
    "sha256": "00178c111dd84e858f5d4e19dbbda3ebaf317873368066f1d4ccd58d1e4c5fd1",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/patryk-confessio.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/patryk-confessio.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/patryk-confessio.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/patryk-confessio.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/patryk-confessio.html"
    }
@@ -3935,7 +3935,7 @@
    "sha256": "d75ab825d812c925ece3c8e33f9048a308de47b09243f3a4aa2207996906c758",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/passio-perpetuae-et-felicitatis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/passio-perpetuae-et-felicitatis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/passio-perpetuae-et-felicitatis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/passio-perpetuae-et-felicitatis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/passio-perpetuae-et-felicitatis.html"
    }
@@ -3966,7 +3966,7 @@
    "sha256": "8013b78dbcef8879414203be2de4241cbd4114182754b43f8c6066706af4658a",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-o-zasadach.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-o-zasadach.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-o-zasadach.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-o-zasadach.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-o-zasadach.html"
    }
@@ -3997,7 +3997,7 @@
    "sha256": "93aa9b1d9c7596805f4295b76cbc8ef0e7c5d02d1aa14e4e09c2fa4ee7f556e2",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-explanatio-psalmorum-xii.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-explanatio-psalmorum-xii.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-explanatio-psalmorum-xii.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-explanatio-psalmorum-xii.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-explanatio-psalmorum-xii.html"
    }
@@ -4028,7 +4028,7 @@
    "sha256": "03af568b012a21a4fa5fc76fe6196545efa6668d223f2f378c478649380eb28a",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hilary-tractatus-mysteriorum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hilary-tractatus-mysteriorum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hilary-tractatus-mysteriorum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hilary-tractatus-mysteriorum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hilary-tractatus-mysteriorum.html"
    }
@@ -4059,7 +4059,7 @@
    "sha256": "7ef51c67b2b8528e95d25e89ed9697698526725e8198c1c132ffff4ad6ce74ee",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/maksym-z-turynu-sermones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/maksym-z-turynu-sermones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/maksym-z-turynu-sermones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/maksym-z-turynu-sermones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/maksym-z-turynu-sermones.html"
    }
@@ -4090,7 +4090,7 @@
    "sha256": "2875d793fe34ab42e65ad1a594ed48ed027e4ecdda2cc62f4ba5c2a6040bbf60",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyryl-aleksandryjski-glafyra.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyryl-aleksandryjski-glafyra.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyryl-aleksandryjski-glafyra.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyryl-aleksandryjski-glafyra.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyryl-aleksandryjski-glafyra.html"
    }
@@ -4121,7 +4121,7 @@
    "sha256": "ba4a9bf3760ed64b06edc28851900d70c29b28a5ee5fd2058adb3297c2be29d6",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-sermones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-sermones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-sermones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-sermones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-sermones.html"
    }
@@ -4152,7 +4152,7 @@
    "sha256": "ad8666bc8cb44d6f35a714656215b94a1e2899c1285b80099235bcbc8e15e851",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-tractatus-in-iohannis-evangelium.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-tractatus-in-iohannis-evangelium.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-tractatus-in-iohannis-evangelium.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-tractatus-in-iohannis-evangelium.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-tractatus-in-iohannis-evangelium.html"
    }
@@ -4183,7 +4183,7 @@
    "sha256": "2046b787afe1019f3dfe735dc26f59b6c2e4e934efa01593ddd906db8376b27b",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-enarrationes-in-psalmos.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-enarrationes-in-psalmos.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-enarrationes-in-psalmos.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-enarrationes-in-psalmos.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-enarrationes-in-psalmos.html"
    }
@@ -4214,7 +4214,7 @@
    "sha256": "f80644c1cf87a401308172455008a2d5c2b69b39763915b5cd702ebc87834822",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-epistulae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-epistulae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-epistulae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-epistulae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-epistulae.html"
    }
@@ -4245,7 +4245,7 @@
    "sha256": "8007cf3bede4134bd6fcbf46948ea976daac3deb34ab29639890e23641210265",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-de-civitate-dei.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-de-civitate-dei.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-de-civitate-dei.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-de-civitate-dei.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-de-civitate-dei.html"
    }
@@ -4276,7 +4276,7 @@
    "sha256": "ff7809afb721bd9444c8f5e43fc9f06efd54e068eec68738d77d795a990dffa1",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-de-sermone-domini-in-monte.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-de-sermone-domini-in-monte.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-de-sermone-domini-in-monte.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-de-sermone-domini-in-monte.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-de-sermone-domini-in-monte.html"
    }
@@ -4307,7 +4307,7 @@
    "sha256": "4e51b3aa88528f9882a6a0c07ae9ed4e13f2c832986dfac72bf32d32086635d1",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-contra-faustum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-contra-faustum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-contra-faustum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-contra-faustum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-contra-faustum.html"
    }
@@ -4338,7 +4338,7 @@
    "sha256": "b7a7ce457d6f33872541f52e00456284fcab4c632f0337ceeef815be82de4fea",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/augustyn-sermones-dodatek.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/augustyn-sermones-dodatek.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/augustyn-sermones-dodatek.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/augustyn-sermones-dodatek.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/augustyn-sermones-dodatek.html"
    }
@@ -4369,7 +4369,7 @@
    "sha256": "cfb6351bd7c9b7d8faf89a0c73732865834fe62901531db60a728298dd36d28d",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/leon-epistulae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/leon-epistulae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/leon-epistulae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/leon-epistulae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/leon-epistulae.html"
    }
@@ -4400,7 +4400,7 @@
    "sha256": "a145f7f386f6698999a82697ecfff91a3a3c60bef9a8d7a52f9465684e6eb574",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-expositio-evangelii-secundum-lucam.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-expositio-evangelii-secundum-lucam.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-expositio-evangelii-secundum-lucam.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-expositio-evangelii-secundum-lucam.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-expositio-evangelii-secundum-lucam.html"
    }
@@ -4431,7 +4431,7 @@
    "sha256": "29a16035908aae77e48414291e04a6e36d4b75818c0a6dc9006ec97899bd8bd1",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-excessu-fratris-satyri.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-excessu-fratris-satyri.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-excessu-fratris-satyri.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-excessu-fratris-satyri.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-excessu-fratris-satyri.html"
    }
@@ -4462,7 +4462,7 @@
    "sha256": "c69ecbe621273f90ddd3a23aa4b68d685f7a9cd0214d008de158615076fcb9b0",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-spiritu-sancto.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-spiritu-sancto.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-spiritu-sancto.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-spiritu-sancto.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-spiritu-sancto.html"
    }
@@ -4493,7 +4493,7 @@
    "sha256": "13eab558d3193f45c66cc53d55b334b497661d3cd7f6cf8567e179fa0ece68f1",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-epistulae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-epistulae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-epistulae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-epistulae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-epistulae.html"
    }
@@ -4524,7 +4524,7 @@
    "sha256": "1cce27e1759af8bddb5f3dfd4dea54bba5b7322256fefa708924d50237042b0b",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-de-bono-mortis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ambrozy-de-bono-mortis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ambrozy-de-bono-mortis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ambrozy-de-bono-mortis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ambrozy-de-bono-mortis.html"
    }
@@ -4555,7 +4555,7 @@
    "sha256": "bc681845a00afb1f29180947b66cdf0fdfe558b321408ff627d519930bf7dfb2",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hilary-de-trinitate.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hilary-de-trinitate.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hilary-de-trinitate.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hilary-de-trinitate.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hilary-de-trinitate.html"
    }
@@ -4586,7 +4586,7 @@
    "sha256": "aaf3256920905780e288198dac62b6f16296da9e0bd8455d8069f7746e1d8ab0",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hilary-commentarius-in-matthaeum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hilary-commentarius-in-matthaeum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hilary-commentarius-in-matthaeum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hilary-commentarius-in-matthaeum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hilary-commentarius-in-matthaeum.html"
    }
@@ -4617,7 +4617,7 @@
    "sha256": "9ec63f2a961b87b90619995871cadb84c7ef7e5969d243c6918b7d5d002049c8",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hieronim-commentarius-in-ecclesiasten.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hieronim-commentarius-in-ecclesiasten.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hieronim-commentarius-in-ecclesiasten.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hieronim-commentarius-in-ecclesiasten.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hieronim-commentarius-in-ecclesiasten.html"
    }
@@ -4648,7 +4648,7 @@
    "sha256": "55fc73df9f0b42b32cc0586eb6af214022da18ed759b362d63b43bd641e01d93",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hieronim-commentarii-in-hiezechielem.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hieronim-commentarii-in-hiezechielem.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hieronim-commentarii-in-hiezechielem.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hieronim-commentarii-in-hiezechielem.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hieronim-commentarii-in-hiezechielem.html"
    }
@@ -4679,7 +4679,7 @@
    "sha256": "bda3c484e13e4f6ef49018af89396b20eca15b87bf759e136ed416bd39197a3e",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hieronim-commentarii-in-epistulam-ad-galatas.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hieronim-commentarii-in-epistulam-ad-galatas.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hieronim-commentarii-in-epistulam-ad-galatas.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hieronim-commentarii-in-epistulam-ad-galatas.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hieronim-commentarii-in-epistulam-ad-galatas.html"
    }
@@ -4710,7 +4710,7 @@
    "sha256": "20dcaeb64157f4dd8c63647c5df3a97937a705239a5a0c448e0229980c6b3441",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hieronim-commentarii-in-hieremiam.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hieronim-commentarii-in-hieremiam.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hieronim-commentarii-in-hieremiam.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hieronim-commentarii-in-hieremiam.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hieronim-commentarii-in-hieremiam.html"
    }
@@ -4741,7 +4741,7 @@
    "sha256": "7d376ab171fcc7556ec2d82416f5accca761254c104eecf1e3f309bad893e601",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/hieronim-commentarii-in-isaiam.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/hieronim-commentarii-in-isaiam.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/hieronim-commentarii-in-isaiam.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/hieronim-commentarii-in-isaiam.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/hieronim-commentarii-in-isaiam.html"
    }
@@ -4772,7 +4772,7 @@
    "sha256": "f779991b007867082fa5b3d94271537b969caaaa2732a0e3d572aab410bac988",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/tertulian-de-praescriptione-haereticorum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/tertulian-de-praescriptione-haereticorum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/tertulian-de-praescriptione-haereticorum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/tertulian-de-praescriptione-haereticorum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/tertulian-de-praescriptione-haereticorum.html"
    }
@@ -4803,7 +4803,7 @@
    "sha256": "eb03c5dc12b68847a07738ded589fc4d30bf01a964d87bef661933d1cce1d8d9",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/tertulian-de-paenitentia.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/tertulian-de-paenitentia.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/tertulian-de-paenitentia.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/tertulian-de-paenitentia.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/tertulian-de-paenitentia.html"
    }
@@ -4834,7 +4834,7 @@
    "sha256": "2fbde22dd4e90c0fd55cf8a2b3a7b1fac762ccc5889ac4e60bf536cfdfe4f181",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-komentarz-do-listu-do-rzymian.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-komentarz-do-listu-do-rzymian.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-komentarz-do-listu-do-rzymian.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-komentarz-do-listu-do-rzymian.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-komentarz-do-listu-do-rzymian.html"
    }
@@ -4865,7 +4865,7 @@
    "sha256": "3e2cf69f03008b8ccec8c6f2ac47509e1f762a59c0e3af73f8cea8e19933cb1a",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/orygenes-homilie-o-psalmach-36-38.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/orygenes-homilie-o-psalmach-36-38.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/orygenes-homilie-o-psalmach-36-38.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/orygenes-homilie-o-psalmach-36-38.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/orygenes-homilie-o-psalmach-36-38.html"
    }
@@ -4896,7 +4896,7 @@
    "sha256": "557f68a42f14e370cd139831a75b0ab752bbe3ef630318ce49222b13a5477bb6",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/ireneusz-z-lyonu-przeciw-herezjom.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/ireneusz-z-lyonu-przeciw-herezjom.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/ireneusz-z-lyonu-przeciw-herezjom.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/ireneusz-z-lyonu-przeciw-herezjom.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/ireneusz-z-lyonu-przeciw-herezjom.html"
    }
@@ -4927,7 +4927,7 @@
    "sha256": "03656fd1da8be382556e05711fb36f1ae75cd6db79fb2d6f0186374d4049dc05",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/teofil-z-antiochii-do-autolika.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/teofil-z-antiochii-do-autolika.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/teofil-z-antiochii-do-autolika.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/teofil-z-antiochii-do-autolika.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/teofil-z-antiochii-do-autolika.html"
    }
@@ -4958,7 +4958,7 @@
    "sha256": "cc7a7c50f86c0acd340d943eaf92518aca56ee3e76334d3f41d84b8f72e98aee",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/klemens-aleksandryjski-wychowawca.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/klemens-aleksandryjski-wychowawca.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/klemens-aleksandryjski-wychowawca.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/klemens-aleksandryjski-wychowawca.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/klemens-aleksandryjski-wychowawca.html"
    }
@@ -4989,7 +4989,7 @@
    "sha256": "da0b5902fe7963cf7c4314b3c4a0095598b2f93a61921bfabc16007b910dc7d8",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/atanazy-mowy-przeciw-arianom.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/atanazy-mowy-przeciw-arianom.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/atanazy-mowy-przeciw-arianom.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/atanazy-mowy-przeciw-arianom.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/atanazy-mowy-przeciw-arianom.html"
    }
@@ -5020,7 +5020,7 @@
    "sha256": "c839c47fbae908579875ff49e38868f226636674694afb8c60b860e7afc65eee",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyryl-aleksandryjski-komentarz-do-prorokow-mniejszych.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyryl-aleksandryjski-komentarz-do-prorokow-mniejszych.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyryl-aleksandryjski-komentarz-do-prorokow-mniejszych.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyryl-aleksandryjski-komentarz-do-prorokow-mniejszych.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyryl-aleksandryjski-komentarz-do-prorokow-mniejszych.html"
    }
@@ -5051,7 +5051,7 @@
    "sha256": "f1db5db6268e2e53e92acaf2c17c0ab1eea53479c4abac690cf46a93adb2b1e5",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyryl-aleksandryjski-o-adoracji-w-duchu-i-prawdzie.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyryl-aleksandryjski-o-adoracji-w-duchu-i-prawdzie.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyryl-aleksandryjski-o-adoracji-w-duchu-i-prawdzie.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyryl-aleksandryjski-o-adoracji-w-duchu-i-prawdzie.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyryl-aleksandryjski-o-adoracji-w-duchu-i-prawdzie.html"
    }
@@ -5082,7 +5082,7 @@
    "sha256": "5d807a3c0ff7bf60133adac24d48d9df7c362ab4c3fe860ef511c5e0302c93ee",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyryl-aleksandryjski-komentarz-do-izajasza.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyryl-aleksandryjski-komentarz-do-izajasza.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyryl-aleksandryjski-komentarz-do-izajasza.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyryl-aleksandryjski-komentarz-do-izajasza.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyryl-aleksandryjski-komentarz-do-izajasza.html"
    }
@@ -5113,7 +5113,7 @@
    "sha256": "9f18c6de3f8da2e773a6b9da75d022214b2e6962a9ccf9627617e0bd672e0865",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/cyryl-aleksandryjski-komentarz-do-ewangelii-jana.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/cyryl-aleksandryjski-komentarz-do-ewangelii-jana.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/cyryl-aleksandryjski-komentarz-do-ewangelii-jana.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/cyryl-aleksandryjski-komentarz-do-ewangelii-jana.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/cyryl-aleksandryjski-komentarz-do-ewangelii-jana.html"
    }
@@ -5144,7 +5144,7 @@
    "sha256": "57aa2b12c03f17e0b18507d4c2cb2796f248941d77d7f37b9254e20c2dc742c1",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/euzebiusz-z-cezarei-komentarz-do-izajasza.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/euzebiusz-z-cezarei-komentarz-do-izajasza.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/euzebiusz-z-cezarei-komentarz-do-izajasza.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/euzebiusz-z-cezarei-komentarz-do-izajasza.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/euzebiusz-z-cezarei-komentarz-do-izajasza.html"
    }
@@ -5175,7 +5175,7 @@
    "sha256": "8832bab7c6e475c8fe8f1b192fea19efeeafff3cf608c1362aed49d0f4804179",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/euzebiusz-z-cezarei-historia-koscielna.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/euzebiusz-z-cezarei-historia-koscielna.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/euzebiusz-z-cezarei-historia-koscielna.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/euzebiusz-z-cezarei-historia-koscielna.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/euzebiusz-z-cezarei-historia-koscielna.html"
    }
@@ -5206,7 +5206,7 @@
    "sha256": "c62389fe27cff46dca7558a435d90ee9b2abd39cd673ec6343d69b8c02cb5882",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/euzebiusz-z-cezarei-dowod-ewangeliczny.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/euzebiusz-z-cezarei-dowod-ewangeliczny.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/euzebiusz-z-cezarei-dowod-ewangeliczny.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/euzebiusz-z-cezarei-dowod-ewangeliczny.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/euzebiusz-z-cezarei-dowod-ewangeliczny.html"
    }
@@ -5237,7 +5237,7 @@
    "sha256": "3a55c5d22a7c333613b85ddf36fa8dfc1813b6c13ae5bcd06d83063e65e3aec8",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/epifaniusz-z-salaminy-panarion.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/epifaniusz-z-salaminy-panarion.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/epifaniusz-z-salaminy-panarion.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/epifaniusz-z-salaminy-panarion.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/epifaniusz-z-salaminy-panarion.html"
    }
@@ -5268,7 +5268,7 @@
    "sha256": "270b64b58121e1192391a8916179858f42fd7173a5611b762834ff9b94e92bbb",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/grzegorz-z-nazjanzu-mowy.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/grzegorz-z-nazjanzu-mowy.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/grzegorz-z-nazjanzu-mowy.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/grzegorz-z-nazjanzu-mowy.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/grzegorz-z-nazjanzu-mowy.html"
    }
@@ -5299,7 +5299,7 @@
    "sha256": "efdb0685198e57cadc5da29ae69a9a57e25e8164699c63ac9184bc403f0ed314",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/dydym-aleksandryjski-o-trojcy-swietej.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/dydym-aleksandryjski-o-trojcy-swietej.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/dydym-aleksandryjski-o-trojcy-swietej.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/dydym-aleksandryjski-o-trojcy-swietej.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/dydym-aleksandryjski-o-trojcy-swietej.html"
    }
@@ -5330,7 +5330,7 @@
    "sha256": "a42d4d001c32aa9e725e69cd1797af0222f1b0a56c92d698173e0cae5d52b912",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/pseudo-epifaniusz-homilia-na-wielka-sobote.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/pseudo-epifaniusz-homilia-na-wielka-sobote.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/pseudo-epifaniusz-homilia-na-wielka-sobote.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/pseudo-epifaniusz-homilia-na-wielka-sobote.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/pseudo-epifaniusz-homilia-na-wielka-sobote.html"
    }
@@ -5361,7 +5361,7 @@
    "sha256": "de7c3097a86c1ae356afc7b1d9ebde22df260aec2311099664fb5317f4fc88e9",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/grzegorz-moralia-in-iob.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/grzegorz-moralia-in-iob.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/grzegorz-moralia-in-iob.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/grzegorz-moralia-in-iob.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/grzegorz-moralia-in-iob.html"
    }
@@ -5392,7 +5392,7 @@
    "sha256": "299d3a3c5cd75b78cbfdeb85db0eb30a979d08a8eb2b35d6d1198135290a64be",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/grzegorz-homiliae-in-hiezechihelem.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/grzegorz-homiliae-in-hiezechihelem.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/grzegorz-homiliae-in-hiezechihelem.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/grzegorz-homiliae-in-hiezechihelem.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/grzegorz-homiliae-in-hiezechihelem.html"
    }
@@ -5423,7 +5423,7 @@
    "sha256": "58d6291ca6f8ee741d795c227c83a959de406c69aa06d6e2842f46aaea0358d3",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/grzegorz-regula-pastoralis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/grzegorz-regula-pastoralis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/grzegorz-regula-pastoralis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/grzegorz-regula-pastoralis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/grzegorz-regula-pastoralis.html"
    }
@@ -5454,7 +5454,7 @@
    "sha256": "88151fc5dbabf4aa81ed3aea25fb58b7d3f0a2b70356f72a7ee0aaecc7faff8f",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/grzegorz-registrum-epistularum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/grzegorz-registrum-epistularum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/grzegorz-registrum-epistularum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/grzegorz-registrum-epistularum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/grzegorz-registrum-epistularum.html"
    }
@@ -5485,7 +5485,7 @@
    "sha256": "39fa49911bf73fa1310dfd81619d72738b07bf82a698aa8761863e30458a2a66",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/benedykt-z-nursji-regula.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/benedykt-z-nursji-regula.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/benedykt-z-nursji-regula.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/benedykt-z-nursji-regula.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/benedykt-z-nursji-regula.html"
    }
@@ -5516,7 +5516,7 @@
    "sha256": "4ec887c5ff891c82ac689503bf5f4cf6caec4a6c1351dd1cd4203695cfdff6e0",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/paulin-z-noli-epistulae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/paulin-z-noli-epistulae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/paulin-z-noli-epistulae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/paulin-z-noli-epistulae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/paulin-z-noli-epistulae.html"
    }
@@ -5547,7 +5547,7 @@
    "sha256": "e9108a966f209c3cc4d37572233c2933165ac44d1a6e9eb89874226e1fd35aa4",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/julian-pomeriusz-de-vita-contemplativa.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/julian-pomeriusz-de-vita-contemplativa.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/julian-pomeriusz-de-vita-contemplativa.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/julian-pomeriusz-de-vita-contemplativa.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/julian-pomeriusz-de-vita-contemplativa.html"
    }
@@ -5578,7 +5578,7 @@
    "sha256": "07dec3f1596e637f779f13184eb030c3046e7feeebae806c645111d2085250c0",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/izydor-z-sewilli-sententiae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/izydor-z-sewilli-sententiae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/izydor-z-sewilli-sententiae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/izydor-z-sewilli-sententiae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/izydor-z-sewilli-sententiae.html"
    }
@@ -5609,7 +5609,7 @@
    "sha256": "48f3ffd0f9d239f04080ada46150c77fe7ba9bdb103960d969863af3326fa7f6",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/braulion-z-saragossy-epistulae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/braulion-z-saragossy-epistulae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/braulion-z-saragossy-epistulae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/braulion-z-saragossy-epistulae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/braulion-z-saragossy-epistulae.html"
    }
@@ -5640,7 +5640,7 @@
    "sha256": "c0c81de465010e01f88088bd71e3a024d85d1680b1e3714138ba494bde88d085",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/grzegorz-z-elwiry-tractatus-origenis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/grzegorz-z-elwiry-tractatus-origenis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/grzegorz-z-elwiry-tractatus-origenis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/grzegorz-z-elwiry-tractatus-origenis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/grzegorz-z-elwiry-tractatus-origenis.html"
    }
@@ -5671,7 +5671,7 @@
    "sha256": "dbdd1bbd14cf4bb6633570a2d01c580228e697697fd14da030b6640e9fb96bfd",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/beda-homiliae-evangelii.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/beda-homiliae-evangelii.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/beda-homiliae-evangelii.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/beda-homiliae-evangelii.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/beda-homiliae-evangelii.html"
    }
@@ -5702,7 +5702,7 @@
    "sha256": "de782a2877c5c766eafab540116400a0f9322d583c6589588c868c02a6277585",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/jan-z-fecamp-confessio-theologica.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/jan-z-fecamp-confessio-theologica.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/jan-z-fecamp-confessio-theologica.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/jan-z-fecamp-confessio-theologica.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/jan-z-fecamp-confessio-theologica.html"
    }
@@ -5733,7 +5733,7 @@
    "sha256": "dff071a8e80a7d8913ea10156af30d3eb1d07d31d49d9d117e2df0b85f9c30bb",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/anzelm-z-canterbury-proslogion.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/anzelm-z-canterbury-proslogion.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/anzelm-z-canterbury-proslogion.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/anzelm-z-canterbury-proslogion.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/anzelm-z-canterbury-proslogion.html"
    }
@@ -5764,7 +5764,7 @@
    "sha256": "c8a79a44dc4f8404cd8d53d7446557c97a69148694cd9446b545cce30c1dd0ba",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/odylon-z-cluny-sermones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/odylon-z-cluny-sermones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/odylon-z-cluny-sermones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/odylon-z-cluny-sermones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/odylon-z-cluny-sermones.html"
    }
@@ -5795,7 +5795,7 @@
    "sha256": "a5c8ba8128215aeb871d59736d361c8e32ea9731a5781ca95d2839920ee12af9",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/piotr-damiani-epistulae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/piotr-damiani-epistulae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/piotr-damiani-epistulae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/piotr-damiani-epistulae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/piotr-damiani-epistulae.html"
    }
@@ -5826,7 +5826,7 @@
    "sha256": "5299533f5325a334f40ae960afef022fca9b337432cf5f6dc1a9567f6122bc8c",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/bernard-z-clairvaux-sermones-per-annum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/bernard-z-clairvaux-sermones-per-annum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/bernard-z-clairvaux-sermones-per-annum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/bernard-z-clairvaux-sermones-per-annum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/bernard-z-clairvaux-sermones-per-annum.html"
    }
@@ -5857,7 +5857,7 @@
    "sha256": "cb20c6345faeadb5bffd464fc3ea4fdd8d66fffb8773d3d8a2e08787b1fc66c3",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/bernard-z-clairvaux-in-psalmum-qui-habitat.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/bernard-z-clairvaux-in-psalmum-qui-habitat.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/bernard-z-clairvaux-in-psalmum-qui-habitat.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/bernard-z-clairvaux-in-psalmum-qui-habitat.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/bernard-z-clairvaux-in-psalmum-qui-habitat.html"
    }
@@ -5888,7 +5888,7 @@
    "sha256": "8dd73fdd6416ade1bd41508144cbff98449627121c9f8ee3beaf65a4cfa35df2",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/bernard-z-clairvaux-sermones-de-diversis.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/bernard-z-clairvaux-sermones-de-diversis.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/bernard-z-clairvaux-sermones-de-diversis.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/bernard-z-clairvaux-sermones-de-diversis.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/bernard-z-clairvaux-sermones-de-diversis.html"
    }
@@ -5919,7 +5919,7 @@
    "sha256": "634e4ab6489496fadc171c7a6a6098f9a42ea0b800ab19315e1748dcc966c2de",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/bernard-z-clairvaux-super-cantica.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/bernard-z-clairvaux-super-cantica.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/bernard-z-clairvaux-super-cantica.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/bernard-z-clairvaux-super-cantica.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/bernard-z-clairvaux-super-cantica.html"
    }
@@ -5950,7 +5950,7 @@
    "sha256": "16ceb909e849393c1700e80cb23df0cb9b9055044975a73344259dcb09ff43a1",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/gueryk-z-igny-sermones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/gueryk-z-igny-sermones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/gueryk-z-igny-sermones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/gueryk-z-igny-sermones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/gueryk-z-igny-sermones.html"
    }
@@ -5981,7 +5981,7 @@
    "sha256": "c2d0bfdadaf0cd414343e01a8028083ded9bb1ce09b15e48c7c443c995aa0ef1",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/elred-sermones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/elred-sermones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/elred-sermones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/elred-sermones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/elred-sermones.html"
    }
@@ -6012,7 +6012,7 @@
    "sha256": "73b3e7fbf123291bcd4788872e53a0671e73d875abd3c7677b91e4b772fa3dd1",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/baldwin-z-canterbury-tractatus.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/baldwin-z-canterbury-tractatus.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/baldwin-z-canterbury-tractatus.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/baldwin-z-canterbury-tractatus.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/baldwin-z-canterbury-tractatus.html"
    }
@@ -6043,7 +6043,7 @@
    "sha256": "3ff4dbbc79f9aa6db5dd512262061c2834cb2c68b9efcb1419b3cdd217789f83",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/baldwin-z-canterbury-de-sacramento-altaris.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/baldwin-z-canterbury-de-sacramento-altaris.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/baldwin-z-canterbury-de-sacramento-altaris.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/baldwin-z-canterbury-de-sacramento-altaris.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/baldwin-z-canterbury-de-sacramento-altaris.html"
    }
@@ -6074,7 +6074,7 @@
    "sha256": "03952c25e6d67a6fd7e5d6146f1077aaf576106d1c38ac2bd8c2b92345aa7508",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/izaak-ze-stella-sermones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/izaak-ze-stella-sermones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/izaak-ze-stella-sermones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/izaak-ze-stella-sermones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/izaak-ze-stella-sermones.html"
    }
@@ -6105,7 +6105,7 @@
    "sha256": "96af6ee1ed9e0680dfe27a9f4776c14b96fc8a246f1f47979b01fc83e4c45e7e",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/piotr-z-blois-sermones.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/piotr-z-blois-sermones.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/piotr-z-blois-sermones.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/piotr-z-blois-sermones.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/piotr-z-blois-sermones.html"
    }
@@ -6136,7 +6136,7 @@
    "sha256": "3ab8bd97ab2f3cfdf4b0fb37565ae80dced2b0287fc296440452254c26483bfe",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/rupert-z-deutz-de-sancta-trinitate.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/rupert-z-deutz-de-sancta-trinitate.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/rupert-z-deutz-de-sancta-trinitate.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/rupert-z-deutz-de-sancta-trinitate.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/rupert-z-deutz-de-sancta-trinitate.html"
    }
@@ -6167,7 +6167,7 @@
    "sha256": "ee800d34eb41961066b6c11aa64d312f70400d164a3d9834ad5c25d820db420d",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/tomasz-a-kempis-de-imitatione-christi.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/tomasz-a-kempis-de-imitatione-christi.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/tomasz-a-kempis-de-imitatione-christi.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/tomasz-a-kempis-de-imitatione-christi.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/tomasz-a-kempis-de-imitatione-christi.html"
    }
@@ -6198,7 +6198,7 @@
    "sha256": "aafaa1d81a8398320b7712889eab84ce5dc45f82ef28df4e6aa32c38b6de2702",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/tomasz-z-akwinu-super-ioannem.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/tomasz-z-akwinu-super-ioannem.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/tomasz-z-akwinu-super-ioannem.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/tomasz-z-akwinu-super-ioannem.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/tomasz-z-akwinu-super-ioannem.html"
    }
@@ -6229,7 +6229,7 @@
    "sha256": "28ba1575c369c28505ba6ee0951f5a4a95576be37a99234fac56846840481d01",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/tomasz-z-akwinu-collationes-in-symbolum.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/tomasz-z-akwinu-collationes-in-symbolum.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/tomasz-z-akwinu-collationes-in-symbolum.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/tomasz-z-akwinu-collationes-in-symbolum.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/tomasz-z-akwinu-collationes-in-symbolum.html"
    }
@@ -6260,7 +6260,7 @@
    "sha256": "7f942ac8a773230279a7de088a259225df302cca11f399a43f814890a6bc7c16",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/tomasz-z-akwinu-officium-corporis-christi.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/tomasz-z-akwinu-officium-corporis-christi.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/tomasz-z-akwinu-officium-corporis-christi.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/tomasz-z-akwinu-officium-corporis-christi.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/tomasz-z-akwinu-officium-corporis-christi.html"
    }
@@ -6291,7 +6291,7 @@
    "sha256": "c52fc60971f9cb09e27ba3b1eeea4d311d2141af1063d3463e3090ce933b1fcd",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/pius-xi-teterrima-ac-miseranda.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/pius-xi-teterrima-ac-miseranda.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/pius-xi-teterrima-ac-miseranda.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/pius-xi-teterrima-ac-miseranda.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/pius-xi-teterrima-ac-miseranda.html"
    }
@@ -6322,7 +6322,7 @@
    "sha256": "ed844f5344ff49e1e63cf6135b3fe5c74287b7c3479a9b30ce913c15b082107f",
    "files": {
     "json": "https://gregorh1.github.io/patres-teksty/api/v1/teksty/amadeusz-z-lozanny-homiliae-marianae.json",
-    "md": "https://github.com/gregorh1/patres-teksty/blob/main/teksty/amadeusz-z-lozanny-homiliae-marianae.md",
+    "md": "https://raw.githubusercontent.com/gregorh1/patres-teksty/main/teksty/amadeusz-z-lozanny-homiliae-marianae.md",
     "epub": "https://gregorh1.github.io/patres-teksty/epub/amadeusz-z-lozanny-homiliae-marianae.epub",
     "html": "https://gregorh1.github.io/patres-teksty/html/amadeusz-z-lozanny-homiliae-marianae.html"
    }

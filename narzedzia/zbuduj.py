@@ -40,6 +40,9 @@ ROOT = Path(__file__).resolve().parent.parent
 API = ROOT / 'api' / 'v1'
 GITHUB = 'https://github.com/gregorh1/patres-teksty'
 PAGES = 'https://gregorh1.github.io/patres-teksty'
+# The repository's files themselves. GitHub's page of a Markdown file formats
+# it only up to about 500 KB and leaves out the text of the largest files.
+RAW = 'https://raw.githubusercontent.com/gregorh1/patres-teksty/main'
 ARCHIVES = GITHUB + '/releases/latest/download'
 LICENSE_DEED = 'https://creativecommons.org/licenses/by-sa/4.0/deed.pl'
 CC_BY_SA = 'CC BY-SA 4.0'
@@ -422,6 +425,7 @@ def readme(index: dict) -> str:
         'p': str(len(ours)),
         'GITHUB': GITHUB,
         'PAGES': PAGES,
+        'RAW': RAW,
     }
     template = (ROOT / 'narzedzia' / 'README.szablon.md').read_text('utf-8')
     return string.Template(template).substitute(values)
@@ -977,7 +981,7 @@ def index_entry(listed: dict, text: dict, raw: bytes,
         'sha256': hashlib.sha256(raw).hexdigest(),
         'files': {
             'json': f'{PAGES}/api/v1/teksty/{text_id}.json',
-            'md': f'{GITHUB}/blob/main/teksty/{text_id}.md',
+            'md': f'{RAW}/teksty/{text_id}.md',
             'epub': f'{PAGES}/epub/{text_id}.epub',
             'html': f'{PAGES}/html/{text_id}.html',
         },

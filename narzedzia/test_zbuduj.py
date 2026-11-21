@@ -124,6 +124,7 @@ class Index(unittest.TestCase):
         self.assertEqual(entry['words'], 9)
         self.assertEqual(entry['files']['epub'],
                          z.PAGES + '/epub/proba.epub')
+        self.assertEqual(entry['files']['md'], z.RAW + '/teksty/proba.md')
 
     def test_translation_needs_version_and_language(self):
         text = sample_text()

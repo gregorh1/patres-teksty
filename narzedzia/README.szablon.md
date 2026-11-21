@@ -20,12 +20,14 @@ Każdy tekst jest dostępny w czterech formatach:
 
 | Format | Do czego | Gdzie |
 | --- | --- | --- |
-| Markdown | czytanie na GitHubie i porównywanie wersji | katalog `teksty/` |
+| Markdown | czytanie na GitHubie (pliki do około 500 KB) i porównywanie wersji | katalog `teksty/` |
 | EPUB | czytniki e-booków i aplikacje do czytania | strona projektu |
 | HTML | czytanie w przeglądarce i druk | strona projektu |
 | JSON | programy; ten sam format, którego używa aplikacja | katalog `api/v1/` i strona projektu |
 
-Plik EPUB jednego tekstu ma adres `$PAGES/epub/<id>.epub`, a plik HTML adres `$PAGES/html/<id>.html`. W miejsce `<id>` wpisz identyfikator tekstu ze spisu, na przykład `didache`.
+GitHub formatuje plik Markdown tylko do około 500 KB. Większy plik pokazuje jako tekst źródłowy, a zamiast największych, ponad 2 MB, tylko odnośnik "View raw". Długie teksty wygodniej czytać w formacie EPUB albo HTML.
+
+Plik EPUB jednego tekstu ma adres `$PAGES/epub/<id>.epub`, a plik HTML adres `$PAGES/html/<id>.html`. Sam plik Markdown, bez strony GitHuba, ma adres `$RAW/teksty/<id>.md`, a przeglądarka pokazuje go jako zwykły tekst. W miejsce `<id>` wpisz identyfikator tekstu ze spisu, na przykład `didache`.
 
 Archiwa zip ze wszystkimi tekstami w jednym formacie są w zakładce Releases. Najnowsze archiwa mają stałe adresy, na przykład `$GITHUB/releases/latest/download/patres-teksty-epub.zip`. Pozostałe archiwa mają w nazwie `html`, `md` albo `json` zamiast `epub`.
 

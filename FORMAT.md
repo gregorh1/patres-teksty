@@ -38,7 +38,7 @@ Pola jednego tekstu na liście:
 | `words` | liczba słów w rozdziałach razem ze wstępem tłumacza, bez przypisów |
 | `size` | rozmiar pliku JSON tekstu w bajtach |
 | `sha256` | skrót SHA-256 pliku JSON tekstu |
-| `files` | adresy plików tekstu w czterech formatach: `json`, `md`, `epub` i `html` |
+| `files` | adresy plików tekstu w czterech formatach: `json`, `epub` i `html` na stronie projektu oraz `md`, sam plik z repozytorium na serwerze raw.githubusercontent.com |
 
 ## Tekst: `teksty/<id>.json`
 
