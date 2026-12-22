@@ -7,26 +7,80 @@
 - **Epoka:** IV w.
 - **Przekład:** Claude (Opus), 2026
 - **Podstawa przekładu:** J.-P. Migne, Patrologia Latina 16, Paris 1845, kol. 875–1286; wersja cyfrowa: OpenGreekAndLatin (patrologia\_latina-dev) (CC BY-SA 4.0)
-- **Zakres:** 6 listów z 91
-- **Wersja:** 1.0, 12 listopada 2026
+- **Zakres:** 91 listów i 6 innych pism
+- **Wersja:** 1.0, 22 grudnia 2026
 - **Licencja:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl)
 - **Pliki:** [EPUB](https://gregorh1.github.io/patres-teksty/epub/ambrozy-epistulae.epub), [HTML](https://gregorh1.github.io/patres-teksty/html/ambrozy-epistulae.html), [JSON](https://gregorh1.github.io/patres-teksty/api/v1/teksty/ambrozy-epistulae.json)
 
-Zbiór listów Ambrożego, biskupa Mediolanu od 374 roku do śmierci w 397 roku, do biskupów, kapłanów, przyjaciół, cesarzy i Kościołów. Benedyktyni z kongregacji św. Maura ułożyli je w dwie klasy i ponumerowali, a tej numeracji używa się do dziś. Wiele listów to krótkie wykłady Pisma, pisane w odpowiedzi na pytania korespondentów. Ten wybór obejmuje sześć listów. Biskupowi Konstancjuszowi Ambroży radzi, jak głosić słowo i prowadzić lud. Ireneuszowi objaśnia opowiadanie o kobiecie przyłapanej na cudzołóstwie i pisze o pięknie najwyższego dobra, którym jest Chrystus. Horoncjanowi tłumaczy słowa Pawła o stworzeniu, które wzdycha w oczekiwaniu na objawienie synów Bożych, a Bellicjuszowi uzdrowienie niewidomego od urodzenia. Najdłuższy list wysłał do Kościoła w Vercelli, który nie mógł zgodnie wybrać biskupa. Wzywa w nim do jedności i opisuje, jak mają żyć biskup, duchowni, mnisi i wierni. Liturgia Godzin czyta 7 grudnia, we wspomnienie św. Ambrożego, list 2, a w środę V tygodnia zwykłego list 35. Pozostałe listy czyta lekcjonarz dwuletni, między innymi w IV i V Niedzielę Wielkiego Postu.
+Zbiór listów Ambrożego, biskupa Mediolanu od 374 roku do śmierci w 397 roku, do cesarzy, biskupów, kapłanów, przyjaciół i Kościołów. Benedyktyni z kongregacji św. Maura ponumerowali je od 1 do 91. Między listami umieścili sześć innych pism, wśród nich akta synodu w Akwilei i „Relację” Symmacha w obronie dawnych kultów. W listach o sprawach publicznych Ambroży sprzeciwia się przywróceniu ołtarza Zwycięstwa w senacie (listy 17 i 18), opowiada siostrze o sporze o mediolańskie bazyliki (list 20) i o odnalezieniu relikwii Gerwazego i Protazego (list 22), a cesarza Teodozjusza wzywa do pokuty po rzezi w Tesalonice (list 51). Wiele innych listów to krótkie wykłady Pisma, pisane w odpowiedzi na pytania korespondentów. Najdłuższy list wysłał do Kościoła w Vercelli, który nie mógł zgodnie wybrać biskupa (list 63). Liturgia Godzin czyta 7 grudnia, we wspomnienie św. Ambrożego, list 2, a w środę V tygodnia zwykłego list 35. Lekcjonarz dwuletni czyta też listy 26, 29, 63 i 80, między innymi w IV i V Niedzielę Wielkiego Postu.
 
-> Wersja 1.0, 12 listopada 2026. Przekład z łaciny (wyd. J.-P. Migne, Patrologia Latina 16, kol. 875–1286 (tekst cyfrowy OGL patrologia\_latina-dev)) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.
+> Wersja 1.0, 22 grudnia 2026. Przekład z łaciny (wyd. J.-P. Migne, Patrologia Latina 16, kol. 875–1286 (tekst cyfrowy OGL patrologia\_latina-dev)) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.
 
 ## Wstęp
 
-Ambroży (ok. 339–397) był od 374 r. biskupem Mediolanu, wówczas jednej z rezydencji cesarzy. Zostawił zbiór listów do biskupów, kapłanów, przyjaciół, cesarzy i Kościołów. Benedyktyni z kongregacji św. Maura ułożyli go w dwie klasy i ponumerowali, a tej numeracji używa się do dziś obok numeracji nowszego wydania krytycznego. Wiele listów to krótkie wykłady Pisma, pisane w odpowiedzi na pytania korespondentów.
+Ambroży (ok. 339–397) był od 374 roku biskupem Mediolanu, wówczas jednej z rezydencji cesarzy. Zostawił zbiór listów do cesarzy, biskupów, kapłanów, przyjaciół i Kościołów. Benedyktyni z kongregacji św. Maura ponumerowali je od 1 do 91 i ułożyli w dwie klasy. W pierwszej stoją listy 1–63, w kolejności, w jakiej według wydawców powstały, a w drugiej listy 64–91, których daty nie umieli ustalić. Tej numeracji używa się do dziś obok numeracji nowszego wydania krytycznego. Ten tekst obejmuje cały zbiór.
 
-Wybór obejmuje sześć listów. Biskupowi Konstancjuszowi Ambroży radzi, jak głosić słowo i prowadzić lud, i poleca mu opiekę nad Kościołem w Forum Cornelii, dzisiejszej Imoli (list 2). W dwóch listach do Ireneusza objaśnia opowiadanie o kobiecie przyłapanej na cudzołóstwie (list 26) i pisze o pięknie najwyższego dobra, którym jest Chrystus (list 29). Horoncjanowi tłumaczy słowa Pawła o stworzeniu, które wzdycha w oczekiwaniu na objawienie synów Bożych (list 35). Najdłuższy list skierował do Kościoła w Vercelli, który nie mógł zgodnie wybrać biskupa. Wzywa w nim do jedności, polemizuje z mnichami, którzy porzucili klasztor, i opisuje, jaki ma być biskup, jak mają żyć duchowni, mnisi i wierni (list 63). Bellicjuszowi objaśnia uzdrowienie niewidomego od urodzenia (list 80).
+Najbardziej znane są listy o sprawach publicznych. W listach 17 i 18 Ambroży sprzeciwia się przywróceniu ołtarza Zwycięstwa w sali senatu. W liście 20 opowiada siostrze Marcelinie, jak odmówił dworowi wydania bazyliki, a w liście 22, jak odnaleziono relikwie Gerwazego i Protazego. List 24 to sprawozdanie z poselstwa do uzurpatora Maksyma. W liście 40 Ambroży sprzeciwia się wyrokowi cesarza Teodozjusza, który nakazał odbudować spaloną synagogę, a w liście 51 wzywa go do pokuty po rzezi w Tesalonice. W liście 57 wyrzuca uzurpatorowi Eugeniuszowi, że dobra odebrane świątyniom oddał w ręce pogan.
 
-Z tych listów biorą czytania polska Liturgia Godzin i lekcjonarz dwuletni (*Godzina słuchania*). Liturgia Godzin czyta 7 grudnia, we wspomnienie św. Ambrożego, list 2, a w środę V tygodnia zwykłego list 35. Lekcjonarz dwuletni czyta listy 80 i 26 jako trzecie czytanie w IV i V Niedzielę Wielkiego Postu, list 63 w piątek IV tygodnia Wielkiego Postu, a listy 29 i 35 w dni powszednie okresu zwykłego.
+Duża część zbioru to wykłady Pisma, pisane w odpowiedzi na pytania korespondentów. Ireneuszowi Ambroży objaśnia opowiadanie o kobiecie przyłapanej na cudzołóstwie (list 26) i pisze mu o pięknie najwyższego dobra, którym jest Chrystus (list 29). Horoncjanowi tłumaczy słowa Pawła o stworzeniu, które wzdycha w oczekiwaniu na objawienie synów Bożych (list 35), i mówi, dlaczego Bóg stworzył człowieka na końcu (list 43). Symplicjanowi dowodzi, że naprawdę wolny i bogaty jest tylko mędrzec (listy 37 i 38). Bellicjuszowi objaśnia uzdrowienie niewidomego od urodzenia (list 80). Listy 72–75, 77 i 78, z drugiej klasy, odpowiadają na pytania, po co Bóg dał Prawo Mojżesza, dlaczego obrzezanie już nie obowiązuje i kto jest dziedzicem obietnicy.
 
-Przekład powstał z tekstu wydania maurynów przedrukowanego przez J.-P. Migne’a w *Patrologia Latina* 16, odczytanego maszynowo ze skanu. Numery na początku akapitów to numery paragrafów tego wydania. Każdy list otwiera streszczenie wydawców, po nim następuje pozdrowienie Ambrożego.
+W innych listach Ambroży uczy biskupów ich posługi. Konstancjuszowi radzi, jak głosić słowo i prowadzić lud, i poleca mu opiekę nad Kościołem w Forum Cornelii, dzisiejszej Imoli (list 2), a Wigiliuszowi podaje wzór nauczania (list 19). Najdłuższy list skierował do Kościoła w Vercelli, który nie mógł zgodnie wybrać biskupa. Wzywa w nim do jedności, polemizuje z mnichami, którzy porzucili klasztor, i opisuje, jaki ma być biskup, jak mają żyć duchowni, mnisi i wierni (list 63). Są też listy pocieszające, polecające i rozjemcze oraz krótkie listy do przyjaciół.
+
+Między listami wydawcy umieścili sześć pism bez własnego numeru, a nie wszystkie są dziełem Ambrożego. Na list cesarza Gracjana odpowiada list 1. Akta synodu w Akwilei z 381 roku to protokół obrad, w którym obok Ambrożego mówią inni biskupi oraz oskarżeni o arianizm Palladiusz i Sekundian. *Relacja* Symmacha, prefekta Rzymu, broni dawnych kultów, a odpowiada na nią list 18. Mowa Ambrożego do ludu przeciw Auksencjuszowi należy do sporu o bazyliki. Na list papieża Syrycjusza do Kościoła mediolańskiego odpowiada list 42. List w sprawie Bonozusa jest anonimowy i mówi o Ambrożym w trzeciej osobie. Nowsi badacze przypisują go raczej papieżowi Syrycjuszowi. Niektóre listy są zbiorowe. Listy 9–12 wysłał synod w Akwilei, listy 13 i 14 Ambroży razem z innymi biskupami Italii, a list 42 synod w Mediolanie.
+
+Z sześciu listów biorą czytania polska Liturgia Godzin i lekcjonarz dwuletni (*Godzina słuchania*). Liturgia Godzin czyta 7 grudnia, we wspomnienie św. Ambrożego, list 2, a w środę V tygodnia zwykłego list 35. Lekcjonarz dwuletni czyta listy 80 i 26 jako trzecie czytanie w IV i V Niedzielę Wielkiego Postu, list 63 w piątek IV tygodnia Wielkiego Postu, a listy 29 i 35 w dni powszednie okresu zwykłego.
+
+Przekład powstał z tekstu wydania maurynów przedrukowanego przez J.-P. Migne’a w *Patrologia Latina* 16, odczytanego maszynowo ze skanu. Numery na początku akapitów to numery paragrafów tego wydania. Prawie każdy list otwiera, kursywą, streszczenie wydawców, a nie tekst Ambrożego. Po nim następuje pozdrowienie.
 
 To nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty.
+
+## List cesarza Gracjana do Ambrożego
+
+*List Gracjana do Ambrożego*
+
+*Zaprasza do siebie Ambrożego, aby umocnić się w wierze w bóstwo Syna i Ducha Świętego. Prosi także o księgę i chce, by dołączył do niej drugą, o Duchu Świętym.*
+
+*Ambrożemu, pobożnemu biskupowi Boga wszechmogącego, Gracjan August*<sup>1</sup>
+
+1\. Bardzo pragnę być także ciałem przy tym, którego wspominam, gdy jest daleko, i z którym jestem duchem. Pośpiesz więc do mnie, pobożny biskupie Boga, aby pouczyć o nauce wiary tego, kto prawdziwie wierzy. Nie chodzi mi o spory ani o to, by ogarniać Boga bardziej słowami niż umysłem, lecz o to, by objawienie bóstwa głębiej zapadło w otwarte serce.
+
+2\. Pouczy mnie bowiem Ten, którego się nie wypieram, którego wyznaję jako mojego Boga i Pana. Nie zarzucam Mu, że jest stworzeniem, jakie widzę w sobie; wyznaję, że niczego nie mogę Chrystusowi dodać, a jednak chcę, głosząc Syna, zyskać upodobanie także u Ojca. Nie będę się obawiał zawiści w Bogu i nie będę się uważał za takiego chwalcę, który słowami powiększa bóstwo. Słaby i kruchy, głoszę Je na tyle, na ile mogę, a nie na tyle, na ile Ono jest wielkie.
+
+3\. Proszę cię, daj mi ten sam traktat, który mi już dałeś, i dołącz do niego rzetelny wykład o Duchu Świętym: dowiedź z Pisma i rozumowaniem, że jest On Bogiem. Niech Bóg zachowa cię przez wiele lat, ojcze i czcicielu wiecznego Boga, którego czcimy, Jezusa Chrystusa.
+
+**Przypisy**
+
+<sup>1</sup> **Gracjan August** – cesarz panujący na Zachodzie, zabity w 383 roku podczas buntu Maksyma. Ambroży odpowiada mu w liście 1.
+
+## List 1
+
+*Usprawiedliwia się przed cesarzem, że nie przybył. Chwali jego pokorę, wiarę i pobożność, pisze, że posyła księgi, o które cesarz prosił, i przyrzeka spełnić jego wolę, opracowując rozprawy o Duchu Świętym.*
+
+*Najszczęśliwszemu Augustowi Gracjanowi, najbardziej chrześcijańskiemu władcy, biskup Ambroży*
+
+1\. Nie zabrakło mi przywiązania, najbardziej chrześcijański z władców. Nie mam nic, co mógłbym powiedzieć prawdziwiej i z większą chlubą: nie zabrakło mi, powtarzam, przywiązania, lecz przywiązanie powstrzymała nieśmiałość, i dlatego nie wyszedłem naprzeciw twojej łaskawości. Jeśli jednak nie wyszedłem ci naprzeciw krokiem, gdy wracałeś, to wyszedłem duchem, wyszedłem modlitwą, a to jest ważniejsza powinność biskupa. Mówię, że wyszedłem naprzeciw? A kiedyż byłem daleko od ciebie, skoro szedłem za tobą całym sercem i trwałem przy tobie uczuciem i myślą? A przecież obecność ducha jest czymś więcej. Śledziłem dzień po dniu twoją drogę; troską i uczuciem przebywałem nocą i dniem w twoim obozie i trzymałem przed nim straż modlitwy, słaby wprawdzie zasługą, lecz gorliwy sercem.
+
+2\. A gdy zanosiliśmy te modlitwy za twoje ocalenie, czyniliśmy to dla siebie samych. Nie ma w tym nic z pochlebstwa, którego ty nie szukasz, a ja uważam je za obce naszemu urzędowi; jest za to bardzo wiele wdzięczności za łaskę, którą nam wyświadczyłeś. Wie sam nasz Sędzia, którego wyznajesz i w którego pobożnie wierzysz, że moje serce krzepi się twoją wiarą, twoim ocaleniem, twoją chwałą i że zanoszę należne modlitwy nie tylko z obowiązku publicznego, lecz także z osobistej miłości. Przywróciłeś mi bowiem pokój Kościoła, zamknąłeś wiarołomnym usta, a oby i serca. A uczyniłeś to powagą wiary nie mniejszą niż powagą władzy.
+
+3\. Cóż mam powiedzieć o niedawnym liście? Cały napisałeś własną ręką, tak że same litery mówiły o twojej wierze i pobożności. Tak niegdyś Abraham własną ręką zabił cielę, by usłużyć ucztującym gościom (por. Rdz 18, 7), i w tej świętej posłudze nie szukał cudzej pomocy. On jednak, człowiek prywatny, okazywał cześć Panu i aniołom albo Panu w aniołach; ty zaś, cesarzu, z królewską łaskawością zaszczycasz najniższego z biskupów. Ale gdy odbiera zaszczyt sługa, cześć oddaje się Panu, bo On sam powiedział: „Co uczyniliście jednemu z tych najmniejszych, Mnie uczyniliście” (Mt 25, 40).
+
+4\. Czy jednak mam sławić tylko pokorę, wzniosłą u cesarza, a nie bardziej jeszcze wiarę? Wyraziłeś ją umysłem prawdziwie świadomym twojej zasługi, a uczy cię jej Ten, którego się nie wypierasz. Któż inny bowiem mógł cię nauczyć, byś nie zarzucał Mu, że jest stworzeniem, jakie widzisz w sobie? Nie można było powiedzieć nic godziwszego, nic dobitniejszego. Nazywać Chrystusa stworzeniem to rzucać zniewagę, a nie wyznawać cześć. A dalej, cóż równie zuchwałego, jak sądzić, że On jest tym, czym my jesteśmy? Pouczyłeś więc mnie, od którego, jak mówisz, chcesz się uczyć: niczego takiego dotąd nie czytałem, niczego takiego nie słyszałem.
+
+5\. A jak pobożne, jak godne podziwu jest to, że nie obawiasz się zawiści w Bogu! Spodziewasz się od Ojca nagrody za miłość do Syna, a chwaląc Syna, wyznajesz, że niczego nie możesz Mu dodać, lecz że chcesz, głosząc Syna, zyskać upodobanie także u Ojca. Tego z pewnością nauczył cię tylko Ten, który powiedział: „Kto Mnie miłuje, będzie umiłowany przez Ojca mojego” (J 14, 21).
+
+6\. Dodałeś do tego, że słaby i kruchy nie uważasz się za takiego chwalcę, który słowami powiększa bóstwo, lecz głosisz Je na tyle, na ile możesz, a nie na tyle, na ile Ono jest wielkie. Ta słabość jest w Chrystusie mocniejsza, jak powiedział i Apostoł: „Gdy jestem słaby, wtedy jestem mocny” (2 Kor 12, 10). Taka pokora usuwa kruchość.
+
+7\. Przybędę, oczywiście, i pośpieszę się, jak każesz, aby słuchać tego na miejscu i na miejscu zbierać te słowa, gdy wychodzą z twoich ust. Posłałem zaś dwie książeczki<sup>1</sup>; nie będę się już o nie lękał, skoro zyskały uznanie twojej łaskawości. Co do pisma o Duchu, proszę tymczasem o wyrozumiałość, bo poznałem, jakiego sędziego będę miał dla mojej mowy.
+
+8\. Tymczasem jednak twoje przekonanie i wiara w Pana i Zbawiciela, wypowiedziane o Synu Bożym, przelewają się w przebogate świadectwo, które prowadzi do wiary także w wieczne bóstwo Ducha Świętego. Nie zarzucasz więc i Jemu, że jest stworzeniem, jakie widzisz w sobie, ani nie sądzisz, że Bóg, Ojciec Pana naszego Jezusa Chrystusa, zazdrości swojemu Duchowi. Co bowiem nie ma wspólnoty ze stworzeniem, jest Boskie.
+
+9\. Jeśli Pan pozwoli, spełnię i to życzenie twojej łaskawości, abyś uznał, że Temu, którego łaskę otrzymałeś, a który jaśnieje w chwale Boga, należy się cześć w Jego własnym imieniu.
+
+10\. Niech Bóg wszechmogący, Ojciec Pana naszego Jezusa Chrystusa, raczy strzec cię przez długie lata w pełni szczęścia i pomyślności i niech raczy umacniać twoje panowanie w najwyższej chwale i nieustannym pokoju, panie, cesarzu Auguście, wybrany Bożym wyrokiem, najchwalebniejszy z władców.
+
+**Przypisy**
+
+<sup>1</sup> **dwie książeczki** – dwie pierwsze księgi dzieła *O wierze*, napisane dla Gracjana. Obiecane pismo o Duchu Świętym to trzy księgi *O Duchu Świętym*, również dedykowane temu cesarzowi.
 
 ## List 2
 
@@ -120,6 +174,2064 @@ To nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty.
 
 <sup>11</sup> **ojcem rodziny** – rzymski *paterfamilias* był głową domu, do którego należeli także niewolnicy; Ambroży wyprowadza z tej nazwy obowiązek ojcowskiego traktowania sług.
 
+## List 3
+
+*Chwali drobny podarunek Feliksa, ale wyrzuca mu, że od dawna go nie odwiedził, i prosi, by dłużej nie zwlekał.*
+
+*Ambroży Feliksowi*
+
+1\. Przysłałeś mi bulwy trufli, i to przedziwnej wielkości: tak ogromne, że wprawiały w zdumienie. Nie chciałem ich chować, jak to mówią, za pazuchą, wolałem pokazać je także innym. Część więc posłałem przyjaciołom, a część zostawiłem sobie.
+
+2\. Miły to podarunek, ale nie aż tak potężny, by stłumić moją słuszną skargę, że nas, którzy cię kochamy, od tak dawna wcale nie odwiedzasz. I strzeż się, byś następnym razem nie znalazł większych bulw: bulw bólu<sup>1</sup>. Nazwa ta ma bowiem dwa znaczenia: bulwy są miłe w podarunku, ale przykre na ciele i w sercu. Wymóż na sobie, bym nie musiał boleć nad twoją nieobecnością, bo przyczyną mojego wzburzenia jest tęsknota za tobą. Spraw, jeśli potrafisz, żebyś był mi mniej miły.
+
+3\. Sprawę przedstawiłem, winy dowiodłem. Pora cisnąć wyrok jak oszczep z rzemieniem, i to nie ręką szeregowca. Na pewno się przestraszyłeś; ale zobacz, jak bardzo jestem wzburzony, skoro mam ochotę żartować. Na przyszłość jednak się nie wymawiaj. Choć bowiem ta twoja wymówka przynosi mi dochód, źle świadczy o tobie, a o mnie nie lepiej, jeśli sądzisz, że podarunkami można wynagrodzić twoją nieobecność albo że mnie można podarunkami przekupić. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **bulw bólu** – żart opiera się na łacińskim słowie *tuber*, które oznacza i truflę, i guz albo obrzęk na ciele.
+
+## List 4
+
+*Pokrzepiły go słowa Feliksa, a najbardziej to, że spodziewa się jego przybycia na poświęcenie bazyliki, gdy już uczczą dzień, w którym Feliks objął biskupstwo. Obiecuje mu na ten dzień swoje modlitwy i prosi o wzajemność, gdy Feliks będzie wchodził do Świętego Świętych. Wykłada w sensie mistycznym, co się tam znajduje, a potem chwali posługę Feliksa i zapewnia, że nie zabraknie mu pomocników. Napisany w 380 roku.*
+
+*Ambroży Feliksowi pozdrowienie*
+
+1\. Choć ciało mi niedomagało, to gdy przeczytałem słowa twojego serca, tak zgodnego z moim, niemało mi to pomogło wracać do zdrowia, jakby pokrzepiła mnie mięta twojej rozmowy<sup>1</sup>. Pomogło i to, że zapowiedziałeś, iż nadchodzi dzień uroczysty dla nas obu, w którym objąłeś ster najwyższego kapłaństwa. Właśnie przed chwilą rozmawiałem o nim z naszym bratem Bassjanem<sup>2</sup>. Zaczęło się od poświęcenia bazyliki, którą zbudował pod imieniem Apostołów, i to skierowało naszą rozmowę na ciebie, bo dawał znać, że gorąco pragnie obecności twojej świątobliwości.
+
+2\. Wtedy wplotłem w naszą rozmowę dzień twoich narodzin<sup>3</sup>, który przypada w same kalendy listopadowe. Powiedziałem, że jeśli się nie mylę, jest już blisko i trzeba go obchodzić nazajutrz, a potem nie będziesz już miał wymówki. Złożyłem więc obietnicę za ciebie, bo i tobie wolno to zrobić za mnie. Obiecałem jemu, a wymagam dla siebie; jestem bowiem pewien, że przybędziesz, bo przybyć powinieneś. Zwiąże cię zatem nie tyle moja obietnica, ile twój własny zwyczaj, skoro postanowiłeś sobie czynić to, co należy. Widzisz więc, że dałem bratu słowo nie tyle ze śmiałości w obiecywaniu, ile dlatego, że znam ciebie. Przybądź zatem, abyś nie zawstydził dwóch biskupów: siebie, że cię nie było, i mnie, że tak łatwo obiecałem.
+
+3\. Dniowi twoich narodzin będziemy towarzyszyć modlitwą, a i ty nie zapominaj o nas w swoich modłach. Nasz duch pójdzie z tobą; i ty, gdy wejdziesz do drugiego przybytku, który nazywa się Święte Świętych (por. Wj 26, 33; Hbr 9, 3), uczyń naszym zwyczajem i wprowadź tam ze sobą także nas. Gdy w duchu palisz kadzidło w owej złotej kadzielnicy, nie pomijaj nas; to ona bowiem znajduje się w drugim przybytku i z niej twoja modlitwa, pełna mądrości, wznosi się jak kadzidło ku niebu (por. Ps 141, 2).
+
+4\. Tam jest Arka Przymierza, zewsząd pokryta złotem (por. Hbr 9, 4), to znaczy nauka Chrystusa, nauka mądrości Bożej. Tam jest złote naczynie z manną, czyli skarbiec duchowego pokarmu i spiżarnia Bożego poznania. Tam jest laska Aarona, znak łaski kapłańskiej: wcześniej uschła, ale w Chrystusie zakwitła na nowo (por. Lb 17, 23). Tam są cheruby nad tablicami Przymierza: poznanie świętego czytania. Tam jest przebłagalnia, a nad nią na wysokości Bóg Słowo, „obraz Boga niewidzialnego” (Kol 1, 15), które mówi do ciebie: „Będę mówił z tobą znad przebłagalni, spośród dwóch cherubów” (Wj 25, 22). Tak bowiem mówi z nami, abyśmy rozumieli Jego mowę; albo też dlatego, że mówi nie o rzeczach tego świata, lecz o tych, które pojmuje się umysłem, jak powiada: „Otworzę w przypowieściach moje usta” (Ps 78, 2). Gdzie bowiem jest Chrystus, tam jest wszystko: tam Jego nauka, tam odpuszczenie grzechów, tam łaska, tam oddzielenie umarłych od żywych.
+
+5\. Aaron stanął kiedyś pośrodku nich jeden raz i zagrodził drogę sobą, aby śmierć nie przeszła od ciał umarłych do zastępów żywych (por. Lb 17, 12–13). Ten zaś, jako Słowo, zawsze stoi w każdym z nas, choć Go nie widzimy, i oddziela w nas cnoty rozumu od trupów śmiercionośnych namiętności i zaraźliwych myśli. Stoi jako Ten, który przyszedł na ten świat, aby stępić oścień śmierci (por. 1 Kor 15, 55), zatkać jej paszczę, żyjącym dać wieczność łaski, a zmarłym udzielić zmartwychwstania (por. Hbr 2, 14–15).
+
+6\. Dla Niego toczysz dobry bój (por. 1 Tm 1, 18), Jego depozytu strzeżesz (por. 1 Tm 6, 20), Jego pieniądze pożyczasz na procent, jak jest napisane: „Będziesz pożyczał narodom” (Pwt 15, 6). Dobra to pożyczka, pożyczka łaski duchowej: Pan, gdy przyjdzie, zażąda jej z zyskiem (por. Łk 19, 23), a gdy stwierdzi, że dobrze nią zarządzałeś, da ci więcej za mniej. Wtedy i ja zbiorę najsłodszy owoc, bo potwierdzi się mój sąd o tobie. Nie spotkają się z naganą święcenia, które otrzymałeś przez nałożenie moich rąk i błogosławieństwo w imię Pana Jezusa (por. 2 Tm 1, 6). Spełniaj więc dobre dzieło, abyś w owym dniu znalazł zapłatę i abyśmy odpoczęli: ja w tobie, a ty we mnie.
+
+7\. Wielkie jest żniwo Chrystusa, ale robotników mało i trudno znaleźć pomocników. To rzecz nienowa, lecz Pan ma moc posłać robotników na swoje żniwo (por. Mt 9, 37–38). Z pewnością w owej radzie miejskiej Como bardzo wielu zaczęło już wierzyć dzięki twojemu nauczaniu i przez twoją naukę przyjęło słowo Boże. Ten zaś, który dał wierzących, da i pomocników. Wtedy ty nie będziesz już musiał się tłumaczyć, że tak późno nas odwiedzasz, a ja częściej będę się cieszył łaską twojej obecności. Bądź zdrów i kochaj nas, jak to czynisz.
+
+**Przypisy**
+
+<sup>1</sup> **mięta twojej rozmowy** – mowa o mięcie polej, dawnym ziele leczniczym. Ambroży powtarza zwrot Cycerona z listu do Tirona, w którym rozmowa także jest taką miętą (*Listy do przyjaciół* 16, 23).
+
+<sup>2</sup> **Bassjanem** – Bassjan był biskupem Lodi (starożytne Laus Pompeia) niedaleko Mediolanu; tam stała zbudowana przez niego bazylika Apostołów.
+
+<sup>3</sup> **dzień twoich narodzin** – rocznica święceń biskupich, obchodzona jak urodziny; tutaj 1 listopada. Feliksa, biskupa Como, wyświęcił sam Ambroży.
+
+## List 5
+
+*Broni wyroku, który wydał w sprawie Indycji, i zarzuca Syagriuszowi, że w swoim sądzie nie zachował formy wymaganej przez prawo. Maksym, sprawca całej tragedii, nie stawił się przed nim jako oskarżyciel, a Syagriusz zarządził badanie dziewicy, dla niej najbardziej hańbiące, choć są inne podstawy, na których należy ją sądzić. Badanie jest niepewne i bezużyteczne, bo zadanie położnych jest inne. Nie w ten więc sposób trzeba było rozstrzygać sprawę, zwłaszcza że Indycja miała rzekomo urodzić dziecko. Ambroży wskazuje, u jakich kobiet można takie badanie tolerować. Syagriusz podaje błahe usprawiedliwienie, a prawdziwym oskarżycielem jest Maksym. Na koniec autor raz jeszcze gani oskarżenie i świadków, przytacza świadectwo Marceliny i innych kobiet na korzyść Indycji, po czym podaje swój wyrok.*
+
+*Ambroży Syagriuszowi*
+
+1\. W swoim liście napisałeś, że trzeba uważać, aby nasi najdrożsi werończycy nie szemrali przeciw naszemu wyrokowi<sup>1</sup>. Nie sądzę, by do tego doszło; w każdym razie nie mają tego w zwyczaju. A jeśli nawet szemrzą, to nie ma wątpliwości, na kogo zwykle się skarżą, skoro przychodzą tu rozdrażnieni, a wracają do ciebie uspokojeni. Tym bardziej że nasz wyrok zapadł po wspólnej naradzie z naszymi braćmi i współbiskupami, ty zaś uznałeś, że możesz ten sąd zastrzec sobie samemu, bez rady któregokolwiek z braci. A przecież i w nim jeszcze przed wyrokiem wydałeś wyrok: uznałeś, że dziewczynę, którą swoim sądem zatwierdził Zenon<sup>2</sup> świętej pamięci i którą uświęcił swoim błogosławieństwem, należy po tylu latach narazić na niebezpieczeństwo procesu, choć nie było ani autora zarzutu, ani oskarżyciela, ani nikogo, kto by się przyznał do doniesienia. Niechęć do niej rozniecili ludzie próżni, heretycy – jak sami utrzymują – i osoby haniebnego życia, a uczynili to przez zbrodnię, chciwość i rozwiązłość, bo szukali swobody dla własnej niegodziwości; wreszcie ci, których wyrzucono i wypędzono z jej domu, ponieważ pod pozorem życia, jakie na pierwszy rzut oka wyznawali, kryli uczynki zupełnie innej barwy.
+
+2\. Takich to oskarżycieli, takich świadków dopuściłeś w swoim sądzie: nie mieli odwagi ani oskarżać, ani związać się odpowiedzialnością za doniesienie. I tak postanowiłeś skazać na badanie dziewicę, której nikt nie obwiniał i na którą nikt nie doniósł. Gdzież tu przepisany prawem tok śledztwa? Gdzie taka zasada sądzenia? Jeśli pytamy praw państwowych, wymagają one oskarżyciela. Jeśli pytamy praw Kościoła: „Na dwóch i trzech świadkach – mówi – opiera się każda sprawa” (por. Mt 18, 16); ale na takich świadkach, którzy wczoraj i przedwczoraj nie byli wrogami (por. Pwt 19, 4), aby nie chcieli szkodzić z gniewu ani mścić się za doznaną krzywdę.
+
+3\. Od świadków wymaga się więc usposobienia wolnego od urazy, tak jednak, żeby najpierw wystąpił publicznie oskarżyciel. Nawet owi starsi żydowscy najpierw położyli ręce na głowie Zuzanny i otwarcie wnieśli oskarżenie, a zarazem dodali do niego powagę swego świadectwa (por. Dn 13, 34–41). Lud, wprowadzony w błąd, nierozważnie je przyjął, lecz wszechmogący Bóg swoim sądem odsłonił je i obalił przez proroka. Miało być dla wszystkich jasne, że ci, którym brak dowodu oskarżenia i mocnego uzasadnienia, chcą zawczasu zasiać niechęć, aby narazić niewinną. Liczą mianowicie na to, że gdy tłum najpierw się nasłucha, a niechęć opanuje umysły, zapadnie wyrok, zanim zbada się prawdę. Bo to, co usłyszano najpierw, zatyka uszy i zajmuje umysł, tak że nikt nie żąda już dowodu, a pogłoskę bierze się za udowodnioną zbrodnię.
+
+4\. My zatem zażądaliśmy oskarżyciela i uznaliśmy, że trzeba przycisnąć Maksyma, sprawcę całego tego widowiska. On jednak oskarżenie, które gorliwie ułożył i ustnie zgłosił, porzucił, gdy miał je formalnie wnieść. A przecież napierał z zapałem i chytrze prowadził sprawę; uchylał się tylko od miana oskarżyciela, bo nie ufał swoim dowodom. Rozsiewał pogłoski, a nawet układał i rozsyłał listy, i tak próbował zaostrzyć niechęć wzbudzoną doniesieniem. Niewinności jednak w żaden sposób nie dało się przygnieść ani osaczyć. Bo gdyby miał dowody, twój wyrok nigdy nie domagałby się badania.
+
+5\. Nie mogę więc pojąć, co ma znaczyć i do czego zmierza to, że uznałeś za konieczne wezwać położną. Czy zatem każdemu wolno będzie oskarżać, a gdy dowodów zabraknie, otworzy się przed nim droga, by żądać oglądania miejsc wstydliwych? Czy święte dziewice będą zawsze wydawane na takie pośmiewisko, które budzi odrazę i wstyd, gdy się na nie patrzy i gdy się o nim słyszy? Przecież i w twoim liście widać niemałe zażenowanie, gdy próbujesz to wyrazić. Czy więc to, co nie może zabrzmieć w cudzych uszach bez szkody dla wstydu, można robić z dziewicą bez obrazy jej wstydliwości?
+
+6\. Znalazłeś sobie tanią niewolnicę, zuchwałą służącą! Czemu nie miałbyś nadużyć jej do tej wstydliwej posługi i wystawić na pokaz jej skromności? A przecież w dziewicy nie ma nic świętszego niż wstydliwość. Od świętej dziewicy nie wymaga się tylko, by była nietknięta na ciele, lecz by we wszystkim jej wstyd pozostał nienaruszony. Dziewica Pana wspiera się na własnych podporach, gdy chodzi o świadectwo o niej, i nie potrzebuje cudzych przymiotów, by dowieść, że jest dziewicą. O jej nietkniętości świadczy nie oglądanie tego, co ukryte i tajemne, lecz skromność, którą każdy widzi. Nie podoba się Bogu ta, za którą nie przemawia powaga jej obyczajów. Nie ma uznania u Pana ta, która potrzebuje świadectwa jednej położnej, zdobywanego najczęściej za pieniądze. Czy więc za wiarygodną uważasz kobietę, którą można i przekupić, i oszukać, tak że albo uniewinni winną i zatai zbrodnię, albo nie będzie się znała na rzeczy i nie zdoła wykryć występku?
+
+7\. Nie uważam też za słuszne tego, co zawarłeś w swoim liście: że jeśli dziewicy się nie zbada, jej nietkniętość jest zagrożona i chwieje się w niepewności. Czy zatem wszystkie, których nie zbadano, naraziły swoją cześć na niebezpieczeństwo? Czy więc i te, które mają wyjść za mąż, trzeba najpierw badać, aby wychodziły za mąż lepiej sprawdzone? Czy i te, które mają przyjąć welon, trzeba najpierw poddawać takiemu obmacywaniu? Bo to nie są oględziny, lecz obmacywanie. A zgodnie z twoim zdaniem słuszniej bada się tę, której jeszcze nie zatwierdzono, niż tę, którą już konsekrowano.
+
+8\. A cóż powiedzieć o tym, że nawet sami naczelni lekarze<sup>3</sup> przyznają, iż wynik takiego badania nie jest dość pewny, i że tego samego zdania byli dawni mistrzowie medycyny? My także wiemy z doświadczenia, że między położnymi często pojawiała się różnica zdań i wszczynał się spór, tak że więcej wątpliwości budziła ta, która zgodziła się na badanie, niż ta, której nie zbadano. Przekonaliśmy się o tym na niedawnym przykładzie. Pewną kobietę stanu niewolnego zbadano w Altinum<sup>4</sup> i uznano winną. Potem w Mediolanie, nie z mojego wprawdzie rozkazu, lecz z woli Nicencjusza, byłego trybuna i notariusza, jej pana czy patrona, obejrzała ją kobieta w tej sztuce bardzo biegła i zamożna. I choć jedno łączyło się tu z drugim, tak że ani ubóstwo położnej nie podważało jej wiarygodności, ani brak wykształcenia nie kazał podejrzewać nieudolności, sprawa do dziś pozostaje nierozstrzygnięta.
+
+9\. Cóż więc pomogło jej badanie, skoro potępienie trwa? Każdy przecież, jak zechce, powie, że lekarka była niedouczona albo przekupiona. W ten sposób zniewaga badania nie przynosi żadnego skutku. A co będzie potem? Czy ilekroć pojawi się ktoś, kto nie uwierzy, tylekroć będzie się dziewicę obmacywać? Bo jeśli kiedykolwiek odmówi oględzin, to według twojego twierdzenia przyzna się do zbrodni. A łatwiej jej odmówić tego, na co nigdy się nie zgodziła, niż tego, na co już raz przystała. Będzie się więc zmieniać położne, żeby nie wzywać ponownie tej, którą podejrzewa się o stronniczość. A wśród wielu – choć nawet w wielkich miastach niewiele kobiet zna tę sztukę – znajdzie się, powtarzam, znajdzie się albo nieżyczliwa, albo niedoświadczona, której uwadze umkną zapory wstydu i która przez niewiedzę napiętnuje nietkniętą. Widzisz, na jakie niebezpieczeństwo wystawiasz stan dziewiczy, gdy uważasz, że trzeba wezwać położną: zagraża mu już nie tylko utrata wstydliwości, lecz także niepewność sądu położnej.
+
+10\. Rozważmy teraz, jakie jest zadanie położnej. Czytamy i w Starym Testamencie o położnych, ale nie o badających. Wchodziły do rodzących, nie do dziewic; po to, by przyjąć poród, a nie po to, by sprawdzać czystość. Stąd też wzięła się ich nazwa: stawiają opór bólowi<sup>5</sup> albo w każdym razie dziecku, aby nie wypadło na ziemię, gdy rozluźnią się zapory łona. Po raz drugi i trzeci znajdujemy w Pismach wezwane położne, ale wszędzie do porodu, nigdzie do badania. Najpierw tam, gdzie rodzi Rachela (por. Rdz 35, 17), następnie tam, gdzie rodzi Tamar (por. Rdz 38, 27–28), po trzecie tam, gdzie faraon nakazuje położnym Hebrajczyków zabijać chłopców. Odpowiedziały wtedy, że Hebrajki nie rodzą tak jak Egipcjanki, lecz wydają dziecko na świat, zanim położne do nich wejdą (por. Wj 1, 15–19). Ten ustęp, jak w pierwszej części mówi o czymś pożytecznym dla ocalenia Hebrajczyków, tak w pozostałej staje się wyboisty, gdy chodzi o wiarygodność położnych: nauczyły się kłamać dla czyjegoś ocalenia i zwodzić dla własnego usprawiedliwienia.
+
+11\. Po co więc chwytamy się tego, co podejrzane i wątpliwe, skoro są inne, ważniejsze dowody i świadectwa pozwalające zbadać prawdę, a w nich wyraźniejsze znaki choćby i naruszonej czystości? Cóż bowiem bardziej wychodzi na jaw niż obraza wstydu i utrata dziewictwa? Naprawdę nic tak siebie nie zdradza jak strata czystości. Nabrzmiewa łono, a idącą obciąża brzemię jej płodu; pomijam już inne znaki, którymi sumienie wydaje siebie, nawet gdy milczy.
+
+12\. Może jednak u niektórych występek da się ukryć pod pozorem niepłodności. Tutaj wszakże, skoro do wszystkich uszu rozniesiono wieść, że dziecko się urodziło i że je porzucono albo zabito – bo dba się bardziej o wzbudzenie niechęci niż o dowód – swoboda oszczerstw sama się zadławiła, jeśli Indycja rzeczywiście rodziła. Była przecież w Weronie i często odwiedzały ją dziewice i kobiety, bo zawsze była w poważaniu. Odwiedzali ją także biskupi, bo szanowali jej czystość i widzieli w niej zwierciadło powagi. Jakże więc mogła ukryć zbrodnię, którą zdradziłby sam jej wygląd? Jak zakryła łono? Jak to się stało, że nie unikała spojrzeń kobiet i oczu tych, którzy ją pozdrawiali? Jak rodząc, stłumiła krzyk? Na to ból nie pozwala, i dlatego Pismo nazywa największymi bóle rodzącej (por. Rdz 3, 16). „Tak bowiem – mówi – dzień Pański nagle przychodzi i niespodziewanie staje jak ból porodu” (por. 1 Tes 5, 2–3; Iz 13, 8–9), który zamyka wszelką drogę do ukrycia się.
+
+13\. Pewniejsze jest świadectwo tych znaków, których wstydzą się nawet mężatki. Dlatego Elżbieta ukrywała się przez pięć miesięcy, bo choć niepłodna, poczęła w starości (por. Łk 1, 24). Z powodu tych znaków i sama Maryja była podejrzewana o hańbę przez tych, którzy nie znali tajemnicy. Stąd też Józef, któremu Dziewica była poślubiona, podejrzewał winę, dopóki nie znał tajemnicy wcielenia Pana (por. Mt 1, 18–20).
+
+14\. Cóż więc? Czy twierdzimy, że dziewic nie należy badać? Na razie powiem tyle: tego, o czym nigdzie nie czytałem, nie popieram i nie uważam za słuszne. Ponieważ jednak wiele rzeczy robimy dla pozoru, nie dla prawdy, i często wysuwamy to czy owo ze względu na błądzących – są bowiem tacy, którzy umieją postępować dobrze tylko z obawy przed karą – zostawmy to tym, których od upadku nie powstrzymuje wstydliwość, lecz odstrasza jedynie obawa przed zniewagą, u których nie ma troski o wstyd ani wdzięku czystości, a jest tylko lęk przed karą. Zostawmy to służącym, które bardziej się boją, że zostaną przyłapane, niż że zgrzeszyły. Niech święta dziewica nigdy nie zazna położnej: ta kojarzy się z porodem i uchodzi za pomoc w bólu, nie za sprawdzian czystości. Zostawmy to także tym, które napastowane ciężkimi oszczerstwami, przygniecione zeznaniami, dławione dowodami, uciekają się do tego, że same poddają się badaniu, aby stwierdzono przynajmniej, że ustrzegły ciała – jeśli w ogóle da się to wykryć – choć chwieje się w nich wdzięk wstydu i karność dziewiczego życia. Źle jednak stoi sprawa, w której ciało ma pierwszeństwo przed duchem. Wolę, by dziewictwo wyrażała pieczęć obyczajów niż zapora ciała.
+
+15\. A już wspaniałe jest to, co napisałeś: że niektórzy dali ci do zrozumienia, iż zerwą z tobą wspólnotę, jeśli uznasz, że należy ją przyjąć bez oględzin. Dostałeś więc gotową formułę wyroku. Cóż to za ludzie, którzy chcą biskupom przepisywać, czego mamy się trzymać? Uwolniliśmy cię zatem od przymusu prowadzenia tak ciężkiego śledztwa, żebyś nie musiał wykonywać narzuconej formuły. A co czeka nas, którzy nie ulegliśmy ich naleganiom?
+
+16\. Wiem jednak, że jest tam wielu takich, którzy boją się Pana. Już dawno bowiem widzieliśmy tutaj, a dowiedzieliśmy się, że są i tam, ludzie, którzy skarżą się, że to oszczerstwo zostało ukartowane. Mówią oni, że Maksyma poparli ci, których uraziło, że ta dziewica nie chodzi po domach, nie składa wizyt ich żonom i nie zabiega o ich względy. Co więc począć? Jak uwolnimy ją od tak wielkiej winy? Jak ją przekonamy, żeby przyjęła nowe obyczaje, a porzuciła własne? Ciężkie to przewinienie, że dziewica przebywa w zaciszu domu, że zamyka się w swoich pokojach! A przecież czytanie poucza nas, że Maryja była w domu, kiedy przyszedł do Niej archanioł Gabriel (por. Łk 1, 26–28). Zuzanna ukazana jest jako ta, która unika tłumu; gdy miała się kąpać, kazała zamknąć ogród (por. Dn 13, 15–18). Cóż zaś jest cenniejsze od ustronia, zwłaszcza dla dziewicy, której szczególnym zadaniem jest skromność? Co bezpieczniejsze od ustronia i co daje większą swobodę do wszelkich zajęć? Służy ono bowiem powinnościom wstydliwości, a nie bieganinie. Ale o innych pomyślę później, teraz muszę odpowiedzieć na twój list.
+
+17\. Dziwię ci się, bracie, że tak usilnie bronisz Maksyma i twierdzisz, że nie był oskarżycielem, lecz tylko z bólem krewnego ubolewał nad niesławą, jaką przyniosła rozsiana pogłoska. Tymczasem on sam nie mógł zaprzeczyć, że jako wróg i przeciwnik w sporze, gdy kłótnia już wybuchła, próbował pociągnąć świętą dziewicę przed sąd; że postawił mur i oddzielił dom swojej żony od domu dziewicy, że rozerwał siostrzaną wspólnotę; nie mógł zaprzeczyć i innym rzeczom, które zdradzały jego żal, że dziewica na wsi uchyliła się od wspólnego życia z rodziną szwagra. Jakże więc nie jest oskarżycielem ten, kto od dawna żywił uczucia oskarżyciela, sam wniósł oskarżenie, napełnił twoje uszy krzykiem, przyprowadził świadków, którzy znali sprawę ze słyszenia, i zażądał śledztwa? „Kto słyszy, mówi, co słyszał; kto widzi, ten wie na pewno<sup>6</sup>”.
+
+18\. Choćbyś przytaczał nie wiem jakie argumenty, nie mogłeś zaprzeczyć, że napisałeś do Indycji, iż Maksym, czy to za namową innych, czy z własnego żalu, wniósł ciężkie oskarżenie. Sam ten list wystarcza za świadectwo, że oskarżenie było. Nie uważałem bowiem, że należy cię przyciskać do muru listem, który wysłałeś do mnie; dopiero gdy przeczytałem ten, który skierowałeś do dziewicy, spostrzegłem, że do mnie pisałeś co innego. A jednak, choć twoje listy nie zgadzały się ze sobą, uznałem, że trzeba cię zapytać, a nie obwiniać. Co zatem ma znaczyć owo tłumaczenie, że Maksym doniósł tylko o tym, o czym napisałeś do mnie: że ją pomówiono o haniebną zbrodnię, on zaś jedynie twierdzi, że mówi się o porodzie i o zgładzeniu dziecka? Tak jakbyś to napisał do Indycji, a nie do mnie! Ona zaś, gdy usłyszała, że twój list uwalnia Maksyma od zarzutu oskarżania, przedstawiła list od ciebie i dowiodła nim, że to on wniósł oskarżenie. Tego, który wysłałeś do mnie, nie czytała i nie wiedziała, co zawiera.
+
+19\. Mnie zaś to oszczerstwo od początku przejęło zgrozą. Widziałem bowiem, że nie chodzi o ściganie zbrodni, lecz o znieważenie dziewicy: domagano się jej oględzin i badania, a nie zgłaszano żadnego występku. Któż by nie zauważył, że rzecz ta, od początku podstępnie zmyślona, zupełnie nie trzyma się całości? Nędzne kobiety pobiegły do klasztoru i rozgłaszały, że dziewica urodziła i zabiła dziecko; z klasztoru pogłoska rozeszła się wśród ludu i dotarła do uszu Maksyma, nowego szwagra; on zwrócił się do biskupa; te zaś, które miały to opowiadać, odprawiono i zmuszono do ucieczki, jak się u nas okazało. Wezwano do Kościoła tych, którzy twierdzili, że o tym słyszeli, i wystąpili Renat i Leoncjusz: owi dwaj ludzie nieprawości, których podstawiła Izebel<sup>7</sup> (por. 1 Krl 21, 10), których zdemaskował Daniel (por. Dn 13, 51–61), których przekupił lud żydowski, aby fałszywym świadectwem godzili w Dawcę własnego życia (por. Mt 26, 59–61). Razem uknuli tę niegodziwość, razem wyruszyli w drogę, a w dodatku – żeby niczego nie pominąć – przyłączyli się do Maksyma, i to w towarzystwie tych, którzy, jak powiedział Leoncjusz, rozsiali ową pogłoskę. A jednak gdy stanęli przed sądem i gdy najpierw zapytałem o początek sprawy, zeznali rzeczy różne i sprzeczne, choć nie dzieliła ich odległość miejsc, lecz rozbieżność kłamstw.
+
+20\. Nie zgadzali się więc sami ze sobą; Merkuriusza i Leę, osoby najniższego stanu i jeszcze bardziej odrażającej niegodziwości, odesłali; Teudula uciekła, bo dobrze wiedziała, że zarzucą jej hańbę: sypiała sama przy łóżku Renata; a na miejscu była inna służąca, która mówiła, że ten sam Renat ją zhańbił. Dlatego w samym dniu wyznaczonym na rozprawę nie stawili się przed zgromadzeniem biskupów, choć Renat już poprzedniego dnia wykrzykiwał, że niespodziewanie wyjadą.
+
+21\. Wyznaczyłem zatem dzień sądu. I chociaż nikt nie oskarżał i nie naciskały żadne świadectwa, powiadomiłem świętą siostrę<sup>8</sup>, że prosisz, aby w jej obecności dokonano oględzin i badania wspomnianej dziewicy. Ona świątobliwie odmówiła udziału w oględzinach, ale nie uchyliła się od świadectwa. Powiedziała, że nie dostrzegła w Indycji niczego, co nie byłoby dziewiczą skromnością i świętością; że Indycja mieszkała w Rzymie w naszym domu, gdy nas tam nie było, i z żadną wadą się nie oswoiła; że sama pragnie, aby Pan Jezus zachował jej udział w królestwie Bożym razem z nią.
+
+22\. Zapytałem także naszą córkę Paternę, która zwykle nigdy się od niej nie oddala i której miłość jest świadectwem życia tamtej. Choć to, co powiedziałaby bez przysięgi, zasługiwałoby na taką samą wiarę jak słowo zaprzysiężone, zeznała jednak pod uroczystym zaklęciem, że Indycja jest wolna od zbrodni, o którą ją pomawiano, i że nie zna w niej niczego, co by się kłóciło z dobrym życiem.
+
+23\. Wypytaliśmy także piastunkę, kobietę wolnego stanu. Jej położenie, niepodległe poniżającej niewoli, dawało jej swobodę mówienia prawdy; uczciwość i wiek ręczyły za prawdziwość słów, a obowiązki piastunki za znajomość tajemnic. Ona również powiedziała, że nie widziała nic nieprzyzwoitego i że dziewica nie zwierzyła się jej, choć była dla niej jak matka, z niczego, co zasługiwałoby na naganę.
+
+24\. Przekonani tymi zeznaniami, orzekliśmy, że Indycja w niczym nie uchybiła powołaniu dziewicy. Maksyma zaś, Renata i Leoncjusza wyrok objął w ten sposób: Maksymowi, jeśli naprawi swój błąd, zachowuje się nadzieję powrotu<sup>9</sup>; Renat i Leoncjusz mają natomiast pozostać wyłączeni ze wspólnoty, chyba że wypróbowaną pokutą i długim opłakiwaniem tego czynu okażą się godni miłosierdzia. Bądź zdrów, bracie, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **naszemu wyrokowi** – Syagriusz, biskup Werony, zarządził badanie konsekrowanej dziewicy Indycji, którą pomawiano o urodzenie dziecka. Ambroży rozpatrzył tę sprawę na nowo z innymi biskupami i uznał ją za niewinną.
+
+<sup>2</sup> **Zenon** – biskup Werony w drugiej połowie IV wieku, poprzednik Syagriusza, autor zachowanych kazań, czczony jako święty.
+
+<sup>3</sup> **naczelni lekarze** – *archiatri*, w cesarstwie rzymskim lekarze z urzędowym tytułem, zatrudniani przez dwór albo miasta.
+
+<sup>4</sup> **w Altinum** – miasto w północnej Italii, nad laguną w pobliżu dzisiejszej Wenecji.
+
+<sup>5</sup> **stawiają opór bólowi** – Ambroży wywodzi łacińską nazwę położnej, *obstetrix*, od czasownika *obsistere*, „stawiać opór”.
+
+<sup>6</sup> **Kto słyszy, mówi, co słyszał; kto widzi, ten wie na pewno** – wiersz z komedii *Truculentus* Plauta, rzymskiego komediopisarza z przełomu III i II wieku przed Chr. Ambroży wymierza go w świadków, którzy powtarzali tylko cudze słowa.
+
+<sup>7</sup> **których podstawiła Izebel** – Ambroży zestawia Renata i Leoncjusza z trzema parami fałszywych świadków z Biblii: oskarżycielami Nabota, starcami, którzy pomówili Zuzannę, i świadkami przeciw Jezusowi.
+
+<sup>8</sup> **świętą siostrę** – Marcelinę, starszą siostrę Ambrożego, która przyjęła w Rzymie welon dziewicy z rąk papieża Liberiusza.
+
+<sup>9</sup> **powrotu** – chodzi o powrót do wspólnoty Kościoła, z której wyłączono winnych oszczerstwa.
+
+## List 6
+
+*Po przyjacielsku wyrzuca Syagriuszowi*<sup>1</sup>*, że swoim wyrokiem skazał Indycję na hańbiące oględziny; stawia mu przed oczy straszliwą zemstę, której Izraelici dokonali za pogwałcenie czystości żony lewity, i pięknie opisuje cały przebieg tej sprawy.*
+
+*Ambroży Syagriuszowi*
+
+1\. Wiesz dobrze, co się działo na naszym sądzie. Dlatego zwracam się teraz do ciebie jak do cząstki mojej duszy i z powodu zniewagi wyrządzonej czystości zanoszę do ciebie skargę poufną i bolesną. Czy tak należało rozstrzygnąć sprawę dziewictwa, bez obrony i bez przesłuchania, że nie może ono zostać uniewinnione? To znaczy: nie może inaczej, jak tylko przez własną krzywdę, jak tylko porzucając szlachetny wstyd i wydając swoje ciało na niegodne oględziny. Wspaniałe zaiste świadectwo o sobie wyniesie, wystawione na pośmiewisko i napiętnowane jako bezwstydne! Takim więc przywilejem obdarzyłeś nietkniętą czystość, taki okazałeś jej szacunek! Niech się cieszą, że tak się je pociąga i zaprasza, te, które zamierzają przyjąć ten dar: mają stracić wolność obrony, która przysługuje wszystkim, i nie mogą się bronić ani świętym prawem, ani publicznym. Dziewicy nie wolno domagać się oskarżyciela ani przycisnąć do muru tego, kto ją pozywa; ma tylko przywdziać bezwstyd i sama rzucić się na zniewagę.
+
+2\. Nie tak lekceważyli czystość nasi przodkowie. Żywili dla niej taką cześć, że uważali za swój obowiązek podjąć wojnę przeciw tym, którzy znieważyli wstydliwość. Tak wielkie było pragnienie zemsty, że zginęliby wszyscy z pokolenia Beniamina, gdyby sześciuset ocalałych z wojny nie obroniło naturalne położenie wyniosłego miejsca (por. Sdz 20, 47). Tak bowiem podaje opowieść świętego czytania, a jej treść warto tu przypomnieć.
+
+3\. Pewien lewita, bogatszy duchem niż majątkiem, mieszkał w okolicach góry Efraima; temu bowiem pokoleniu przypadła losem ta ziemia, dana na własność jako wymierzony dział dziedzictwa. Pojął on żonę z Betlejem judzkiego (por. Sdz 19, 1–2). Jak to bywa w początkach małżeństwa, kochał młodą kobietę żarem nieopanowanym. A że nie doznawał od niej podobnych uczuć, posiadając ją, rozpalał się coraz bardziej i płonął ponad wszelką miarę. Dziewczyna nie odwzajemniała mu niczego, czy to dlatego, że kochała zbyt lekko, czy też dlatego, że czuła się dotknięta; robił jej więc wyrzuty, że wcale nie odpłaca mu równą miarą. Stąd częste kłótnie. Urażona kobieta odesłała klucze<sup>2</sup> i wróciła do domu.
+
+4\. On zaś, pokonany przez miłość, nie miał już innej nadziei. Widząc, że mija czwarty miesiąc, udał się tam, ufny, że rada rodziców zmiękczy serce dziewczyny. Teść wyszedł mu naprzeciw przed drzwi, wprowadził zięcia do domu i pogodził z nim córkę. Aby zaś odprawić ich w weselszym nastroju, zatrzymał ich przez trzy dni, jakby na nowo wyprawiał wesele. Gdy zięć chciał odejść, przeciągnął pobyt także na czwarty dzień, mnożąc zwłoki pod pozorem gościnności. Tak samo chciał do poprzednich dodać i piąty dzień. Brakowało już nowych powodów do zwłoki, ale ojcowskiemu sercu nie brakowało pragnienia, by zatrzymać córkę; odłożył więc obiecaną zgodę na wyjazd do południa, żeby ruszyli w drogę pokrzepieni posiłkiem. Również po uczcie chciał jeszcze przedłużyć ich pobyt, bo zbliżał się już wieczór, lecz w końcu, choć niechętnie, ustąpił prośbom zięcia (por. Sdz 19, 3–10).
+
+5\. Ten wyruszył w drogę z radością w sercu, że odzyskał ukochaną. Towarzyszył im jeden tylko sługa, a że dzień chylił się już ku końcowi, szli szybkim i spiesznym krokiem. Kobieta jechała na jucznym zwierzęciu, mąż zaś nie czuł żadnego trudu: umilało mu drogę spełnione pragnienie, a także rozmowa o tym i owym z żoną i ze sługą. Kiedy zbliżyli się do Jerozolimy, odległej o trzydzieści stadiów<sup>3</sup>, którą w owym czasie zajmowali Jebusyci, sługa poradził, by skręcić do miasta: pod noc podejrzane staje się nawet to, co zwykle bezpieczne, i trzeba się strzec niepewności mroku, zwłaszcza że mieszkańcy tych stron nie należą do synów Izraela. Należy więc uprzedzić niebezpieczeństwo, aby ludzie wrogo usposobieni nie urządzili jakiejś zasadzki, bo ciemność nocy dość sprzyja tym, którzy szukają podstępu, by popełnić zbrodnię. Lecz panu wcale się nie spodobała myśl, by zatrzymać się w gościnie u obcych, skoro niedaleko były Gibea i Rama, miasta Beniamina. Przeważyło więc jego zdanie i odrzucił radę sługi, jak gdyby radę oceniało się według stanu człowieka, a nie rada podnosiła człowieka choćby najniższego stanu. Słońce już zachodziło i ledwie zdążył wejść do miasta, gdy przynaglał go wieczór (por. Sdz 19, 10–15).
+
+6\. Mieszkańcy Gibea byli to ludzie niegościnni, nieokrzesani, nieznośni; a jednak pod każdym względem bywali znośniejsi niż wtedy, gdy kogoś przyjęli w gościnę. Lepiej by wyszło owemu lewicie, gdyby nie znalazł tam gościny. Żeby zaś nie brakowało mu żadnej przykrości, zaraz po wejściu nie znalazł gospody. Gdy siedział na placu i błagał obcych o litość, natknął się na starca nadchodzącego z pola, któremu wieczór kazał zejść na noc od polnej pracy. Ten go zauważył i zapytał, dokąd idzie i skąd przybywa. Odpowiedział: „Wracam z Betlejem judzkiego, zdążam ku górze Efraima, a jest ze mną żona. Lecz oto zatrzymałem się tutaj i nie ma nikogo, kto by mnie przyjął w gościnę i dał miejsce do odpoczynku” (por. Sdz 19, 17–18). Nie brakowało im jedzenia ani picia dla siebie, ani paszy dla bydląt, lecz odmawiano im dachu nad głową; tamto wszystko mieli, brakowało im tylko schronienia. Na to starzec odpowiedział życzliwie i łagodnie: „Pokój tobie! Wejdź jako gość, a zarazem rodak, bo i ja pochodzę z okolic góry Efraima. Tutaj mieszkam jako przybysz, ale długi czas pobytu dał mi stałą siedzibę”. Przyjął ich więc do domu i otoczył opieką, nie szczędząc ani własnych usług, ani tego, co się należy gościom (por. Sdz 19, 16–21).
+
+7\. Starzec zachęcał do wesela i coraz częściej podawał kielichy, aby wino przyniosło zapomnienie trosk, gdy nagle otoczyli ich mieszkańcy Gibea, młodzieńcy gotowi na każdą rozpustę, nieznający rozwagi ani umiaru. Zwabiła ich uroda kobiety i pchała do wszelkiego szaleństwa. Urzeczeni jej wdziękiem, widząc starość gospodarza i słabość obrony, nabrali nadziei, że ją posiądą: żądają wydania kobiety<sup>4</sup> i walą w drzwi (por. Sdz 19, 22).
+
+8\. Starzec wyszedł więc i prosił, aby nie kalali haniebnym czynem stołu gościnności i nie sądzili, że wolno im pogwałcić prawo, które szanują nawet nieujarzmione ludy barbarzyńskie. Mówił, że ten człowiek jest jego współplemieńcem, Izraelitą związanym prawowitym małżeństwem, i że Sędzia niebieski nie bez gniewu patrzy na tak wielką wyrządzaną mu zniewagę. Kiedy spostrzegł, że niewiele to daje, dodał, że ma córkę, dziewicę, i że ją im oddaje, z większym bólem ojca, lecz z mniejszą szkodą dla prawa gościnności; woli, by hańba jego domu uczyniła znośniejszą publiczną zbrodnię. Oni jednak, miotani wrzeniem szału i rozpaleni podnietą żądzy, tym mocniej pożądali pięknej młodej kobiety, im bardziej im jej odmawiano. Wyzuci ze sprawiedliwości, wyśmiewali słowa o tym, co słuszne, a córką starca pogardzili, dlatego że ofiarowywano im zbrodnię mniej oburzającą (por. Sdz 19, 23–25).
+
+9\. Gdy więc nic nie dały pobożne prośby i gospodarz na próżno wyciągał starcze ręce, gdy nie było już nadziei na ratunek, porwano kobietę i przez całą noc zadawano jej gwałt. A kiedy świt położył kres rozpasaniu, wróciła pod drzwi domu, który ich ugościł. Nie po to, by prosić o spotkanie z mężem, bo sądziła, że raczej powinna go unikać, godna litości w swym zhańbieniu i wstydzie, lecz po to, by oddać mężowi miłość, ona, która straciła czystość, i by żałosnym widokiem wystawić przed gościnnymi drzwiami zwłoki własnej hańby. Lewita wyszedł i zastał ją leżącą. Sądził, że ze wstydu nie śmie podnieść twarzy, i zaczął ją pocieszać, że uległa tak wielkiej krzywdzie nie z własnej woli, lecz wbrew niej; zachęcał, by wstała i wróciła z nim do domu. Gdy zaś nie było żadnej odpowiedzi, wołał głośniej, jakby chciał śpiącą zbudzić ze snu (por. Sdz 19, 25–28).
+
+10\. Kiedy jednak stało się pewne, że nie żyje, włożył jej szczątki na juczne zwierzę i zawiózł do domu, a ciało kobiety podzielił na dwanaście części i rozesłał po wszystkich pokoleniach Izraela (por. Sdz 19, 28–29). Poruszony tym cały lud zebrał się w Mispa. Gdy usłyszano tam skargę lewity, wszyscy zapłonęli żądzą wojny i postanowili, że żadnemu mężczyźnie nie godzi się wejść do namiotu, zanim nie zostanie wymierzona kara sprawcom tak wielkiej zbrodni. W uniesieniu rwali się do walki, lecz rada roztropniejszych zmieniła to postanowienie: nie należy pochopnie zaczynać wojny z rodakami, lecz trzeba najpierw rozmówić się o tej zbrodni i ustalić warunki zadośćuczynienia za winy. Nie wydawało się też sprawiedliwe, by zapłata za zbrodnię nielicznych spadła na wszystkich i by prywatne grzechy młodzieńców zachwiały dobrem ogółu. Wysłali więc ludzi, którzy mieli wezwać mieszkańców Gibea, aby wydali winnych takiej niegodziwości; w przeciwnym razie niech wiedzą, że bronić takiego czynu to nie mniejsza zbrodnia niż go popełnić (por. Sdz 20, 1–13).
+
+11\. Tamci jednak odpowiedzieli wyniośle i zamiary pokoju ustąpiły miejsca wojnie. W pierwszym i drugim starciu nieliczni zadali ciężkie straty bardzo licznym, a jednak Izraelici nie uznali, że po przegranych bitwach trzeba ustąpić. Czterysta tysięcy wojowników walczyło bowiem przeciw dwudziestu pięciu tysiącom z pokolenia Beniamina i siedmiuset młodym, doświadczonym w boju mieszkańcom Gibea. I choć los nie sprzyjał im już w dwóch bitwach, Izrael, ochoczy duchem, wcale nie stracił ufności w zwycięstwo ani powziętej nadziei na zemstę (por. Sdz 20, 13–25).
+
+12\. Przewyższali wroga i słusznością sprawy, i liczbą, a jednak ulegli w walce i musieli się cofnąć. Uznali więc, że obrazili Boga, i postem oraz wielkim płaczem zabiegali o to, by odzyskać łaskę nieba. Uprosiwszy u Pana pokój, wrócili do walki z większym zapałem, bo wyrocznia dodała im ducha i pomnożyła nadzieję. Z przodu udali, że ustępują, a nocą rozstawili zasadzki na tyłach miasta, w którym stał oddział wrogów. Gdy jedni się cofali, a drudzy ich ścigali, nadarzyła się sposobność, by wtargnąć do pustego miasta. Podłożono ogień, który zaraz się rozszalał, a huk płomieni i wściekły żar ukazały wszystkim, że miasto jest zdobyte. Złamało to ducha obrońców, a podniosło na duchu ich wrogów. Beniaminici bowiem, sądząc, że są zamknięci i otoczeni, jeszcze zanim zaatakowano ich od tyłu, zaczęli się rozpraszać i uciekać na pustynię, Izrael zaś napierał na nich dwoma oddziałami i ścigał rozproszonych (por. Sdz 20, 26–45).
+
+13\. Zabito więc dwadzieścia pięć tysięcy, to znaczy niemal wszystkich mężów Beniamina prócz sześciuset. Ci schronili się na urwistej skale jak w twierdzy i budzili lęk w zwycięzcach, po części dzięki właściwościom miejsca i pomocy natury, po części dzięki swej rozpaczy. Powodzenie bowiem uczy ostrożności, a w nieszczęściu za zwycięstwo uchodzi zemsta. Również kobiet, a było ich wiele, nie ominęła ta straszna klęska: wszystkie niewiasty z pokolenia Beniamina, wraz z chłopcami i dziewczętami, w każdym wieku, zginęły od miecza albo ognia. Dodano jeszcze przysięgę, że nikt nie da swojej córki za żonę mężczyźnie z tego pokolenia, aby zniweczyć wszelkie potomstwo, które mogłoby odnowić jego imię (por. Sdz 20, 46–48; 21, 1).
+
+14\. Wraz z wojną skończył się gniew, a wściekłość zmieniła się w skruchę. Mężowie Izraela odłożyli broń, zeszli się razem, płakali wielkim płaczem i odprawili post (por. Sdz 21, 2–13). Boleli nad tym, że spośród braci zginęło jedno plemię i że zgładzony został mocny zastęp ich ludu. Słusznie wprawdzie, jako zapłatę za przestępstwo, prowadzono wojnę z obrońcami niegodziwości, ale na nieszczęście lud zwrócił się także przeciw własnym wnętrznościom i wojna domowa dotknęła obie strony. Wylane łzy wzruszyły ducha i poruszyły serca, a miejsce srogości zajął rozsądek. Wyprawiono posłów do owych sześciuset mężów z Beniamina, którzy przez cztery miesiące bronili się na szczycie stromych skał, a także dzięki jałowości pustyni, groźnej dla licznych oblegających. Posłowie opłakiwali wspólną niedolę: tamci stracili współplemieńców, oni zaś krewnych i sprzymierzeńców. Mówili jednak, że plemię nie zostało całkowicie pozbawione potomstwa, które może je odnowić, i że wspólnie się naradzają, jak dochować wiary przysiędze<sup>5</sup>, a zarazem nie dopuścić, by jedno plemię, oderwane od ciała, zginęło.
+
+15\. Wzniesiono zatem ołtarz i złożono ofiarę pojednania i pokoju (por. Sdz 21, 4–14). A ponieważ lud Jabesz w Gileadzie podlegał karze i przekleństwu – cały Izrael związał się bowiem wielką przysięgą, że kto nie wyruszy z nim, aby ukarać niegodziwość, poniesie śmierć – wysłano dwanaście tysięcy wojowników. Mieli zgładzić mieczem wszystkich mężczyzn i kobiety, a zachować tylko dziewczęta, które nie zaznały małżeńskiego łoża. Zabito więc wszystkich w Jabesz w Gileadzie i z całej zagłady ocalało jedynie czterysta dziewic. Izrael zabrał je i postanowił, że mężowie Beniamina mają wyzbyć się lęku przed wojną i pojąć za żony te dziewczęta, nietknięte w kwiecie wieku i w czystości. Nic też nie obciążało ich w oczach tych mężów, bo nikt z ich bliskich nie podjął przeciw nim wojny, a miały i powód do miłości, bo to ze względu na nich wyrwano je najsroższej karze. W ten sposób znaleziono żony dla czterystu młodzieńców.
+
+16\. Pozostawało jednak jeszcze dwustu, dla których zabrakło żon (por. Sdz 21, 16–22). Dowiadujemy się, że i o nich zatroszczono się bez złamania przysięgi. W Szilo<sup>6</sup> obchodzono co roku dzień świąteczny. Dziewczęta zwykle weseliły się tam i tańczyły w korowodach na cześć Boga; jedne szły przed matkami, a całą drogę wypełniał orszak idących. Jeden ze starszych powiedział, że jeśli owych dwustu mężów z plemienia Beniamina zaczai się w winnicach i zaczeka, aż wylegnie cały tłum kobiet, a potem wyjdzie spośród winorośli i każdy weźmie sobie za żonę tę, którą napotka, nie poczyta się im tego za winę. Lud bowiem sprzyja odnowieniu potomstwa tego plemienia, lecz z powodu przysięgi nie może dać im swoich córek za żony. Nie wydaje się jednak sprzeczne z przysięgą, jeśli lud nie uzna za konieczne im przeszkodzić, skoro przysięga nie nakłada, jak się zdaje, obowiązku ani przymuszania, ani zabraniania. Tamci powinni zatem bez lęku sami o siebie zadbać. Gdyby zaś rodzice dziewcząt domagali się pomsty, starsi ich powstrzymają: po części prośbą, a po części obracając przeciw nim samym winę niedbałej straży, bo choć wiedzieli, że mężowie Beniamina nie mają żon, wyszli z domu z córkami. Plemię to zasługuje już przecież nie na karę, lecz na miłosierdzie. Dość surowo się z nim obeszli, pokonując w wojnie część własnego ciała; lud zapłonął gniewem ponad miarę, tak że tępił potomstwo swojego domu i zabijał swoich. Bóg chce, by lud nie utracił plemienia i by z powodu jednej kobiety nie postępowano tak bezlitośnie.
+
+17\. Izraelici pochwalili tę radę, a mężowie Beniamina ją wykonali (por. Sdz 21, 23). Rozstawieni w winnicach, w dogodnym miejscu i czasie, opanowali drogi pełne kobiecego orszaku. Uroczystość religijna stała się dla nich świętem zaślubin. Córki wyrywano z objęć ojców, a było tak, jakby to sami rodzice oddawali je w ręce mężów<sup>7</sup>; można by sądzić, że to narzeczona, której nikt nie uprowadza z ramion matki, lecz która sama z nich wychodzi. Tak plemię Beniamina, niemal wytracone i wygasłe, w krótkim czasie rozkwitło. Dało ono dowód, jak wielką zgubę sprowadza na zuchwalców kara za pogwałconą skromność i pomsta za znieważoną czystość.
+
+18\. Pismo poucza o tym nie tylko w tym miejscu, ale i w wielu innych. Także w Księdze Rodzaju czytamy, że faraon, król Egiptu, był dręczony plagami, bo nastawał na Sarę, a przecież nie wiedział, że jest ona cudzą żoną (por. Rdz 12, 17–19).
+
+19\. Jest zatem wolą Pana, aby strzec czystości; o ileż bardziej, aby bronić dziewictwa! Dlatego świętym dziewicom nie wolno wyrządzać żadnej krzywdy. Te bowiem, które nie wychodzą za mąż, i ci, którzy się nie żenią, „są jak aniołowie Boży w niebie” (por. Mt 22, 30; Łk 20, 35–36). Nie zadawajmy więc niebiańskiej łasce cielesnej zniewagi. Potężny jest bowiem Bóg: nie ujdzie Jego uwagi żadne przestępstwo i porusza Go dotkliwa i ciężka zniewaga wyrządzona darowi, który przyjął, i poświęconemu Mu dziewictwu. Bądź zdrów, bracie, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Syagriuszowi** – o nim i o sprawie Indycji zob. wyżej, przypis do słów „naszemu wyrokowi” w liście 5.
+
+<sup>2</sup> **odesłała klucze** – w Rzymie klucze do domu były znakiem władzy gospodyni, a ich zwrot oznaczał rozejście się małżonków. Ambroży dodaje do biblijnej opowieści szczegół z życia swoich czytelników.
+
+<sup>3</sup> **trzydzieści stadiów** – około pięciu i pół kilometra.
+
+<sup>4</sup> **żądają wydania kobiety** – w Księdze Sędziów (Sdz 19, 22) napastnicy domagają się wydania samego lewity; w opowiadaniu Ambrożego od początku chodzi im o jego żonę.
+
+<sup>5</sup> **dochować wiary przysiędze** – Izraelici przysięgli, że żaden z nich nie odda córki za żonę Beniaminicie (Sdz 21, 1).
+
+<sup>6</sup> **W Szilo** – w czasach sędziów stał tam Namiot Spotkania i przechowywano Arkę Przymierza; do Szilo pielgrzymowano na doroczne święto.
+
+<sup>7</sup> **oddawali je w ręce mężów** – aluzja do rzymskiego prawa małżeńskiego: „ręka” (*manus*) oznaczała w nim władzę męża, pod którą przechodziła żona.
+
+## List 7
+
+*Justusowi, który pytał, co oznacza nakaz składania połowy didrachmy na odkupienie, Ambroży odpisuje, że oznacza ona wiarę i miłosierdzie, w których jest odkupienie, i że dlatego wszystkim wyznaczono tę samą cenę. Zgadza się to z manną, której miarę objaśnia jako mądrość i krew Chrystusa, a także z barankiem paschalnym, który przez równy podział wskazywał, że każdy otrzymuje równe odkupienie; do tego odnosi też jednakową zapłatę obiecaną w Ewangelii. Dodaje, że naszym odkupieniem jest Chrystus: sam go nie potrzebował, a stater kazał dać nie ze względu na siebie, lecz na nas. Wyjaśnia, co oznacza ten stater i dlaczego nie poznali go Żydzi, których chrześcijanie nie powinni naśladować. Dodaje, że połowa didrachmy jest obrazem tych, którzy część życia oddają światu, czego nie uczynili młodzieńcy hebrajscy. Na koniec wykłada, dlaczego Pan zapłacił to, czego nie był winien, i odsłania pewne tajemne znaczenia, przydatne do kształtowania obyczajów.*
+
+*Ambroży Justusowi pozdrowienie*
+
+1\. Pięknie mi przypominasz, bracie, abyśmy listowne pogawędki i rozmowę nieobecnych poświęcili wykładaniu słowa z nieba. Pytasz mnie bowiem, co oznacza owa didrachma<sup>1</sup>, której połowę Hebrajczyk ma składać na odkupienie swojej duszy<sup>2</sup> (por. Wj 30, 12–13). Cóż bowiem tak zbliża ludzi jak rozmowa o sprawach Bożych?
+
+2\. Połowa didrachmy to drachma, a odkupieniem duszy jest wiara. Wiara jest więc drachmą, której owa kobieta w Ewangelii, jak czytamy, po stracie pilnie szuka, zapalając lampę i sprzątając swój dom; a gdy ją znajdzie, zwołuje przyjaciółki i sąsiadki i prosi, by cieszyły się razem z nią, bo znalazła drachmę, którą zgubiła (por. Łk 15, 8–9). Wielka to bowiem szkoda dla duszy, jeśli ktoś straci wiarę albo łaskę, którą zdobył za cenę wiary. I ty więc zapal swoją lampę: „Twoją lampą jest twoje oko” (Mt 6, 22), to znaczy owo wewnętrzne oko umysłu. Zapal tę lampę, która czerpie oliwę duchową i świeci w całym twoim domu. Szukaj drachmy, odkupienia twojej duszy: kto ją straci, trwoży się, a kto ją znajdzie, raduje się.
+
+3\. Odkupieniem duszy jest także miłosierdzie, bo „odkupieniem duszy człowieka jest jego bogactwo” (Prz 13, 8), dzięki któremu przecież pełni się miłosierdzie, wspierając ubogich własnym kosztem. Tak więc wiara, łaska i miłosierdzie są odkupieniem duszy, które nabywa się za drachmę, to znaczy za pełną cenę większej sumy. Tak bowiem jest napisane w słowach Pana do Mojżesza: „Gdy będziesz liczył synów Izraela przy ich spisie, każdy da Panu okup za swoją duszę i nie spadnie na nich klęska przy ich spisie. A oto, co dadzą wszyscy, którzy przechodzą przez spis: połowę didrachmy według didrachmy świętej. Didrachma to dwadzieścia oboli, a połowa didrachmy jest daniną dla Pana. Każdy, kto przystąpi do spisu, od dwudziestego roku życia wzwyż, złoży daninę Panu. Kto jest bogaty, nie doda, a kto jest ubogi, nie ujmie nic z połowy didrachmy, gdy będą składać ofiarę Panu na przebłaganie za swoje dusze. I weźmiesz pieniądze z daniny od synów Izraela, i przeznaczysz je na prace przy Przybytku Świadectwa, i będzie to dla synów Izraela ustanowioną pamiątką przed obliczem Pana, na przebłaganie za wasze dusze” (Wj 30, 12–16).
+
+4\. Czy zabrakłoby więc bogatego, który ofiarowałby więcej, albo ubogiego, który miałby mniej, gdyby ta połowa didrachmy polegała na pieniądzu, a nie na cnocie? Trzeba stąd zauważyć, że nie chodzi o drachmę materialną, lecz o duchową, pojmowaną umysłem: to ją wszyscy mają wnosić po równo.
+
+Także o owym pokarmie niebieskim czytamy, że rozdzielono go na poszczególne dusze tak, by podział był równy. Pokarmem zaś i rozkoszą jest pożywienie niebieskiej mądrości, którym karmiono się w raju ziemskim; był to niewyczerpany pokarm duszy, który słowo Boże nazwało manną. „I zbierali według zarządzenia Mojżesza, jeden bardzo dużo, drugi bardzo mało; i odmierzyli gomorem<sup>3</sup>, i temu, kto zebrał dużo, nie zbywało, a temu, kto mniej, nie zabrakło” (Wj 16, 17–18). Każdy bowiem według liczby dusz, które były u niego w namiotach, zbierał na głowę jeden gomor, to znaczy miarę wina, jak podaje objaśnienie tego słowa.
+
+6\. Jest zaś także miara mądrości: gdy mądrość ją przekracza, szkodzi, bo napisano: „Nie bądź zbyt mądry” (Koh 7, 16). Również Paweł nauczał, że podział łask dokonuje się według miary, gdy mówi: „Każdemu bowiem dane jest objawienie Ducha dla pożytku: jednemu słowo mądrości przez Ducha, drugiemu słowo wiedzy według tego samego Ducha, innemu wiara w tym samym Duchu” (1 Kor 12, 7–9), i że łaska ta rozdzielana jest według woli Ducha (por. 1 Kor 12, 11). To, że Duch rozdziela, płynie ze sprawiedliwości; to zaś, że rozdziela według swojej woli, płynie z władzy. Może też oznaczać to, że chce każdemu udzielić tego, o czym wie, że wyjdzie mu na pożytek.
+
+7\. Gomor jest więc miarą, i to miarą wina, które rozwesela serce człowieka (por. Ps 104, 15). A czym jest radość serca, jeśli nie napojem mądrości? To jest owo wino, które Mądrość zmieszała w czaszy (por. Prz 9, 2) i podaje do picia, abyśmy czerpali z niego trzeźwość i roztropność. Trzeba je rozlewać równo naszym zmysłom i myślom oraz wszystkim poruszeniom, które są w tym naszym domu, byśmy wiedzieli, że może go wystarczyć obficie dla wszystkich, a nie zabraknie nikomu.
+
+8\. Pełniej jednak rozumie się to o krwi Chrystusa, której łasce nic nie ubywa i nic nie przybywa. Czy weźmiesz mało, czy zaczerpniesz bardzo dużo, miara odkupienia jest dla wszystkich ta sama i doskonała.
+
+9\. Także Paschę Pańską, to znaczy baranka, ojcowie mają spożywać według liczby swoich dusz (por. Wj 12, 4): niech nie będzie ich ani więcej, ani mniej i niech jedni nie dostają więcej, a drudzy mniej, lecz każdy według liczby dusz, żeby silniejsi nie brali więcej, a słabsi mniej. Każdemu bowiem przydziela się równą łaskę, przydziela się odkupienie, przydziela się dar. Nie powinno być ich więcej, żeby nikt nie odszedł pozbawiony nadziei i odkupienia. Więcej jest ich wtedy, gdy niektórzy są poza liczbą; święci zaś policzeni są wszyscy, nawet ich włosy (por. Mt 10, 30), bo Pan poznał tych, którzy są Jego (por. 2 Tm 2, 19). Nie powinno też być ich mniej, żeby wobec wielkości łaski nikt nie okazał się zbyt słaby, by ją przyjąć.
+
+10\. Dlatego Bóg nakazał, aby na Paschę Pańską, to znaczy na przejście, wszyscy przynosili równą pobożność i wiarę. Pascha jest zaś wtedy, gdy dusza odrzuca nierozumną namiętność, a przyjmuje dobre współcierpienie<sup>4</sup>, aby cierpieć razem z Chrystusem i przyjąć w siebie Jego przejście, tak by On w niej zamieszkał, przechadzał się i stał się jej Bogiem (por. 2 Kor 6, 16). Łaska jest zatem równa we wszystkich, lecz moc w każdym inna. Niech więc każdy bierze część odpowiednią do swoich sił, żeby silniejszy nie cierpiał niedostatku, a słabszy nie był przeciążony.
+
+11\. Masz to w Ewangelii: wszystkim pracującym w winnicy wypłaca się równą zapłatę (por. Mt 20, 10). Niewielu jednak dochodzi do nagrody (por. 1 Kor 9, 24), niewielu do wieńca, niewielu mówi: „Odłożono dla mnie wieniec sprawiedliwości” (2 Tm 4, 8). Czym innym jest bowiem zapłata z hojności i łaski, a czym innym żołd za męstwo i wynagrodzenie za trud.
+
+12\. Didrachma jest więc odkupieniem, a raczej jest nim połowa didrachmy. Chrystus zaś odkupił nas od śmierci, odkupił z niewoli, abyśmy nie byli poddani światu, którego się wyrzekliśmy. Dlatego Pan w Ewangelii mówi Piotrowi, żeby poszedł nad morze, zarzucił wędkę, wziął stater znaleziony w pyszczku ryby i dał go za Pana i za siebie poborcom didrachmy (por. Mt 17, 27). Jest to więc ta didrachma, której żądano według Prawa. Nie był jej jednak winien syn króla, lecz obcy (por. Mt 17, 25–26). Po cóż bowiem Chrystus miałby wykupywać siebie od tego świata, skoro przyszedł, aby zgładzić grzech świata (por. J 1, 29)? Po cóż miałby wykupywać siebie od grzechu, skoro zstąpił, aby wszystkim grzech odpuścić? Po cóż miałby wykupywać siebie z niewoli, skoro ogołocił samego siebie (por. Flp 2, 7), aby wszystkim dać wolność? Po cóż miałby wykupywać siebie od śmierci, skoro przyjął ciało, aby swoją śmiercią zdobyć dla wszystkich zmartwychwstanie?
+
+13\. Odkupiciel wszystkich z pewnością nie potrzebował odkupienia. Ale jak przyjął obrzezanie, aby wypełnić Prawo (por. Łk 2, 21), i jak przyszedł do chrztu, aby wypełnić sprawiedliwość (por. Mt 3, 15), tak też nie odmówił zapłaty poborcom didrachmy, lecz od razu kazał dać za siebie i za Piotra stater zamiast didrachmy (por. Mt 17, 27). Wolał bowiem zapłacić ponad Prawo, niż odmówić tego, co się należało według Prawa. Pokazał zaś, że Żydzi postępują wbrew Prawu, gdy od jednego człowieka żądają didrachmy, choć Mojżesz nakazał żądać połowy didrachmy. Dlatego polecił zapłacić staterem i za siebie, i za Piotra, jakby po jednej drachmie. Dobry jest podatek Chrystusa, który płaci się staterem, bo waga to sprawiedliwość<sup>5</sup>, a sprawiedliwość stoi ponad Prawem. Przecież „końcem Prawa jest Chrystus, ku sprawiedliwości dla każdego, kto wierzy” (Rz 10, 4). Ten stater znajduje się w pyszczku ryby: owej ryby, którą łowią rybacy ludzi (por. Mt 4, 19), owej ryby, która waży swoje słowa, aby wypowiadać je wypróbowane w ogniu (por. Ps 18, 31).
+
+14\. Tego statera nie poznali Żydzi, którzy dali go zdrajcy<sup>6</sup> (por. Mt 26, 15). Prawo zaś żąda na odkupienie duszy połowy didrachmy i tę drachmę przeznacza Bogu, bo całej didrachmy domagać się nie mogło. U Żyda bowiem z trudem dało się odszukać choćby cząstkę pobożności. Kto natomiast jest prawdziwie wolny, kto jest prawdziwym Hebrajczykiem, cały należy do Boga; wszystko, co ma, należy do wolności. Nie ma on nic wspólnego z tym, kto odrzuca wolność i mówi: „Umiłowałem mojego pana i żonę, i dzieci; nie odejdę wolny” (Wj 21, 5). Odnosi się to nie tylko do pana, lecz także do słabości człowieka, który poddał się światu, bo miłuje świat, \[…\] albo swój umysł, sprawcę tej woli. Odnosi się też nie tylko do żony, lecz i do rozkoszy, która podejmuje troskę o dom, a nie ową troskę wieczną. Takiemu więc człowiekowi jego pan przekłuwa ucho przy progu i drzwiach swego domu (por. Wj 21, 6), aby pamiętał o swoim słowie, którym wybrał niewolę.
+
+15\. Dlatego ty, chrześcijaninie, nie naśladuj go. Tobie bowiem napisano nie to, byś ofiarował Bogu połowę didrachmy, lecz – jeśli tylko chcesz być doskonały – byś sprzedał wszystko, co masz, i dał ubogim (por. Mt 19, 21); nie to, byś część swojej służby zachował dla świata, lecz byś całkowicie zaparł się samego siebie, wziął krzyż Pana i poszedł za Nim (por. Mt 16, 24).
+
+16\. Poznaliśmy zatem, że Prawo żąda połowy didrachmy dlatego, że drugą połowę zachowywano dla pokolenia tego świata, to znaczy dla życia świeckiego, dla potrzeb domu i dla potomności, której trzeba było przeznaczyć część z części, to znaczy to, co się jej przekazuje. Dlatego i Pan, gdy faryzeusze wystawiali Go na próbę podstępnym pytaniem, czy radzi płacić podatek cesarzowi, odpowiedział: „Czemu wystawiacie Mnie na próbę, obłudnicy? Pokażcie Mi monetę podatkową” (Mt 22, 18–19). Oni zaś podali Mu denara, na którym był wizerunek cesarza. Mówi im: „Oddajcie cesarzowi to, co jest cesarskie, a Bogu to, co jest Boże” (Mt 22, 21). Pokazał w ten sposób, że ci, którzy uważali się za doskonałych, są tak niedoskonali, że płacą najpierw cesarzowi, a dopiero potem Bogu. Kto bowiem najpierw troszczy się o świat, ten najpierw musi zapłacić to, co należy do świata. Dlatego też mówi: „Oddajcie”, to znaczy: wy oddajcie to, co jest cesarskie, wy, u których znajduje się podobizna i wizerunek cesarza.
+
+17\. Tak więc owi hebrajscy chłopcy, Ananiasz, Azariasz i Miszael (por. Dn 3, 18), i ów Daniel, mądrzejszy od innych (por. Dn 1, 8), którzy nie oddali pokłonu posągowi króla, nie przyjęli go i nie brali niczego z królewskiego stołu, nie byli zobowiązani do płacenia podatku. Nie posiadali bowiem nic z tego, co podlegało ziemskiemu królowi. Dlatego nie płacą podatku i ci, którzy ich naśladują, a których działem jest Bóg (por. Pwt 18, 2). Pan mówi więc: „Oddajcie” (Mt 22, 21), to znaczy: wy oddajcie, którzy przynieśliście wizerunek cesarza, wy, u których się on znajduje. Ja natomiast nic nie jestem winien cesarzowi, bo nie mam nic z tego świata: „Nadchodzi bowiem władca tego świata i nie znajdzie we Mnie niczego” (J 14, 30). Nic nie jest winien Piotr, nic nie są winni moi apostołowie, bo nie są z tego świata, choć są na tym świecie (por. J 17, 11.16). Ja posłałem ich na ten świat, ale oni już nie są z tego świata, bo są ze Mną ponad światem.
+
+18\. Nakazuje się więc płacić to, co należy do Prawa Bożego, a nie to, co należy do cesarza. A jednak nawet tego nie był już winien człowiek doskonały, to znaczy głosiciel Ewangelii, bo głosił coś większego. Nie był tego winien Syn Boży, nie był winien i Piotr, przez łaskę przybrany przez Ojca za syna. „Ale żeby się nie zgorszyli – mówi – idź nad morze i zarzuć wędkę, a weź tę rybę, która pierwsza się wynurzy. Gdy otworzysz jej pyszczek, znajdziesz tam stater; weź go i daj im za Mnie i za siebie” (Mt 17, 27). O, wielkie tajemnice! Daje połowę didrachmy, bo tak nakazywało Prawo, i nie odmawia tego, co należy do Prawa, jako Ten, który „stał się z niewiasty, stał się pod Prawem” (por. Ga 4, 4). „Stał się” powiedziałem ze względu na wcielenie, „z niewiasty” – ze względu na płeć. „Niewiasta” to nazwa płci, „dziewica” to nazwa szczególna: płeć wskazuje na rodzaj, dziewica na nienaruszoność. W tym więc, w czym przyszedł pod Prawo, stał się z niewiasty, to znaczy w ciele. I dlatego każe zapłacić didrachmę za siebie i za Piotra, bo obaj zrodzili się pod Prawem. Każe więc zapłacić według Prawa, aby wykupić tych, którzy podlegali Prawu (por. Ga 4, 5).
+
+19\. Każe jednak dać stater, żeby nałożyli rygle na swoje usta i wśród wielu słów nie popełnili grzechu (por. Prz 10, 19). I każe dać ten, który znaleziono w pyszczku ryby, żeby poznali Słowo. Skoro bowiem domagali się tego, co należy do Prawa, czemu nie znali tego, co należy do Prawa? Słowo Boże nie powinno im przecież być obce, bo napisano: „Blisko jest Słowo, w twoich ustach i w twoim sercu” (Pwt 30, 14). Całą didrachmę zapłacił więc Bogu ten, kto nic nie zachował dla świata. Bogu bowiem płaci się sprawiedliwością, która jest trzeźwością umysłu, Bogu płaci się strzeżeniem mowy, które jest trzeźwością słowa: „Sercem bowiem wierzy się ku sprawiedliwości, a ustami składa się wyznanie ku zbawieniu” (Rz 10, 10).
+
+20\. Można też drachmę rozumieć jako Stary Testament, a didrachmę jako cenę obu Testamentów. Według Prawa bowiem każdego wykupywało Prawo; ten zaś, kto jest odkupiony według Ewangelii, płaci drachmę według Prawa, a według łaski zostaje odkupiony krwią Chrystusa, i tak ma podwójne odkupienie: przez oddanie i przez krew. Sama wiara nie wystarcza bowiem do doskonałości, jeśli człowiek nie dostąpi także łaski chrztu i jako odkupiony nie przyjmie krwi Chrystusa. Dobra jest więc drachma, którą płaci się Bogu.
+
+21\. Drachma to nie denar, lecz coś innego. Na denarze jest przecież wizerunek cesarza (por. Mt 22, 20–21), na drachmie obraz Boga, bo należy ona do jedynego Boga i jest na Jego podobieństwo. Od jednego wszystko się zaczyna i rozlewa w nieskończoność, a potem z nieskończonej liczby wszystko wraca do jednego jakby do swego kresu, bo Bóg jest i początkiem, i kresem wszystkiego. Dlatego ci, którzy się tym zajmują, nie nazwali jedności liczbą<sup>7</sup>, lecz zasadą liczby. A powiedzieliśmy to dlatego, że napisano: „Ja jestem Alfa i Omega, pierwszy i ostatni” (por. Ap 1, 8; 22, 13), oraz: „Słuchaj, Izraelu, Pan, Bóg twój, jest Bogiem jedynym” (Pwt 6, 4).
+
+22\. I ty więc na podobieństwo Boga bądź jeden i ten sam: nie dziś trzeźwy, a jutro pijany, dziś spokojny, a jutro kłótliwy, dziś stateczny, a jutro niepowściągliwy. Każdy bowiem zmienia się wraz ze zmianą obyczajów i staje się kimś innym. Nie można w nim rozpoznać tego, czym był, a zaczyna być tym, czym nie był, wyrodny wobec samego siebie. Ciężka to rzecz zmienić się na gorsze. Bądź więc jak obraz na drachmie: niezmienny, co dzień zachowujący tę samą postawę. Gdy widzisz drachmę, przyjrzyj się obrazowi, to znaczy gdy widzisz Prawo, dostrzeż w Prawie Chrystusa, obraz Boga. A ponieważ On sam jest obrazem Boga niewidzialnego i niezniszczalnego (por. Kol 1, 15), niech ci zajaśnieje jakby w zwierciadle Prawa. Wyznaj Go w Prawie, abyś Go rozpoznał w Ewangelii. Jeśli Go poznałeś w przykazaniach, rozpoznaj Go w dziełach. Bądź zdrów, a jeśli uważasz, że nie bez zysku powierzyłeś mi tę didrachmę, nie wahaj się, jeśli jeszcze coś masz, powierzyć mi tego znowu.
+
+**Przypisy**
+
+<sup>1</sup> **didrachma** – moneta wartości dwóch drachm. Stater, o którym mowa dalej, wart był zwykle cztery drachmy, czyli dwie didrachmy.
+
+<sup>2</sup> **na odkupienie swojej duszy** – łacińskie *redemptio* znaczy zarówno „okup”, jak i „odkupienie”. Dlatego Ambroży może przejść od opłaty nakazanej w Prawie do odkupienia przez Chrystusa.
+
+<sup>3</sup> **gomor** – hebrajska miara, którą odmierzano mannę, w dzisiejszych przekładach zwykle „omer”. Ambroży idzie za objaśnieniem „miara wina” i na nim opiera dalsze rozważanie o winie mądrości i krwi Chrystusa.
+
+<sup>4</sup> **namiętność, a przyjmuje dobre współcierpienie** – w oryginale gra słów: *passio* to namiętność, ale i cierpienie, a *compassio* to współcierpienie.
+
+<sup>5</sup> **waga to sprawiedliwość** – gra słów: *stater* to moneta, a *statera* to waga, znak sprawiedliwości.
+
+<sup>6</sup> **którzy dali go zdrajcy** – w niektórych dawnych przekładach Ewangelii Judasz otrzymuje za wydanie Jezusa trzydzieści staterów. Stater z pyszczka ryby łączy się tu więc z zapłatą za zdradę.
+
+<sup>7</sup> **nie nazwali jedności liczbą** – starożytni matematycy i filozofowie greccy na ogół nie uważali jedynki (*monas*) za liczbę, lecz za początek, z którego liczby powstają.
+
+## List 8
+
+*Przeciw tym, którzy twierdzili, że święci autorzy nie pisali według zasad sztuki*<sup>1</sup>*, dowodzi, że właśnie od nich wzięli swoje zasady nauczyciele tej sztuki. Następnie przytacza kilka miejsc z ksiąg świętych i wykazuje, że prawa wymowy są w nich starannie zachowane.*
+
+*Ambroży Justusowi*
+
+1\. Wielu twierdzi, że nasi autorzy nie pisali według zasad sztuki. Nie sprzeciwiamy się temu. Nie pisali bowiem według sztuki, lecz według łaski, która jest ponad wszelką sztuką: pisali to, co Duch pozwalał im mówić (por. Dz 2, 4). Ale ci, którzy pisali o sztuce, w ich pismach sztukę znaleźli i na tej podstawie ułożyli jej podręczniki i prawidła.
+
+2\. W sztuce wymaga się przede wszystkim, żeby była przyczyna, materia i dopełnienie<sup>2</sup>. Gdy więc czytamy, że święty Izaak mówi do ojca: „Oto ogień i drwa, a gdzie ofiara?” (Rdz 22, 7), czegóż z tych rzeczy brakuje? Kto bowiem pyta, ma wątpliwość; kto odpowiada pytającemu, orzeka i wątpliwość usuwa. „Oto ogień”, to znaczy przyczyna, „i drwa”, to znaczy to, co po łacinie nazywa się materią. Cóż pozostaje jako trzecie, jeśli nie dopełnienie? To o nie zapytał syn, mówiąc: „Gdzie ofiara?”, a ojciec mu odpowiedział: „Bóg upatrzy sobie ofiarę, synu” (Rdz 22, 8).
+
+3\. Odłóżmy na chwilę tajemnicę. Bóg ukazał barana uwięzionego za rogi (por. Rdz 22, 13). Baran zaś to Słowo pełne spokoju, umiaru i cierpliwości. Wskazuje to, że dobrą ofiarą jest mądrość i roztropne poznanie, jak zasłużyć na łaskę i zyskać przebłaganie. Dlatego i prorok mówi: „Składajcie ofiarę sprawiedliwości” (Ps 4, 6). Jest więc ofiara sprawiedliwości, tak jak jest ofiara mądrości.
+
+4\. Oto więc umysł gorący i płonący jak ogień, umysł, który działa. Oto i rzeczy poznawalne umysłem, czyli materia. Gdzie jest to trzecie, poznanie? Oto barwa – gdzie jest widzenie? Oto rzeczy dostępne zmysłom – gdzie jest odczuwanie? Materii bowiem nie wszyscy widzą, i dlatego Bóg udziela daru poznawania, odczuwania i widzenia.
+
+5\. Słowo Boże jest zatem dopełnieniem, to znaczy rozstrzygnięciem i zakończeniem rozważania; wlewa się ono w roztropniejszych i daje pewność w tym, co wątpliwe. Pięknie też nawet ci, którzy nie uwierzyli w przyjście Chrystusa, sami siebie zbijają, tak że wyznają to, czemu ich zdaniem trzeba zaprzeczyć. Mówią bowiem, że baran jest Słowem Bożym, a nie wierzą w tajemnicę męki, choć w tej właśnie tajemnicy jest Słowo Boże, w którym spełniła się ofiara.
+
+6\. Najpierw więc rozpalmy w sobie ogień umysłu, aby w nas działał. Podłóżmy pod niego materię i szukajmy, co karmi duszę, szukajmy tego jakby w ciemnościach. Przecież i ojcowie nie wiedzieli, czym jest manna. „Znaleźli – mówi Pismo – mannę” i mówili, że jest ona mową i Słowem Bożym (por. Wj 16, 15–16), z którego jak z nieustannego i wiecznego źródła płyną i biorą początek wszystkie nauki.
+
+7\. To jest pokarm niebieski. Wskazują na niego słowa samego mówiącego: „Oto Ja ześlę wam deszcz chleba z nieba” (Wj 16, 4). Jest tu więc przyczyna, bo działa Bóg, który zrasza umysły rosą mądrości. Jest materia, bo dusze, widząc i kosztując, doznają rozkoszy i pytają, skąd pochodzi to, co jaśniejsze jest od światła i słodsze od miodu. Odpowiada im dalszy ciąg Pisma: „To jest chleb, który Pan dał wam do jedzenia” (Wj 16, 15), i to jest Słowo Boże, które Bóg ustanowił, czyli zarządził (por. Wj 16, 16). Nim karmi się dusza roztropnych i w nim się rozkoszuje. Jest ono jasne i słodkie: oświeca dusze słuchaczy blaskiem prawdy i koi je słodyczą cnót.
+
+8\. Prorok bowiem na sobie samym poznał, co jest przyczyną tego, że rzecz zostaje dopełniona. Kiedy był posyłany do króla Egiptu, aby uwolnić lud Boży, powiedział: „Kim ja jestem, żebym poszedł i wyprowadził lud spod władzy króla?” Pan odpowiedział: „Ja będę z tobą” (Wj 3, 11–12). Mojżesz pytał znowu: „Co im powiem, jeśli zapytają: «Kim jest Pan, który cię posłał, i jakie jest Jego imię?»” Pan powiedział: „Ja jestem, który jestem. Powiesz: «Ten, który jest, posłał mnie»” (Wj 3, 13–14). To jest prawdziwe imię Boga: być zawsze. Dlatego i Apostoł mówi o Chrystusie: „Syn Boży bowiem, Jezus Chrystus, który jest w was, którego wam głosiliśmy ja, Sylwan i Tymoteusz, nie był «Jest» i «Nie»<sup>3</sup>, lecz było w Nim «Jest»” (2 Kor 1, 19). Mojżesz odpowiedział: „Jeśli mi nie uwierzą i nie posłuchają mojego głosu, mówiąc: «Bóg ci się nie ukazał», co im powiem?” (Wj 4, 1). Bóg dał mu moc czynienia znaków, aby uwierzono, że został posłany przez Pana. Po raz trzeci powiedział Mojżesz: „Nie jestem godny, głos mam słaby i język zbyt powolny, jakże mnie faraon wysłucha?” (por. Wj 4, 10; 6, 30). Otrzymał odpowiedź: „Idź, a Ja otworzę twoje usta i pouczę cię, co masz mówić” (Wj 4, 12).
+
+9\. Te pytania i odpowiedzi, które stoją pośrodku, mają więc w sobie ziarna mądrości i kontemplację. Miłe jest jednak dopełnienie, bo Bóg mówi: „Ja będę z tobą” (Wj 3, 12). I choć dał mu moc czynienia znaków, to jednak gdy Mojżesz znowu wątpił, odpowiedział na słabość czy to jego zasługi, czy pragnienia: „Ja otworzę twoje usta i pouczę cię, co masz mówić” – abyś wiedział, że znaki są dla niewierzących, a obietnica dla wierzących (por. 1 Kor 14, 22). Tak zostało zachowane doskonałe dopełnienie.
+
+10\. Masz to i w Ewangelii: „Proście, a będzie wam dane; szukajcie, a znajdziecie; pukajcie, a otworzą wam” (Mt 7, 7). Proś u przyczyny, to znaczy szukaj u Sprawcy. Masz materię, rzeczy poznawalne umysłem, dzięki którym możesz szukać. Pukaj, a otworzy ci Bóg Słowo. Tym, co prosi, jest umysł, który działa jak ogień. Rzeczy poznawalne to te, w których działa żar umysłu, jak ogień w drwach. Otwiera ci Bóg Słowo, a to jest dopełnienie. Mamy to także w innym miejscu Ewangelii, gdzie Pan mówi: „Kiedy zaś was wydadzą, nie zastanawiajcie się, jak i co macie mówić. W owej godzinie będzie wam bowiem dane, co macie mówić, gdyż nie wy będziecie mówić, lecz Duch Ojca waszego, który mówi w was” (Mt 10, 19–20).
+
+11\. Masz to i w Księdze Rodzaju, gdzie Izaak mówi: „Cóż to jest, co tak szybko znalazłeś, synu?” A on odpowiedział: „To, co Pan, Bóg twój, dał w moje ręce” (Rdz 27, 20). Dopełnieniem jest Pan. Kto szuka przez Pana, znajduje. Laban natomiast, który nie szukał przez Pana, bo szukał bożków, nie znalazł (por. Rdz 31, 33–35).
+
+12\. Pięknie też zachował Izaak to, co nazywają członami wywodu<sup>4</sup>. Pierwszy człon to: „Idź, przynieś mi coś ze swoich łowów, abym zjadł” (por. Rdz 27, 3–4). Izaak pobudza i rozpala umysł syna jakby ogniem swojej zachęty, żeby działał i szukał. Drugi człon: „Cóż to jest, co tak szybko znalazłeś?” Ten ma postać pytania. Trzeci człon jest w odpowiedzi: „To, co Pan, Bóg twój, dał w moje ręce” (Rdz 27, 20). Dopełnieniem jest Bóg, który wszystko zamyka i doprowadza do końca, a w to nie wolno wątpić.
+
+13\. Jest też człon, który mówi o tym, co rośnie samo: „Jeśli nie zasiejecie, nie będziecie żąć” (por. Kpł 25, 11). Bo choć uprawa pobudza nasiona, to jednak natura działa w nich jakąś samorzutną siłą, żeby wzeszły.
+
+14\. Dlatego Apostoł mówi: „Ja zasadziłem, Apollos podlał, ale Bóg dał wzrost. Tak więc ani ten, kto sadzi, nie jest czymś, ani ten, kto podlewa, lecz Ten, który daje wzrost: Bóg” (1 Kor 3, 6–7). Bóg udziela ci w duchu, a w twoim sercu Pan sieje. Staraj się więc, żeby tchnął w ciebie i siał, abyś mógł żąć: jeśli nie zasiejesz, nie będziesz żął. To jakby napomnienie, żebyś siał. „Nie posiałeś, nie będziesz żął” – to jest orzeczenie. Koniec odpowiada początkowi: początkiem jest ziarno, końcem żniwo.
+
+15\. „Ucz się – mówi Pan – ode Mnie” (por. Mt 11, 29). Natura pomaga temu, kto się uczy, a sprawcą natury jest Bóg. Od Boga zależy i to, żebyśmy się dobrze uczyli, bo wyuczyć się gruntownie to sprawa natury: ludzie twardego serca się nie uczą. Wzrost dokonuje się przez naturę, która ma w sobie łaskę Bożego daru; dopełnienie i doskonałość daje Bóg, to znaczy owa najwznioślejsza, Boska natura i istota Trójcy. Bądź zdrów i kochaj nas, jak to czynisz, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **według zasad sztuki** – chodzi o retorykę, sztukę wymowy, której uczono w starożytnych szkołach według ustalonych reguł.
+
+<sup>2</sup> **przyczyna, materia i dopełnienie** – Ambroży podaje te terminy po grecku: αἴτιον (*aition*), ὕλη (*hyle*) i ἀποτέλεσμα (*apotelesma*, skutek, wynik doprowadzony do końca). Słowo *hyle* znaczy zarazem „drewno” i „materia”, stąd skojarzenie z drwami, które widzi Izaak.
+
+<sup>3</sup> **«Jest» i «Nie»** – łacińskie *est* znaczy „jest”, a w tym zdaniu Pawła także „tak”. Dzięki temu Ambroży łączy słowa Apostoła z imieniem Boga objawionym Mojżeszowi.
+
+<sup>4</sup> **członami wywodu** – w tekście stoi greckie słowo ὅροι (*horoi*), dosłownie „granice”, używane w logice na oznaczenie terminów i określeń.
+
+## Akta synodu w Akwilei
+
+*Akta synodu w Akwilei przeciw heretykom Palladiuszowi i Sekundianowi.*
+
+*Posiedzenie ojców i przemówienie Ambrożego do nich o sporządzeniu protokołu.*
+
+1\. Za konsulatu najjaśniejszych mężów Syagriusza i Eucheriusza<sup>1</sup>, trzeciego września, w Akwilei, gdy w kościele zasiedli biskupi: Walerian, biskup miasta Akwilei, Ambroży, Euzebiusz, Limeniusz, Anemiusz, Sabin, Abundancjusz, Artemiusz, Konstancjusz, Justus, Filaster, Konstancjusz, Teodor, Almachiusz, Domnin, Amancjusz, Maksym, Feliks, Bassjan, Numidiusz, Januariusz, Prokulus, Heliodor, Jowin, Feliks, Eksuperancjusz, Diogenes, Maksym, Macedoniusz, Kasjan, Marcellus i Eustacjusz, biskup Ambroży powiedział:
+
+2\. „Długo obradowaliśmy bez protokołu. Palladiusz i Sekundian zasypują jednak nasze uszy słowami tak świętokradzkimi, że trudno byłoby komukolwiek uwierzyć, iż mogli bluźnić tak otwarcie. Mogliby też później podstępnie próbować wyprzeć się tego, co powiedzieli. Wprawdzie świadectwa tylu znakomitych biskupów nie można podawać w wątpliwość, skoro jednak wszyscy biskupi tego chcą, niech powstanie protokół, aby nikt nie mógł się wyprzeć swojego wyznania. Trzeba więc, święci mężowie, żebyście oświadczyli, jaka jest wasza wola”.
+
+Wszyscy biskupi powiedzieli: „Zgadzamy się”.
+
+Biskup Ambroży powiedział: „Naszą rozprawę trzeba, jak tego wymaga sprawa, oprzeć na piśmie cesarskim, aby mogła zostać wniesiona do akt”.
+
+*Na synodzie zostaje odczytane pismo cesarskie.*
+
+3\. Diakon Sabinian odczytał: „Pragnęliśmy jak najszybciej zadbać o to, by biskupi nie byli ze sobą w niezgodzie, niepewni, jaką naukę należy czcić. Dlatego nakazaliśmy, by biskupi z diecezji powierzonej zasługom twojej dostojności<sup>2</sup> zebrali się w mieście Akwilei. Sporów o niepewnym rozstrzygnięciu nie można było bowiem rozwikłać właściwiej niż wtedy, gdy wykładnię powstałej kontrowersji powierzymy samym biskupom. W ten sposób ci, od których wychodzą zasady nauki, mieli też usunąć sprzeczności niezgodnego nauczania.
+
+4\. Także teraz nie nakazujemy niczego innego, niż nakazaliśmy. Nie odwracamy sensu polecenia, lecz bierzemy pod uwagę, że zjazd byłby niepotrzebnie liczny. Ambroży, biskup miasta Mediolanu, znakomity zarówno zasługami życia, jak i łaskawością Boga, zwraca bowiem uwagę, że nie potrzeba tłumu tam, gdzie prawda, choćby spoczywała w niewielu, nie doznałaby uszczerbku wobec wielu. Zwraca też uwagę, że on sam i biskupi z pobliskich miast Italii aż nadto wystarczą, by odpowiedzieć na twierdzenia tych, którzy staną po przeciwnej stronie. Uznaliśmy zatem, że należy oszczędzić trudu czcigodnym mężom, aby nikt obciążony podeszłym wiekiem, wyczerpany słabością ciała albo żyjący skromnie w chwalebnym ubóstwie nie musiał udawać się w nieznane sobie strony”. I tak dalej.
+
+*Ambroży żąda, by Palladiusz potępił odczytany list Ariusza*<sup>3</sup>*. Ten kluczy i oświadcza, że odpowie tylko na synodzie powszechnym. Ojcowie rzucają anatemę na tych, którzy odmawiają Synowi Bożemu bóstwa lub wieczności. Palladiusz szuka wybiegu, powtarzając, że wyznaje Chrystusa jako prawdziwego Syna Bożego. Jego podstęp w wyznawaniu, że Chrystus jest Bogiem i jednorodzonym. Następnie przechodzi się do nieśmiertelności Chrystusa, od niej do mądrości, a od mądrości do dobroci; Palladiusz swoim zwyczajem próbuje tu zwodzić. Potem naciska się na niego, by powiedział, czy uznaje Syna Bożego za wszechmogącego i czy uznaje Go także za sędziego. Po długim kluczeniu odpowiada jak zwykle: odwołuje się do pełnego synodu. Następnie, po potępieniu Attalusa, który również odmawiał odpowiedzi, Palladiusz domaga się świeckich słuchaczy i zostaje potępiony.*
+
+5\. Biskup Ambroży powiedział: „Oto co postanowił chrześcijański cesarz. Nie chciał wyrządzić biskupom krzywdy: samych biskupów ustanowił tymi, którzy mają wykładać naukę. Skoro więc zasiadamy na synodzie biskupów, odpowiedz na to, co ci się przedkłada. List Ariusza został odczytany; zostanie odczytany i teraz, jeśli chcesz. Od samego początku zawiera bluźnierstwa: mówi, że tylko Ojciec jest wieczny. Jeśli uważasz, że Syn Boży nie jest wieczny, uzasadnij to, jak chcesz. Jeśli sądzisz, że to twierdzenie trzeba potępić, potęp je. Jest tu Ewangelia, jest Apostoł, wszystkie Pisma są pod ręką. Uzasadnij to, czym chcesz, jeśli sądzisz, że Syn Boży nie jest wieczny”.
+
+6\. Palladiusz powiedział: „To za waszym staraniem stało się tak, że synod nie jest powszechny i pełny, jak pokazuje przedstawione przez was pismo cesarskie. Pod nieobecność naszych towarzyszy nie możemy odpowiadać”.
+
+Biskup Ambroży powiedział: „Kim są wasi towarzysze?”
+
+Palladiusz powiedział: „To biskupi Wschodu”.
+
+7\. Biskup Ambroży powiedział: „Tymczasem w dawniejszych czasach synody odbywały się tak, że biskupi Wschodu mieli synod na Wschodzie, a biskupi Zachodu na Zachodzie. Dlatego my, którzy mieszkamy na Zachodzie, zebraliśmy się w mieście Akwilei zgodnie z poleceniem cesarza. Zresztą także prefekt Italii wysłał pismo, że biskupi Wschodu, gdyby chcieli przybyć, mają do tego prawo. Znali jednak ten zwyczaj, że synod biskupów Wschodu odbywa się na Wschodzie, a biskupów Zachodu na Zachodzie, i dlatego uznali, że nie należy przybywać”.
+
+8\. Palladiusz powiedział: „Nasz cesarz Gracjan kazał biskupom Wschodu przybyć. Zaprzeczasz, że kazał? Sam cesarz powiedział nam, że kazał biskupom Wschodu przybyć”.
+
+Biskup Ambroży powiedział: „Oczywiście, że kazał, skoro nie zabronił im tu przybyć”.
+
+Palladiusz powiedział: „Ale to twoja prośba sprawiła, że nie przybyli. Uzyskałeś to pod pozorem udawanej dobrej woli i odsunąłeś synod”.
+
+9\. Biskup Ambroży powiedział: „Nie trzeba dłużej odbiegać od rzeczy. Odpowiedz teraz: czy Ariusz słusznie powiedział, że tylko Ojciec jest wieczny? I czy powiedział to zgodnie z Pismem, czy nie?”
+
+Palladiusz powiedział: „Nie odpowiadam ci”.
+
+Biskup Konstancjusz powiedział: „Nie odpowiadasz, choć tak długo bluźniłeś?”
+
+Biskup Euzebiusz powiedział: „Powinieneś jednak po prostu i swobodnie wyjawić swoją wiarę. Gdyby poganin zażądał od ciebie, byś powiedział, jak wierzysz w Chrystusa, nie powinieneś się wstydzić tego wyznać”.
+
+10\. Biskup Sabin powiedział: „To ty prosiłeś, żebyśmy odpowiadali. Zebraliśmy się dzisiaj z twojej woli i na twoje naleganie i nie czekaliśmy na pozostałych braci, którzy mogli przybyć. Nie wolno ci więc odbiegać od rzeczy. Czy mówisz, że Chrystus został stworzony? Czy mówisz, że Syn Boży jest wieczny?”
+
+Palladiusz powiedział: „Mówiłem ci już: zapowiedzieliśmy wam, że przyjdziemy, po to, by wykazać, że postąpiliście niesłusznie, podchodząc cesarza”.
+
+Biskup Ambroży powiedział: „Niech zostanie odczytany list Palladiusza, żeby się okazało, czy nam to przekazał. Wyjdzie na jaw, że i teraz zwodzi”.
+
+Palladiusz powiedział: „Ależ niech zostanie odczytany”.
+
+Biskupi powiedzieli: „Gdy cesarz przebywał w Sirmium, to ty się do niego zwróciłeś czy on cię przymusił?” I dodali: „Co na to odpowiesz?”
+
+Palladiusz odpowiedział: „Powiedział mi: «Idź». Zapytaliśmy: «Czy biskupi Wschodu zostali wezwani?» Odrzekł: «Zostali wezwani». Czy przybylibyśmy, gdyby biskupi Wschodu nie zostali wezwani?”
+
+11\. Biskup Ambroży powiedział: „Odłóżmy na bok sprawę biskupów Wschodu. Dzisiaj pytam o twoje zdanie. Odczytano ci list Ariusza. Zwykle zaprzeczasz, że jesteś arianinem. Dziś albo potęp Ariusza, albo go broń”.
+
+Palladiusz powiedział: „Nie masz władzy, żeby mnie o to pytać”.
+
+Biskup Euzebiusz powiedział: „Nie wierzymy, by pobożny cesarz powiedział co innego, niż napisał. Kazał biskupom się zebrać. Nie mógł wbrew swojemu reskryptowi powiedzieć tobie jednemu, że bez biskupów Wschodu sprawy nie wolno rozpatrywać”.
+
+Palladiusz powiedział: „A czy tylko biskupom Italii kazano się zebrać?”
+
+Prezbiter i legat Ewagriusz powiedział: „I cztery dni temu, i dwa dni temu odpowiadał, że się stawi. Na co więc czekałeś? Na zdanie biskupów Wschodu, twoich, jak mówisz, towarzyszy? To powinieneś był nam przekazać, a nie obiecywać spór”.
+
+Palladiusz powiedział: „Przyszedłem jak na pełny synod, ale zobaczyłem, że moi towarzysze się nie zebrali. Przyszedłem więc, by powiedzieć, zgodnie z rozkazem, żebyście niczego nie robili z uszczerbkiem dla przyszłego synodu”.
+
+12\. Biskup Ambroży powiedział: „Sam zażądałeś, żebyśmy dzisiaj zasiedli. Co więcej, sam dzisiaj powiedziałeś: «Przyszliśmy jako chrześcijanie do chrześcijan». Uznałeś nas więc za chrześcijan. Obiecałeś, że podejmiesz spór; obiecałeś, że przedstawisz swoje racje albo przyjmiesz nasze. Chętnie zatem przyjęliśmy twoje słowa wstępne i pragnęliśmy, żebyś przyszedł jako chrześcijanin. Podałem ci list, który napisał Ariusz – ten, od którego imienia, jak mówicie, często spotyka was zniewaga. Mówicie, że nie idziecie za Ariuszem. Dzisiaj wasze zdanie musi być jawne: albo go potęp, albo uzasadnij jego naukę, jakimi chcesz tekstami”. I dodał: „A zatem według listu Ariusza Chrystus, Syn Boży, nie jest wieczny?”
+
+Palladiusz powiedział: „Powiedzieliśmy, że dowiedziemy, iż jesteśmy chrześcijanami, ale na pełnym synodzie. Nie odpowiadamy wam w ogóle, by nie przynieść uszczerbku przyszłemu synodowi”.
+
+Biskup Euzebiusz powiedział: „Powinieneś bez podstępu przedstawić wyznanie swojej wiary”.
+
+Palladiusz powiedział: „A co zachowamy dla synodu?”
+
+13\. Biskup Ambroży powiedział: „Jednogłośnie potępiono tego, kto by przeczył, że Syn Boży jest wieczny. Zaprzeczył temu Ariusz, a idzie za nim Palladiusz, który nie chce Ariusza potępić. Rozważcie więc, czy należy przyjąć jego zdanie. Łatwo poznać, czy mówi zgodnie z Pismem, czy wbrew Pismu. Czytamy bowiem: «Wieczna moc Boga i bóstwo» (Rz 1, 20). Mocą Boga jest Chrystus (por. 1 Kor 1, 24). Jeśli więc moc Boga jest wieczna, to wieczny jest też Chrystus, bo Chrystus jest mocą Boga”.
+
+Biskup Euzebiusz powiedział: „To jest nasza wiara, to jest katolickie rozumienie. Kto tego nie powie, niech będzie wyklęty”.
+
+Wszyscy biskupi powiedzieli: „Anatema!”
+
+14\. Biskup Euzebiusz powiedział: „Ariusz mówi wyraźnie, że tylko Ojciec jest wieczny, a Syn kiedyś zaczął istnieć”.
+
+Palladiusz powiedział: „Ariusza ani nie widziałem, ani nie wiem, kto to jest”.
+
+Biskup Euzebiusz powiedział: „Przedstawiono bluźnierstwo Ariusza, w którym przeczy, że Syn Boży jest wieczny. Czy potępiasz tę niewiarę razem z jej twórcą, czy jej bronisz?”
+
+Palladiusz powiedział: „Gdzie nie ma powagi pełnego synodu, tam nie mówię”.
+
+15\. Biskup Ambroży powiedział: „Po wyroku Bożym wahasz się potępić Ariusza, choć pękł na pół<sup>4</sup> (por. Dz 1, 18)?” I dodał: „Niech wypowiedzą się także święci mężowie, legaci Galów”.
+
+Biskup Konstancjusz, legat Galów, powiedział: „Tę bezbożność owego człowieka zawsze potępialiśmy i teraz potępiamy: nie tylko Ariusza, lecz także każdego, kto nie powie, że Syn Boży jest wieczny”.
+
+Biskup Ambroży powiedział: „A co powie mój pan Justus?”
+
+Biskup Justus, legat Galów, powiedział: „Kto nie wyznaje, że Syn Boży jest współwieczny z Ojcem, niech będzie uważany za wyklętego”.
+
+Wszyscy biskupi powiedzieli: „Anatema!”
+
+16\. Biskup Ambroży powiedział: „Niech wypowiedzą się także legaci Afrykanów, którzy przynieśli tu zdanie wszystkich swoich współobywateli”.
+
+Biskup i legat Feliks powiedział: „Jeśli ktoś zaprzeczy, że Syn Boży jest wieczny i współwieczny, potępiam go nie tylko ja, legat całej prowincji Afryki. Potępił go już wcześniej także cały chór biskupów, który mnie wysłał na to najświętsze zgromadzenie”.
+
+Biskup Anemiusz powiedział: „Stolicą Ilirii jest nie co innego, jak miasto Sirmium, a ja jestem biskupem tego miasta. Tego, kto nie wyznaje, że Syn Boży jest odwieczny i współwieczny z Ojcem, to znaczy wieczny, ogłaszam wyklętym, a także tych, którzy nie wyznają tego samego”.
+
+17\. Biskup Ambroży powiedział: „Posłuchajcie, co następuje”.
+
+I odczytano: „Jedynego odwiecznego, jedynego bez początku, jedynego prawdziwego, jedynego, który ma nieśmiertelność”.
+
+Biskup Ambroży powiedział: „Także w tym go potęp, bo przeczy, że Syn jest prawdziwym Bogiem. Skoro On sam jest prawdą (por. J 14, 6), jakże nie jest prawdziwym Bogiem?” I dodał: „Co na to powiesz?”
+
+Palladiusz powiedział: „Kto nie nazywa Syna prawdziwym?<sup>5</sup>”
+
+Biskup Ambroży powiedział: „Ariusz temu zaprzeczył”.
+
+Palladiusz powiedział: „Skoro Apostoł mówi, że Chrystus jest Bogiem ponad wszystkim (por. Rz 9, 5), czy może ktoś przeczyć, że jest prawdziwym Synem Bożym?”
+
+18\. Biskup Ambroży powiedział: „Abyś wiedział, jak szczerze szukamy prawdy: oto i ja mówię to, co ty mówisz, ale to dopiero połowa. Gdy bowiem tak mówisz, wydaje się, że przeczysz, iż jest prawdziwym Bogiem. Jeśli zaś szczerze wyznajesz, że Syn Boży jest prawdziwym Bogiem, stwierdź to w takim porządku, w jakim ja to przedstawiam”.
+
+Palladiusz powiedział: „Mówię do ciebie zgodnie z Pismem: Pana nazywam prawdziwym Synem Bożym”.
+
+Biskup Ambroży powiedział: „Czy Syna Bożego nazywasz prawdziwym Panem<sup>6</sup>?”
+
+Palladiusz powiedział: „Skoro nazywam Go prawdziwym Synem, czego trzeba więcej?”
+
+Biskup Ambroży powiedział: „Nie pytam tylko o to, czy nazywasz Go prawdziwym Synem, lecz o to, czy Syna Bożego nazywasz prawdziwym Panem”.
+
+19\. Biskup Euzebiusz powiedział: „Czy Chrystus jest prawdziwym Bogiem, zgodnie z wiarą wszystkich i z wyznaniem katolickim?”
+
+Palladiusz powiedział: „Jest prawdziwym Synem Bożym”.
+
+Biskup Euzebiusz powiedział: „Przecież i my jesteśmy synami, ale przez przybranie (por. Ga 4, 5–7), On zaś na mocy Boskiego zrodzenia, które jest Jego własnością”. I dodał: „Wyznajesz więc, że prawdziwy Syn Boży jest prawdziwym Panem przez zrodzenie i z tego, co Mu własne?”
+
+Palladiusz powiedział: „Nazywam Go prawdziwym, jednorodzonym Synem Bożym”.
+
+Biskup Euzebiusz powiedział: „Uważasz więc, że sprzeciwia się Pismu, kto nazywa Chrystusa prawdziwym Bogiem?”
+
+20\. Gdy Palladiusz milczał, biskup Ambroży powiedział: „Kto mówi tylko, że jest On prawdziwym Synem Bożym, a nie chce powiedzieć, że jest prawdziwym Panem, ten, jak widać, temu przeczy. Niech więc Palladiusz wyzna to w takim właśnie porządku, jeśli w ogóle wyznaje, i niech powie, czy Syna Bożego nazywa prawdziwym Panem”.
+
+Palladiusz powiedział: „Skoro Syn mówi: «Aby poznali Ciebie, jedynego prawdziwego Pana, i Tego, którego posłałeś, Jezusa Chrystusa» (J 17, 3), to mówi tak z uczucia czy zgodnie z prawdą?”
+
+Biskup Ambroży powiedział: „Jan powiedział w swoim liście: «On jest prawdziwym Bogiem» (1 J 5, 20). Zaprzecz temu”.
+
+Palladiusz powiedział: „Skoro mówię ci, że jest prawdziwym Synem, wyznaję też prawdziwe bóstwo”.
+
+Biskup Ambroży powiedział: „I w tym jest podstęp. Mówicie bowiem zwykle o jednym i prawdziwym bóstwie w taki sposób, że jedno i prawdziwe bóstwo przypisujecie tylko Ojcu, a nie także Synowi. Jeśli więc chcesz mówić otwarcie, to skoro odsyłasz mnie do Pisma, powiedz to, co powiedział ewangelista Jan: «On jest prawdziwym Bogiem», albo zaprzecz tym słowom”.
+
+Palladiusz powiedział: „Poza Synem nikt inny nie jest zrodzony”.
+
+21\. Biskup Euzebiusz powiedział: „Czy Chrystus jest prawdziwym Bogiem, zgodnie z wiarą wszystkich i z wyznaniem katolickim, czy też twoim zdaniem prawdziwym Bogiem nie jest?”
+
+Palladiusz powiedział: „Jest mocą naszego Boga” (por. 1 Kor 1, 24).
+
+Biskup Ambroży powiedział: „Nie masz odwagi wyznać tego otwarcie. Dlatego niech będzie wyklęty, kto nie wyznaje, że Syn Boży jest prawdziwym Panem”.
+
+Wszyscy biskupi powiedzieli: „Niech będzie wyklęty, kto nie powie, że Chrystus, Syn Boży, jest prawdziwym Panem”.
+
+22\. Czytano dalej: „Jedyny prawdziwy, jedyny, który ma nieśmiertelność<sup>7</sup>”.
+
+Biskup Ambroży powiedział: „Czy Syn Boży według bóstwa ma nieśmiertelność, czy jej nie ma?”
+
+Palladiusz powiedział: „Uznajesz Apostoła czy nie? «Król królów, który jedyny ma nieśmiertelność» (1 Tm 6, 15–16)”.
+
+Biskup Ambroży powiedział: „A co mówisz o Chrystusie, Synu Bożym?”
+
+Palladiusz powiedział: „Czy «Chrystus» to imię Boskie, czy ludzkie<sup>8</sup>?”
+
+23\. Biskup Euzebiusz powiedział: „Chrystusem nazywa się Go wprawdzie ze względu na tajemnicę ciała, ale ten sam jest Bogiem i człowiekiem”.
+
+Palladiusz powiedział: „Chrystus to imię ciała, Chrystus to imię ludzkie. A teraz wy mi odpowiedzcie”.
+
+Biskup Euzebiusz powiedział: „Po co zatrzymujesz się przy rzeczach zbędnych? Gdy odczytywano bezbożne słowa Ariusza, który mówi o Ojcu, że On jedyny ma nieśmiertelność, ty na poparcie bezbożności Ariusza przytoczyłeś świadectwo Apostoła: «Który jedyny ma nieśmiertelność i zamieszkuje światłość niedostępną» (1 Tm 6, 16). Jeśli jednak dobrze to rozumiesz, Apostoł w imieniu Boga wyraził godność całej natury, bo imię Boga oznacza Ojca i Syna”.
+
+Palladiusz powiedział: „Wy też nie chcieliście odpowiedzieć na to, o co zapytałem”.
+
+24\. Biskup Ambroży powiedział: „Proszę cię o jasne zdanie: Czy Syn Boży ma nieśmiertelność według Boskiego zrodzenia, czy jej nie ma?”
+
+Palladiusz powiedział: „Według Boskiego zrodzenia jest niezniszczalny, a przez ciało umarł”.
+
+Biskup Ambroży powiedział: „Nie bóstwo umarło, umarło ciało”.
+
+Palladiusz powiedział: „Najpierw wy mi odpowiedzcie”.
+
+Biskup Ambroży powiedział: „Czy Syn Boży według bóstwa ma nieśmiertelność, czy jej nie ma? Czy jednak nie zdradziłeś już swoich podstępów i zasadzek, zgodnych z wyznaniem Ariusza?” I dodał: „Co sądzicie o tym, kto przeczy, że Syn Boży ma nieśmiertelność?”
+
+Wszyscy biskupi powiedzieli: „Niech będzie wyklęty!”
+
+25\. Palladiusz powiedział: „Boski Potomek jest nieśmiertelny”.
+
+Biskup Ambroży powiedział: „I to jest sprytne: byle nic wyraźnie nie powiedzieć o Synu Bożym. A ja mówię: Syn Boży według bóstwa ma nieśmiertelność. Albo zaprzecz i powiedz, że jej nie ma”.
+
+Palladiusz powiedział: „Chrystus umarł czy nie?”
+
+Biskup Ambroży powiedział: „Według ciała. Nasza dusza nie umiera, jest bowiem napisane: «Nie bójcie się tych, którzy zabijają ciało, a duszy zabić nie mogą» (Mt 10, 28). Skoro więc nasza dusza nie może umrzeć, to sądzisz, że Chrystus umarł według bóstwa?”
+
+Palladiusz powiedział: „Dlaczego tak się wzdragasz przed słowem «śmierć»?”
+
+Biskup Ambroży powiedział: „Wcale się nie wzdragam, przeciwnie, wyznaję ją według mojego ciała. Jest bowiem Ten, przez którego zostałem uwolniony z więzów śmierci”.
+
+Palladiusz powiedział: „Śmierć następuje przez odłączenie się ducha. Chrystus, Syn Boży, przyjął bowiem ciało i przez ciało umarł”.
+
+Biskup Ambroży powiedział: „Jest napisane, że Chrystus cierpiał (por. 1 P 4, 1). Cierpiał więc według ciała, a według bóstwa ma nieśmiertelność. Kto temu przeczy, jest diabłem”.
+
+Palladiusz powiedział: „Ja Ariusza nie znam<sup>9</sup>”.
+
+26\. Biskup Ambroży powiedział: „A zatem Ariusz źle powiedział, skoro także Syn Boży według bóstwa ma nieśmiertelność”. I dodał: „Dobrze więc powiedział czy źle?”
+
+Palladiusz powiedział: „Nie zgadzam się”.
+
+Biskup Ambroży powiedział: „Z kim się nie zgadzasz? Niech będzie wyklęty, kto nie wykłada swojej wiary otwarcie”.
+
+Wszyscy biskupi powiedzieli: „Anatema!”
+
+Palladiusz powiedział: „Mówcie, co chcecie: Jego bóstwo jest nieśmiertelne”.
+
+Biskup Ambroży powiedział: „Czyje? Ojca czy także Syna?” I dodał: „Wiele bezbożności nagromadził Ariusz. Ale przejdźmy do dalszych słów”.
+
+27\. I odczytano: „Jedyny mądry”.
+
+Palladiusz powiedział: „Ojciec jest mądry sam z siebie, Syn zaś mądry nie jest”.
+
+Biskup Ambroży powiedział: „Więc Syn nie jest mądry, choć sam jest Mądrością (por. 1 Kor 1, 24)? Przecież i my mówimy, że Syn narodził się z Ojca”.
+
+Biskup Euzebiusz powiedział: „Czy jest coś równie bezbożnego i bluźnierczego jak to, co powiedział: że Syn Boży nie jest mądry?”
+
+Palladiusz powiedział: „Nazywa się Go Mądrością. Któż może zaprzeczyć, że jest Mądrością?”
+
+Biskup Ambroży powiedział: „Jest mądry czy nie?”
+
+Palladiusz powiedział: „Jest Mądrością”.
+
+Biskup Ambroży powiedział: „Jest więc mądry, skoro jest Mądrością”.
+
+Palladiusz powiedział: „Odpowiadamy wam zgodnie z Pismem”.
+
+Biskup Ambroży powiedział: „Jak widzę, Palladiusz próbował zaprzeczyć nawet temu, że Syn Boży jest mądry”.
+
+Biskup Euzebiusz powiedział: „Kto przeczy, że Syn Boży jest mądry, niech będzie wyklęty”.
+
+Wszyscy biskupi powiedzieli: „Anatema!”
+
+28\. Biskup Euzebiusz powiedział: „Niech i Sekundian na to odpowie”.
+
+Gdy Sekundian milczał, biskup Ambroży powiedział: „Kto milczy, chce zachować sobie swobodę sądu”. I dodał: „Gdy Ariusz mówi, że jedynie Ojciec jest dobry, to wyznaje Syna czy się Go wypiera?”
+
+Palladiusz powiedział: „Czytamy: «Ja jestem dobrym pasterzem» (J 10, 11), a my mielibyśmy temu przeczyć? Któż nie nazwie Syna Bożego dobrym?”
+
+Biskup Ambroży powiedział: „A więc Chrystus jest dobry?”
+
+Palladiusz powiedział: „Dobry”.
+
+Biskup Ambroży powiedział: „Źle więc Ariusz powiedział to o samym Ojcu, skoro także Syn Boży jest dobrym Bogiem”.
+
+Palladiusz powiedział: „Kto nie nazywa Chrystusa dobrym, źle mówi”.
+
+29\. Biskup Euzebiusz powiedział: „Wyznajesz, że Chrystus jest dobry? Przecież i ja jestem dobry. Do mnie powiedział: «Dobrze, sługo dobry» (Mt 25, 21), a także: «Dobry człowiek ze swego skarbca wydobywa dobro» (Łk 6, 45)”.
+
+Palladiusz powiedział: „Już powiedziałem: nie odpowiadam wam aż do pełnego synodu”.
+
+Biskup Ambroży powiedział: „Żydzi mówili: «Jest dobry» (J 7, 12), a Ariusz przeczy, że Syn Boży jest dobry”.
+
+Palladiusz powiedział: „Któż może temu przeczyć?”
+
+Biskup Euzebiusz powiedział: „A więc Syn Boży jest dobrym Bogiem”.
+
+Palladiusz powiedział: „Dobry Ojciec zrodził dobrego Syna”.
+
+30\. Biskup Ambroży powiedział: „I nas zrodził dobrymi (por. Rdz 1, 31), ale nie według bóstwa. Czy Syna Bożego nazywasz dobrym Bogiem?”
+
+Palladiusz powiedział: „Syn Boży jest dobry”.
+
+Biskup Ambroży powiedział: „Widzisz więc, że Chrystusa nazywasz dobrym, nazywasz Go dobrym Synem, ale nie dobrym Bogiem, a o to właśnie cię pytamy”. I dodał: „Kto nie wyznaje, że Syn Boży jest dobrym Bogiem, niech będzie wyklęty”.
+
+Wszyscy biskupi powiedzieli: „Anatema!”
+
+31\. Odczytano też: „Jedyny mocny”.
+
+Biskup Ambroży powiedział: „Czy Syn Boży jest mocny, czy nie?”
+
+Palladiusz powiedział: „Ten, który wszystko uczynił, nie jest mocny? Ten, który wszystko uczynił, ma mniejszą moc?”
+
+Biskup Ambroży powiedział: „A zatem Ariusz źle powiedział”. I dodał: „Czy przynajmniej w tym potępiasz Ariusza?”
+
+Palladiusz powiedział: „Skąd mam wiedzieć, kto to jest? Ja odpowiadam ci za siebie”.
+
+Biskup Ambroży powiedział: „Czy Syn Pana Boga jest mocnym Bogiem?”
+
+Palladiusz powiedział: „Jest mocny”.
+
+Biskup Ambroży powiedział: „Czy jest dobrym Bogiem?”
+
+Palladiusz powiedział: „Już powiedziałem, że jednorodzony Syn Boży jest mocny”.
+
+Biskup Ambroży powiedział: „Że jest mocnym Panem”.
+
+Palladiusz powiedział: „Że jest mocnym Synem Bożym”.
+
+32\. Biskup Ambroży powiedział: „Mocni bywają i ludzie, jest bowiem napisane: «Czemu się chlubisz złością, ty, który jesteś mocny w nieprawości?» (Ps 52, 3). A gdzie indziej: «Gdy jestem słaby, wtedy jestem mocny» (2 Kor 12, 10). Żądam od ciebie, abyś wyznał, że Chrystus, Syn Boży, jest mocnym Panem, albo, jeśli temu przeczysz, abyś to uzasadnił. Ja bowiem, który mówię, że jedna jest moc Ojca i Syna, nazywam Syna Bożego mocnym tak samo jak Ojca. Wahasz się więc wyznać, że Syn Boży jest mocnym Panem?”
+
+Palladiusz powiedział: „Już powiedziałem: w dyspucie odpowiadamy wam, jak możemy. Wy bowiem chcecie być jedynymi sędziami i wy chcecie być stroną w sporze. Nie odpowiadamy wam teraz, ale odpowiemy wam na synodzie powszechnym i pełnym”.
+
+Biskup Ambroży powiedział: „Niech będzie wyklęty, kto przeczy, że Chrystus jest mocnym Panem”.
+
+Wszyscy biskupi powiedzieli: „Anatema!”
+
+33\. Odczytano też: „Jedyny mocny, sędzia wszystkich”.
+
+Palladiusz powiedział: „Sędzią wszystkich jest Syn Boży. Jest Ten, który daje, i jest Ten, który otrzymuje” (por. J 5, 22).
+
+Biskup Ambroży powiedział: „Dał z łaski czy z natury? Sąd daje się i ludziom”.
+
+Palladiusz powiedział: „Mówisz, że Ojciec jest większy (por. J 14, 28), czy nie?”
+
+Biskup Ambroży powiedział: „Odpowiem ci później”.
+
+Palladiusz powiedział: „Ja ci nie odpowiadam, jeśli ty mi nie odpowiadasz”.
+
+Biskup Euzebiusz powiedział: „Jeśli nie potępisz po kolei bezbożności Ariusza, nie damy ci możliwości zadawania pytań”.
+
+Palladiusz powiedział: „Nie odpowiadam ci”.
+
+Biskup Ambroży powiedział: „Czy Syn Boży, jak odczytano, jest sędzią, czy nie?”
+
+Palladiusz powiedział: „Jeśli ty mi nie odpowiadasz, to i ja nie odpowiadam tobie jako bezbożnemu”.
+
+34\. Biskup Ambroży powiedział: „Masz moje zapewnienie, że ci odpowiem. Tymczasem niech zostanie odczytany do końca list Ariusza”. I dodał: „W liście Ariusza znajdziesz także to świętokradztwo, do którego zmierzasz”.
+
+Palladiusz powiedział: „Ja pytam, a wy nie odpowiadacie?”
+
+Biskup Euzebiusz powiedział: „Mówimy, że Syn Boży jest równym Bogiem”.
+
+Palladiusz powiedział: „Ty jesteś sędzią, twoi pisarze są tutaj”.
+
+Biskup Ambroży powiedział: „Niech piszą twoi, którzy chcą”.
+
+35\. Palladiusz powiedział: „Czy Ojciec jest większy, czy nie?”
+
+Biskup Euzebiusz powiedział: „Według bóstwa Syn jest równy Ojcu. Czytasz w Ewangelii, że Żydzi prześladowali Go, bo nie tylko łamał szabat, ale i Boga nazywał swoim Ojcem, czyniąc się równym Bogu (por. J 5, 16.18). Skoro więc wyznali to bezbożni prześladowcy, my, wierzący, nie możemy temu zaprzeczyć”.
+
+Biskup Ambroży powiedział: „A w innym miejscu czytasz: «On, będąc w postaci Boga, nie uznał za grabież tego, że jest równy Bogu, lecz ogołocił samego siebie, przyjmując postać sługi, stając się podobny do ludzi, posłuszny aż do śmierci» (Flp 2, 6–8)”. I dodał: „Czy widzisz, że w postaci Boga jest równy? «I przyjął – mówi – postać sługi». W czym więc jest mniejszy? Oczywiście w postaci sługi, nie w postaci Boga”.
+
+Biskup Euzebiusz powiedział: „Jak będąc w postaci sługi, nie był niższy od sługi, tak będąc w postaci Boga, nie mógł być niższy od Boga”.
+
+36\. Biskup Ambroży powiedział: „Albo powiedz, że Syn Boży jest mniejszy według bóstwa”.
+
+Palladiusz powiedział: „Ojciec jest większy”.
+
+Biskup Ambroży powiedział: „Według ciała”.
+
+Palladiusz powiedział: „«Ten, który Mnie posłał, większy jest ode Mnie<sup>10</sup>» (por. J 14, 24.28). Czy przez Boga zostało posłane ciało, czy Syn Boży?”
+
+Biskup Ambroży powiedział: „Dziś mamy dowód, że fałszujecie Boże Pisma. Napisano bowiem tak: «Pokój mój daję wam, pokój mój zostawiam wam. Niech się nie trwoży serce wasze. Nie tak, jak daje ten świat, Ja wam daję. Gdybyście Mnie miłowali, radowalibyście się, że powiedziałem: Idę do Ojca, bo Ojciec większy jest ode Mnie» (J 14, 27–28). Nie powiedział: «Ten, który Mnie posłał, większy jest ode Mnie»”.
+
+Palladiusz powiedział: „Ojciec jest większy”.
+
+Biskup Ambroży powiedział: „Niech będzie wyklęty ten, kto do Bożych Pism coś dodaje albo coś z nich ujmuje” (por. Ap 22, 18–19).
+
+Wszyscy biskupi powiedzieli: „Anatema!”
+
+37\. Palladiusz powiedział: „Ojciec jest większy od Syna”.
+
+Biskup Ambroży powiedział: „Według ciała Syn jest mniejszy od Ojca, według bóstwa jest równy Ojcu. Czytałem więc, że Syn Boży jest równy Ojcu, jak świadczą o tym także przytoczone już przykłady. Czemu zaś dziwisz się, że jest mniejszy według ciała, skoro nazwał siebie sługą (por. Ps 116, 16), skoro nazwał siebie kamieniem (por. Mt 21, 42), skoro nazwał siebie robakiem (por. Ps 22, 7), skoro powiedział, że jest mniejszy od aniołów? Napisano bowiem: «Uczyniłeś Go niewiele mniejszym od aniołów» (Ps 8, 6)”.
+
+Palladiusz powiedział: „Widzę, że głosicie rzeczy bezbożne. Nie odpowiadamy wam bez słuchaczy<sup>11</sup>”.
+
+Biskup Sabin powiedział: „Niech nikt nie pyta o zdanie tego, kto bluźnił w tak niezliczonych zdaniach”.
+
+Palladiusz powiedział: „Nie odpowiadamy wam”.
+
+38\. Biskup Sabin powiedział: „Wszyscy już potępili Palladiusza. Bluźnierstwa Ariusza są o wiele mniejsze niż bluźnierstwa Palladiusza”. A gdy Palladiusz wstał i chciał wyjść, powiedział: „Palladiusz wstał dlatego, że widzi, iż pokonają go jasne świadectwa Pisma, tak jak już został pokonany. Odczytano bowiem, że według bóstwa Syn jest równy Ojcu. Niech zaś przyjmie, że według bóstwa Syn Boży nie ma nikogo większego od siebie. Napisano: «Gdy Bóg dał obietnicę Abrahamowi, nie miał nikogo większego, na kogo mógłby przysiąc, przysiągł więc na samego siebie» (Hbr 6, 13). Widzisz zatem, co mówi Pismo: nie ma nikogo większego, na kogo mógłby przysiąc. A jest to Syn, o którym powiedziano, że to On ukazał się Abrahamowi (por. Rdz 18, 1). Dlatego też mówi: «Abraham ujrzał mój dzień i uradował się» (J 8, 56)”.
+
+Palladiusz powiedział: „Ojciec jest większy”.
+
+Biskup Euzebiusz powiedział: „Kiedy mówił jako Bóg, nie miał większego od siebie; kiedy mówił jako człowiek, miał większego”.
+
+39\. Palladiusz powiedział: „Ojciec zrodził Syna, Ojciec posłał Syna”.
+
+Biskup Ambroży powiedział: „Niech będzie wyklęty ten, kto przeczy, że Syn według bóstwa jest równy Ojcu”.
+
+Wszyscy biskupi powiedzieli: „Anatema!”
+
+Palladiusz powiedział: „Syn jest poddany Ojcu, Syn zachowuje przykazania Ojca”.
+
+Biskup Ambroży powiedział: „Jest poddany ze względu na ciało. Zresztą i ty pamiętasz, że czytałeś: «Nikt nie przychodzi do Mnie, jeśli go Ojciec nie pociągnie» (J 6, 44)”.
+
+Biskup Sabin powiedział: „Niech powie, czy Syn jest poddany Ojcu według bóstwa, czy według wcielenia”.
+
+40\. Palladiusz powiedział: „A zatem Ojciec jest większy”.
+
+Biskup Ambroży powiedział: „W innym miejscu napisano: «Wierny jest Bóg, przez którego zostaliście powołani do wspólnoty z Jego Synem» (1 Kor 1, 9). Ja mówię, że Ojciec jest większy ze względu na ciało, które przyjął Syn Boży, a nie według bóstwa”.
+
+Palladiusz powiedział: „Jakie tu może być porównanie z Synem Bożym? Czy i ciało może powiedzieć: «Bóg jest większy ode mnie»? Czy mówiło ciało, czy bóstwo, skoro było tam ciało?”
+
+Biskup Ambroży powiedział: „Ciało bez duszy nie mówi”.
+
+Biskup Euzebiusz powiedział: „Bóg w ciele mówił według ciała, gdy powiedział: «Dlaczego prześladujecie Mnie, człowieka?» (por. J 8, 40). Kto to powiedział?”
+
+Palladiusz powiedział: „Syn Boży”.
+
+Biskup Ambroży powiedział: „Syn Boży jest więc Bogiem według bóstwa i człowiekiem według ciała”.
+
+Palladiusz powiedział: „Przyjął ciało”.
+
+Biskup Euzebiusz powiedział: „Użył więc ludzkich słów”.
+
+Palladiusz powiedział: „Przyjął ludzkie ciało”.
+
+41\. Biskup Ambroży powiedział: „Niech przyzna, że Apostoł nazwał Go poddanym nie według bóstwa, lecz według ciała. Napisano bowiem: «Uniżył samego siebie, stawszy się posłusznym aż do śmierci» (Flp 2, 8). W czym więc zakosztował śmierci?”
+
+Palladiusz powiedział: „W tym, że się uniżył”.
+
+Biskup Ambroży powiedział: „Nie bóstwo, lecz ciało zostało uniżone i poddane”. I dodał: „Czy Ariusz dobrze powiedział: «doskonałe stworzenie<sup>12</sup>», czy źle powiedział?”
+
+Palladiusz powiedział: „Nie odpowiadam ci, bo nie masz władzy”.
+
+Biskup Ambroży powiedział: „Wyznaj, co chcesz”.
+
+Palladiusz powiedział: „Nie odpowiadam wam”.
+
+42\. Biskup Sabin powiedział: „Nie odpowiadasz w obronie Ariusza? Nie odpowiadasz na pytania?”
+
+Palladiusz powiedział: „Ja w obronie Ariusza nie odpowiadałem”.
+
+Biskup Sabin powiedział: „Odpowiadałeś, i to tak, że zaprzeczyłeś, iż Syn Boży jest mocny, zaprzeczyłeś, iż jest prawdziwym Bogiem”.
+
+Palladiusz powiedział: „Nie zgadzam się, żebyś był moim sędzią, bo oskarżam cię o bezbożność”.
+
+Biskup Sabin powiedział: „Sam nas zmusiłeś, żebyśmy zasiedli”.
+
+Palladiusz powiedział: „Wezwałem was, żebyście zasiedli, bo chciałem was oskarżyć. Dlaczego podeszliście cesarza? Podstępem sprawiliście, że synod nie jest pełny”.
+
+Biskup Ambroży powiedział: „Gdy odczytywano bezbożne twierdzenia Ariusza, potępiono zarazem i twoją bezbożność, która się z nimi zgadza. W środku czytania listu spodobało ci się przytoczyć tekst, jaki chciałeś. Odpowiedziano ci, w jakim znaczeniu Syn nazwał Ojca większym: Ojciec jest od Niego większy ze względu na to, że Syn przyjął ciało. Wysunąłeś też twierdzenie, że Syn Boży jest poddany. I na to ci odpowiedziano, że Syn Boży jest poddany według ciała, a nie według bóstwa. Masz nasze wyznanie, teraz posłuchaj reszty. Skoro tobie odpowiedziano, odpowiadaj na to, co się czyta”.
+
+43\. Palladiusz powiedział: „Nie odpowiadam ci, bo cokolwiek ja powiedziałem, nie zostało zapisane. Zapisuje się tylko wasze słowa. Nie odpowiadam wam”.
+
+Biskup Ambroży powiedział: „Widzisz, że zapisuje się wszystko. Zresztą to, co zapisano, aż nadto wystarcza za dowód twojej bezbożności”. I dodał: „Mówisz, że Chrystus jest stworzeniem, czy temu przeczysz?”
+
+Palladiusz powiedział: „Nie odpowiadam”.
+
+Biskup Ambroży powiedział: „Niespełna godzinę temu, gdy odczytywano, że Ariusz nazwał Chrystusa stworzeniem, ty temu zaprzeczyłeś. Dano ci sposobność, żebyś potępił tę niewiarę, lecz nie chciałeś. Powiedz choć teraz: czy Chrystus został zrodzony z Ojca, czy stworzony?”
+
+Palladiusz powiedział: „Jeśli chcecie, niech przyjdą nasi pisarze i niech w ten sposób wszystko zostanie spisane”.
+
+Biskup Sabin powiedział: „Niech przyprowadzi swoich pisarzy”.
+
+Palladiusz powiedział: „Odpowiemy wam na pełnym synodzie”.
+
+44\. Biskup Ambroży powiedział: „Attalus podpisał się pod wykładem wiary soboru nicejskiego<sup>13</sup>. Niech temu zaprzeczy, skoro przyszedł na synod. Niech dziś powie, czy podpisał się pod wykładem wiary soboru nicejskiego, czy nie”. Gdy Attalus milczał, biskup Ambroży powiedział: „Prezbiter Attalus, choć należy do arian, ma jednak prawo mówić. Niech swobodnie wyzna, czy za rządów swojego biskupa Agryppina podpisał się pod wykładem wiary soboru nicejskiego, czy nie”.
+
+Attalus powiedział: „Już kilka razy powiedziałeś, że jestem potępiony. Nie odpowiadam ci”.
+
+Biskup Ambroży powiedział: „Podpisałeś się pod wykładem wiary soboru nicejskiego, czy nie?”
+
+Attalus powiedział: „Nie odpowiadam ci”.
+
+45\. Palladiusz powiedział: „Czy chcecie teraz, żeby odbyła się pełna rozprawa, czy nie?”
+
+Prezbiter Chromacjusz<sup>14</sup> powiedział: „Nie zaprzeczyłeś, że jest stworzeniem, a zaprzeczyłeś, że jest mocny. Zaprzeczyłeś wszystkiemu, co wyznaje wiara katolicka”.
+
+Biskup Sabin powiedział: „Jesteśmy świadkami, że Attalus podpisał się pod wykładem wiary soboru nicejskiego, a teraz nie chce odpowiadać. Co wszyscy o tym sądzą?”
+
+Gdy Attalus milczał, biskup Ambroży powiedział: „Niech powie, czy podpisał się pod wykładem wiary soboru nicejskiego, czy nie”.
+
+46\. Palladiusz powiedział: „Niech staną tu pisarz wasz i nasz i niech wszystko zapisują”.
+
+Biskup Walerian powiedział: „Wszystko, co powiedziałeś i czemu zaprzeczyłeś, jest już zapisane”.
+
+Palladiusz powiedział: „Mówcie, co chcecie”.
+
+Biskup Ambroży powiedział: „Ponieważ Palladiusz, już wielokrotnie potępiony, chce, żeby go potępiać jeszcze częściej, czytam list Ariusza, którego on nie chciał potępić. Oświadczcie, co o tym sądzicie”.
+
+Wszyscy biskupi powiedzieli: „Niech zostanie odczytany”. I odczytano: „Zrodzonego zaś nie pozornie” i dalszy ciąg.
+
+Biskup Ambroży powiedział: „Odpowiedziałem ci na to, że Ojciec jest większy, odpowiedziałem ci i na to, że Syn jest poddany. Teraz ty odpowiedz”.
+
+47\. Palladiusz powiedział: „Nie odpowiem, jeśli po niedzieli nie przyjdą słuchacze”.
+
+Biskup Ambroży powiedział: „Przyszedłeś, żeby prowadzić rozprawę, ale gdy postawiłem ci zarzut, zobaczyłeś list Ariusza, którego nie chciałeś potępić, a bronić nie możesz. Dlatego teraz się wymykasz i szukasz wykrętów. Czytam ci go w całości, punkt po punkcie. Powiedz, czy uważasz, że Chrystus został stworzony, że był czas, kiedy Go nie było, czy też jednorodzony Syn Boży był zawsze. Gdy wysłuchasz listu Ariusza, albo go potęp, albo uznaj”.
+
+48\. Palladiusz powiedział: „Skoro oskarżam cię o bezbożność, nie uznaję cię za sędziego. Jesteś przestępcą”.
+
+Biskup Sabin powiedział: „Powiedz, jakie bezbożności zarzucasz naszemu bratu i współbiskupowi Ambrożemu”.
+
+Palladiusz powiedział: „Już wam powiedziałem: odpowiem na pełnym synodzie i w obecności słuchaczy”.
+
+Biskup Ambroży powiedział: „W gronie moich braci pragnę, aby mnie zbijano i przekonywano o błędzie. Powiedz więc, co powiedziałem bezbożnie. Ale ja wydaję ci się bezbożny, bo umacniam pobożność”.
+
+Biskup Sabin powiedział: „A więc bezbożny wydaje ci się ten, kto piętnuje bluźnierstwa Ariusza?”
+
+49\. Palladiusz powiedział: „Ja nie zaprzeczyłem, że Syn Boży jest dobry”.
+
+Biskup Ambroży powiedział: „Mówisz więc, że Chrystus jest dobrym Bogiem?”
+
+Palladiusz powiedział: „Nie odpowiadam wam”.
+
+Biskup Walerian powiedział: „Nie naciskajcie tak bardzo na Palladiusza, nie potrafi on po prostu wyznać naszej prawdy. Jego sumienie jest zmącone podwójnym bluźnierstwem: został bowiem wyświęcony przez fotynian<sup>15</sup> i razem z nimi potępiony, a teraz zostanie potępiony jeszcze pełniej”.
+
+Palladiusz powiedział: „Udowodnij to”.
+
+Biskup Sabin powiedział: „Nie mógłby zaprzeczać, że Chrystus jest prawdziwy, gdyby nie szedł za swoimi mistrzami”.
+
+50\. Biskup Ambroży powiedział: „Zarzuciłeś mi, że jestem bezbożny. Udowodnij to”.
+
+Palladiusz powiedział: „Przedstawimy nasz wykład wiary, a gdy go przedstawimy, wtedy odbędzie się dyskusja”.
+
+Biskup Ambroży powiedział: „Potęp bezbożność Ariusza”.
+
+Gdy Palladiusz milczał, biskup Euzebiusz powiedział: „Zatrzymujemy się nad rzeczami zbędnymi. Palladiusz nie chciał potępić tylu bezbożnych twierdzeń Ariusza, co więcej, wyznał je, bo ich bronił. Kto go nie potępia, jest do niego podobny i słusznie trzeba go nazwać heretykiem”.
+
+Wszyscy biskupi powiedzieli: „Niech Palladiusz będzie przez nas wszystkich wyklęty”.
+
+51\. Biskup Ambroży powiedział: „Czy zgadzasz się, Palladiuszu, aby odczytano resztę słów Ariusza?”
+
+Palladiusz powiedział: „Dajcie słuchaczy, niech przyjdą też pisarze z obu stron. Nie możecie być sędziami, jeśli nie będziemy mieli słuchaczy. Jeśli nie przyjdą z obu stron ludzie, którzy by słuchali, nie będziemy wam odpowiadać”.
+
+Biskup Ambroży powiedział: „Jakich słuchaczy żądasz?”
+
+Palladiusz powiedział: „Jest tu wielu dostojników”.
+
+Biskup Sabin powiedział: „Po tylu bluźnierstwach prosisz o słuchaczy?”
+
+Biskup Ambroży powiedział: „To biskupi powinni sądzić świeckich, a nie świeccy biskupów. Powiedz jednak, jakich sędziów sobie życzysz”.
+
+Palladiusz powiedział: „Niech przyjdą słuchacze”.
+
+Prezbiter Chromacjusz powiedział: „Bez uszczerbku dla wyroku biskupów niech nawet teraz zostaną odczytane wobec wszystkich także głosy stronników Palladiusza”.
+
+52\. Palladiusz powiedział: „Nie pozwala się im mówić. Niech przyjdą słuchacze i pisarze z obu stron, a oni odpowiedzą wam na synodzie powszechnym”.
+
+Biskup Ambroży powiedział: „Chociaż przyłapano go na wielu bezbożnych twierdzeniach, wstydzilibyśmy się jednak, gdyby się okazało, że człowieka, który rości sobie prawo do urzędu biskupiego, potępili świeccy. A skoro czeka na wyrok świeckich, choć to raczej biskupi powinni sądzić świeckich, już za to samo zasługuje na potępienie. Na podstawie tego, co dziś usłyszeliśmy z ust Palladiusza, i na podstawie tego, czego nie chciał potępić, ogłaszam, że jest niegodny urzędu biskupiego i ma zostać go pozbawiony, aby na jego miejsce wyświęcono katolika”.
+
+Wszyscy biskupi powiedzieli: „Anatema Palladiuszowi!”
+
+53\. Biskup Ambroży powiedział: „Najłaskawszy i chrześcijański cesarz powierzył sprawę sądowi biskupów i – jak sam mówi – ich ustanowił rozjemcami sporu. Skoro więc nam, jak widać, przekazano sąd, abyśmy byli tłumaczami Pism, potępmy Palladiusza, bo nie chciał potępić nauki bezbożnego Ariusza i bo sam zaprzeczył, że Syn Boży jest wieczny, a także innym prawdom, o których mówi protokół. Niech więc będzie wyklęty”.
+
+Wszyscy biskupi powiedzieli: „Wszyscy go potępiamy, niech będzie wyklęty”.
+
+*Każdy z biskupów publicznie potępia Palladiusza.*
+
+54\. Biskup Ambroży powiedział: „Ponieważ stoją tu sami chrześcijanie, bracia wypróbowani przed Bogiem i nasi współbiskupi, niech każdy powie, co myśli<sup>16</sup>”.
+
+Biskup Walerian powiedział: „Ja uważam, że kto broni Ariusza, jest arianinem, a kto nie potępia jego bluźnierstw, sam jest bluźniercą. Dlatego sądzę, że takiego człowieka trzeba wykluczyć ze wspólnoty biskupów”.
+
+Palladiusz powiedział: „Zaczęliście się bawić, to się bawcie. Bez synodu wschodniego nie będziemy wam odpowiadać”.
+
+55\. Anemiusz, biskup Sirmium, powiedział: „Kto nie potępia herezji ariańskich, musi być arianinem. Orzekamy więc, że jest on obcy także naszej wspólnocie i ponownie zostaje pozbawiony miejsca w gronie biskupów”.
+
+Konstancjusz, biskup Orange, powiedział: „Palladiusz jest uczniem Ariusza, którego bezbożne twierdzenia już dawno potępili nasi ojcowie na soborze nicejskim, a dziś, gdy je przeglądano, Palladiusz uznał każde z nich po kolei. Nie zawstydził się mówić, że Syn Boży jest obcy Bogu Ojcu, skoro wyznaje, że jest stworzeniem, skoro mówi, że zaczął istnieć w czasie, i zaprzecza, że jest prawdziwym Panem. Dlatego uważam, że trzeba go potępić na wieki”.
+
+56\. Biskup Justus powiedział: „Palladiusz nie chciał potępić bluźnierstw Ariusza, a nawet, jak widać, raczej je wyznaje. Uważam, że nie można go odtąd nazywać biskupem ani zaliczać do biskupów”.
+
+Ewencjusz, biskup Pawii, powiedział: „Palladiusz nie chciał potępić bezbożności Ariusza, sądzę więc, że został na zawsze usunięty ze wspólnoty biskupów”.
+
+57\. Abundancjusz, biskup Trydentu, powiedział: „Skoro Palladiusz broni jawnych bluźnierstw, niech wie, że został potępiony przez synod w Akwilei”.
+
+Euzebiusz, biskup Bolonii, powiedział: „Bezbożne twierdzenia Ariusza spisano diabelskim piórem i nie godziło się ich nawet dopuszczać do uszu. Palladiusz nie tylko nie chciał ich potępić, ale stał się ich obrońcą, zaprzeczając, że Syn Boży jest prawdziwym Panem, dobrym Panem, mądrym Panem, wiecznym Panem. Dlatego sądzę, że i moim wyrokiem, i osądem wszystkich katolików został słusznie potępiony i wykluczony z grona biskupów”.
+
+58\. Sabin, biskup Piacenzy, powiedział: „Dla wszystkich stało się jawne, że Palladiusz, krzewiciel ariańskiej niewiary, trwa także w bezbożności Ariusza, która sprzeciwia się nauce Ewangelii i apostołów. Zapadł więc na niego sprawiedliwy wyrok całego synodu. Niech i moim wyrokiem, choć jestem tak mały, zostanie ponownie pozbawiony urzędu biskupiego i słusznie wydalony z tego świętego grona”.
+
+Feliks i Numidiusz, legaci Afrykanów, powiedzieli: „Anatema sekcie ariańskiej herezji, do której, jak wykazano na synodzie w Akwilei, należy Palladiusz! Potępiamy także tych, którzy sprzeciwiają się prawdzie soboru nicejskiego”.
+
+59\. Limeniusz, biskup Vercelli, powiedział: „Wiadomo, że naukę ariańską wielokrotnie potępiano. Palladiusz, wezwany do odpowiedzi na tym świętym synodzie w Akwilei, nie chciał się poprawić ani odmienić, lecz raczej dowiódł, że zasługuje na naganę, i upodobał sobie niewiarę, do której publicznie się przyznał. Dlatego i ja oświadczam swoim wyrokiem, że trzeba go pozbawić wspólnoty z biskupami”.
+
+Maksym, biskup Emony, powiedział: „Palladiusz nie chciał potępić bluźnierstw Ariusza, a nawet sam je wyznał. Że został potępiony sprawiedliwie i zasłużenie, wie Bóg, a potępiło go także sumienie wiernych”.
+
+60\. Eksuperancjusz, biskup Tortony, powiedział: „Palladiusza, który nie chciał potępić sekty Ariusza ani jego nauki, lecz jej bronił, potępiam i ja, tak jak potępili go pozostali moi towarzysze”.
+
+Bassjan, biskup Lodi, powiedział: „Słyszałem, tak jak pozostali moi towarzysze, bezbożne twierdzenia Ariusza, których Palladiusz nie tylko nie potępił, ale które potwierdził. Niech będzie wyklęty i pozbawiony urzędu biskupiego”.
+
+61\. Filaster, biskup Brescii, powiedział: „Bluźnierstwa i nieprawość Palladiusza, który idzie za ariańską nauką i jej broni, potępiłem i ja razem ze wszystkimi”.
+
+Konstancjusz, biskup Siscji, powiedział: „Palladiusz nie potępił bluźnierstw i bezbożnych twierdzeń Ariusza, dlatego i ja, tak jak pozostali moi współbiskupi, uważam, że trzeba go potępić”.
+
+Heliodor, biskup Altinum, powiedział: „Razem z pozostałymi moimi współbiskupami potępiam niewiarę Ariusza i wszystkich heretyków, a także ich wspólnika Palladiusza, którego serce jest nierozumne (por. Rz 1, 21) i który nie wyznał prawdy”.
+
+62\. Feliks, biskup Zadaru, powiedział: „Palladiusza, który tak jak Ariusz bluźni przeciw Synowi, potępiam razem ze wszystkimi”.
+
+Teodor, biskup Oktodurum, powiedział: „Palladiusza, który zaprzeczył, że Chrystus jest prawdziwym Bogiem, współwiecznym z Ojcem, w żaden sposób nie uważamy ani za chrześcijanina, ani za biskupa”.
+
+Domnin, biskup Grenoble, powiedział: „Palladiusz trwa w niewierze Ariusza, dlatego i ja uważam, że trzeba go potępić na zawsze, tak jak potępili go bracia”.
+
+63\. Prokulus, biskup Marsylii, powiedział: „Palladiusz, jakby na mocy jakiegoś bezbożnego dziedzictwa, broni bluźnierstw Ariusza, bo ich nie potępia. Wyrok bardzo wielu czcigodnych biskupów wskazał już w nim bluźniercę i ogłosił, że jest obcy urzędowi biskupiemu. Tak samo i mój wyrok wskazuje w nim człowieka potępionego na zawsze”.
+
+Diogenes, biskup Genui, powiedział: „Palladiusz nie wyznaje, a nawet zaprzeczył, że Chrystus Pan jest prawdziwym Bogiem, podobnym do Ojca i Jemu równym. Orzekam więc wraz z pozostałymi moimi braćmi i współbiskupami, że spada na niego potępienie”.
+
+64\. Amancjusz, biskup Nicei<sup>17</sup>, powiedział: „Palladiusza, który nie obalił sekty Ariusza, potępiam i ja, zgodnie z sądem moich współbiskupów”.
+
+Biskup Januariusz powiedział: „Tak jak wszyscy moi współbiskupi potępili Palladiusza, tak i ja takim samym sądem orzekam, że trzeba go potępić”.
+
+*Sekundian, wezwany, by uznał Chrystusa za prawdziwego Boga, próbuje zwodzić ojców takimi samymi wykrętami jak Palladiusz.*
+
+65\. A gdy Sekundian próbował się wymknąć, biskup Ambroży powiedział: „Słyszałeś, Sekundianie, jaki wyrok otrzymał bezbożny Palladiusz, potępiony przez synod biskupów. Nie spodobało się nam, że nie wzdrygnąłeś się przed jego szaleństwem – to znaczy szaleństwem Palladiusza – ale chcę o coś zapytać osobno ciebie. Czy mówisz, że Syn Boży, nasz Pan Jezus Chrystus, jest prawdziwym Bogiem, czy że nim nie jest?”
+
+Sekundian powiedział: „Kto zaprzecza, że Ojciec naszego Pana i Boga, Jezusa Chrystusa, jest prawdziwym Bogiem, nie jest chrześcijaninem. Nie jest nim i ten, kto zaprzecza, że Pan jest prawdziwym Synem Bożym”.
+
+Biskup Ambroży powiedział: „Czy wyznajesz, że Syn Boży jest prawdziwym Bogiem?”
+
+Sekundian powiedział: „Mówię, że jest prawdziwym Synem Bożym, jednorodzonym prawdziwym Synem Bożym”.
+
+66\. Biskup Ambroży powiedział: „Czy mówisz, że jest prawdziwym Panem?”
+
+Sekundian powiedział: „Że jest prawdziwym jednorodzonym Synem. Kto zaprzecza, że jest prawdziwym Synem Bożym?”
+
+Biskup Euzebiusz powiedział: „Nie wystarczy, że wyznajesz jednorodzonego Syna Bożego, bo to wyznają wszyscy. Niepokoi nas to, że Ariusz powiedział, iż tylko Ojciec jest Panem i tylko On jest prawdziwy, a zaprzeczył, że Syn Boży jest prawdziwym Panem. Czy wyznajesz po prostu, że Syn Boży jest prawdziwym Bogiem?”
+
+Sekundian powiedział: „Kim był Ariusz, nie wiem; co powiedział, nie wiem. Rozmawiasz ze mną, żywy z żywym. Mówię to, co powiedział Chrystus: «Jednorodzony, który jest w łonie Ojca» (J 1, 18). Stwierdza więc, że jest jednorodzonym Synem Ojca. A zatem jednorodzony Syn jest prawdziwym Synem Bożym”.
+
+67\. Biskup Ambroży powiedział: „Czy prawdziwy Syn Boży, Bóg, jest prawdziwym Bogiem?” I dodał: „W księgach Bożych napisano: «Ci, którzy przysięgają na ziemi, będą przysięgać na prawdziwego Boga» (por. Iz 65, 16). Nie ma wątpliwości, że mówi się to o Chrystusie. My więc wyznajemy prawdziwego Boga, a nasza wiara i nasze wyznanie są takie: jednorodzony Syn Ojca jest prawdziwym Bogiem. Powiedz i ty: «z Boga prawdziwego<sup>18</sup>», a potem, że Syn jest prawdziwym Bogiem”.
+
+Sekundian powiedział: „Z Boga prawdziwego”.
+
+68\. Biskup Ambroży powiedział: „Czy Syn Boży jest prawdziwym Bogiem?”
+
+Sekundian powiedział: „A więc byłby kłamcą?”
+
+Biskup Ambroży powiedział: „Dopuszczasz się tu podstępu: nie mówisz «prawdziwy Bóg», lecz «Bóg, prawdziwy Jednorodzony». Dlatego powiedz po prostu: «Jednorodzony Syn Boży jest prawdziwym Bogiem»”.
+
+Sekundian powiedział: „Powiedziałem: jednorodzony Syn Boży”.
+
+69\. Biskup Euzebiusz powiedział: „Temu nie zaprzecza Fotyn, to wyznaje Sabeliusz<sup>19</sup>”.
+
+Biskup Ambroży powiedział: „Kto i tego nie wyznaje, słusznie zostaje potępiony. Dlatego tyle razy cię pytam, choć ty wykrętami zaprzeczasz prawdzie. Nie żądam, żebyś Go nazwał tylko jednorodzonym prawdziwym Synem Bożym, ale także prawdziwym Bogiem”.
+
+Sekundian powiedział: „Wyznaję, że jestem sługą prawdy. Tego, co ja mówię, nie zapisują, a to, co ty mówisz, zapisują. Mówię, że Chrystus jest prawdziwym Synem Bożym. Kto przeczy, że Syn Boży jest prawdziwy?”
+
+70\. Biskup Ambroży powiedział: „Kto przeczy, że jednorodzony Syn Boży jest prawdziwym Bogiem, niech będzie wyklęty”.
+
+Sekundian powiedział: „Prawdziwym Bogiem – jednorodzony Syn Boży? Dlaczego wyznajesz wobec mnie coś, co nie jest napisane?”
+
+Biskup Ambroży powiedział: „To jawne świętokradztwo, że Ariusz odmówił Chrystusowi, Synowi Bożemu, miana prawdziwego Boga”.
+
+Sekundian powiedział: „Jezusa Chrystusa, Syna Bożego, Boga, który jako Chrystus jest nazywany prawdziwym Synem, nazywam Synem Bożym; ale że jest prawdziwym Bogiem, nie jest napisane”.
+
+71\. Biskup Ambroży powiedział: „Jeszcze się nie opamiętałeś?” I dodał: „Żeby się nie wydawało, że coś na nim podstępem wymuszono, niech potwierdzi swoje zdanie. Niech więc powie, że Chrystus, jednorodzony Syn Boży, jest prawdziwym Bogiem”.
+
+Sekundian powiedział: „Już powiedziałem. Co jeszcze chcesz ze mnie wydobyć?”
+
+Biskup Ambroży powiedział: „Co powiedziałeś? Nawet gdybyś rzeczywiście powiedział rzecz tak wielką, to, co się mówi na chwałę, trzeba często powtarzać”.
+
+Sekundian powiedział: „Powiedziano: «Niech wasza mowa będzie: tak, tak; nie, nie» (Mt 5, 37)”.
+
+72\. Biskup Ambroży powiedział: „Kto mówi, że Ojciec sam jest Synem, jest świętokradcą. Ja żądam od ciebie, żebyś powiedział, że Syn Boży, prawdziwy Bóg, narodził się z prawdziwego Boga”.
+
+Sekundian powiedział: „Mówię, że Syn jest zrodzony z Boga, bo Bóg sam mówi: «Zrodziłem Cię» (Ps 110, 3), a Syn wyznaje, że został zrodzony”.
+
+73\. Biskup Ambroży powiedział: „Czy jest prawdziwym Bogiem z prawdziwego Boga?”
+
+Sekundian powiedział: „Skoro do imienia dodajesz jeszcze «i prawdziwy», czy słyszysz, jaka jest w tobie wiara? I ty jesteś chrześcijaninem?”
+
+Biskup Euzebiusz powiedział: „Kto zaprzeczył, że On jest prawdziwym Bogiem? Zaprzeczyli Ariusz i Palladiusz. Jeśli ty wierzysz, że jest prawdziwym Bogiem, powinieneś to po prostu oświadczyć”.
+
+74\. Biskup Ambroży powiedział: „Jeśli nie powiesz, że jako prawdziwy Bóg narodził się z prawdziwego Boga, zaparłeś się Chrystusa”.
+
+Sekundian powiedział: „Zapytany o Syna, dałem odpowiedź; odpowiedziałem tak, jak powinienem wyznać. Mamy wasz wykład wiary, przyniesiemy go, niech zostanie odczytany”.
+
+Ambroży powiedział: „Powinieneś był przynieść go dzisiaj, ale ty próbujesz się wymknąć. Żądasz wyznania ode mnie i ja żądam wyznania od ciebie. Czy Syn Boży jest prawdziwym Bogiem?”
+
+Sekundian powiedział: „Syn Boży jest jednorodzonym Bogiem. I ja go pytam: Czy jest jednorodzony?”
+
+75\. Biskup Ambroży powiedział: „Niech nami kieruje rozum, a także twoja bezbożność i głupota. Kiedy mówisz: «prawdziwy jednorodzony Bóg», nie mówisz, że jest prawdziwym Bogiem, lecz że jest prawdziwym Jednorodzonym. Aby więc usunąć tę wątpliwość, odpowiedz tak: Czy jest prawdziwym Bogiem z prawdziwego Boga?”
+
+Sekundian powiedział: „A więc Bóg nie zrodził Boga? Ten, który jest prawdziwym Bogiem, zrodził to, czym sam jest; zrodził jednego prawdziwego, jednorodzonego Syna”.
+
+Ambroży powiedział: „Nie wyznajesz prawdziwego Boga, lecz chcesz mówić o prawdziwym Jednorodzonym. Ja też nazywam Go jednorodzonym, ale także prawdziwym Bogiem”.
+
+Sekundian powiedział: „Ja mówię, że został zrodzony z Ojca; mówię wszystkim, że został prawdziwie zrodzony”.
+
+*Imiona biskupów i prezbiterów, którzy uczestniczyli w synodzie.*
+
+76\. Walerian, biskup Akwilei.
+
+Ambroży, biskup Mediolanu.
+
+Euzebiusz, biskup Bolonii.
+
+Limeniusz, biskup Vercelli.
+
+Anemiusz, biskup Sirmium w Ilirii.
+
+Sabin, biskup Piacenzy.
+
+Abundancjusz, biskup Trydentu.
+
+Filaster, biskup Brescii.
+
+Konstancjusz, biskup Orange, legat Galów.
+
+Teodor, biskup Octodurum.
+
+Domnin, biskup Grenoble.
+
+Amancjusz, biskup Nicei.
+
+Maksym, biskup Emony.
+
+Bassjan, biskup Lodi.
+
+Prokulus, biskup Marsylii, legat Galów.
+
+Heliodor, biskup Altinum.
+
+Feliks, biskup Zadaru.
+
+Ewencjusz, biskup Pawii.
+
+Eksuperancjusz, biskup Tortony.
+
+Diogenes, biskup Genui.
+
+Konstancjusz, biskup Siscji.
+
+Justus, biskup Lyonu, drugi legat Galów.
+
+Feliks, legat Afrykanów.
+
+Numidiusz, legat Afrykanów.
+
+Ewagriusz, prezbiter i legat.
+
+Artemiusz, Almachiusz, Januariusz, Jowin, Macedoniusz, Kasjan, Marcellus, Eustacjusz, Maksym, prezbiter Chromacjusz.
+
+**Przypisy**
+
+<sup>1</sup> **Za konsulatu najjaśniejszych mężów Syagriusza i Eucheriusza** – był to rok 381. Synod zwołał cesarz Gracjan, a oskarżonymi byli Palladiusz i Sekundian, biskupi z Ilirii, którym zarzucano arianizm.
+
+<sup>2</sup> **twojej dostojności** – cesarz zwraca się do wysokiego urzędnika, prefekta, któremu podlegała Italia; „diecezja” oznacza tu okręg administracji państwowej, a nie kościelnej.
+
+<sup>3</sup> **List Ariusza** – pismo Ariusza, prezbitera z Aleksandrii (zm. 336), do jego biskupa Aleksandra, z wyznaniem, że tylko Ojciec jest wieczny i nie ma początku. Synod omawia je zdanie po zdaniu.
+
+<sup>4</sup> **pękł na pół** – według starożytnych opowieści Ariusz zmarł nagle w Konstantynopolu, gdy wypłynęły z niego wnętrzności. Ambroży opisuje to słowami Dziejów Apostolskich o śmierci Judasza i widzi w tym wyrok Boży.
+
+<sup>5</sup> **Kto nie nazywa Syna prawdziwym?** – Ambroży pytał, czy Syn jest prawdziwym Bogiem, a Palladiusz mówi tylko o „prawdziwym Synu”. Wokół tej różnicy toczy się dalszy spór.
+
+<sup>6</sup> **prawdziwym Panem** – w tej rozmowie „prawdziwy Pan” znaczy tyle, co „prawdziwy Bóg”.
+
+<sup>7</sup> **Jedyny prawdziwy, jedyny, który ma nieśmiertelność** – słowa z listu Ariusza, który odczytywano na synodzie zdanie po zdaniu. Ariusz odnosił te określenia do samego Ojca; dalsze to „jedyny mądry”, „jedyny mocny” i „sędzia wszystkich”.
+
+<sup>8</sup> **imię Boskie, czy ludzkie** – greckie *Christos* znaczy „namaszczony”. Euzebiusz odnosi to imię do wcielenia, ale podkreśla, że nosi je Ten, który jest zarazem Bogiem i człowiekiem.
+
+<sup>9</sup> **Ja Ariusza nie znam** – Ariusz zmarł czterdzieści pięć lat przed tym synodem. Palladiusz nie chce ani go bronić, ani potępić.
+
+<sup>10</sup> **Ten, który Mnie posłał, większy jest ode Mnie** – Palladiusz łączy w jedno zdanie słowa Jezusa o Ojcu, który Go posłał (J 14, 24), i słowa „Ojciec większy jest ode Mnie” (J 14, 28). Stąd zarzut Ambrożego, że fałszuje Pismo.
+
+<sup>11</sup> **bez słuchaczy** – Palladiusz domaga się, żeby przy rozprawie byli obecni świadkowie z zewnątrz, a nie sami biskupi, których uważa za stronę w sporze.
+
+<sup>12</sup> **doskonałe stworzenie** – słowa z listu Ariusza do Aleksandra, biskupa Aleksandrii: Ariusz nazywa w nim Syna „doskonałym stworzeniem Boga, ale nie jak jedno ze stworzeń”.
+
+<sup>13</sup> **soboru nicejskiego** – sobór w Nicei w 325 roku ułożył wyznanie wiary przeciw nauce Ariusza. Podpisywali je później także duchowni, którzy w soborze nie uczestniczyli.
+
+<sup>14</sup> **Prezbiter Chromacjusz** – duchowny Kościoła w Akwilei, później jego biskup, autor kazań i komentarza do Ewangelii Mateusza.
+
+<sup>15</sup> **fotynian** – zwolennicy Fotyna, biskupa Sirmium w połowie IV wieku, który uczył, że Chrystus jest człowiekiem i zaczął istnieć dopiero wtedy, gdy narodził się z Maryi.
+
+<sup>16</sup> **niech każdy powie, co myśli** – głosują biskupi głównie z północnej Italii, Galii i ziem nad Adriatykiem. Emona to dzisiejsza Lublana, Siscja – Sisak w Chorwacji, a Oktodurum – Martigny w Szwajcarii.
+
+<sup>17</sup> **biskup Nicei** – chodzi o Niceę na wybrzeżu Galii (dziś we Francji), a nie o Niceę w Azji Mniejszej, w której odbył się sobór w 325 roku.
+
+<sup>18</sup> **z Boga prawdziwego** – słowa z wyznania wiary soboru nicejskiego: „Bóg prawdziwy z Boga prawdziwego”. Sekundian powtarza tylko tę część, która mówi o Ojcu.
+
+<sup>19</sup> **Sabeliusz** – teolog z początku III wieku, według którego Ojciec i Syn to jedna osoba pod różnymi imionami.
+
+## List 9
+
+*Synod dziękuje biskupom Galii i donosi im o potępieniu Palladiusza i Sekundiana.*
+
+*Synod zebrany w Akwilei najdroższym braciom, biskupom Galii z prowincji Vienne oraz Narbońskiej Pierwszej i Drugiej*
+
+1\. Dziękujemy waszej świętej jednomyślności za to, że w osobach naszych panów i braci, Konstancjusza i Prokulusa<sup>1</sup>, daliście nam obecność was wszystkich. Idąc zarazem za tym, co nakazali przodkowie, dodaliście niemało wagi naszym orzeczeniom, z którymi zgadza się także wyznanie waszej świętości, panowie, najdrożsi bracia. Jak więc chętnie przyjęliśmy tych świętych mężów z waszego i naszego grona, tak też żegnamy ich, składając obfite dzięki.
+
+2\. Jak bardzo zaś potrzebne było to zgromadzenie, okażą same fakty. Przeciwnicy i wrogowie Boga, obrońcy ariańskiej sekty i herezji, Palladiusz i Sekundian, jedyni dwaj, którzy odważyli się przybyć na synod, wysłuchali osobiście należnego im wyroku, gdy dowiedziono im bezbożności. Bądźcie zdrowi. Niech nasz wszechmogący Bóg strzeże was w zdrowiu i w pełnej pomyślności, panowie, najdrożsi bracia. Amen.
+
+**Przypisy**
+
+<sup>1</sup> **Konstancjusza i Prokulusa** – biskupi Orange i Marsylii, którzy przybyli do Akwilei jako legaci biskupów Galii.
+
+## List 10
+
+*Synod dziękuje cesarzom za zwołanie obrad i przedstawia, kto na nie przybył; opowiada o wykrętach, bluźnierstwach i uporze heretyków; na koniec błaga cesarzy o pomoc, aby ich powagą wykonano postanowienia synodu i poskromiono kilku innych heretyków.*
+
+*Najłaskawszym i chrześcijańskim cesarzom, najszczęśliwszym władcom Gracjanowi, Walentynianowi i Teodozjuszowi święty synod zebrany w Akwilei*
+
+1\. Błogosławiony Bóg, Ojciec Pana naszego Jezusa Chrystusa (por. 2 Kor 1, 3; Ef 1, 3), który dał wam cesarstwo rzymskie, i błogosławiony Pan nasz Jezus Chrystus, jednorodzony Syn Boży, który w swojej dobroci strzeże waszego panowania. Przed Nim składamy wam dzięki, najłaskawsi władcy, bo dowiedliście gorliwości swojej wiary: dla usunięcia sporów postaraliście się zwołać synod biskupów, a w swojej życzliwości zachowaliście dla biskupów należny im szacunek, tak że nie zabrakło nikogo, kto chciał przybyć, i nikogo nie zmuszono wbrew woli.
+
+2\. Zebraliśmy się więc zgodnie z nakazem waszej łagodności, bez niechęci, jaką budzi tłum, i z pragnieniem rozmowy. Spośród heretyków nie znalazł się żaden biskup oprócz Palladiusza i Sekundiana, ludzi znanych ze starej niewiary, z powodu których aż z najdalszych krańców rzymskiego świata domagano się zwołania synodu. I oto nikt obciążony latami starości, kogo należałoby uszanować choćby dla samej siwizny, nie został zmuszony do przybycia z najodleglejszej zatoki Oceanu, a przecież synodowi niczego nie zabrakło. Nikt, wlokąc słabe ciało, obciążone trudem postów, nie musiał z powodu uciążliwej drogi opłakiwać utraty dawnych sił. Nikt wreszcie, pozbawiony środków na podróż, nie wzdychał nad swoim ubóstwem, które jest chlubą biskupów. Tak spełniło się na tobie, Gracjanie<sup>1</sup>, najłaskawszy z władców, to, co pochwaliło Boże Pismo: „Błogosławiony, kto ma wzgląd na potrzebującego i ubogiego” (Ps 41, 2).
+
+3\. A jak ciężką byłoby rzeczą, gdyby z powodu dwóch tylko biskupów, zbutwiałych w niewierze, Kościoły na całym świecie zostały pozbawione swoich najwyższych kapłanów! Choć nie mogli oni przybyć z powodu długości drogi, to jednak prawie wszyscy, ze wszystkich prowincji zachodnich, byli obecni przez wysłanych legatów. W jasnych oświadczeniach zaznaczyli, że trzymają się tego, co my głosimy, i że zgadzają się z wykładem wiary soboru nicejskiego, jak pokazują załączone pisma. Wszędzie więc brzmią teraz zgodne modlitwy ludów za wasze panowanie, a przecież i waszemu postanowieniu nie zabrakło obrońców wiary. Bo chociaż jasne były nakazy przodków, od których odstąpić jest bezbożnością i świętokradztwem, daliśmy jednak możliwość dyskusji.
+
+4\. Najpierw rozpatrzyliśmy sam początek powstałego sporu. Uznaliśmy, że trzeba odczytać list Ariusza, który okazuje się twórcą herezji ariańskiej i od którego wzięła ona nazwę. Ponieważ tamci zwykli zaprzeczać, że są arianami, chodziło o to, żeby albo potępili bluźnierstwa Ariusza, oskarżając je, albo ich bronili, przytaczając dowody, albo przynajmniej nie odrzucali imienia tego, za którego bezbożnością i niewiarą idą. Oni jednak swojego mistrza ani nie mogli potępić, ani nie chcieli pochwalić. Trzy dni wcześniej sami wyzwali nas do dyskusji, ustalili miejsce i czas i stawili się, nie czekając na wezwanie. Mówili, że łatwo dowiodą, iż są chrześcijanami, co przyjęliśmy chętnie, pragnąc, żeby tego dowiedli. A tu nagle zaczęli unikać starcia i uchylać się od dyskusji.
+
+5\. Długo jednak z nimi rozmawialiśmy. Położono pośrodku Boże Pisma, dano im możność dyskusji od samego świtu do siódmej godziny<sup>2</sup> i okazano cierpliwość. Obyż powiedzieli niewiele albo obyśmy przynajmniej mogli wymazać z pamięci to, co usłyszeliśmy! Ariusz w świętokradzkich słowach mówił, że tylko Ojciec jest wieczny, tylko On dobry, tylko On jest prawdziwym Bogiem, tylko On ma nieśmiertelność, tylko On jest mądry, tylko On mocny, a przez to bezbożne pouczenie chciał dać do zrozumienia, że Syn jest tego wszystkiego pozbawiony. Oni zaś woleli iść za Ariuszem, niż wyznać, że Syn Boży jest wiecznym Bogiem, prawdziwym Bogiem i dobrym Bogiem, że jest mądry i mocny i że ma nieśmiertelność. Wiele godzin straciliśmy na próżno. Ich bezbożność rosła i w żaden sposób nie dało się jej naprawić.
+
+6\. W końcu, gdy zobaczyli, że przygniatają ich świętokradztwa z listu Ariusza – załączyliśmy go po to, żeby i wasza łaskawość się nim przeraziła – odskoczyli od listu w połowie czytania i zażądali, żebyśmy odpowiedzieli na ich twierdzenia. Przerywanie tego, co było przedmiotem obrad, nie zgadzało się ani z porządkiem, ani z rozsądkiem. Odpowiedzieliśmy im też, żeby potępili bezbożności Ariusza, a wtedy, z zachowaniem kolejności i we właściwym miejscu, odpowiemy na ich zarzuty w sprawach, w których zechcą. Mimo to ustąpiliśmy ich opacznemu życzeniu. Wówczas, fałszując tekst Ewangelii, oświadczyli nam, że Pan powiedział: „Ten, który Mnie posłał, większy jest ode Mnie<sup>3</sup>” (por. J 14, 28), choć tok Pisma uczy, że napisano inaczej.
+
+7\. Dowiedziono im fałszu, tak że się przyznali, a jednak rozumne dowody ich nie poprawiły. Mówiliśmy, że Syna nazywa się mniejszym od Jego Ojca ze względu na przyjęcie ciała, ale co do bóstwa świadectwa Pisma dowodzą, że jest On Ojcu równy i w niczym Mu nie ustępuje; i że nie może być żadnych stopni różnicy ani wielkości tam, gdzie jest jedność władzy. Oni zaś nie tylko nie chcieli naprawić błędu, ale zaczęli brnąć w jeszcze większe szaleństwo: mówili, że Syn jest poddany także co do bóstwa, jak gdyby Bóg mógł być w jakikolwiek sposób poddany co do swojego bóstwa i majestatu. Wreszcie Jego śmierć odnoszą nie do tajemnicy naszego zbawienia, lecz do jakiejś słabości bóstwa.
+
+8\. Wzdrygamy się, najłaskawsi władcy, przed tak strasznymi świętokradztwami i przed przewrotnymi nauczycielami. Aby nie zwodzili dłużej ludu, który mieli w swojej mocy, uznaliśmy, że trzeba ich pozbawić urzędu biskupiego, gdyż zgadzali się z bezbożnościami załączonego pisma. Nie godzi się przecież, żeby rościli sobie prawo do kapłaństwa Tego, którego się zaparli. Błagamy waszą wiarę i waszą chwałę: okażcie cześć Temu, który jest sprawcą waszej władzy, i przez pismo waszej łaskawości skierowane do właściwych sądów postanówcie, że obrońców bezbożności i fałszerzy prawdy należy trzymać z dala od progów Kościoła, a na miejsce potępionych niech za pośrednictwem legatów naszej małości zostaną ustanowieni święci biskupi.
+
+9\. Podobny wyrok objął także prezbitera Attalusa, który przyznał się do odstępstwa i trwa przy świętokradztwach Palladiusza. A co mamy powiedzieć o jego nauczycielu, Julianie Walensie? Choć był bardzo blisko, uchylił się od synodu biskupów, żeby nie musiał tłumaczyć się przed biskupami ze zniszczenia ojczyzny i zdrady współobywateli. Splamiony bezbożnością Gotów, odważył się nawet, jak twierdzą, pokazać się na oczach rzymskiego wojska w naszyjniku i naramienniku, ubrany na sposób pogan. Bez wątpienia jest to świętokradztwo nie tylko u biskupa, ale i u każdego chrześcijanina, bo jest obce rzymskiemu obyczajowi. Chyba że tak właśnie zwykli występować bałwochwalczy kapłani Gotów.
+
+10\. Niech waszą pobożność poruszy imię biskupa, które ten świętokradca okrywa niesławą. Niegodziwą zbrodnię zarzucają mu nawet głosy jego ziomków, jeśli tylko ktoś z nich mógł ocaleć. Niech przynajmniej wróci do swojego domu i nie kala kwitnących miast Italii. Teraz przez niedozwolone święcenia przyłącza do siebie podobnych sobie i przez różnych nikczemników stara się zostawić po sobie rozsadnik swojej bezbożności i niewiary, on, który nawet nie zaczął być biskupem. Najpierw bowiem w Poetovio<sup>4</sup> postawiono go nad świętym mężem Markiem, biskupem, którego pamięć budzi podziw. Potem jednak lud haniebnie go wyrzucił, a on, skoro nie mógł pozostać w Poetovio, po zniszczeniu ojczyzny, żeby nie powiedzieć: po jej zdradzie, wtargnął teraz do Mediolanu.
+
+11\. Niech więc wasza pobożność raczy zatroszczyć się o nas we wszystkich tych sprawach, aby się nie wydawało, że my, posłuszni postanowieniom waszego spokojnego majestatu, zebraliśmy się na próżno. Trzeba przecież uważać, żeby nie zlekceważono postanowień nie tylko naszych, ale i waszych. Prosimy zatem, aby wasza łaskawość raczyła życzliwie wysłuchać legatów synodu, świętych mężów, i kazała im rychło wrócić ze spełnieniem tego, o co prosimy. Wtedy otrzymacie nagrodę od Pana Boga, Chrystusa, którego Kościoły oczyściliście z wszelkiej zarazy świętokradców.
+
+12\. Także fotynianom<sup>5</sup> już wcześniejszą ustawą zabroniliście urządzać jakiekolwiek zgromadzenia, a usunęliście ich również tą, którą wydano w sprawie zwołania synodu biskupów. Dowiedzieliśmy się jednak, że w mieście Sirmium nadal próbują się zbierać. Prosimy więc, aby wasza łaskawość i teraz zakazała im zgromadzeń i nakazała okazywać szacunek najpierw Kościołowi katolickiemu, a potem także waszym ustawom, abyście i wy pod przewodnictwem Boga triumfowali, skoro troszczycie się o pokój i spokój Kościołów.
+
+**Przypisy**
+
+<sup>1</sup> **Gracjanie** – list jest skierowany do trzech cesarzy, ale to Gracjan, władca Zachodu, zwołał synod w Akwilei w 381 roku, dlatego synod zwraca się tu wprost do niego.
+
+<sup>2</sup> **do siódmej godziny** – Rzymianie dzielili dzień od wschodu do zachodu słońca na dwanaście godzin; siódma zaczynała się w południe.
+
+<sup>3</sup> **Ten, który Mnie posłał, większy jest ode Mnie** – zob. wyżej, przypis do tych samych słów w aktach synodu w Akwilei.
+
+<sup>4</sup> **w Poetovio** – miasto w rzymskiej Panonii, dziś Ptuj w Słowenii.
+
+<sup>5</sup> **fotynianom** – zob. wyżej, przypis do słowa „fotynian” w aktach synodu w Akwilei.
+
+## List 11
+
+*Donoszą cesarzom, co postanowiono na synodzie. Przestrzegają ich, by nie dali się podejść Ursynowi*<sup>1</sup>*, o którym zapewniają, że jest sprawcą zamętu i że oskarżono go o niegodziwą zbrodnię. Proszą wreszcie, by zatroszczyli się o bezpieczeństwo duchowieństwa rzymskiego i zarazem wszystkich.*
+
+*Najłaskawszym cesarzom i chrześcijańskim władcom, najchwalebniejszym i najszczęśliwszym, Gracjanowi, Walentynianowi i Teodozjuszowi, synod zebrany w Akwilei*
+
+1\. Postanowienia waszego spokojnego majestatu, najłaskawsi władcy, zadbały o to, by wiarołomstwo arian nie mogło się już dłużej ukrywać ani szerzyć. Ufamy bowiem, że uchwałom synodu nie zabraknie skutku. Co się tyczy Zachodu, znalazło się tylko dwóch, którzy ośmielili się przeciwstawić synodowi w bezbożnych i niegodziwych słowach, a i oni zwykli byli siać zamęt ledwie w zakątku Dacji Nadbrzeżnej.
+
+2\. Jest jednak coś innego, co bardziej nas dręczy i co należało rozważyć, skoro się zebraliśmy, aby nie wzburzyło całego ciała Kościoła, rozproszonego po całym świecie, i nie wprowadziło wszędzie zamętu. Wielokrotnie wprawdzie przekonaliśmy się, że Ursyn nie zdołał podejść waszej pobożności, choć niczemu nie daje spokoju i pośród tylu potrzeb wojennych natrętnie próbuje podstępu. Aby jednak wasz święty umysł i spokojny duch, który pragnie dobra wszystkich, nie ugiął się przed udawanym pochlebstwem natręta, uważamy, że trzeba was prosić i błagać, jeśli raczycie na to pozwolić. Nie tylko bowiem chcemy zapobiec temu, co może nastąpić, ale i wzdrygamy się na to, co już się stało z powodu jego zuchwalstwa. Jeśli bowiem jego bezczelność znajdzie jakąś drogę, czegóż on nie zamąci?
+
+3\. Jeśli jednak może was skłonić do ustępstw litość nad jednym człowiekiem, to o wiele bardziej niech was poruszy prośba wszystkich biskupów. Któż bowiem z nas zwiąże się wspólnotą z tym, kto usiłował przywłaszczyć sobie nienależną godność, nie mógł do niej dojść prawnie, a czego natrętnie pożądał, to jeszcze natrętniej próbuje odzyskać? Tylekroć skazany za wywoływanie zamętu, wciąż kroczy dumnie, jakby jego dawne czyny nie musiały budzić grozy. Często, jak na tym synodzie poznaliśmy i zobaczyliśmy, był złączony i związany z arianami w czasie, gdy wraz z Walensem<sup>2</sup> usiłował wzburzyć Kościół mediolański przez ohydne zgromadzenie. To przed drzwiami synagogi, to w domach arian knuł tajne plany i łączył z nimi swoich ludzi. A ponieważ sam nie mógł jawnie chodzić na ich zebrania, pouczał ich i instruował, jak zburzyć pokój Kościoła. Ich szaleństwo dawało mu oddech, bo mógł sobie zjednać ich popleczników i sprzymierzeńców.
+
+4\. Napisano przecież: „Heretyka po jednym upomnieniu unikaj” (Tt 3, 10). Także inny mąż, który przemawiał z Ducha Świętego, powiedział, że takich bestii należy się wystrzegać i nie przyjmować ich ani pozdrowieniem, ani spotkaniem (por. 2 J 10). Jakże więc możemy nie uznać za obrońcę niewiary kogoś, kogo widzieliśmy włączonego do ich wspólnoty? A gdyby nawet tego nie było? I tak trzeba by błagać waszą łaskawość, by nie pozwoliła wzburzyć Kościoła rzymskiego, głowy całego świata rzymskiego, i owej najświętszej wiary apostołów. Stamtąd bowiem spływają na wszystkich prawa czcigodnej wspólnoty. Dlatego prosimy i błagamy, abyście raczyli odebrać mu możliwość podstępnych zabiegów.
+
+5\. Znamy świętą wstydliwość waszej łaskawości. Niech on nie narzuca waszym uszom rzeczy niegodnych, niech nie hałasuje tym, co obce urzędowi i imieniu biskupa, niech nie mówi wam rzeczy bezwstydnych. Powinien mieć dobre świadectwo także od tych, którzy są na zewnątrz (por. 1 Tm 3, 7). Niech wasza łaskawość raczy więc sobie przypomnieć, jakie świadectwo wystawili mu właśni współobywatele. Wstyd bowiem mówić i nie godzi się powtarzać, jak haniebna wieść okryła go niesławą. Choćby ten wstyd powinien był go powściągnąć i skłonić do milczenia. Gdyby zaś miał w sobie choć trochę sumienia biskupa, przedłożyłby pokój i zgodę Kościoła nad własną ambicję i stronnicze zabiegi. On jednak, daleki od wszelkiego wstydu, rozsyła listy przez Paschazjusza, eunucha i chorążego swojego szaleństwa, sieje zamęt i próbuje podburzyć nawet pogan i ludzi straconych.
+
+6\. Prosimy zatem, abyście przez usunięcie tego skrajnie natrętnego człowieka przywrócili odebrane poczucie bezpieczeństwa i ludowi rzymskiemu, który po relacji prefekta Miasta trwa w niepewności, i nam, biskupom. Gdy to uzyskamy, będziemy nieustannie składać dzięki Bogu, Ojcu wszechmogącemu, i Chrystusowi, Panu Bogu.
+
+**Przypisy**
+
+<sup>1</sup> **Ursynowi** – Ursyn w 366 roku ubiegał się o biskupstwo Rzymu przeciw Damazemu. Doszło wtedy do krwawych zamieszek, a on sam, choć skazany na wygnanie, nadal zabiegał o ten urząd.
+
+<sup>2</sup> **Walensem** – chodzi o Juliana Walensa, duchownego ariańskiego działającego w Mediolanie, na którego biskupi skarżą się także w liście 10; nie należy go mylić z cesarzem Walensem.
+
+## List 12
+
+*Dziękują cesarzom za przywrócenie Kościołowi spokoju i obiecują im modlitwy biskupów. Donoszą o pewnych sporach między katolikami i proszą władców, by nakazali zwołać synod w Aleksandrii i nie wzbraniali się udzielić mu pomocy, czym wyświadczą biskupom wielkie dobrodziejstwo.*
+
+*Najłaskawszym cesarzom chrześcijańskim, chwalebnym i najszczęśliwszym władcom Gracjanowi, Walentynianowi i Teodozjuszowi, święty synod zebrany w Akwilei*
+
+1\. Choćby nasze podziękowania były najobfitsze, nie zdołamy dorównać dobrodziejstwom waszej pobożności, najłaskawsi cesarze, najszczęśliwsi i najchwalebniejsi władcy, Gracjanie, Walentynianie i Teodozjuszu, umiłowani przez Boga Ojca i Jego Syna, naszego Pana Jezusa Chrystusa. Długi czas trwały rozmaite prześladowania, które na katolików sprowadzili arianie, a zwłaszcza ów Lucjusz<sup>1</sup>, który srożył się, bezbożnie mordując mnichów i dziewice, a także Demofil, złowroga głowa niewiary. Teraz wszystkie Kościoły Boże, przede wszystkim na Wschodzie, zwrócono katolikom, na Zachodzie zaś znalazło się ledwie dwóch heretyków, którzy mogliby się przeciwstawić świętemu synodowi. Któż więc uzna, że potrafi godnie wyrazić należną wam wdzięczność?
+
+2\. Choć jednak nie potrafimy wypowiedzieć waszych dobrodziejstw słowami, pragniemy odwdzięczyć się za nie modlitwami synodu. Wprawdzie w każdym z naszych Kościołów codziennie czuwamy przed naszym Bogiem na modlitwie za wasze panowanie, teraz jednak, zgromadzeni razem, a sądzimy, że nie ma piękniejszej posługi, dziękujemy naszemu wszechmogącemu Bogu za wasze panowanie, za wasz pokój i pomyślność, bo przez was tak obficie wróciły do nas pokój i zgoda.
+
+3\. Na Zachodzie tylko w dwóch zakątkach, to jest na skraju Dacji Nadbrzeżnej i Mezji, słychać było, jak się zdaje, głosy przeciw wierze. Sądzimy, że teraz, po wyroku synodu, należy wreszcie dzięki przychylności waszej łaskawości niezwłocznie zatroszczyć się o te miejsca. We wszystkich zaś krainach i okolicach, aż po odludne wioski nad Oceanem, trwa jedna i nieskażona wspólnota wiernych. A co do Wschodu, z najwyższą radością i weselem dowiedzieliśmy się, że wyrzucono arian, którzy przemocą wdarli się do kościołów, i że w świętych świątyniach Bożych gromadzą się sami katolicy.
+
+4\. Zawiść diabła nigdy jednak nie zwykła spoczywać. Słyszymy więc, że między samymi katolikami są częste spory i nieprzejednana niezgoda. Jesteśmy do głębi wstrząśnięci, bo dowiadujemy się, że wprowadzono wiele nowości i że uciska się teraz tych, którym należało pomóc, bo zawsze trwali we wspólnocie z nami. Tymoteusz, biskup Kościoła aleksandryjskiego, a także Paulin, biskup Kościoła antiocheńskiego, zawsze zachowywali z nami nieskażoną zgodę i wspólnotę, a teraz, jak słychać, nękają ich spory wszczynane przez innych, których wiara w minionych czasach się chwiała. Pragniemy, by i ci, jeśli to możliwe i jeśli przemawia za nimi pełna wiara, przyłączyli się do naszej wspólnoty, ale tak, by dawni jej uczestnicy zachowali swoje pierwszeństwo. Nie bez powodu się o nich troszczymy: przede wszystkim dlatego, że wspólnota nie powinna doznawać żadnej urazy, a następnie dlatego, że już dawno otrzymaliśmy listy od obu stron, zwłaszcza od tych, którzy byli poróżnieni w Kościele antiocheńskim.
+
+5\. Gdyby nie przeszkodził najazd nieprzyjaciół, wysłalibyśmy tam nawet, jak to postanowiliśmy, kilku spośród nas, aby stali się pośrednikami i rozjemcami i, jeśli to możliwe, przywrócili pokój. Ponieważ jednak z powodu powszechnych niepokojów nasze starania nie mogły wtedy odnieść skutku, przedstawiono, jak sądzimy, waszej pobożności nasze prośby. Domagaliśmy się w nich, by zgodnie z układem stron<sup>2</sup> po śmierci jednego z biskupów prawa Kościoła pozostały przy tym, który przeżyje, i by nie próbowano przemocą wyświęcać nad nim nikogo innego. Dlatego prosimy was, najłaskawsi i chrześcijańscy władcy, abyście postanowili, że także w Aleksandrii odbędzie się synod wszystkich biskupów katolickich. Niech pełniej rozważą między sobą i rozstrzygną, komu należy udzielić wspólnoty, a z kim ją zachować.
+
+6\. Zawsze bowiem trzymaliśmy się rozporządzeń i porządku Kościoła aleksandryjskiego i zgodnie ze zwyczajem i obyczajem przodków aż do dziś zachowujemy z nim nierozerwalną wspólnotę. Nie chcemy jednak, by się zdawało, że zlekceważono niektórych, którzy prosili o wspólnotę z nami także na mocy układu, a pragniemy, by ten układ obowiązywał, albo że zaniedbano dobro owego pokoju i jedności wiernych. Dlatego błagamy: gdy już rozważą sprawę między sobą na liczniejszym zebraniu, niech uchwały biskupów wesprze także pomoc waszej pobożności. Każcie też podać je nam do wiadomości, abyśmy się nie chwiali w niepewności, ale radośni i bezpieczni dziękowali za waszą pobożność wszechmogącemu Bogu, nie tylko za to, że usunięto niewiarę, lecz i za to, że katolikom przywrócono wiarę i zgodę. O to błagają was przez legatów Kościoły Afryki i Galii: abyście uczynili swoimi dłużnikami biskupów na całym świecie, choć i tak niemały jest dług, który mamy wobec waszej cnoty.
+
+7\. Aby uprosić waszą łaskawość i uzyskać to, o co się ubiegamy, wysłaliśmy jako legatów naszych braci i współprezbiterów. Prosimy, abyście raczyli łaskawie ich wysłuchać i pozwolili im rychło wrócić.
+
+**Przypisy**
+
+<sup>1</sup> **Lucjusz** – ariański biskup Aleksandrii, osadzony tam po śmierci Atanazego (373). Wymieniony dalej Demofil był ariańskim biskupem Konstantynopola do roku 380, gdy cesarz Teodozjusz odebrał mu kościoły.
+
+<sup>2</sup> **zgodnie z układem stron** – w Antiochii katolicy byli podzieleni między dwóch biskupów, Paulina i Melecjusza. Zachód uznawał Paulina, a większość biskupów Wschodu Melecjusza.
+
+## List 13
+
+*Dziękuje Teodozjuszowi za przywrócenie prawowiernych do bazylik i wyraża ból z powodu zamętu w Kościele. Skarży się, że w Antiochii po śmierci Melecjusza ustanowiono nowego biskupa. Prosi, by Nektariusz, wyświęcony w Konstantynopolu po Maksymie, ustąpił z urzędu albo by o święceniach obu rozstrzygnął synod w Rzymie.*
+
+*Najszczęśliwszemu cesarzowi i najłaskawszemu władcy Teodozjuszowi Ambroży i pozostali biskupi Italii*
+
+1\. Wiedzieliśmy, że twój święty duch jest oddany wszechmogącemu Bogu czystą i szczerą wiarą, ale ostatnio dopełniłeś miary dobrodziejstw, bo przywróciłeś katolików Kościołom, cesarzu Auguście. Obyś jeszcze samych katolików przywrócił dawnemu poszanowaniu, aby nie wprowadzali nowości wbrew przepisom przodków i nie odrzucali pochopnie tego, co trzeba zachować, ani nie zachowywali tego, co trzeba odrzucić! Ubolewamy więc, cesarzu, może raczej z nadmiaru bólu niż z braku rozwagi, że łatwiej było wypędzić heretyków, niż doprowadzić do zgody między katolikami. Nie da się bowiem wypowiedzieć, jak wielki zamęt niedawno powstał.
+
+2\. Już dawno pisaliśmy w sprawie Antiochii, która miała dwóch biskupów, Paulina i Melecjusza, zgodnych, jak sądziliśmy, w wierze. Prosiliśmy, by albo zapanowały między nimi pokój i zgoda z zachowaniem porządku kościelnego, albo przynajmniej, gdyby jeden z nich umarł, a drugi żył, nie ustanawiano nikogo na miejsce zmarłego. Teraz Melecjusz umarł, a Paulin żyje, i więzi przejęte bez skazy od przodków świadczą, że trwał we wspólnocie z nami. Mimo to, jak zapewniają, wbrew prawu Bożemu i porządkowi kościelnemu kogoś nie tyle ustanowiono na miejsce Melecjusza, ile postawiono ponad Paulinem.
+
+3\. Twierdzi się przy tym, że stało się to za zgodą i radą Nektariusza, a my nie widzimy, jaki porządek zachowano przy wyświęceniu jego samego. Niedawno bowiem na synodzie biskup Maksym<sup>1</sup> odczytał list Piotra, męża świętej pamięci, i wykazał, że trwa w jedności z Kościołem aleksandryjskim. Udowodnił też jasnym świadectwem, że z polecenia Piotra został ustanowiony biskupem w prywatnym domu, bo bazyliki Kościoła wciąż zajmowali arianie, i że wyświęcili go trzej biskupi. Nie mieliśmy więc, najszczęśliwszy z władców, żadnego powodu, by wątpić w jego biskupstwo, tym bardziej że zaświadczył, iż opierał się, a przymusiło go wielu, także spośród ludu i duchowieństwa.
+
+4\. Aby się jednak nie zdawało, że pod nieobecność stron rozstrzygnęliśmy coś zuchwale, uznaliśmy, że należy listownie powiadomić twoją łaskawość, aby zadbano o niego tak, jak tego wymaga powszechny pokój i zgoda. Zauważyliśmy bowiem, że Grzegorz rości sobie prawo do biskupstwa Kościoła konstantynopolitańskiego bynajmniej nie według tradycji ojców. My zatem na owym synodzie, na który, jak się wydawało, wezwano biskupów całego świata, uznaliśmy, że niczego nie należy postanawiać pochopnie. A w tym samym czasie ci, którzy uchylili się od synodu powszechnego, działali, jak słychać, w Konstantynopolu. Dowiedzieli się przecież, że Maksym przybył w te strony, by bronić swojej sprawy na synodzie. Nawet gdyby synodu nie zwołano, mógł to uczynić zgodnie z prawem i zwyczajem przodków, jak uczynili świętej pamięci Atanazy, a dawniej także Piotr, biskupi Kościoła aleksandryjskiego, i wielu biskupów Wschodu, gdy szukali ucieczki w sądzie Kościoła rzymskiego, Italii i całego Zachodu. Skoro więc wiedzieli, że Maksym, jak powiedzieliśmy, chce dochodzić swoich praw przeciw tym, którzy nie uznali jego biskupstwa, powinni byli poczekać także na nasze zdanie o nim. Nie rościmy sobie pierwszeństwa w badaniu sprawy, ale powinniśmy byli mieć udział we wspólnym rozstrzygnięciu.
+
+5\. Należało wreszcie najpierw ustalić, czy jemu trzeba odebrać urząd biskupi, a dopiero potem nadawać go innemu, zwłaszcza że czynili to ci, na których Maksym się skarżył, że go opuścili albo niesprawiedliwie napadli. Skoro więc nasza wspólnota przyjęła biskupa Maksyma do jedności, bo stwierdzono, że wyświęcili go biskupi katoliccy, uznaliśmy, że nie należy go też odsuwać od ubiegania się o biskupstwo Konstantynopola. Jego twierdzenia, naszym zdaniem, trzeba było rozważyć w obecności stron. Tymczasem niedawno my, w swojej małości, dowiedzieliśmy się, że w Konstantynopolu wyświęcono Nektariusza. Nie widzimy więc, by nasza wspólnota z krajami Wschodu była nienaruszona, zwłaszcza że Nektariusza, jak mówią, ci sami, którzy go wyświęcili, natychmiast opuścili i pozostawili bez wspólnoty z sobą.
+
+6\. Niemały to więc powód do niepokoju. Nie dręczy nas spór o własne interesy i ambicje, lecz trwoży nas wspólnota rozluźniona i rozerwana. Nie widzimy innej drogi do zgody niż ta: albo Konstantynopolowi zostanie przywrócony ten, kogo wyświęcono wcześniej, albo przynajmniej w sprawie święceń obu odbędzie się w Rzymie synod nasz i biskupów Wschodu.
+
+7\. Nie wydaje się bowiem rzeczą niegodną, Auguście, by poddali się rozpatrzeniu sprawy przez zwierzchnika Kościoła rzymskiego oraz biskupów sąsiednich i italskich ci, którzy tak dalece uważali za konieczne czekać na sąd jednego biskupa Acholiusza<sup>2</sup>, że postanowili wezwać go z Zachodu do Konstantynopola. Jeśli coś zastrzeżono dla niego jednego, o ileż bardziej trzeba to zastrzec dla wielu!
+
+8\. My zaś, wezwani przez najszczęśliwszego władcę, brata twojej pobożności, abyśmy napisali do ciebie, najłaskawszy cesarzu, prosimy: gdzie jedna jest wspólnota, tam zechciej, by wspólny był sąd i jednomyślna zgoda.
+
+**Przypisy**
+
+<sup>1</sup> **biskup Maksym** – Maksym, zwany Cynikiem, został wyświęcony na biskupa Konstantynopola, gdy wspólnotą katolicką kierował tam Grzegorz z Nazjanzu. Biskupi Wschodu nie uznali Maksyma, a po ustąpieniu Grzegorza w 381 roku wybrano Nektariusza.
+
+<sup>2</sup> **Acholiusza** – Acholiusz był biskupem Tesaloniki; udzielił chrztu cesarzowi Teodozjuszowi.
+
+## List 14
+
+*Biskupi chwalą Teodozjusza za starania o przywrócenie jedności między Kościołem wschodnim i zachodnim i wyjaśniają, dlaczego napisali w tej sprawie poprzedni list*<sup>1</sup>*. Dodają, że zabiegali także o potępienie zwolenników Apolinarego. Na koniec zapewniają, że prosząc o synod, nikogo nie skrzywdzili i nigdy nie odstąpili od zasad przodków.*
+
+*Najszczęśliwszemu cesarzowi i najłaskawszemu władcy Teodozjuszowi Ambroży i pozostali biskupi Italii*
+
+1\. Wieść o twojej wierze, rozgłoszona po całym świecie, ukoiła nas do głębi serca. Dlatego, aby twoje panowanie okryło się także tą chwałą, że przywróciłeś jedność Kościołom zarówno Zachodu, jak i Wschodu, uznaliśmy za słuszne zwrócić się listownie do twojej łaskawości, najspokojniejszy i najwierniejszy cesarzu, z prośbą, a zarazem z wyjaśnieniem spraw kościelnych. Bolało nas bowiem, że między Wschodem a Zachodem zerwana została więź świętej wspólnoty.
+
+2\. Nie mówimy już, przez czyj błąd ani przez czyją winę, aby się nie wydawało, że snujemy bajki i czcze rozmowy. Nie żałujemy też, że podjęliśmy próbę, której zaniechanie obciążyłoby nas winą. Często bowiem zarzucano nam, że lekceważymy wspólnotę z biskupami Wschodu i odrzucamy ich przychylność.
+
+3\. Co więcej, uznaliśmy, że powinniśmy wziąć na siebie ten trud nie dla Italii, która od dawna jest wolna od arian i bezpieczna i której nie nęka żaden zamęt wzniecany przez heretyków; nie dla nas samych, bo nie szukamy tego, co nasze, lecz tego, co wszystkich (por. 1 Kor 10, 24; Flp 2, 21); nie dla Galii i Afryki, które cieszą się zgodną wspólnotą wszystkich biskupów. Chcieliśmy, aby na synodzie rozpoznano to, co od strony Wschodu zakłóciło naszą wspólnotę, i aby usunięto wszelką wątpliwość.
+
+4\. Poruszyło nas bowiem wiele spraw, i to dotyczących nie tylko tych ludzi, o których twoja łaskawość raczyła napisać, lecz także tych, którzy próbują wprowadzić do Kościoła jakąś naukę, przypisywaną Apolinaremu<sup>2</sup>. Należało je przeciąć w obecności stron, aby ten, komu dowiedziono nowej nauki i wykazano błąd, nie krył się pod ogólnym mianem wiary, lecz natychmiast złożył i urząd, i tytuł biskupa, do którego jako nauczyciel nie miał prawa, i aby tym, którzy chcieliby później zwodzić, nie pozostały żadne korzonki ani kuglarskie wymysły. Komu bowiem nie dowiedziono winy w obecności stron – jak to twoja łaskawość rozstrzygnęła w odpowiedzi prawdziwie dostojnej i godnej władcy – ten zawsze uchwyci się jakiegoś pretekstu, aby wznowić spór.
+
+5\. Dlatego właśnie prosiliśmy o synod biskupów, aby nikomu nie wolno było zmyślać kłamstw przeciw nieobecnemu i aby na synodzie zbadano, jaka jest prawda. Nie może więc paść żadne podejrzenie o stronniczość ani o lekkomyślność na tych, którzy we wszystkim przestrzegali zasady, by strony były obecne.
+
+6\. Zestawiliśmy oczywiście to, co nam przedłożono, ale po to, by poinformować, a nie by rozstrzygać. Prosiliśmy o sąd, więc nie wnosimy przesądzonego wyroku. Nie należało też uważać za obrazę dla biskupów tego, że proszono ich na synod: nieraz przecież sama ich nieobecność była bardziej obecna, gdy służyła wspólnemu dobru. My również nie uznaliśmy za obrazę, gdy jeden prezbiter Kościoła konstantynopolitańskiego, imieniem Paweł, domagał się, by w Achai odbył się synod biskupów zarówno Wschodu, jak i Zachodu.
+
+7\. Twoja łaskawość widzi, że nie było nierozumne żądanie, z którym wystąpili także biskupi Wschodu. Ponieważ jednak niepokój budzi niepewne położenie Ilirii<sup>3</sup>, szukano miejsc nadmorskich i bezpieczniejszych. Nie wprowadziliśmy też żadnej nowości co do zasad. Zachowujemy to, co na synodach postanowili świętej pamięci Atanazy, który był jakby filarem wiary, i nasi ojcowie dawnej świętości; nie wyrywamy kamieni granicznych, które postawili nasi ojcowie (por. Prz 22, 28), i nie naruszamy praw odziedziczonej wspólnoty, lecz zachowując cześć należną waszej władzy, okazujemy się miłośnikami pokoju i zgody.
+
+**Przypisy**
+
+<sup>1</sup> **poprzedni list** – mowa o liście 13, w którym biskupi Italii zakwestionowali obsadę stolic w Antiochii i Konstantynopolu i prosili Teodozjusza, cesarza rządzącego Wschodem, o wspólny synod w Rzymie. Prośba ta wywołała niezadowolenie na Wschodzie, a niniejszy list jest jej obroną.
+
+<sup>2</sup> **Apolinaremu** – Apolinary, biskup Laodycei w Syrii (IV wiek), nauczał, że w Chrystusie miejsce ludzkiego umysłu zajęło Słowo Boże.
+
+<sup>3</sup> **niepewne położenie Ilirii** – przez Ilirię, krainę między Italią a Grecją, prowadziła droga lądowa na Wschód. Po klęsce Rzymian pod Adrianopolem w 378 roku ziemie bałkańskie pustoszyli Goci.
+
+## List 15
+
+*Pisze, że o śmierci Acholiusza*<sup>1</sup> *dowiedział się nie bez pewnego cudu i że święty nie tyle umarł, ile przeszedł do szczęśliwszego życia. Czynami zasłużył na to, by uważać go za podobnego do Elizeusza, a że był także obrazem Eliasza, przekonuje zwłaszcza następca, którego uczynił dziedzicem swego ducha. Pierwsze spotkanie z Acholiuszem było dla autora wielką radością, a jego śmierć opłakało bardzo wielu; tęsknotę za świętym mężem łagodzi jednak cnota następcy.*
+
+*Ambroży Anatoliuszowi, Numeriuszowi, Sewerowi, Filipowi, Macedoniuszowi, Ammianowi, Teodozjuszowi, Eutropiuszowi, Klarusowi, Euzebiuszowi i Tymoteuszowi, biskupom Pańskim, oraz całemu umiłowanemu duchowieństwu i ludowi Tesaloniki pozdrowienie*
+
+1\. Pragnę mieć zawsze w sercu tego świętego męża i jakby ze strażnicy śledzę wszystkie jego czyny. Przez tę nazbyt troskliwą dociekliwość wypiłem gorycz wieści, która nadeszła za szybko, i dowiedziałem się o tym, czego wolałbym jeszcze nie wiedzieć: że w niebie już spoczywa mąż, którego szukaliśmy na ziemi.
+
+2\. Pytacie, kto o tym doniósł, skoro list waszej świętości jeszcze nie nadszedł? Nie pamiętam, od kogo pochodzi ta wieść; zwykle zresztą niechętnie pamiętamy zwiastuna smutku. Morze było wtedy zamknięte, a krainy na lądzie zajęte przez pustoszących je barbarzyńców. Nie było więc nikogo, kto mógłby przybyć, a jednak nie zabrakło kogoś, kto przyniósł wiadomość. Wydaje mi się zatem, że to sam święty nam o sobie oznajmił: otrzymał już bowiem wieczną zapłatę za swój trud i uwolniony z więzów ciała, wśród posługujących aniołów, trwał przy Chrystusie. Chciał wyprowadzić z błędu nas, którzy go kochamy, abyśmy nie wypraszali długich lat tego życia komuś, komu wręczano już nagrodę życia wiecznego.
+
+3\. Odszedł więc, a nie umarł<sup>2</sup>; przeniósł się od nas weteran Chrystusa Jezusa, zamieniając grunt tej ziemi na niebo, i bijąc skrzydłami ducha jak wiosłami, mówi: „Oto uciekłem daleko” (Ps 55, 8). Od dawna bowiem, w duchu Apostoła, pragnął opuścić ziemię, ale zatrzymywały go błagania wszystkich, jak czytamy o Apostole, bo dłuższe jego pozostanie w ciele było potrzebne Kościołowi (por. Flp 1, 23–24). Nie żył przecież dla siebie, lecz dla wszystkich, i był dla ludu sługą życia wiecznego, tak że jego owoc zebrał najpierw w innych, zanim poznał je w sobie samym.
+
+4\. Jest więc już mieszkańcem wysokości, posiadaczem wiecznego miasta, owego Jeruzalem, które jest w niebie. Widzi tam niezmierzony rozmiar tego miasta, czyste złoto, drogocenny kamień, wieczne światło bez słońca (por. Ap 21, 15–23). Wszystko to było mu wprawdzie od dawna znane, ale teraz widzi to odsłonięte, twarzą w twarz (por. 1 Kor 13, 12), i mówi: „Jak słyszeliśmy, tak i zobaczyliśmy w mieście Pana zastępów, w mieście Boga naszego” (Ps 48, 9). Stamtąd więc przyzywa lud Boży, mówiąc: „O Izraelu, jak wielki jest dom Boga i jak ogromne miejsce Jego posiadłości! Wielkie jest i nie ma końca” (Ba 3, 24–25).
+
+5\. Ale cóż to? Gdy rozważam zasługi tego męża, gdy duchem idę jakby za odchodzącym i mieszam się z chórami świętych, które go odprowadzają – nie dla jakiejś zasługi, lecz z miłości – niemal zapomniałem o sobie. A więc tak został nam zabrany mur wiary, łaski i świętości, którego mimo tylokrotnych najazdów gockich hord nie zdołały przebić pociski barbarzyńców ani zdobyć wojenny szał wielu narodów? Ci, którzy gdzie indziej pustoszyli, tam prosili o pokój. A gdy się dziwili, co stawia im opór bez żadnego żołnierza, roztropniejsi podpowiadali, że wewnątrz mieszka naśladowca Elizeusza, wiekiem niemal mu równy, a duchem nie mniejszy; niech się strzegą, by i na nich, jak na wojsko syryjskie, nie spadła ślepota (por. 2 Krl 6, 18).
+
+6\. A jednak różne są dary Chrystusa dla Jego uczniów. Elizeusz wprowadził do Samarii pojmane oddziały Syryjczyków (por. 2 Krl 6, 19–20), święty Acholiusz zaś swoimi modlitwami sprawił, że zwycięzcy uciekli z ziem Macedonii. Czyż nie widzimy, że i to było dziełem wyższej mocy: tam, gdzie nie było żadnego żołnierza, zostali odparci bez żołnierza? Czyż i to nie jest ślepota, że uciekali, choć nikt na nich nie nacierał? Nacierał jednak i walczył święty Acholiusz – nie mieczami, lecz modlitwami, nie pociskami, lecz zasługami.
+
+7\. Czy nie wiemy, że święci walczą także wtedy, gdy odpoczywają? Czyż Elizeusz nie był bezczynny? Owszem, bezczynny ciałem, ale duchem miotał pociski i walczył modlitwami, gdy w obozie Syryjczyków rozległ się głos konnicy i głos wielkiego wojska. Syryjczycy sądzili wtedy, że nadciągają przeciw nim wojska innych królów, by wesprzeć lud Izraela. Zdjęci wielkim strachem uciekli, tak że czterej trędowaci, którzy wyszli, bo pragnęli śmierci, splądrowali obóz nieprzyjaciół (por. 2 Krl 7, 3–8). Czyż w Macedonii Pan nie uczynił przez modlitwy świętego Acholiusza cudów podobnych, a może i większych? Bo nie próżny strach ani czcze podejrzenie, lecz szalejąca zaraza i palący mór wprawiły Gotów w zamęt i przerażenie. Wtedy uciekli, żeby się ocalić; potem wrócili i poprosili o pokój, żeby żyć.
+
+8\. W zasługach tak wielkiego męża zobaczyliśmy zatem dawne wieki i ujrzeliśmy dzieła proroków, o których czytaliśmy. Póki żył, był jak Elizeusz: przebywał pośród oręża i pośród szyków, kładąc swoimi zasługami kres bitwom. A gdy mieszkańcom przywrócono bezpieczeństwo, oddał świętego ducha, co było cięższe niż sama wojna. Niczym Eliasz został uniesiony aż do nieba (por. 2 Krl 2, 11) – wprawdzie nie na wozie ognistym ani na ognistych koniach, chyba że ich po prostu nie widzieliśmy, i nie w zawierusze, lecz z woli Boga naszego i w Jego pokoju, wśród radości świętych aniołów, którzy cieszyli się, że tak wielki mąż przeszedł do nich.
+
+9\. Z pewnością nie możemy w to wątpić, skoro i reszta się zgadza. W tej samej bowiem chwili, gdy jeszcze był unoszony, jakby zrzuciwszy swój płaszcz z owczej skóry, przyodział nim świętego Anizjusza, swojego ucznia (por. 2 Krl 2, 13), i okrył go oznakami swego biskupstwa. O jego zasługach i łasce nie słyszę teraz po raz pierwszy i nie z waszych pism się o nich dowiedziałem, lecz w waszym liście je rozpoznałem. Acholiusz bowiem, jakby przewidywał, że Anizjusz po nim nastąpi, choć obietnicami tego nie wyjawiał, wskazywał go jednak znakami: wspominał, że pomaga mu jego troska, trud i służba. Zdawał się więc już ogłaszać go swoim współuczestnikiem, który miał dojść do najwyższego kapłaństwa nie jako ktoś nowy, lecz jako dawny wykonawca kapłańskich zadań. Pięknie pasują do niego owe słowa Ewangelii: „Dobrze, sługo dobry i wierny! Ponieważ nad niewieloma rzeczami byłeś wierny, nad wieloma cię postawię” (Mt 25, 23).
+
+10\. To wszystko, co dotyczy świętego Acholiusza, jest mi z wami wspólne. Jedno jednak należy tylko do mnie: jestem zobowiązany temu mężowi błogosławionej pamięci, bo dał mi się poznać. Gdy przybył do Italii, mnie trzymała wyniszczająca choroba i nie mogłem wyjść mu na spotkanie; on sam przyszedł do mnie i mnie odwiedził. Z jakim zapałem, z jaką miłością rzuciliśmy się sobie w ramiona! Z jakim jękiem opłakiwaliśmy nieszczęścia tego świata i to, co się tutaj działo! Strumień łez zalewał nam szaty, gdy cieszyliśmy się tak upragnionym powitaniem i trwaliśmy w uścisku, za którym obaj długo tęskniliśmy. To więc, że mogłem go zobaczyć, było moim pragnieniem, a jego dobrodziejstwem. Choć bowiem więcej znaczy i pełniejsze jest poznanie w duchu, którym kochamy, pragniemy jednak widzieć się także w cielesnej postaci. Tak niegdyś królowie ziemi szukali sposobności, by zobaczyć oblicze Salomona i słuchać jego mądrości (por. 1 Krl 10, 24).
+
+11\. Odszedł więc od nas i zostawił nas na tym wzburzonym morzu. Lecz to, co dla niego jest pożytkiem, dla wielu jest cięższe niż sam szał barbarzyńców: tamten szał on odpierał, ale jego samego kto nam zdoła przywrócić? Przywraca go jednak Pan, i on sam uobecnia się w uczniu. Przywraca go wasz wybór, bo do was powiedziano: „Dajcie Lewiemu tych, którzy są jawnie jego<sup>3</sup>, i jego prawdę mężowi świętemu” (Pwt 33, 8). Daliście tego, który jest jawnie jego, bo został ugruntowany jego nauką. Daliście naśladowcę owego męża, który powiedział swemu ojcu i swej matce: „Nie widziałem cię”, i braci swoich nie znał, i synów nie uznał, strzegł słowa Pana i zachował Jego przymierze (por. Pwt 33, 9). Ludy będą opowiadać o jego sprawiedliwości (por. Syr 44, 15).
+
+12\. Jakie życie tego męża, takie dziedzictwo; jakie postępowanie, takie następstwo. Już jako chłopiec oddał się życiu w klasztorach i choć zamknięty w Achai, w ciasnej chacie, łaską przemierzył odległe strony wielu ziem. O przyjęcie najwyższego kapłaństwa błagały go ludy Macedonii, a wybrali go biskupi, aby tam, gdzie przedtem biskup zamykał drogę wierze, potem biskup umocnił fundamenty jej murów.
+
+13\. Nie inaczej naśladował go i jego uczeń, który sam także powiedział swemu ojcu i swej matce: „Nie widziałem cię” (Pwt 33, 9). Nie widział ich bowiem upodobaniem, nie widział przywiązaniem; i braci swoich nie znał, bo pragnął znać Pana. On też uznał słowo Pana i strzegł Jego przymierza, i zawsze będzie składał cześć na Jego ołtarzu (por. Pwt 33, 9–10). Pobłogosław, Panie, jego wiarę, świętość, gorliwość (por. Pwt 33, 11). Niech Twoje błogosławieństwo zstąpi na jego głowę i na jego kark. Niech będzie otoczony czcią wśród swoich braci, niech będzie w nim postać byka (por. Pwt 33, 16–17), aby bódł serca swoich wrogów, a umysły świętych koił, i aby wybór Twoich kapłanów zakwitł w nim jak lilia (por. Oz 14, 6). Bądźcie zdrowi, bracia, i kochajcie mnie, bo ja was kocham.
+
+**Przypisy**
+
+<sup>1</sup> **Acholiusza** – zob. wyżej, przypis do listu 13. Acholiusz zmarł około 383 roku, a jego następcą został uczeń, Anizjusz.
+
+<sup>2</sup> **Odszedł więc, a nie umarł** – po łacinie gra dwóch niemal jednakowych słów: *abiit* („odszedł”) i *obiit* („umarł”).
+
+<sup>3</sup> **tych, którzy są jawnie jego** – w tekście hebrajskim mowa tu o urim i tummim, świętych losach, którymi kapłani pytali Boga o radę. Ambroży idzie za przekładem greckim, w którym nazwy te oddano słowami „jawne” i „prawda”, i odnosi pierwsze z nich do ucznia, w którym widać mistrza.
+
+## List 16
+
+*Gratuluje Anizjuszowi*<sup>1</sup>*, niedawno wybranemu na miejsce Acholiusza. Chwali świętość jego poprzednika: wiek chłopięcy spędzony w klasztorze, młodość ozdobioną cnotami i pełną zasług starość, i życzy Anizjuszowi, aby stał się dziedzicem tych zasług.*
+
+*Biskup Ambroży bratu Anizjuszowi*
+
+1\. Od dawna cię znam, choć dopiero teraz o tobie czytam, i z zasług wiem, kim jest ten, którego na oczy nie widziałem. Boleję nad tym, co się stało, ale cieszę się z tego, co nastąpiło potem. Nie życzyłbym sobie wprawdzie, żeby doszło do tego za mojego życia, miałem jednak nadzieję, że po odejściu tego świętego męża tylko taki następca będzie go godny. Mamy więc ciebie, od dawna ucznia świętej pamięci Acholiusza, a teraz jego następcę, dziedzica jego godności i jego łaski. To wielka zasługa, bracie. Cieszę się z tobą, że ani przez chwilę nie wahano się, kto ma być następcą tak wielkiego męża. Ale to i wielki ciężar, bracie: wziąć na siebie brzemię tak wielkiego imienia, tak wielkiej wagi i tak ścisłej miary. W tobie szuka się Acholiusza. Jak żył on w twoim sercu, tak teraz w twojej posłudze ludzie chcą widzieć obraz jego cnoty, jego karności i tego męstwa ducha w tak sędziwym ciele.
+
+2\. Widziałem, wyznaję, tego męża, bo i to zawdzięczam jego zasługom, że go zobaczyłem. Widziałem, że żył w ciele tak, iż zdawało mi się, że jest poza ciałem. Widziałem obraz tego, który nie wiedząc, czy w ciele, czy poza ciałem, ujrzał siebie porwanego do raju (por. 2 Kor 12, 2–4). Acholiusz przemierzał bowiem w częstych podróżach wszystkie krainy: Konstantynopol, Achaję, Epir, Italię, tak że młodsi nie mogli za nim nadążyć. Ustępowali mu silniejsi ciałem, bo wiedzieli, że jemu ciało nie przeszkadza. Używał go tylko jako okrycia, a nie jako narzędzia, a w każdym razie miał w nim sługę, nie podporę. Tak bowiem ujarzmił swoje ciało, że krzyżował w nim świat, a siebie samego krzyżował dla świata (por. Ga 6, 14).
+
+3\. Błogosławiony Pan i błogosławiony wiek chłopięcy Acholiusza, który spędził on w przybytkach Boga Jakuba (por. Ps 132, 5), mieszkając w klasztorach. Gdy szukali go tam rodzice albo krewni, mówił: „Którzy to są moi bracia albo która jest moja matka? (por. Mt 12, 48) Nie znam ojca ani matki, ani moich braci (por. Pwt 33, 9), prócz tych, którzy słuchają słowa Bożego i wypełniają je” (por. Łk 8, 21). Błogosławiony także dalszy bieg jego młodości, w której został wybrany do najwyższego kapłaństwa, wypróbowany już w dojrzałej służbie cnót. Przyszedł bowiem jak Dawid, aby przywrócić ludowi pokój (por. 2 Sm 5, 3). Przyszedł jak ów okręt, wioząc ze sobą duchowe złoto, drewno cedrowe i drogie kamienie (por. 2 Krn 9, 10.21), a także owe posrebrzane skrzydła gołębicy, na których pośród dziedzicznych działów zasnął snem pokoju i cichym spoczynkiem (por. Ps 68, 14).
+
+4\. U świętych bowiem nawet sen pracuje, jak jest napisane: „Ja śpię, a moje serce czuwa” (Pnp 5, 2). Tak i święty Jakub widział we śnie Boże tajemnice, których na jawie nie widział: przestrzeń między niebem a ziemią otwartą dla świętych oraz Pana, który spoglądał na niego i obiecywał mu tę ziemię na własność (por. Rdz 28, 12–13). W krótkim śnie wyprosił więc to, co jego potomstwo zdobyło później wielkim trudem. Sen świętych jest bowiem wolny od wszelkich rozkoszy ciała i od wszelkiego wzburzenia ducha, a przynosi umysłowi spokój i duszy łagodność, tak że, jakby rozwiązana z więzów ciała, wznosi się i przylega do Chrystusa.
+
+5\. Taki sen jest życiem świętych, a tym życiem żył święty Acholiusz, którego błogosławiona jest także starość. Naprawdę czcigodna jest bowiem ta starość, która bieleje nie siwizną, lecz zasługami (por. Mdr 4, 8). Szacunek należy się tej siwiźnie, która jest siwizną duszy i jaśnieje w sędziwych myślach i czynach. Czym bowiem jest naprawdę wiek sędziwy, jeśli nie życiem nieskalanym (por. Mdr 4, 9), które rozciąga się nie na dni czy miesiące, lecz na wieki, którego trwanie nie ma końca, a długowieczność nie zna słabości? Im bowiem jest dłuższe, tym mocniejsze, i im dłużej człowiek żyje tym życiem, tym mocniej wzrasta ku człowiekowi doskonałemu (por. Ef 4, 13).
+
+6\. Niech więc Pan potwierdzi, że jesteś jego następcą nie tylko w godności, ale i w obyczajach, i niech raczy cię ugruntować największą łaską, aby i do ciebie zbiegały się ludy, o których mógłbyś powiedzieć: „Kim są ci, którzy lecą jak obłoki i jak gołębie ze swymi pisklętami?” (Iz 60, 8). Niech przybywają także jak okręty Tarszisz (por. 2 Krn 9, 21), aby otrzymać zboże, którego prawdziwy Salomon udzielił: dwadzieścia miar pszenicy. Niech otrzymają oliwę i mądrość Salomona, niech będzie pokój między tobą a ludem, i obyś strzegł przymierza pokoju (por. 1 Krl 5, 25–26). Bądź zdrów, bracie, i kochaj nas, bo i my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Anizjuszowi** – o nim i o Acholiuszu zob. wyżej, przypis do listu 15.
+
+## List 17
+
+*Obowiązkiem cesarzy jest strzec religii i nie należy żądać od nich przywrócenia zabobonu. Nie trzeba się więc liczyć z tymi, którzy domagają się czegokolwiek przeciw czci wiary chrześcijańskiej. Prośbę przedłożono fałszywie w imieniu senatu, bo senatorowie chrześcijańscy się na nią nie zgodzili. Sprawę należy przedstawić Teodozjuszowi i biskupom. Jeśli Walentynian przyzna niewierzącym przywileje, Kościół go odrzuci, a on sam znieważy pamięć brata i ojca, którzy zostają tu wprowadzeni z ciężką skargą na tę zniewagę.*
+
+*Biskup Ambroży najszczęśliwszemu władcy i najbardziej chrześcijańskiemu cesarzowi Walentynianowi*
+
+1\. Wszyscy ludzie żyjący pod panowaniem rzymskim służą wam, cesarzom i władcom ziemi, a wy sami służycie wszechmogącemu Bogu i świętej wierze. Ocalenie nie może być bowiem pewne inaczej, jak tylko wtedy, gdy każdy szczerze czci prawdziwego Boga, to jest Boga chrześcijan, który wszystkim rządzi. On sam jest bowiem prawdziwym Bogiem, którego należy czcić z głębi duszy, „bogowie zaś pogan to demony”, jak mówi Pismo (Ps 96, 5).
+
+2\. Kto więc służy temu prawdziwemu Bogu i przyjmuje Go, aby Go czcić z głębi serca, ten nie okazuje obłudy ani pobłażliwości, lecz gorliwość wiary i oddanie. A jeśli już nie to, to przynajmniej nie powinien w niczym przyzwalać na kult bożków i na bezbożne obrzędy. Nikt bowiem nie oszuka Boga, przed którym jawne są nawet wszystkie tajniki serca.
+
+3\. Skoro więc, najbardziej chrześcijański cesarzu, powinieneś okazywać prawdziwemu Bogu wiarę, a wraz z nią gorliwość o tę wiarę, czujność i oddanie, dziwię się, skąd u niektórych nadzieja, że masz obowiązek swoim rozkazem przywrócić ołtarze bogom pogan<sup>1</sup>, a nawet dostarczyć pieniędzy na bezbożne ofiary. To bowiem, co już dawno przejął skarb cesarski albo kasa publiczna, będziesz, jak się okaże, raczej dawał ze swojego, niż oddawał z tego, co należy do nich.
+
+4\. I na straty skarżą się ci, którzy nigdy nie oszczędzali naszej krwi, którzy same budynki kościołów obrócili w gruzy! Proszą też, żebyś im przyznał przywileje, oni, którzy niedawną ustawą Juliana<sup>2</sup> odmówili naszym wspólnego wszystkim prawa do przemawiania i nauczania. A chodzi o te przywileje, które często zwodziły także chrześcijan. Niektórych bowiem chcieli usidlić tymi przywilejami, czy to przez ich nieostrożność, czy dlatego, że pragnęli oni uniknąć uciążliwych ciężarów publicznych. A ponieważ nie wszyscy okazują się mężni, bardzo wielu upadło nawet pod rządami chrześcijańskich władców.
+
+5\. Gdyby tych przywilejów jeszcze nie zniesiono, dowodziłbym, że należy je usunąć twoją władzą. Skoro jednak niemal na całym świecie wielu wcześniejszych cesarzy ich zabroniło i zakazało, a w Rzymie zniósł je ze względu na prawdziwą wiarę brat twojej łaskawości, czcigodnej pamięci Gracjan, i unieważnił wydanymi reskryptami, to proszę cię, nie obalaj tego, co z wiarą postanowiono, i nie uchylaj rozporządzeń brata. Jeśli postanowił on coś w sprawach państwowych, nikt nie uważa, że wolno to naruszyć, a nakaz dotyczący religii się depcze!
+
+6\. Niech nikt nie wykorzystuje podstępnie twojego młodego wieku. Jeśli domaga się tego poganin, nie powinien wiązać twojego umysłu więzami swojego zabobonu. Przeciwnie, własną gorliwością powinien cię uczyć i napominać, jak masz być gorliwy w prawdziwej wierze, skoro on z takim zapałem, jakby chodziło o prawdę, broni rzeczy próżnych. Że trzeba szanować zasługi znakomitych mężów, to i ja doradzam, ale jest pewne, że Boga należy stawiać ponad wszystkich.
+
+7\. Gdy trzeba się naradzić w sprawie wojskowej, należy czekać na zdanie męża zaprawionego w bitwach i przyjąć jego radę. Gdy mowa o religii, myśl o Bogu. Nikogo to nie krzywdzi, że wyżej od niego stawia się Boga wszechmogącego. Poganin ma swoje zdanie. Nie zmuszacie go, żeby wbrew woli czcił to, czego czcić nie chce. Niech to samo będzie wolno i wam, cesarzu, i niech każdy zniesie cierpliwie, jeśli nie wymusi na cesarzu tego, co sam przyjąłby z przykrością, gdyby cesarz chciał to wymusić na nim. Nawet poganom nie podoba się zwykle ten, kto sprzeniewierza się swoim przekonaniom. Każdy bowiem powinien swobodnie bronić tego, co wiernie postanowił w swoim umyśle, i przy tym trwać.
+
+8\. A jeśli jacyś ludzie, chrześcijanie z imienia, uważają, że należy wydać takie postanowienie, niech gołe słowa nie zwiodą twojego umysłu, niech cię nie oszukają puste nazwy. Kto to doradza, składa ofiarę bożkom, i kto to postanawia, także ją składa. Łatwiej jednak znieść ofiarę jednego niż upadek wszystkich. W niebezpieczeństwie jest tu cały chrześcijański senat.
+
+9\. Wyobraź sobie, cesarzu, że dziś jakiś pogański władca – oby do tego nie doszło! – stawia ołtarz posągom i zmusza chrześcijan, żeby się tam schodzili i byli obecni wśród składających ofiary. Oddech i usta wiernych wypełniałby popiół z ołtarza, iskry świętokradztwa, dym ze stosu, a zdanie wypowiadano by w tej kurii, w której do głosowania zmuszano by ludzi związanych przysięgą przy ołtarzu bożka. Tłumaczą bowiem, że ołtarz ustawiono po to, aby każdy z zebranych, związany, jak sądzą, złożoną na niego przysięgą, radził dla wspólnego dobra, choć w kurii więcej jest już chrześcijan niż innych. Chrześcijanin, zmuszony przychodzić do senatu przy takim wyborze, uznałby to za prześladowanie. A tak dzieje się często, bo zmusza się ich do przychodzenia nawet zniewagami. Czy więc za twojego panowania chrześcijanie będą zmuszani do przysięgania na ołtarz? Czym jest przysięga, jeśli nie wyznaniem boskiej mocy tego, kogo wzywasz na świadka jako stróża twojej wierności? Czy za twojego panowania prosi się i żąda, żebyś kazał wznieść ołtarz i dać pieniądze na bezbożne ofiary?
+
+10\. Takiego postanowienia nie można jednak wydać bez świętokradztwa. Dlatego proszę cię, żebyś tego nie postanawiał, nie zarządzał i nie podpisywał takich dekretów. Odwołuję się do twojej wiary jako biskup Chrystusa. Odwołalibyśmy się do niej wszyscy biskupi, gdyby do ludzkich uszu nie dotarła tak nagle ta niewiarygodna wieść, że coś takiego podsunięto w twoim konsystorzu albo że prosił o to senat. Ale niech nikt nie mówi, że prosił o to senat: to garstka pogan posługuje się wspólnym imieniem. Już bowiem prawie dwa lata temu, gdy próbowali o to prosić, święty Damazy, biskup Kościoła rzymskiego, wybrany wyrokiem Bożym, przysłał mi pismo, które złożyli senatorowie chrześcijańscy, i to niezliczeni. Oświadczali w nim, że niczego takiego nie zlecili, że nie zgadzają się z takimi prośbami pogan i nie dają na nie przyzwolenia. Ze skargą zapowiadali też, publicznie i prywatnie, że nie będą przychodzić do kurii, jeśli zapadnie takie postanowienie. Czy godne jest waszych czasów, to jest czasów chrześcijańskich, odbierać godność senatorom chrześcijańskim po to, żeby spełniła się bezbożna wola pogan? Pismo to przesłałem bratu twojej łaskawości. Wynikało z niego jasno, że to nie senat zlecił posłom sprawę wydatków na zabobon.
+
+11\. Ale może ktoś powie: „Dlaczego nie było ich wtedy w senacie, gdy o to proszono?” Dość wyraźnie mówią, czego chcą, ci, którzy nie przyszli. Dość powiedzieli ci, którzy mówili przed cesarzem. A my się jeszcze dziwimy, że zwykłym ludziom w Rzymie odbierają wolność sprzeciwu ci, którzy nie chcą, żeby tobie wolno było nie nakazywać tego, czego nie pochwalasz, i trwać przy tym, co myślisz!
+
+12\. Dlatego, pomny na poselstwo, które niedawno mi powierzono<sup>3</sup>, raz jeszcze odwołuję się do twojej wiary, odwołuję się do twojego umysłu: nie uznaj za słuszne odpowiedzieć po myśli tej prośby pogan i nie dodawaj do takiej odpowiedzi świętokradczego podpisu. A w każdym razie przedstaw sprawę ojcu twojej pobożności, cesarzowi Teodozjuszowi, którego zwykłeś się radzić niemal we wszystkich ważniejszych sprawach. Nie ma nic ważniejszego niż religia, nic wznioślejszego niż wiara.
+
+13\. Gdyby to była sprawa państwowa, prawo do odpowiedzi zostawiono by stronie przeciwnej. Jest to sprawa religii, odwołuję się więc do ciebie ja, biskup. Niech mi dadzą odpis przysłanej relacji, żebym mógł pełniej odpowiedzieć, a potem niech ojciec twojej łaskawości, zapytany o wszystko, raczy dać odpowiedź. Jeśli zapadnie inne postanowienie, my, biskupi, z pewnością nie będziemy mogli znosić tego spokojnie i udawać, że nic się nie stało. Będzie ci wolno przyjść do kościoła, ale nie znajdziesz tam biskupa albo znajdziesz takiego, który stawi ci opór.
+
+14\. Co odpowiesz biskupowi, gdy ci powie: „Kościół nie szuka twoich darów, bo darami ozdobiłeś świątynie pogan. Ołtarz Chrystusa odrzuca twoje dary, bo wzniosłeś ołtarz posągom. Twój jest bowiem głos, twoja ręka i twój podpis, twoje jest to dzieło. Pan Jezus nie chce twojej służby i odrzuca ją, bo służyłeś bożkom. Powiedział ci przecież: «Nie możecie dwom panom służyć» (por. Mt 6, 24). Dziewice poświęcone Bogu nie mają od ciebie przywilejów, a roszczą sobie do nich prawo dziewice Westy? Dlaczego szukasz biskupów Boga, skoro postawiłeś wyżej od nich bezbożne prośby pogan? Nie możemy brać udziału w cudzym błędzie”?
+
+15\. Co odpowiesz na te słowa? Że jesteś chłopcem i że upadłeś? Każdy wiek jest doskonały dzięki Chrystusowi, każdy jest pełen Boga. W sprawach wiary dziecięcy wiek nie jest wymówką: nawet maleńkie dzieci nieustraszonymi ustami wyznały Chrystusa wobec prześladowców.
+
+16\. Co odpowiesz swojemu bratu<sup>4</sup>? Czy nie powie ci: „Nie uważałem się za pokonanego, bo zostawiłem ciebie jako cesarza. Nie bolałem nad śmiercią, bo miałem ciebie za dziedzica. Nie płakałem, że odchodzę od władzy, bo wierzyłem, że moje rozkazy, zwłaszcza te o Bożej religii, przetrwają wszystkie wieki. Takie pomniki pobożnej cnoty wzniosłem, takie zdobycze odebrane światu, takie łupy wydarte diabłu, takie trofea zdjęte z wroga wszystkich ludzi składałem w ofierze, a w nich jest wieczne zwycięstwo. Co więcej mógł mi odebrać mój nieprzyjaciel? Uchyliłeś moje dekrety, a tego dotąd nie zrobił nawet ten, który podniósł przeciw mnie broń. Teraz cięższy cios trafia w moje ciało, bo to brat potępia moje postanowienia. Przez ciebie zagrożona jest lepsza część mnie: tamto było śmiercią ciała, to jest śmiercią cnoty. Teraz odbiera mi się władzę, a co cięższe, odbierają ją twoi, odbierają ją moi, i odbiera się mi to, co chwalili we mnie nawet moi przeciwnicy. Jeśli zgodziłeś się chętnie, potępiłeś moją wiarę; jeśli ustąpiłeś wbrew woli, zdradziłeś własną. Dlatego, co jeszcze cięższe, zagrożony jestem także w tobie”?
+
+Co odpowiesz także ojcu<sup>5</sup>, który z większym jeszcze bólem zwróci się do ciebie i powie: „Bardzo źle mnie osądziłeś, synu, gdy pomyślałeś, że pobłażałem poganom. Nikt mi nie doniósł, że w tamtej rzymskiej kurii stoi ołtarz. Nigdy bym nie uwierzył w taką niegodziwość, że na tym wspólnym zgromadzeniu chrześcijan i pogan poganie składali ofiary, to znaczy, że poganie urągali obecnym chrześcijanom, a chrześcijan wbrew ich woli zmuszano do udziału w ofiarach. Za mojego panowania popełniono wiele różnych przestępstw. Ukarałem wszystkie, które wykryto. Jeśli ktoś się wtedy ukrył, to czy ma mówić, że pochwalałem coś, o czym nikt mi nie doniósł? Bardzo źle mnie osądziłeś, jeśli sądzisz, że władzę zachował mi cudzy zabobon, a nie moja wiara”?
+
+17\. Skoro więc widzisz, cesarzu, że takim postanowieniem wyrządziłbyś zniewagę najpierw Bogu, a potem ojcu i bratu, proszę cię, zrób to, co, jak rozumiesz, posłuży twojemu zbawieniu u Boga.
+
+**Przypisy**
+
+<sup>1</sup> **przywrócić ołtarze bogom pogan** – chodzi przede wszystkim o ołtarz bogini Zwycięstwa w sali obrad senatu w Rzymie, usunięty przez cesarza Gracjana w 382 roku. W 384 roku o jego przywrócenie prosił w imieniu senatu prefekt Rzymu Symmach.
+
+<sup>2</sup> **niedawną ustawą Juliana** – cesarz Julian, zwany Apostatą, w 362 roku zabronił chrześcijanom nauczania w szkołach literatury i retoryki.
+
+<sup>3</sup> **poselstwo, które niedawno mi powierzono** – po śmierci Gracjana Ambroży pojechał do Trewiru jako poseł dworu Walentyniana do uzurpatora Maksyma, aby zabiegać o pokój.
+
+<sup>4</sup> **swojemu bratu** – Gracjan, przyrodni brat Walentyniana II, zginął w 383 roku podczas buntu Maksyma. To Maksym jest tym, „który podniósł przeciw mnie broń”.
+
+<sup>5</sup> **także ojcu** – Walentynian I, cesarz w latach 364–375, nie usunął ołtarza z kurii. Jego syn miał w chwili pisania listu około trzynastu lat.
+
+## Relacja Symmacha, prefekta Rzymu
+
+*Relacja Symmacha*<sup>1</sup>*, prefekta Miasta*
+
+*W imieniu senatu prosi cesarzy, aby przywrócono dawną religię i odbudowano ołtarz Zwycięstwa*<sup>2</sup>*, przy którym zgodnie ze starym zwyczajem składano by przysięgę. Poprzednich władców należy bowiem naśladować nie w tym, że ten ołtarz usunęli, lecz w tym, że innych obrzędów nie znieśli. Prosi ich o to Rzym, a można na to przystać bez żadnej szkody dla skarbu. Za niesprawiedliwe trzeba natomiast uznać to, że westalkom i kapłanom nie wolno przejmować zapisanych im dóbr; za to bogowie mieli się zemścić, zsyłając głód. Na koniec twierdzi, że tego, o co prosi, nie należy nazywać wydatkiem publicznym, i kończy mowę zachętą, by cesarze spełnili jego prośby.*
+
+1\. Gdy tylko prześwietny i zawsze wam oddany senat poznał, że występki poddano prawom, i zobaczył, że pobożni władcy oczyszczają dobre imię niedawnych czasów, poszedł za powagą szczęśliwej epoki, wyrzucił z siebie długo tłumiony ból i ponownie polecił mi być posłem swoich skarg. Ludzie niegodziwi odmówili mu kiedyś posłuchania u boskiego władcy właśnie dlatego, że sprawiedliwości by tam nie zabrakło, panowie cesarze, Walentynianie, Teodozjuszu i Arkadiuszu, sławni zwycięzcy i triumfatorzy, zawsze Auguści.
+
+2\. Pełnię więc podwójną powinność: jako wasz prefekt zdaję sprawę z tego, co dotyczy państwa, a jako poseł polecam wam prośby obywateli. Nie ma tu żadnej rozbieżności woli, bo ludzie przestali już wierzyć, że górują gorliwością dworzan, jeśli się między sobą różnią. Być kochanym, czczonym i cenionym to więcej niż panować. Któż by zniósł, żeby prywatne spory szkodziły państwu? Słusznie senat występuje przeciw tym, którzy własną potęgę postawili wyżej niż dobre imię władcy.
+
+3\. Nasz trud natomiast czuwa w służbie waszej łaskawości. Czemuż bowiem bardziej służy to, że bronimy ustanowień przodków, praw i losów ojczyzny, jeśli nie chwale naszych czasów? A jest ona tym większa, gdy rozumiecie, że nic wam nie wolno wbrew obyczajowi ojców. Prosimy więc o przywrócenie tego stanu religii, który długo był dla państwa pożyteczny. Policzmy władców obu wyznań i obu przekonań: dawniejszy z nich obrzędy ojców zachowywał, późniejszy ich nie usunął. Jeśli przykładem nie jest pobożność dawnych, niech będzie nim pobłażliwość ostatnich.
+
+4\. Kto jest tak zaprzyjaźniony z barbarzyńcami, by nie upominać się o ołtarz Zwycięstwa? Jesteśmy ostrożni na przyszłość i unikamy takich złowróżbnych znaków. Niech przynajmniej imieniu zostanie zwrócona cześć, której odmówiono bóstwu<sup>3</sup>. Wasza wieczność wiele zawdzięcza Zwycięstwu, a będzie zawdzięczać jeszcze więcej. Niech odwracają się od tej potęgi ci, którym nic nie pomogła; wy nie porzucajcie opieki, która sprzyja triumfom. Wszyscy modlą się o tę potęgę. Niech więc nikt nie przeczy, że należy czcić tę, której, jak sam wyznaje, należy pragnąć.
+
+5\. A gdyby nawet obawa przed tą wróżbą nie była słuszna, wypadało przynajmniej nie tykać ozdób kurii. Sprawcie, proszę was, abyśmy to, co przejęliśmy jako chłopcy, mogli jako starcy zostawić potomnym. Wielka jest miłość do tego, co uświęcił zwyczaj. Słusznie czyn boskiego Konstancjusza<sup>4</sup> nie utrzymał się długo. Powinniście unikać wszelkich przykładów, o których wiecie, że szybko je odrzucono. Troszczymy się o wieczność waszej sławy i waszego imienia, aby przyszły wiek nie znalazł niczego do naprawienia.
+
+6\. Gdzie będziemy przysięgać na wasze prawa i wasze słowa? Jaka świętość przerazi fałszywy umysł, żeby nie kłamał w zeznaniach? Wprawdzie wszystko jest pełne Boga i nigdzie nie ma bezpiecznego miejsca dla wiarołomnych, ale lęk przed przewinieniem najmocniej budzi to, że czuje się nacisk obecnej świętości. Ten ołtarz podtrzymuje zgodę wszystkich, ten ołtarz odwołuje się do wierności każdego z osobna i nic nie nadaje naszym orzeczeniom większej powagi niż to, że nasz stan postanawia wszystko jakby pod przysięgą. Czy więc siedziba odarta ze świętości stanie otworem dla krzywoprzysięstw? I mają to uznać za godne pochwały moi sławni władcy, których strzeże publiczna przysięga?
+
+7\. Ale, jak mówią, to samo zrobił boski Konstancjusz. Naśladujmy raczej inne czyny tego władcy, który na nic takiego by się nie poważył, gdyby ktoś przed nim zszedł już na tę błędną drogę. Upadek poprzednika poprawia bowiem następcę, a z nagany dawniejszego przykładu rodzi się poprawa. Tamtemu przodkowi waszej łaskawości wolno było w sprawie jeszcze nowej nie ustrzec się niechęci. Czy jednak i nam może przysługiwać ta sama obrona, jeśli będziemy naśladować to, co, jak pamiętamy, zganiono?
+
+8\. Niech wasza wieczność przyjmie inne czyny tego samego władcy, aby godniej z nich skorzystać. Niczego nie uszczknął z przywilejów świętych dziewic, urzędy kapłańskie obsadził ludźmi znakomitego rodu, nie odmówił wydatków na rzymskie obrzędy. Idąc wszystkimi ulicami wiecznego Miasta za rozradowanym senatem, ze spokojnym obliczem oglądał przybytki, czytał imiona bogów wypisane na szczytach, wypytywał o początki świątyń, podziwiał ich założycieli. I choć sam wyznawał inną religię, tę zachował dla cesarstwa. Każdy ma bowiem swój obyczaj, każdy ma swój obrzęd. Boski umysł przydzielił miastom różnych stróżów i różne kulty. Jak rodzącym się przydziela się dusze, tak ludom geniuszy, stróżów ich losu. Dochodzi do tego korzyść, która najmocniej przekonuje człowieka o istnieniu bogów. Skoro bowiem wszelkie racje są przed nami zakryte, to skąd trafniej poznać bóstwa, jeśli nie z pamięci i świadectw pomyślnych wydarzeń? A jeśli długi wiek nadaje religiom powagę, trzeba dochować wierności tylu stuleciom i iść za naszymi ojcami, którzy szczęśliwie szli za swoimi.
+
+9\. Wyobraźmy sobie teraz, że staje przed wami Roma i tak do was przemawia: „Najlepsi władcy, ojcowie ojczyzny, uszanujcie moje lata, do których doprowadził mnie pobożny obrzęd. Niech zachowam obrzędy przodków, bo nie mam czego żałować. Niech żyję po swojemu, bo jestem wolna. Ten kult poddał świat moim prawom, te święte obrzędy odparły Hannibala od murów, a Senonów od Kapitolu. Czy po to więc ocalałam, żeby mnie na starość ganiono? Zobaczę, czym jest to, co chce się wprowadzić; ale poprawianie starości jest spóźnione i obelżywe”.
+
+10\. Prosimy zatem o pokój dla bogów ojczystych, dla bogów rodzimych. Słuszna to rzecz uznać, że wszystko, co ludzie czczą, jest jednym. Patrzymy na te same gwiazdy, wspólne jest niebo, otacza nas ten sam świat. Cóż za różnica, jaką mądrością kto szuka prawdy? Jedną drogą nie można dojść do tak wielkiej tajemnicy. Ale to rozprawa dla ludzi, którzy mają czas; my teraz przynosimy prośby, nie spory.
+
+11\. Jakąż korzyść przyniosło waszemu świętemu skarbowi odebranie przywileju westalkom? Czy za najhojniejszych cesarzy odmawia się tego, co dawali najoszczędniejsi? W tym niejako żołdzie czystości chodzi tylko o zaszczyt. Jak przepaski są ozdobą ich głów, tak za znak ich ofiarnej służby uważa się wolność od świadczeń. Domagają się jakby samego gołego słowa „zwolnienie”, bo przed wydatkiem chroni je ubóstwo. Dlatego ci, którzy coś im z majątku odbierają, przydają im więcej chwały: dziewictwo poświęcone dobru publicznemu zyskuje bowiem na zasłudze, gdy nie ma nagrody.
+
+12\. Niech takie oszczędności będą dalekie od waszego nieskalanego skarbu. Niech skarbiec dobrych władców powiększa się nie stratami kapłanów, lecz łupami wrogów. Czy jakikolwiek zysk wyrówna niechęć, którą budzi? A ponieważ chciwość jest obca waszym obyczajom, tym nieszczęśliwsi są ci, którym odebrano dawne wsparcie. Gdy bowiem cesarze nie tykają cudzego i opierają się żądzy, to, co nie wzbudza pragnienia w zabierającym, odbiera się tylko z krzywdą tracącego.
+
+13\. Skarb zatrzymuje także pola zapisane dziewicom i sługom kultu wolą umierających. Proszę was, kapłani sprawiedliwości, aby obrzędom waszego Miasta przywrócono prawo do spadków po osobach prywatnych. Niech ludzie dyktują testamenty bez obaw i niech wiedzą, że pod władcami, którzy nie są chciwi, trwałe jest to, co napisali. Niech was cieszy to szczęście rodzaju ludzkiego; tymczasem przykład tej sprawy zaczął już niepokoić umierających. Czy więc religia rzymska nie podlega rzymskiemu prawu? Jak nazwać odebranie majątku, którego żadna ustawa i żaden przypadek nie uczyniły bezdziedzicznym? Wyzwoleńcy przyjmują zapisy, niewolnikom nie odmawia się słusznych korzyści z testamentów; tylko szlachetnym dziewicom i sługom obrzędów, od których zależą losy państwa, odbiera się prawo do posiadłości nabytych w spadku. Cóż pomaga poświęcać czyste ciało dobru publicznemu, wspierać wieczność cesarstwa niebiańską pomocą, waszej broni i waszym orłom zjednywać przyjazne moce, za wszystkich składać skuteczne śluby, a nie mieć wspólnego ze wszystkimi prawa? Lepsza jest zatem niewola, w której służy się ludziom. Szkodzimy państwu, bo nigdy nie wychodzi mu na dobre niewdzięczność.
+
+14\. Niech nikt nie sądzi, że bronię tylko sprawy religii: z takich właśnie występków zrodziły się wszystkie nieszczęścia rzymskiego rodu. Prawo ojców uczciło westalki i sługi bogów skromnym utrzymaniem i słusznymi przywilejami. Dar ten pozostał nienaruszony aż do czasu wyrodnych bankierów, którzy środki na utrzymanie świętej czystości obrócili na zapłatę dla lichych tragarzy. Po tym czynie nastąpił powszechny głód i marne żniwo zawiodło nadzieję wszystkich prowincji. Nie jest to wina ziemi. Niczego nie przypisujemy gwiazdom. To nie rdza zaszkodziła zasiewom i nie dziki owies zagłuszył zboże: rok usechł od świętokradztwa. Musiało bowiem zginąć dla wszystkich to, czego odmawiano religii.
+
+15\. Oczywiście, jeśli jest jakiś przykład takiej klęski, przypiszmy tak wielki głód kolejom lat. Ten nieurodzaj sprowadziło zgubne powietrze: ludzie podtrzymują życie leśnymi krzewami i znowu wiejska biedota w swej nędzy zbiegła się do drzew Dodony<sup>5</sup>. Czy prowincje znosiły coś podobnego, gdy publiczny szacunek żywił sługi religii? Kiedy to na użytek ludzi otrząsano dęby, kiedy wyrywano korzenie ziół, kiedy wzajemna urodzajność krain przestała wyrównywać ich kolejne niedobory, w czasach gdy lud i święte dziewice korzystali ze wspólnych dostaw zboża? Utrzymanie kapłanów zjednywało bowiem ziemi urodzaj i było raczej środkiem zaradczym niż hojnością. Czy można wątpić, że zawsze dawano dla dostatku wszystkich to, o co teraz upomniał się niedostatek wszystkich?
+
+16\. Powie ktoś, że odmówiono publicznych pieniędzy na wydatki obcej religii. Niech dobrym władcom obca będzie myśl, że to, co ze wspólnego majątku komuś przyznano, nadal podlega prawu skarbu. Skoro bowiem państwo składa się z poszczególnych ludzi, to, co od niego pochodzi, staje się znowu własnością poszczególnych. Wszystkim rządzicie, ale każdemu zachowujecie to, co jego, i więcej znaczy u was sprawiedliwość niż samowola. Zapytajcie choćby własnej hojności, czy chce uważać za publiczne to, co przekazaliście innym. Korzyści raz przyznane dla czci Miasta przestają należeć do dających, a to, co na początku było dobrodziejstwem, przez używanie i upływ czasu staje się należnością. Próżny więc lęk próbuje wzbudzić w waszym boskim umyśle ten, kto twierdzi, że dzielicie odpowiedzialność z dającymi, jeśli nie ściągniecie na siebie niechęci jako odbierający.
+
+17\. Niech waszej łaskawości sprzyja tajemna opieka wszystkich wyznań, a najbardziej ta, która niegdyś wspomagała waszych przodków: niech was broni, a my niech ją czcimy. Prosimy o taki stan religii, który boskiemu ojcu waszego majestatu zachował panowanie i temu szczęśliwemu władcy dał prawowitych dziedziców. Ów boski starzec patrzy z gwiezdnej twierdzy na łzy kapłanów i uważa, że złamanie obyczaju, który sam chętnie zachowywał, jest przyganą dla niego.
+
+18\. Okażcie i waszemu boskiemu bratu<sup>6</sup> tę przysługę, że naprawicie cudzą radę: okryjcie czyn, o którym nie wiedział, że nie podobał się senatowi. Wiadomo przecież, że poselstwa nie dopuszczono po to, by nie dotarł do niego publiczny osąd. Dobre imię minionych czasów wymaga, abyście nie wahali się znieść tego, co, jak dowiedziono, nie pochodziło od władcy.
+
+**Przypisy**
+
+<sup>1</sup> **Relacja Symmacha** – urzędowe pismo, które Kwintus Aureliusz Symmach, poganin i prefekt Rzymu, skierował w 384 roku do cesarzy; decyzja należała do młodego Walentyniana II, władającego Italią. Ambroży sprzeciwił się tej prośbie w listach 17 i 18.
+
+<sup>2</sup> **ołtarz Zwycięstwa** – ołtarz bogini Wiktorii ustawił w kurii Oktawian August. Senatorowie palili na nim kadzidło i składali przy nim przysięgi. O jego usunięciu zob. wyżej, przypis do słów „przywrócić ołtarze bogom pogan” w liście 17.
+
+<sup>3</sup> **imieniu zostanie zwrócona cześć, której odmówiono bóstwu** – po łacinie gra słów *nomen* (imię) i *numen* (bóstwo). Zwycięstwo jest tu zarazem boginią i zwykłym słowem.
+
+<sup>4</sup> **boskiego Konstancjusza** – Konstancjusz II, syn Konstantyna Wielkiego, kazał usunąć ołtarz z kurii w 357 roku, gdy odwiedził Rzym; potem ołtarz wrócił na miejsce. „Boski” to zwyczajowy tytuł zmarłego cesarza.
+
+<sup>5</sup> **drzew Dodony** – dęby przy słynnej wyroczni Zeusa w Dodonie w Epirze. Według poetów pierwsi ludzie, zanim poznali zboże, żywili się żołędziami.
+
+<sup>6</sup> **waszemu boskiemu bratu** – Gracjanowi (zob. wyżej, przypis do słów „swojemu bratu” w liście 17). To on odebrał kultom pogańskim dochody i przywileje, a poselstwa senatu w tej sprawie nie przyjął.
+
+## List 18
+
+*Zjednawszy sobie przychylność Walentyniana, odpowiada na relację Symmacha*<sup>1</sup> *i rozprawia się z trzema głównymi jej punktami. Rzymowi, który w relacji domagał się dawnych obrzędów, przeciwstawia Rzym żądający czegoś przeciwnego; z westalkami i pogańskimi ofiarnikami porównuje święte dziewice i kapłanów Chrystusa; wreszcie niezbitymi dowodami wykazuje, że głód nie był, jak twierdzono, karą za zniesienie tamtych obrzędów.*
+
+*Biskup Ambroży najszczęśliwszemu władcy i najłaskawszemu cesarzowi, Walentynianowi Augustowi*
+
+1\. Prefekt miasta, najjaśniejszy Symmach, zwrócił się do twojej łaskawości z relacją, by ołtarz usunięty z kurii miasta Rzymu wrócił na swoje miejsce. Ty zaś, cesarzu, choć w kwiecie lat, nowicjusz jeszcze w służbie młodego wieku, lecz weteran mocą wiary, nie przychyliłeś się do próśb pogan. W tej samej chwili, w której się o tym dowiedziałem, złożyłem pismo. Zawarłem w nim to, co wydawało mi się konieczne do przedstawienia, poprosiłem jednak, by dano mi odpis relacji.
+
+2\. Nie wątpię więc w twoją wiarę, lecz przezornie dbam o ostrożność i jestem pewien, że sprawę zbadasz pobożnie. W tym piśmie odpowiadam na twierdzenia relacji i proszę tylko o jedno: nie oczekuj wytwornych słów, lecz siły argumentów. Język mądrych i wykształconych jest bowiem, jak uczy Boże Pismo, złoty (por. Prz 20, 15). Obdarzony strojnymi słowami, lśni blaskiem świetnej wymowy niby połyskiem drogocennej barwy, pięknym wyglądem przykuwa oczy ducha i olśniewa je swoim widokiem. Lecz jeśli to złoto dokładniej zbadasz ręką, z wierzchu jest kosztownością, a w środku pospolitym metalem. Rozważ, proszę, i przetrząśnij naukę pogan: głoszą rzeczy cenne i wzniosłe, a bronią tego, co wyzute z prawdy; mówią o Bogu, a czczą posąg.
+
+3\. Najjaśniejszy prefekt miasta wysunął w swojej relacji trzy sprawy, które uznał za ważkie: że Rzym, jak mówi, domaga się z powrotem swoich dawnych kultów; że jego kapłanom i westalkom należy wypłacać uposażenie; i że odmowa uposażenia kapłanom ściągnęła powszechny głód.
+
+4\. W pierwszym punkcie Rzym zalewa się łzami i w żałosnej skardze domaga się, jak mówi Symmach, dawnych kultów i obrzędów. „Te obrzędy – powiada – odparły Hannibala od murów, a Senonów od Kapitolu”. Tak oto, wysławiając potęgę obrzędów, zdradza się ich słabość. A zatem Hannibal długo urągał rzymskim świętościom i choć bogowie walczyli przeciw niemu, zwyciężając, doszedł aż do murów miasta. Dlaczego dali się oblegać ci, za których walczył oręż ich bogów?
+
+5\. A cóż mam powiedzieć o Senonach? Gdy wdzierali się w głąb Kapitolu, resztki Rzymian nie zdołałyby im się oprzeć, gdyby nie zdradziła ich gęś trwożliwym gęganiem. Oto jakich opiekunów mają rzymskie świątynie! Gdzie był wtedy Jowisz? Czy może przemawiał w gęsi?
+
+6\. Dlaczego jednak miałbym przeczyć, że święte obrzędy walczyły po stronie Rzymian? Ale przecież i Hannibal czcił tych samych bogów. Niech więc wybierają, co wolą. Jeśli obrzędy zwyciężyły u Rzymian, to u Kartagińczyków zostały pokonane; jeśli u Kartagińczyków odniosły triumf, to i Rzymianom nie pomogły.
+
+7\. Niech więc zamilknie ta pełna niechęci skarga ludu rzymskiego: to nie Rzym ją zlecił. Innymi słowami zwraca się on do nich: „Dlaczego co dzień plamicie mnie daremnie przelaną krwią niewinnej trzody? Znaki zwycięstwa kryją się nie we wnętrznościach bydląt, lecz w sile wojowników. Innymi umiejętnościami podbiłem świat. Walczył Kamillus, który wybił zdobywców Skały Tarpejskiej i odniósł z powrotem znaki zabrane z Kapitolu; męstwo powaliło tych, których nie odpędziła religia. Co mam powiedzieć o Atyliuszu<sup>2</sup>, który oddał w służbie nawet własną śmierć? Scypion Afrykański znalazł triumf nie wśród ołtarzy Kapitolu, lecz wśród szeregów Hannibala. Po co przytaczacie mi przykłady przodków? Nienawidzę obrzędów Neronów. Co mam powiedzieć o cesarzach dwumiesięcznych i o rządach, których koniec zrósł się z początkiem? A może to coś nowego, że barbarzyńcy wyszli poza swoje granice? Czy i tamci dwaj cesarze byli chrześcijanami? Przykład to żałosny i niesłychany: jeden sam trafił do niewoli<sup>3</sup>, a za drugiego w niewoli znalazł się świat. Dowiedli tym, że zawiodły ich własne obrzędy, które obiecywały zwycięstwo. Czy i wtedy nie było ołtarza Zwycięstwa? Żałuję swojego upadku: moja sędziwa siwizna zabarwiła się haniebnie przelaną krwią. Nie wstydzę się, że na starość nawracam się wraz z całym światem. To przecież prawda, że w żadnym wieku nie jest za późno, by się uczyć. Niech się wstydzi starość, która nie potrafi się poprawić. Na pochwałę zasługuje nie siwizna lat, lecz siwizna obyczajów (por. Mdr 4, 8–9). Przejść ku lepszemu to żaden wstyd. To jedno miałem wspólne z barbarzyńcami, że dawniej nie znałem Boga. Wasza ofiara to obrzęd skrapiania się krwią zwierząt. Dlaczego w martwych bydlętach szukacie głosu Boga? Przyjdźcie i uczcie się na ziemi służby niebieskiej: tu żyjemy, a tam pełnimy służbę. Tajemnicy nieba niech mnie uczy sam Bóg, który je stworzył, a nie człowiek, który nie poznał samego siebie. Komu mam bardziej wierzyć w sprawie Boga niż Bogu? Jak mogę wierzyć wam, skoro sami przyznajecie, że nie wiecie, co czcicie?”
+
+8\. „Jedną drogą – mówi – nie można dojść do tak wielkiej tajemnicy”. To, czego wy nie wiecie, my poznaliśmy z głosu Boga. A czego wy szukacie w domysłach, my wiemy na pewno od samej Mądrości i Prawdy Bożej. Wasze sprawy nie zgadzają się więc z naszymi. Wy błagacie cesarzy o pokój dla swoich bogów, my prosimy Chrystusa o pokój dla samych cesarzy. Wy czcicie dzieło swoich rąk, my uważamy za zniewagę, by za Boga uchodziło cokolwiek, co można wykonać. Bóg nie chce, by Go czczono w kamieniach. Śmiali się z tego nawet wasi filozofowie.
+
+9\. Wy zaś przeczycie, że Chrystus jest Bogiem, bo nie wierzycie, że umarł. Nie wiecie bowiem, że była to śmierć ciała, a nie Bóstwa, które sprawiło, że nikt z wierzących już nie umiera (por. J 11, 26). Cóż więc bardziej nierozumnego niż wy, którzy czcicie, znieważając, a uwłaczacie, oddając cześć? Za swojego boga uważacie bowiem drewno. Cóż za znieważająca cześć! Nie wierzycie, że Chrystus mógł umrzeć. Cóż za pełen czci upór!
+
+10\. „Ale trzeba – mówi – przywrócić posągom dawne ołtarze, a świątyniom ozdoby”. Niech żądają tego od kogoś, kto dzieli ich zabobon: cesarz chrześcijański nauczył się czcić ołtarz samego Chrystusa. Dlaczego zmuszają pobożne ręce i wierne usta, by służyły ich świętokradztwom? Niech głos naszego cesarza rozbrzmiewa Chrystusem i niech mówi tylko o Tym, w którego cesarz wierzy, bo „serce króla jest w ręku Boga” (Prz 21, 1). Czy pogański cesarz wzniósł kiedy ołtarz Chrystusowi? Gdy żądają powrotu tego, co było, własnym przykładem przypominają, jak wielką cześć chrześcijańscy cesarze powinni okazywać religii, którą wyznają, skoro poganie oddali wszystko swoim zabobonom.
+
+11\. My zaczęliśmy dawno, a teraz oni idą śladem wykluczonych. My chlubimy się krwią, ich boli strata pieniędzy. My uważamy to za zwycięstwo, oni za krzywdę. Nigdy nie dali nam więcej niż wtedy, gdy kazali chrześcijan chłostać, wyjmować spod prawa i zabijać. Religia uczyniła nagrodą to, co niewiara miała za karę. Patrzcie, jacy wielkoduszni! My wzrośliśmy przez krzywdy, przez ubóstwo, przez męki; oni nie wierzą, że ich obrzędy mogą przetrwać bez zysku.
+
+12\. „Niech westalki – mówi – zachowają swoje zwolnienia”. Niech tak mówią ci, którzy nie potrafią uwierzyć, że dziewictwo może być bezinteresowne; niech wabią zyskiem ci, którzy nie ufają cnocie. Ile jednak dziewic przysporzyły im obiecane nagrody? Ledwie siedem dziewcząt bierze się na westalki. Oto cała liczba, jaką zgromadziły przepaski na przystrojonej głowie, purpura szat, okazała lektyka w otoczeniu orszaku sług, największe przywileje, ogromne zyski, a wreszcie z góry wyznaczony czas czystości<sup>4</sup>.
+
+Niech podniosą oczy ducha i ciała, niech zobaczą lud wstydliwości, naród nieskalany, zgromadzenie dziewic. Ozdobą głowy nie są tu wstęgi, lecz welon, w użyciu pospolity, a przez czystość szlachetny. Powabów piękności tu się nie wyszukuje, lecz się ich wyrzeka. Nie ma tu ozdobnej purpury ani wyszukanego zbytku, jest praktyka postów; nie ma przywilejów, nie ma zysków. Wszystko jest wreszcie takie, że można by sądzić, iż samo pełnienie obowiązków odstręcza od gorliwości. Tymczasem pełnienie obowiązku gorliwość pobudza. Czystość rośnie przez własne straty. Nie jest dziewictwem to, które kupuje się za pieniądze, zamiast posiadać je z umiłowania cnoty; nie jest nieskalanością ta, którą jak na aukcji licytuje się za pieniężny zysk na pewien czas. Pierwszym zwycięstwem czystości jest pokonać żądzę majątku, bo pogoń za zyskiem to pokusa dla wstydliwości. Przyjmijmy jednak, że dziewicom należy się hojne wsparcie. Jakież dary spłyną wtedy na chrześcijanki! Który skarbiec wystarczy na takie bogactwa? A jeśli uważają, że wspierać trzeba same westalki, czy nie wstyd im? Pod pogańskimi cesarzami zagarnęli dla siebie wszystko, a pod władcami chrześcijańskimi nie uważają, że powinniśmy mieć równy z nimi udział.
+
+13\. Skarżą się także, że ich kapłanom i sługom nie wypłaca się należnego utrzymania z publicznych pieniędzy. Ileż zgiełku słów podniosło się z tego powodu! Nam tymczasem niedawne ustawy<sup>5</sup> odmawiają nawet korzyści ze spadków po osobach prywatnych, a nikt się nie skarży. Nie uważamy tego za krzywdę, bo nie bolejemy nad stratą. Jeśli kapłan szuka przywileju, by uwolnić się od ciężarów kurii, musi zrzec się posiadłości po ojcu i dziadach oraz całego majątku. Jak poganie rozdmuchaliby tę skargę, gdyby ją mieli: że kapłan okupuje czas wolny dla swej posługi utratą całego dziedzictwa i kosztem wszelkiej prywatnej wygody nabywa prawo do służby publicznej; że czuwając nad wspólnym ocaleniem, pociesza się zapłatą, którą jest ubóstwo we własnym domu, bo nie sprzedał posługi, lecz zyskał łaskę!
+
+14\. Porównajcie obie sprawy. Wy chcecie zwolnić dekuriona<sup>6</sup>, a Kościołowi nie wolno zwolnić kapłana. Sporządza się testamenty na rzecz sług świątyń; nie wyklucza się nikogo: ani bezbożnego, ani człowieka najniższego stanu, ani wyzutego ze wstydu. Jednemu tylko duchownemu spośród wszystkich zamyka się drogę do wspólnego prawa, choć on jeden zanosi za wszystkich wspólną modlitwę i pełni wspólną posługę: żadnych zapisów, nawet od czcigodnych wdów, żadnej darowizny. Choć w obyczajach nie znajduje się winy, na urząd nakłada się karę. Co chrześcijańska wdowa zapisze kapłanom pogańskiej świątyni, jest ważne; co zapisze sługom Boga, jest nieważne. Przytoczyłem to nie po to, by się skarżyć, lecz by wiedzieli, na co się nie skarżę. Wolę bowiem, żebyśmy byli ubożsi w pieniądze niż w łaskę.
+
+15\. Odpowiadają jednak, że tego, co Kościołowi darowano lub zostawiono, nie naruszono. Niech i oni powiedzą, kto zabrał dary świątyniom, a właśnie to spotkało chrześcijan. Gdyby spotkało to pogan, byłoby raczej odpłatą za krzywdę niż krzywdą. Czy dopiero teraz powołują się na sprawiedliwość i żądają słuszności? Gdzie było to zdanie wtedy, gdy zagrabiwszy majątki wszystkich chrześcijan, zazdrościli im samego tchnienia życia i wzbraniali im ostatniej posługi pogrzebu, której nigdy i nigdzie nie odmówiono żadnym zmarłym? Tych, których poganie strącili w morze, morze oddało. Oto zwycięstwo wiary: oni sami ganią już czyny przodków, których postępki potępiają. Ale cóż to, u licha, za logika: domagać się darów od tych, których postępki się potępia?
+
+16\. Nikt jednak nie odmówił świątyniom darów, a haruspikom zapisów. Odebrano im tylko posiadłości ziemskie, bo nie używali po Bożemu tego, czego bronili prawem religii. Skoro powołują się na nasz przykład, dlaczego nie pełnili naszych powinności? Kościół nie ma dla siebie nic oprócz wiary. Takie przynosi dochody, takie plony. Majątek Kościoła to utrzymanie ubogich. Niech wyliczą, jakich jeńców wykupiły świątynie, jaką żywność rozdały biednym, jakim wygnańcom dostarczyły środków do życia. Zabrano więc posiadłości, a nie prawa.
+
+17\. Oto czyn, który, jak mówią, pomścił powszechny głód, by odpokutowano straszliwą zbrodnię: na pożytek wszystkich zaczęło iść to, co szło na wygody kapłanów. To dlatego, jak mówią, usta mdlejących z głodu zlizywały nędzny sok z krzewów odartych z kory. To dlatego ludzie zamieniali zboże na chaońskie żołędzie<sup>7</sup> i, zepchnięci znowu do paszy bydła i do pokarmu nieszczęsnych, otrząsali dęby i w lasach koili dotkliwy głód. Rzeczywiście, nowe to na ziemi dziwy, które nigdy przedtem się nie zdarzały, gdy na całym świecie kwitł pogański zabobon! Bo i kiedyż to wcześniej zasiew pustym owsem zadrwił z życzeń chciwego rolnika, a źdźbło zboża, którego szukano w bruzdach, zawiodło nadzieję wiejskiego ludu?
+
+18\. A skąd się wzięło, że Grecy uznali swoje dęby za wyrocznie, jeśli nie stąd, że ratunek, jaki dawało leśne pożywienie, wzięli za dar niebiańskiej religii? Takie bowiem, jak wierzą, są podarunki ich bogów. Któż czcił drzewa Dodony, jeśli nie lud pogański, który marną strawę pól obdarzał czcią należną świętym gajom? Nie jest prawdopodobne, żeby ich bogowie w gniewie zesłali jako karę to, co zwykli dawać w podarunku, gdy byli przebłagani.
+
+A cóż to za sprawiedliwość, żeby z żalu, że kilku kapłanom odmówiono utrzymania, sami odmówili go wszystkim? Przecież kara byłaby sroższa niż wina. Nie jest to więc przyczyna dostateczna, by sprowadzić na zawodzący świat tak wielką niemoc, że gdy zboża się zieleniły, nagle obumarła dojrzała już nadzieja roku.
+
+19\. Wiadomo zresztą, że prawa świątyń zniesiono na całym świecie przed wielu laty. Czy dopiero teraz przyszło bogom pogan na myśl, żeby pomścić swoje krzywdy? Czy Nil dlatego nie wezbrał jak zwykle, żeby pomścić straty kapłanów Miasta, on, który nie pomścił strat własnych kapłanów?
+
+20\. Niech im jednak będzie. Skoro sądzą, że w zeszłym roku krzywdy ich bogów zostały pomszczone, to dlaczego w tym roku bogów zlekceważono? Wiejski lud nie żywi się już wyrwanymi korzeniami ziół, nie szuka pociechy w leśnych jagodach ani nie zrywa pokarmu z cierni. Cieszy się z pomyślnej pracy, sam zdumiewa się swoimi żniwami i po długim poście najadł się do syta, tak jak pragnął: ziemia oddała nam plony z procentem.
+
+21\. Kto więc jest tak nieobyty z ludzkim doświadczeniem, żeby dziwić się odmianom lat? A przecież wiemy, że i w zeszłym roku bardzo wiele prowincji obfitowało w plony. Cóż mam mówić o Galiach, bogatszych niż zwykle? Prowincje panońskie sprzedały zboże, którego nie zasiały. Recja Druga poznała, jaką zawiść budzi jej żyzność: zwykle bezpieczniejsza dzięki niedostatkowi, urodzajem ściągnęła na siebie wroga. Ligurię i Wenecję wyżywiło jesienne zboże. Tak więc tamten rok nie wysechł z powodu świętokradztwa, a ten rozkwitł owocami wiary. Niech zaprzeczą i temu, że winnice obrodziły bujnym owocem! Zebraliśmy więc żniwo z procentem i cieszymy się dobrodziejstwem hojniejszego winobrania.
+
+22\. Pozostaje jeszcze ostatni i najważniejszy punkt: czy powinniście, cesarze, przywrócić te wsparcia, które wam przyniosły pożytek. Mówi bowiem: „Was niech bronią, a przez nas niech będą czczeni”. Tego właśnie, najwierniejsi władcy, nie możemy znieść: wypominają nam, że modlą się do swoich bogów w waszym imieniu, i choć im tego nie zlecacie, popełniają potworne świętokradztwo, bo wasze milczenie biorą za zgodę. Niech zatrzymają swoich obrońców dla siebie; niech ci obrońcy, jeśli mogą, bronią swoich. Skoro bowiem nie mogą pomóc tym, którzy ich czczą, jak mogą bronić was, którzy ich nie czcicie?
+
+23\. „Ale trzeba – mówi – zachować obrzęd przodków”. A cóż powiedzieć na to, że wszystko z czasem zmieniło się na lepsze? Sam świat najpierw albo zgęstniał w młodą jeszcze kulę z nasion żywiołów, które zbiegły się w próżni, albo spowijał go mrok i bezładna groza nieuporządkowanego jeszcze dzieła. Czy nie później dopiero, gdy rozdzielono niebo, morze i ziemię, otrzymał kształty rzeczy, dzięki którym wydaje się piękny? Ziemie, wyzwolone z wilgotnych ciemności, zdumiały się nowym słońcem. Dzień nie jaśnieje w pełni o świcie, lecz z upływem czasu błyszczy coraz mocniejszym światłem i rozpala się coraz większym żarem.
+
+24\. Sam księżyc, który w proroczych wyroczniach jest obrazem Kościoła (por. Pnp 6, 10), gdy na nowo wschodzi i odradza się na kolejny miesiąc, najpierw kryje się przed nami w ciemnościach. Powoli wypełnia swoje rogi, a gdy stanie naprzeciw słońca, dopełnia je i lśni blaskiem jasnego światła.
+
+25\. Ziemie nie umiały dawniej trudzić się wydawaniem plonów. Potem, gdy troskliwy rolnik zaczął panować nad polami i odziewać nagi grunt winnicami, złagodniały dzięki uprawie i wyzbyły się dzikiego usposobienia.
+
+26\. Także pierwsza pora roku, która i nas naznaczyła podobną koleją rzeczy, jest naga i pozbawiona roślin; z czasem jednak wiosennie rozkwita kwiatami, które mają opaść, a na koniec dojrzewa w owocach.
+
+27\. My również, póki brak nam lat, mamy umysł dziecka, lecz zmieniamy się z wiekiem i szlifujemy surowe zaczątki naszych zdolności.
+
+Niech więc powiedzą, że wszystko powinno było pozostać takie jak na początku i że świat, niegdyś okryty ciemnościami, nie podoba im się, odkąd zajaśniał blaskiem słońca. A o ileż milsze jest to, że rozproszyły się ciemności ducha, niż to, że rozproszyły się ciemności ciała, i że zabłysnął promień wiary, niż to, że zabłysnął promień słońca! Tak więc i pierwsze lata świata, jak wszystkich rzeczy, były chwiejne, aby po nich przyszła czcigodna starość sędziwej wiary. Kogo to razi, niech gani żniwa, bo ich urodzaj przychodzi późno; niech gani winobranie, bo przypada u schyłku roku; niech gani oliwkę, bo jest ostatnim z owoców.
+
+28\. Także naszym żniwem jest więc wiara dusz, a łaska Kościoła jest winobraniem zasług. Od początku świata zieleniła się ona w świętych, lecz w ostatnim wieku rozlała się na ludy, aby wszyscy spostrzegli, że wiara Chrystusa nie wkradła się do umysłów nieokrzesanych – nie ma bowiem wieńca zwycięstwa bez przeciwnika – lecz że po odrzuceniu mniemania, które przedtem przeważało, słusznie dano pierwszeństwo temu, co było prawdziwe.
+
+30\. Jeśli podobały się dawne obrzędy, dlaczego ten sam Rzym przeszedł na obrzędy cudze? Pomijam ziemię ukrytą pod kosztownościami i pasterskie chaty lśniące złotem, które je wynaturza. Lecz, by odpowiedzieć właśnie na to, na co się skarżą: dlaczego przyjęli posągi zdobytych miast, pokonanych bogów i obce obrzędy, współzawodnicząc z cudzym zabobonem? Skąd wziął się wzór, że Kybele obmywa swój wóz w rzece Almon<sup>8</sup>, która udaje inną rzekę? Skąd frygijscy wieszczkowie i zawsze nienawistne Rzymianom bóstwa wrogiej Kartaginy? Tę, którą Afrykanie czczą jako Niebiańską, Persowie czczą jako Mitrę<sup>9</sup>, a większość ludzi jako Wenus: różne są imiona, ale nie bóstwa. Tak samo uwierzyli, że boginią jest i Zwycięstwo, a przecież jest ono darem, nie władzą; jest dawane, a nie panuje; zawdzięcza się je legionom, a nie potędze religii. Wielka to zatem bogini, skoro rości sobie do niej prawo tłum żołnierzy albo daje ją wynik bitwy!
+
+31\. Proszą, by jej ołtarz wznieść w kurii miasta Rzymu, to znaczy tam, gdzie większość zebranych to chrześcijanie. We wszystkich świątyniach są ołtarze, jest ołtarz także w świątyni Zwycięstw. Skoro cieszy ich liczba, wszędzie odprawiają swoje ofiary. Czymże jest domaganie się ofiary na tym jednym ołtarzu, jeśli nie urąganiem wierze? Czy można znieść to, żeby poganin składał ofiarę, a chrześcijanin przy niej był? „Niech chłoną – mówi – niech chłoną, choćby wbrew woli, dym oczami, muzykę uszami, popiół gardłem, kadzidło nozdrzami, i choćby odwracali twarze, niech obsypie je popiół wzbity z naszych ognisk”. Czy nie dość im łaźni, nie dość portyków, nie dość placów zajętych przez posągi? Czy nawet w tym wspólnym zgromadzeniu nie będzie wspólnych praw? Pobożna część senatu zostanie związana słowami tych, którzy wzywają bogów na świadków, i przysięgami tych, którzy na nich się zaklinają. Jeśli się sprzeciwi, będzie się wydawało, że zdradza kłamstwo; jeśli się zgodzi, że przyznaje się do świętokradztwa.
+
+32\. „Gdzie – mówi – będziemy przysięgać na wasze prawa i słowa?” Czy zatem wasza wola, zawarta w ustawach, zyskuje poparcie i zobowiązuje do wierności dzięki obrzędom pogan? Uderza się już w wiarę nie tylko obecnych, ale i nieobecnych, a co więcej, cesarze, w waszą własną, bo jeśli nakazujecie, to przymuszacie. Konstancjusz dostojnej pamięci, choć nie był jeszcze wtajemniczony w święte tajemnice, uważał, że się skala, jeśli zobaczy ten ołtarz. Kazał go usunąć, nie kazał go postawić z powrotem. Usunięcie ma za sobą powagę czynu, przywrócenie nie ma za sobą żadnego nakazu.
+
+33\. Niech nikt nie pociesza się nieobecnością. Bardziej obecny jest ten, kto łączy się z innymi duchem, niż ten, kto daje świadectwo swoją widoczną obecnością. Więcej bowiem znaczy więź umysłu niż bliskość ciała. Senat ma w was przewodniczących, którzy zwołują zgromadzenie; dla was się zbiera; wam, a nie bogom pogan, powierza swoje sumienie; was przedkłada nad własne dzieci, ale nie nad swoją wiarę. Takiej miłości trzeba pragnąć, taka miłość jest większa od władzy, jeśli bezpieczna jest wiara, która władzę zachowuje.
+
+34\. Ale może kogoś porusza to, że tak bardzo wierny władca został opuszczony<sup>10</sup> – jak gdyby wartość zasług mierzyło się przemijającymi sprawami doczesnymi. Któż z mądrych nie wie, że sprawy ludzkie toczą się jakby po kole i w obiegu? Nie zawsze przecież towarzyszy im to samo powodzenie, lecz zmienia się ich stan i odwracają się losy.
+
+35\. Czy rzymskie świątynie wysłały kiedy w drogę kogoś szczęśliwszego niż Gnejusz Pompejusz? A przecież on, który trzema triumfami opasał krąg ziemi, pobity w bitwie, zbieg wojenny, wygnaniec poza granice własnego państwa, zginął z ręki eunucha z Kanopos.
+
+36\. Czy ziemie całego Wschodu wydały króla znakomitszego niż Cyrus, król Persów? On także, choć pokonał najpotężniejszych władców, którzy mu się przeciwstawiali, a pokonanych zachował przy życiu, zginął, rozbity orężem kobiety<sup>11</sup>. Ten król, który zwyciężonych zaszczycał nawet miejscem obok siebie, stał się pośmiewiskiem na rozkaz kobiety: odcięto mu głowę, zamknięto ją w bukłaku pełnym krwi i kazano mu się nią nasycić. Tak to w biegu tego życia nie odpłaca się równym za równe, lecz czymś zupełnie innym.
+
+37\. A czy znajdziemy kogoś bardziej oddanego ofiarom niż Hamilkar, wódz Kartagińczyków? Przez cały czas bitwy stał między walczącymi szeregami i składał ofiarę, a gdy poznał, że jego strona została pokonana, rzucił się w ten sam ogień, który podsycał, aby choć własnym ciałem ugasić płomienie, które, jak się przekonał, nic mu nie pomogły.
+
+38\. A cóż mam mówić o Julianie? Na swoją zgubę uwierzył odpowiedziom haruspików i sam odebrał sobie możliwość powrotu<sup>12</sup>. Choć więc los jest wspólny, nie ma wspólnego powodu do zarzutu, bo nasze obietnice nikogo nie zwiodły.
+
+39\. Odpowiedziałem tym, którzy mnie zaczepiali, tak jakby mnie nie zaczepiono, bo chodziło mi o odparcie relacji, a nie o wykład zabobonu. Ciebie jednak, cesarzu, niech sama ich relacja uczyni ostrożniejszym. Opowiedziała bowiem o dawniejszych władcach, że wcześniejsi z nich czcili obrzędy ojców, a późniejsi ich nie usunęli, i dodała jeszcze: „Jeśli nie jest przykładem religia dawnych, niech nim będzie pobłażliwość ostatnich”. Tym samym jasno pokazała, co jesteś winien swojej wierze: nie iść za przykładem pogańskiego obrzędu; i co jesteś winien miłości braterskiej: nie naruszać postanowień brata. Jeśli bowiem oni, wyłącznie dla korzyści własnej strony, wychwalali pobłażliwość tych władców, którzy, choć byli chrześcijanami, nie usunęli postanowień pogan, to o ileż bardziej ty powinieneś mieć wzgląd na miłość do brata! Nawet gdybyś czegoś może nie pochwalał, powinieneś przymknąć na to oczy, by nie uchylać postanowień brata; tym bardziej więc trzymaj się teraz tego, co uznajesz za zgodne i ze swoją wiarą, i z więzami braterstwa.
+
+**Przypisy**
+
+<sup>1</sup> **odpowiada na relację Symmacha** – w 384 roku prefekt Rzymu Symmach, poganin, prosił cesarza o przywrócenie ołtarza Zwycięstwa w sali senatu i dochodów pogańskich kapłanów. Ambroży odpowiada punkt po punkcie na jego pismo, zachowane wśród listów Ambrożego.
+
+<sup>2</sup> **o Atyliuszu** – Marek Atyliusz Regulus, wódz z pierwszej wojny punickiej. Według tradycji, wzięty do niewoli, odradził Rzymianom wymianę jeńców i wrócił do Kartaginy na śmierć.
+
+<sup>3</sup> **jeden sam trafił do niewoli** – Walerian, prześladowca chrześcijan, wzięty do niewoli przez Persów w 260 roku. Drugi to jego syn Galien, za którego panowania cesarstwo pustoszyły najazdy.
+
+<sup>4</sup> **z góry wyznaczony czas czystości** – westalki, kapłanki bogini Westy, ślubowały czystość na trzydzieści lat; potem mogły wyjść za mąż.
+
+<sup>5</sup> **niedawne ustawy** – ustawa cesarza Walentyniana I z 370 roku zabraniała duchownym przyjmować spadki i darowizny od wdów i sierot.
+
+<sup>6</sup> **dekuriona** – dekurioni, członkowie rady miejskiej (kurii), odpowiadali własnym majątkiem za podatki i wydatki miasta. Kto chciał zostać duchownym, musiał najpierw zrzec się majątku na rzecz kurii albo zastępcy.
+
+<sup>7</sup> **chaońskie żołędzie** – Chaonia to kraina w Epirze, gdzie w Dodonie czczono dęby Zeusa i z szumu ich liści odczytywano wyrocznie. Opis głodu Ambroży układa ze zwrotów Wergiliusza, głównie z *Georgik*, dobrze znanych wykształconym poganom.
+
+<sup>8</sup> **Kybele obmywa swój wóz w rzece Almon** – Kybele, frygijską Matkę Bogów, sprowadzono do Rzymu w czasie wojny z Hannibalem. Co roku w marcu jej posąg wieziono na wozie nad Almon, dopływ Tybru, i tam obmywano.
+
+<sup>9</sup> **Persowie czczą jako Mitrę** – Mitra był bogiem, nie boginią; za boginię podobną do Afrodyty uważał go już Herodot. „Niebiańska” (*Caelestis*) to rzymskie imię głównej bogini Kartaginy.
+
+<sup>10</sup> **tak bardzo wierny władca został opuszczony** – mowa o cesarzu Gracjanie, starszym bracie Walentyniana. To on kazał usunąć ołtarz Zwycięstwa, a w 383 roku, opuszczony przez wojsko, zginął w czasie buntu Maksyma.
+
+<sup>11</sup> **rozbity orężem kobiety** – według Herodota Cyrus zginął w wojnie z Massagetami, a ich królowa Tomyris kazała włożyć jego głowę do bukłaka z krwią, by nasycił się nią ten, kto był jej tak spragniony.
+
+<sup>12</sup> **sam odebrał sobie możliwość powrotu** – w 363 roku, podczas wyprawy na Persów, cesarz Julian, który porzucił chrześcijaństwo i przywracał kult bogów, kazał spalić własne okręty na Tygrysie. Wkrótce potem poległ w odwrocie.
+
+## List 19
+
+*Na prośbę Wigiliusza, niedawno wybranego na biskupa, daje mu wzór nauczania. Upomina go, aby nie pozwalał wiernym zawierać małżeństw z niewiernymi, odstraszał lud od oszustw i lichwy i zachęcał go do gościnności. Aby zaś skuteczniej przestrzec przed wspomnianymi małżeństwami chrześcijan z poganami, opowiada i objaśnia całą historię Samsona.*
+
+*Ambroży Wigiliuszowi*<sup>1</sup>
+
+1\. Poprosiłeś mnie o główne wskazania dla twojego nauczania, ponieważ niedawno zostałeś powołany na urząd biskupi. A skoro zbudowałeś, jak należało, samego siebie, bo uznano cię za godnego tak wielkiego urzędu, trzeba, jak sądzę, wskazać ci, jak masz budować także innych.
+
+2\. Przede wszystkim pamiętaj, że powierzono ci Kościół Pana. Dlatego zawsze trzeba się strzec, by nie wkradło się do niego jakieś zgorszenie i by jego ciało przez domieszkę pogan nie stało się jakby wspólną własnością wszystkich. Dlatego Pismo mówi do ciebie: „Nie bierz żony spośród córek Kananejczyków, ale idź do Mezopotamii, do domu Betuela” – to znaczy do domu mądrości – „i stamtąd weź sobie małżonkę” (por. Rdz 28, 1–2). Mezopotamia zaś to kraina na Wschodzie, którą opływają dwie największe w tamtych stronach rzeki, Eufrat i Tygrys. Mają one źródła w Armenii, a każda inną drogą wpada do Morza Czerwonego<sup>2</sup>. Dlatego nazwa Mezopotamii oznacza figurę Kościoła, który potężnymi strumieniami roztropności i sprawiedliwości użyźnia umysły wiernych, wlewa w nie łaskę świętego chrztu, zapowiedzianego wcześniej w Morzu Czerwonym (por. 1 Kor 10, 1–2), i obmywa winę. Ucz więc lud, aby małżonków szukał nie wśród obcych, lecz w domach chrześcijańskich.
+
+3\. Niech nikt nie pozbawia najemnika należnej zapłaty (por. Kpł 19, 13), bo i my jesteśmy najemnikami naszego Boga i od Niego oczekujemy zapłaty za nasz trud. Ty, kupcze, kimkolwiek jesteś, odmawiasz swojemu najemnikowi zapłaty w pieniądzu, a więc rzeczy marnej i przemijającej; tobie zaś odmówiona zostanie zapłata obietnic niebieskich. „Nie pozbawisz” więc, jak mówi Prawo, „najemnika jego zapłaty” (por. Pwt 24, 14–15).
+
+4\. Nie będziesz dawał swoich pieniędzy na lichwę (por. Wj 22, 24), bo napisano, że ten, „kto nie dał swoich pieniędzy na lichwę”, zamieszka w przybytku Boga (por. Ps 15, 1. 5); kto zaś goni za zyskiem z odsetek, ten upada. Niech więc chrześcijanin, jeśli ma pieniądze, daje je tak, jakby nie miał ich odzyskać (por. Łk 6, 35), a w każdym razie tak, by odzyskać tylko kapitał, który dał. Ma z niego niemałe odsetki: wdzięczność. Inaczej jest to oszukiwanie, a nie pomoc. Cóż bowiem okrutniejszego, niż dać swoje pieniądze temu, kto ich nie ma, a potem żądać podwójnej sumy? Kto nie miał z czego zapłacić pojedynczej, jakże zapłaci podwójną?
+
+5\. Niech nam będzie przykładem Tobiasz, który nie upominał się o pieniądze, jakie dał, aż do ostatnich chwil życia, a i wtedy uczynił to raczej po to, by nie skrzywdzić dziedzica, niż po to, by ściągnąć i odzyskać złożoną sumę (por. Tb 4, 1–2. 20). Lichwa często doprowadzała ludy do upadku i stawała się przyczyną powszechnej zguby. Dlatego my, biskupi, starajmy się szczególnie wykorzeniać te wady, które, jak widać, szerzą się wśród bardzo wielu.
+
+6\. Ucz, że gospodarz powinien być gościnny raczej z własnej woli niż z przymusu, aby udzielając gościny, nie zdradził się z niegościnnym usposobieniem i aby w samym przyjęciu gościa zniewaga nie zepsuła życzliwości. Niech ją raczej pielęgnuje, oddając przysługi i usługując po ludzku. Nie wymaga się bowiem od ciebie bogatych darów, lecz chętnych przysług, pełnych pokoju i zgodnej harmonii. Lepsze są przecież jarzyny z przyjaźnią i życzliwością niż uczta strojna w wyszukane potrawy, jeśli brak w niej serdeczności (por. Prz 15, 17). Czytamy, że ludy ginęły w straszliwej zagładzie z powodu pogwałcenia praw gościnności (por. Sdz 19–20). Także z powodu żądzy wszczynano okrutne wojny (por. Rdz 34, 1–29).
+
+7\. Ale chyba nie ma nic groźniejszego niż związek z kobietą obcą, w którym łączą się podniety żądzy i niezgody z hańbą świętokradztwa. Skoro bowiem samo małżeństwo powinno być uświęcone kapłańską zasłoną<sup>3</sup> i błogosławieństwem, to jak można nazwać małżeństwem związek, w którym nie ma zgody w wierze? Skoro modlitwa powinna być wspólna, to jak między ludźmi różnej pobożności może istnieć wspólna miłość małżeńska? Często wielu, zniewolonych miłością do kobiet, zdradziło swoją wiarę, jak lud ojców w Baal-Peor. Dlatego Pinchas chwycił miecz, zabił Hebrajczyka i Madianitkę i uśmierzył gniew Boży, aby nie wyginął cały lud (por. Lb 25, 1–11).
+
+8\. Po cóż mówić o wielu przykładach? Spośród wielu przytoczę jeden i niech jego wspomnienie pokaże, jak zgubne jest wiązać się z kobietą obcą. Kto był mocniejszy i od kołyski lepiej strzeżony przez Ducha Bożego niż nazirejczyk<sup>4</sup> Samson? A jednak i on został zdradzony, i on przez kobietę nie zdołał zachować swojej łaski (por. Sdz 16, 4–21). Dzieje jego narodzin i całego życia opowiemy po kolei, na sposób historyków, zgodnie z treścią świętej księgi. Przedstawia się ona następująco, a oddajemy nie kolejność słów, lecz sens.
+
+9\. Przez wiele lat Filistyni trzymali lud hebrajski w poddaństwie i zależności, utracił on bowiem przywilej wiary, dzięki któremu ojcowie odnosili zwycięstwa. Nie przepadły jednak całkiem u ich Stwórcy znamię wybrania i dział dziedzictwa (por. Pwt 32, 9). Że jednak powodzenie często czyniło ich zuchwałymi i wyniosłymi, wydawał ich zazwyczaj w ręce wrogów, aby zwyczajem ludzkiej natury szukali w niebie lekarstwa na swoje nieszczęścia. Wtedy bowiem jesteśmy poddani Bogu, gdy przygniatają nas jakieś przeciwności; powodzenie wbija umysł w pychę. Doświadczenie potwierdziło to nieraz, najbardziej zaś w owej odmianie losu, w której powodzenie znów przeszło od Filistynów do Hebrajczyków.
+
+10\. Długotrwała krzywda poddaństwa tak przygnębiła serca Hebrajczyków, że nikt nie śmiał z męską odwagą porwać się ku wolności. Wtedy narodził się im Samson, przeznaczony do tego Bożą wyrocznią, wielki mąż, którego nie można zaliczyć do wielu, bo był najznakomitszy wśród nielicznych, a siłą ciała, co nie ulega żadnej wątpliwości, z łatwością przewyższał wszystkich. Od początku trzeba nam patrzeć na niego z ogromnym podziwem, i to nie dlatego, że już od dzieciństwa powstrzymywał się od wina i dał wspaniałe dowody umiarkowania i trzeźwości, ani dlatego, że jako nazirejczyk długo strzegł świętego zobowiązania, nie strzygąc głowy, lecz dlatego, że od młodości, wieku u innych dość miękkiego, a u niego niezwykłego, dokonywał zdumiewających czynów doskonałego męstwa, ponad ludzką miarę. Nimi wkrótce potwierdził prawdziwość Bożej wyroczni: nie bez powodu poprzedziła go tak wielka łaska, że zstąpił anioł, aby wbrew nadziei rodziców zapowiedzieć im narodziny tego, który miał być dla swoich przywódcą i obroną. Od dawna bowiem dręczyło ich ciężkie panowanie Filistynów.
+
+11\. Jego ojciec, z pokolenia Dana, był człowiekiem bojącym się Boga, niepospolitego rodu, górującym nad innymi. Matka miała łono niepłodne, lecz w cnoty ducha nie była nieurodzajna. Zasłużyła na to, by w gościnę swojego umysłu przyjąć widzenie anioła, zachowała nakaz i wypełniła wyrocznię. Nie chciała jednak znać bez męża nawet tajemnicy Bożej: oznajmiła mu, że widziała męża Bożego o wspaniałej postaci, który przyniósł jej zapowiedź przyszłego potomstwa, i że ufna w tę obietnicę dzieli z małżonkiem wiarę w niebieskie przyrzeczenia. Gdy on się o tym dowiedział, pobożnie modlił się do Boga, aby i jemu udzielono łaski tego widzenia, i mówił: „Panie, niech Twój anioł przyjdzie do mnie” (por. Sdz 13, 2–8).
+
+12\. Dlatego sądzę, że nie kierowała nim zazdrość o żonę, kobietę niezwykłej urody, i że niczego nie podejrzewał, jak ktoś uważał<sup>5</sup>. Pobudziła go raczej gorliwość o Bożą łaskę i chciał mieć udział w darze świętego widzenia. Gdyby bowiem jego ducha wypaczały wady, nie znalazłby u Pana łaski tak wielkiej, że anioł powrócił do jego domu. Anioł udzielił pouczeń, jakich wymagała wyrocznia, po czym nagle uniósł się w postaci gwałtownego płomienia i odszedł. Męża to przeraziło, lecz żona wyłożyła to zbawienniej, obróciła lęk w radość i uwolniła go od niepokoju: oglądać Boga to przecież znak pomyślności, a nie nieszczęścia (por. Sdz 13, 9–23).
+
+13\. Samson, wyróżniony takimi znakami z nieba, gdy tylko dorósł, zaczął myśleć o małżeństwie. Może brzydził się w duchu niestałymi i śliskimi miłostkami, do których przywykli młodzi, a może szukał już sposobności, by zdjąć z karku swojego ludu potęgę Filistynów i ich twarde panowanie. Idąc więc do Timny (tak nazywa się miasto położone w tamtych stronach, zamieszkane wówczas przez Filistynów), zobaczył dziewczynę o miłej postaci i pięknej twarzy i poprosił rodziców, w których towarzystwie szedł, aby wystarali się dla niego o jej rękę. Oni jednak nie wiedzieli, do czego zmierzał jego zamiar: gdyby Filistyni odmówili, miał wystąpić przeciw nim z większą zaciętością, a gdyby się zgodzili, miał ich odwieść od chęci krzywdzenia poddanych. Z takiego związku wyrosłyby bowiem równość i życzliwość, należna z prawa wspólnoty, a gdyby doszło do jakiejś urazy, żądza odwetu poszłaby dalej. Rodzice uważali więc, że trzeba unikać tej dziewczyny jako obcej. Na próżno próbowali zmienić postanowienie syna, powołując się na nakazy Prawa, w końcu więc dobrowolnie przystali na jego wolę (por. Sdz 14, 1–4).
+
+14\. Prośbę przyjęto. Gdy Samson szedł znów odwiedzić przyrzeczoną sobie dziewczynę, skręcił i zboczył nieco z drogi. Natychmiast wypadł na niego z lasu dziki lew, tym sroższy, że żył na swobodzie. Samson nie miał przy sobie towarzysza ani broni w ręku; ustąpić było mu wstyd, a świadomość własnego męstwa<sup>6</sup> dodawała ufności. Gdy lew rzucił się na niego, chwycił go w objęcia i zabił, a zduszonego w uścisku ramion rzucił obok drogi na leśne zarośla i tam zostawił. Miejsce było bujne, porosłe trawą dobrą na paszę i obsadzone winnicami. Uznał, że łup zdarty z dzikiej bestii nie będzie miał żadnej wagi dla ukochanej narzeczonej, bo takim chwilom uroku dodają nie straszne łupy, lecz łagodne radości i świąteczna zieleń. Gdy później wracał tą samą drogą, natrafił we wnętrzu lwa na plaster miodu i zabrał go w darze dla rodziców i dziewczyny, bo takie podarunki są stosowne dla narzeczonej. Sam skosztował miodu i dał im plaster do zjedzenia, ale przemilczał, skąd pochodzi (por. Sdz 14, 5–9).
+
+15\. Pewnego dnia odbywała się uczta weselna. Młodzież, rozbawiona przy stole, zachęcała się nawzajem w rozmowie do zabawy, a gdy jeden docinał drugiemu coraz słonszym żartem, jak to bywa w takich razach, rozpalały się wesołe zawody. Wtedy Samson zadał młodym współbiesiadnikom taką zagadkę: „Z jedzącego wyszedł pokarm, a z mocnego wyszła słodycz”. Tym, którzy ją rozwiążą, obiecał nagrodę, jakby zapłatę za mądrość: trzydzieści lnianych koszul i tyle samo szat, według liczby biesiadujących mężczyzn; gdyby zaś nie znali odpowiedzi, mieli zapłacić karę (por. Sdz 14, 10–14).
+
+16\. Oni nie umieli rozwikłać tego, co zawiłe, ani rozstrzygnąć tego, co dwuznaczne. To grożąc jego żonie, to zamęczając ją prośbami, skłonili ją więc, by zażądała od męża rozwiązania zagadki jako dowodu małżeńskiej życzliwości w zamian za miłość. Ona zaś, czy to przestraszona, czy też z kobiecej uległości, zaczęła niby w czułej skardze udawać ból, że mąż jej nienawidzi, skoro ona, towarzyszka całego życia i powiernica, nie poznała sekretu męża i traktowana jest jak wszyscy inni, bo własny mąż nie powierza jej tajemnicy. „Znienawidziłeś mnie” – mówiła – „i nie kochałeś, skoro aż dotąd to przede mną ukrywałeś” (por. Sdz 14, 15–16).
+
+17\. Te i inne podobne słowa sprawiły, że duch niezwyciężony wobec wszystkiego innego zmiękł od kobiecych pochlebstw. Samson wyjawił ukochanej rozwiązanie zagadki, a ona swoim rodakom. Dopiero siódmego dnia, który wyznaczono na rozwiązanie zagadki, przed zachodem słońca podali oni odpowiedź, której się dowiedzieli, w takich słowach: „Co mocniejsze od lwa? Co słodsze od miodu?” A on odpowiedział: „I nic nie jest bardziej wiarołomne od kobiety. Gdybyście bowiem nie ujarzmili mojej jałówki, nigdy nie zrozumielibyście mojej zagadki”. I zaraz zszedł do Aszkelonu, zabił trzydziestu mężczyzn, zdarł z nich szaty i dał je jako obiecaną nagrodę tym, którzy rozwiązali zagadkę (por. Sdz 14, 17–19).
+
+18\. Zerwał jednak małżeństwo z dziewczyną, na której wiarołomstwie się poznał, i wrócił do rodzinnego domu. Ona zaś, wzburzona, bo ze słusznym lękiem drżała, że gniew skrzywdzonego i dzikość tak silnego męża przyniosą jej zgubę, zgodziła się wyjść za innego. Był nim ten, którego Samson, żeniąc się z nią, wziął sobie na drużbę jako wiernego, jak sądził, towarzysza. Ale nawet zasłaniając się tym małżeństwem, nie odwróciła niebezpieczeństwa, które ściągnęła swoją winą. Rzecz bowiem wyszła na jaw, a gdy Samson chciał wrócić do żony, nie dopuszczono go do niej: jej ojciec oświadczył, że wydał ją za innego, ale jeśli Samson chce, może poślubić jej siostrę. Dotknięty do żywego tą krzywdą i oburzony zniewagą wyrządzoną jego domowi, postanowił zemścić się na całym narodzie. Schwytał trzysta lisów, a było to w pełni lata, kiedy zboża na polach już dojrzały, powiązał je parami, ogon do ogona, między ogony wetknął płonącą pochodnię i umocował ją węzłem nie do rozwiązania. Potem, mszcząc się za krzywdę, wypuścił je na snopy zboża, które skosili Filistyni. Lisy, przerażone ogniem, gdziekolwiek w popłochu się miotały, roznosiły pożar i paliły im kłosy. Poruszeni tą stratą, bo przepadły im wszystkie plony tej ziemi, donieśli o tym swoim książętom. Ci zaś wysłali do Timny ludzi, którzy spalili kobietę, co złamała wiarę, zmieniając męża, a z nią cały jej dom i rodziców. Oświadczyli, że to ona stała się przyczyną ich spustoszenia i krzywdy i że nie należało ranić człowieka, który mógł się zemścić klęską całego narodu (por. Sdz 14, 19 – 15, 6).
+
+19\. Samson jednak nie darował Filistynom winy i nie poprzestał na takiej zemście, lecz zadał im ogromną klęskę i bardzo wielu z nich zginęło od miecza. Sam zaś odszedł do Etam, nad potok na pustyni. Była tam skała, twierdza pokolenia Judy. Filistyni nie śmieli go zaczepić ani zdobywać stromych i niedostępnych zboczy twierdzy, wypowiedzieli więc wojnę pokoleniu Judy i zaczęli na nie napierać. Widzieli jednak, że odpowiedź, którą otrzymują, jest słuszna: nie wydawało się bynajmniej rzeczą prawą, sprawiedliwą ani pożyteczną dla ogółu, żeby mieli ginąć ich poddani i daninnicy, i to za cudzy czyn. Naradzili się więc i zażądali, żeby wydano im sprawcę tak wielkiej zbrodni; wtedy to, co popełnił, nie ściągnie na tamtych kary (por. Sdz 15, 7–10).
+
+20\. Gdy postawiono im taki warunek, mężowie z pokolenia Judy zebrali trzy tysiące swoich i poszli do niego na górę. Zaczęli od tego, że są poddanymi Filistynów i muszą być im posłuszni nie z własnej woli, lecz ze strachu przed niebezpieczeństwem; w ten sposób odium swojego czynu przerzucali na tych, którzy mieli prawo ich przymuszać. A on na to: „Cóż to za sprawiedliwość, plemię Abrahama, że zemsta za żonę, najpierw podstępnie zwiedzioną, a potem mi zabraną, ma mnie przyprawić o zgubę i że nie wolno było bezpiecznie pomścić krzywdy własnego domu? Czy aż tak nagięliście serca do haniebnej, niewolniczej uległości, że stajecie się wykonawcami cudzej zuchwałości i zwracacie ręce przeciw samym sobie? Jeśli mam zginąć za to, że mój ból był bólem wolnego człowieka, wolę zginąć z rąk Filistynów. Targnięto się na mój dom, zbałamucono mi żonę. Jeśli nie wolno mi było żyć bez ich podstępu, niech mi przynajmniej będzie wolno umrzeć bez zbrodni moich rodaków. Odpłaciłem za doznaną krzywdę, nie ja ją zacząłem. Sami osądźcie, czy odpłata była godziwa. Oni skarżą się na stratę plonów, ja na utratę żony: porównajcie snopy zboża z towarzyszką łoża. Mój ból uznali za słuszny oni sami, skoro pomścili moje krzywdy. Zobaczcie, do jakiej posługi uważają was za godnych. Chcą, żebyście to wy zadali śmierć człowiekowi, o którym sami osądzili, że należy mu się zemsta na krzywdzicielach, i któremu sami w tej zemście usłużyli. Lecz jeśli wasze karki są aż tak uległe pysznym, wydajcie mnie w ręce wrogów, a sami nie zabijajcie. Nie wzbraniam się przed śmiercią, lecz nie chcę, żebyście się nią skalali. Jeśli zaś ze strachu ustępujecie zuchwalcom, zwiążcie mi ręce. Choć bezbronne, znajdą sobie broń, gdy węzły puszczą. Tamci z pewnością uznali, że postawiony warunek będzie spełniony, jeśli oddacie mnie w ich moc żywego” (por. Sdz 15, 11–12).
+
+21\. Usłyszawszy to, choć przyszło ich na górę trzy tysiące, złożyli mu przysięgę, że nie targną się na jego życie. Niech tylko pozwoli się związać, żeby mogli go wydać i uwolnić się od zarzutu zbrodni, o którą ich obwiniano (por. Sdz 15, 12–13).
+
+22\. Otrzymawszy to zapewnienie, wyszedł z jaskini i opuścił skalną twierdzę, związany nowymi powrozami. Kiedy zobaczył, że zbliżają się silni mężowie filistyńscy, wezwani, by go przejąć, zawrzał w duchu i zerwał wszystkie więzy. Chwycił leżącą szczękę osła, zabił nią tysiąc mężów, a innych zmusił do ucieczki. Był to wspaniały pokaz męstwa: przed jednym bezbronnym człowiekiem ustępowały zastępy zbrojnych. Ci, którzy ośmielili się zetrzeć z nim wręcz, padli łatwo i bez trudu; innych od zguby wybawiła ucieczka. Dlatego miejsce to do dziś nosi nazwę Agon<sup>7</sup>, bo tam Samson dzięki niezwykłemu męstwu stoczył zwycięsko chwalebną walkę (por. Sdz 15, 13–15).
+
+23\. Obyż był w zwycięstwie tak umiarkowany, jak był dzielny wobec wroga! Stało się jednak to, co zdarza się łatwo: duch, którego powodzenie wbiło w pychę, zamiast przypisać wynik walki Bożej przychylności i opiece, przypisał go sobie. Powiedział: „Szczęką oślicy zgładziłem tysiąc mężów” (Sdz 15, 16). Nie wzniósł Bogu ołtarza, nie złożył żertwy, lecz zaniedbał ofiarę, a chwałę przywłaszczył sobie i, żeby swój triumf uwiecznić nazwą, nazwał to miejsce „Zabijanie szczęką”<sup>8</sup> (por. Sdz 15, 17).
+
+24\. A wkrótce zaczęło go palić gwałtowne pragnienie; nie było nic do picia, a on nie mógł już tego znieść ani wytrzymać. Zrozumiał wtedy, że dla ludzkich sił nie ma rzeczy tak łatwej, by bez Bożej pomocy nie stała się trudna. Zawołał więc i błagał, żeby Bóg wszechmogący nie poczytał mu za obrazę tego, że nierozważnie, w nieostrożnym słowie, przypisał coś sobie. Co więcej, tamto zwycięstwo przyznał teraz Bogu, mówiąc: „Ty dałeś ręką swojego sługi to wielkie ocalenie, a teraz przyjdź z pomocą, bo oto umieram z pragnienia i to pragnienie wydaje mnie w moc tych, nad którymi dałeś mi tak wielki triumf” (por. Sdz 15, 18). Wtedy miłosierdzie Boże otworzyło szczelinę w szczęce, którą odrzucił, i wytrysnęło z niej źródło. Samson napił się i odzyskał siły, i nazwał to miejsce „Wzywanie źródła”<sup>9</sup> (por. Sdz 15, 19), bo chełpliwość po zwycięstwie naprawił modlitwą i wzywaniem Boga. Tak w krótkim czasie zapadły dwa różne wyroki: zuchwałość szybko ściągnęła na siebie gniew, a pokora bez żadnej przeszkody zyskała pojednanie.
+
+25\. Kiedy po całym szeregu walk zakończył wojnę z Filistynami, stroniąc od gnuśności swoich, a gardząc siłą wrogów, udał się do Gazy. Miasto to leżało w ziemi Filistynów, a on mieszkał tam w gospodzie. Gdy mieszkańcy Gazy się o tym dowiedzieli, bynajmniej nie puścili tego mimo uszu, lecz pośpiesznie otoczyli jego gospodę i obsadzili wszystkie wejścia do domu, żeby nie zdołał uciec w nocy. Samson poznał, co się szykuje, i o północy uprzedził przygotowaną zasadzkę. Objął rękami kolumny domu, wziął na potężny kark wszystkie belki i cały ciężar dachu i zaniósł je na szczyt bardzo wysokiej góry, która wznosiła się nad miastem Hebron, zamieszkanym przez lud hebrajski (por. Sdz 16, 1–3).
+
+26\. Lecz gdy, wędrując swobodnie i bez celu, przekraczał nie tylko granice ojczystej ziemi, ale i granice obyczajów, wyznaczone przez to, czego przestrzegali przodkowie, napotkał zgubę, która wkrótce miała przynieść mu klęskę. Doświadczył już, jak mało wierne było pierwsze małżeństwo z cudzoziemką, i choćby potem powinien był się strzec; a jednak znowu nie uniknął związku, tym razem z nierządnicą Dalilą. Kochał ją bez pamięci i tym samym dał podstępnym wrogom sposobność, by go wystawić na próbę. Filistyni przyszli bowiem do niej i obiecali, że każdy z nich da jej tysiąc sto denarów, jeśli zdradzi im, na czym opiera się jego ufność we własną siłę: znając tę tajemnicę, będą mogli go podejść i schwytać (por. Sdz 16, 4–5).
+
+27\. Ona zaś, skoro raz sprzedała się za pieniądze, zręcznie i przebiegle, wśród kielichów i miłosnych pokus, jakby podziwiając jego nadzwyczajną moc, zaczęła go wypytywać, skąd się bierze to, że tak bardzo przewyższa siłą innych. Zarazem, jakby pełna lęku i troski, prosiła, żeby powierzył swojej ukochanej, jakie więzy mogłyby go skrępować i wydać w cudzą moc. On jednak, jeszcze trzeźwy i mężny duchem wobec pochlebstw nierządnicy, odpowiedział podstępem na podstęp. Rzekł, że gdyby go związano latoroślami winnymi, jeszcze zielonymi, nie wyschniętymi, stałby się tak słaby na ciele jak inni. Filistyni dowiedzieli się o tym od Dalili i oplątali śpiącego pętami z winorośli. Zbudzony jakby znienacka, okazał się jednak godny swojej znanej i zwykłej dzielności: zerwał więzy, a jego uwolniona siła stawiła opór i odparła nawet tak wielu (por. Sdz 16, 6–9).
+
+28\. Dalila niewiele więc osiągnęła. Znowu jednak, jakby ją wyśmiano, skarżyła się, wracała do swoich sztuczek i nie przestawała żądać dowodu miłości. Samson, wciąż jeszcze mocny w swoim postanowieniu, śmiał się z podstępu i powiedział jej, że wpadnie w moc wrogów, jeśli zwiążą go siedmioma powrozami, które nie były jeszcze używane. Ale i to okazało się daremne. Za trzecim razem wydobył już jakby coś z samej tajemnicy i był bliższy upadku: powiedział, że siła go opuści, jeśli rozplecie się siedem splotów jego włosów i wplecie je jakby na długość łokcia. I tym także zadrwił z tych, którzy knuli zasadzkę (por. Sdz 16, 10–14).
+
+29\. W końcu bezwstydna kobieta zaczęła opłakiwać to, że tyle razy z niej zadrwił. Bolała, że uznał ją za niegodną powierzenia jej tajemnicy ukochanego, a to, o co pyta, by móc mu pomóc, bierze za zamiar zdrady. Łzami wymusiła na nim zaufanie. A że mężowi o sile dotąd niezwyciężonej pisane było popaść w nieszczęście, zraniony w sercu wyjawił jej sekret: osłania go moc Boga, jest poświęcony Panu i zgodnie z Jego nakazem zapuszcza włosy; gdyby je ostrzyżono, przestałby być nazirejczykiem i utraciłby swoją siłę. Filistyni, poznawszy przez kobietę słabość tego męża, przynieśli zapłatę za zbrodnię, żeby ona, związana ceną, dokonała podstępu (por. Sdz 16, 15–18).
+
+30\. A ona, gdy zmęczyły go miłosne pieszczoty nierządnicy, uśpiła go, wezwała golarza i brzytwą obcięła mu siedem splotów włosów z głowy. Natychmiast, wskutek złamania zakazu, opuściły go siły. Zbudzony ze snu powiedział: „Zrobię, jak zwykle, i strząsnę z siebie przeciwników” (por. Sdz 16, 20). Nie odnalazł jednak w sobie ani dawnego zapału, ani mocy; nie było już siły, nie pozostała łaska. Pomyślał więc, jak nierozważnie zawierzył kobietom, i uznał, że skazany na słabość na próżno próbowałby jeszcze czegokolwiek. Wydał oczy na oślepienie, ręce na więzy i zakuty w kajdany wszedł do więzienia, którego przez tyle lat nie zaznał (por. Sdz 16, 19–21).
+
+31\. Z upływem czasu włosy zaczęły mu odrastać. I oto podczas tłumnej uczty wyprowadzono Samsona z więzienia przed zgromadzenie Filistynów i postawiono na oczach ludu. Było tam około trzech tysięcy mężczyzn i kobiet. Obrzucali go ciężkimi obelgami i otaczali szyderstwem, a dla męża świadomego swojej wrodzonej dzielności było to trudniejsze do zniesienia niż sama niewola. Żyć i umierać to bowiem rzecz natury, a być pośmiewiskiem uchodzi za hańbę. Pragnął więc albo pocieszyć się po takiej zniewadze zemstą, albo śmiercią uchronić się przed dalszymi. Udał, że z powodu słabości ciała i kajdan na nogach nie może się utrzymać, i poprosił chłopca, który go prowadził, żeby podprowadził go do najbliższych kolumn, na których wspierał się cały dom. Gdy się przy nich znalazł, objął obiema rękami podpory całej budowli. Filistyni zajęci byli wtedy uroczystą ofiarą, którą składali swojemu bogu Dagonowi<sup>10</sup>. Sądzili, że to on wydał im w ręce przeciwnika, a podstęp wiarołomnej kobiety zaliczali do dobrodziejstw nieba. Wtedy Samson zawołał do Pana: „Panie, jeszcze ten jeden raz wspomnij na swojego sługę, abym za dwoje moich oczu mógł się zemścić na poganach. Niech nie oddają chwały swoim bogom, że to z ich pomocą dostali mnie w swoją moc. Życia swojego nie cenię wyżej. Niech umrę razem z Filistynami, żeby poznali, że moja słabość była dla nich nie mniej zgubna niż moja siła” (por. Sdz 16, 22–30).
+
+32\. Wstrząsnął więc kolumnami z wielką mocą, wyrwał je i skruszył. Za nimi runął dach i przygniótł jego samego, a wszystkich, którzy patrzyli z góry, strącił w dół. Zginęło tam mnóstwo mężczyzn i kobiet razem, a poległy zyskał triumf większy od wszystkich dawnych zwycięstw, bo jego koniec nie był ani niegodny, ani niesławny. Choć bowiem dotąd i zawsze był nietykalny i w tym życiu nie miał równego sobie wśród mężów doświadczonych w wojnie, to jednak w śmierci zwyciężył samego siebie i okazał ducha nie do pokonania: wzgardził kresem życia, którego wszyscy się lękają, i miał go jakby za nic (por. Sdz 16, 29–30).
+
+33\. Jego męstwu trzeba więc przypisać to, że ostatni dzień życia zaliczył do swoich zwycięstw i znalazł koniec nie jeńca, lecz triumfatora. To zaś, że podeszła go kobieta, należy przypisać raczej naturze niż jemu samemu, bo ludzka kondycja jest słabsza od winy: ugina się pod powabami występków i im ustępuje. Skoro zatem Pismo świadczy, że więcej ludzi zabił w chwili śmierci, niż gdy cieszył się światłem tego życia, to widać, że wzięto go do niewoli raczej na zgubę przeciwników niż po to, by sam został poniżony czy umniejszony. Nie okazał się bowiem słabszy niż dawniej ten, czyj grób był wspanialszy niż potęga. Przygniotły go przecież i pogrzebały nie pociski, lecz trupy wrogów; okrył go własny triumf. Potomnym pozostawił świetny przykład, bo swój lud, który zastał w niewoli, przez dwadzieścia lat prowadził w wolności jako sędzia, a pochowany w ojczystej ziemi, zostawił go dziedzicem wolności (por. Sdz 16, 30–31).
+
+34\. Ten przykład jasno więc pokazuje, że trzeba unikać związków z cudzoziemkami, aby zamiast małżeńskiej miłości nie przyszła podstępna zdrada. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Wigiliuszowi** – Wigiliusz był biskupem Trydentu; list powstał niedługo po objęciu przez niego urzędu.
+
+<sup>2</sup> **do Morza Czerwonego** – starożytni nazywali tak także wody wokół Półwyspu Arabskiego razem z Zatoką Perską, do której uchodzą Eufrat i Tygrys. Dzięki tej nazwie autor łączy Mezopotamię z przejściem Izraela przez morze, figurą chrztu.
+
+<sup>3</sup> **kapłańską zasłoną** – przy zawieraniu małżeństwa duchowny okrywał nowożeńców zasłoną (*velamen*) i udzielał im błogosławieństwa.
+
+<sup>4</sup> **nazirejczyk** – człowiek poświęcony Bogu szczególnym ślubem: nie pił wina i nie strzygł włosów (Lb 6, 1–21).
+
+<sup>5</sup> **jak ktoś uważał** – o zazdrości ojca Samsona pisze żydowski historyk Józef Flawiusz (I wiek) w *Dawnych dziejach Izraela*.
+
+<sup>6</sup> **świadomość własnego męstwa** – słowa *conscia virtus* pochodzą z *Eneidy* Wergiliusza (V, 455), z opisu walki na pięści, w której wstyd i poczucie własnej siły dodają pięściarzowi zapału.
+
+<sup>7</sup> **Agon** – greckie słowo oznaczające walkę lub zawody.
+
+<sup>8</sup> **„Zabijanie szczęką”** – Ambroży podaje znaczenie nazwy miejsca, a nie jej hebrajskie brzmienie; w Biblii Tysiąclecia jest to Ramat-Lechi.
+
+<sup>9</sup> **„Wzywanie źródła”** – także tu nazwa jest przetłumaczona; po hebrajsku brzmi En-Hakkore, „Źródło wzywającego”.
+
+<sup>10</sup> **Dagonowi** – Dagon był bogiem czczonym przez Filistynów; Biblia wspomina też o jego świątyni w Aszdodzie (1 Sm 5, 1–5).
+
+## List 20
+
+*Opowiada siostrze, co przez kilka dni działo się w Mediolanie z powodu bazyliki, której żądali arianie*<sup>1</sup>*: jak wzywali go do jej wydania urzędnicy Walentyniana, a lud się sprzeciwił; jak potem, gdy wysłano woźnych, by zajęli bazylikę, lud porwał arianina Kastulusa i jak z tego powodu, choć Ambroży sam zadbał o jego uwolnienie, posypały się wyroki; jak wreszcie, ponownie wezwany w imieniu cesarza, święty biskup odpowiedział z wielką stałością. Dodaje, że nazajutrz, gdy zajęto bazylikę, żołnierze zapowiedzieli przejście na stronę katolików, a lud nie stracił nic ze swego męstwa; że do tych wydarzeń odniósł próby Hioba, zwłaszcza tę, która przyszła na niego przez kobietę; że tymczasem bazylikę uwolniono, lecz notariusz przyniósł mu surowe słowa, które wcale go nie poruszyły. Na koniec podaje, jak zastosował do obecnych wydarzeń proroctwo Jonasza, jak lud cieszył się z uwolnienia bazyliki i z darowania kupcom grzywny, co Walentynian powiedział komesom i co on sam odpowiedział na groźby Kalligona.*
+
+1\. Ponieważ prawie we wszystkich listach z troską pytasz o Kościół, posłuchaj, co się dzieje. Nazajutrz po tym, jak otrzymałem twój list, w którym pisałaś, że dręczą cię sny, ruszyła na nas lawina ciężkich niepokojów. Nie żądano już bazyliki Porcjańskiej, to znaczy tej za murami, lecz bazyliki Nowej, to znaczy tej w obrębie murów, która jest większa.
+
+2\. Najpierw przyszli do mnie najwyżsi dowódcy, komesi konsystorza, żądając, abym wydał bazylikę i dopilnował, by lud nie wszczynał rozruchów. Odpowiedziałem, jak przystało na mój urząd, że biskup nie może wydać świątyni Bożej.
+
+3\. Następnego dnia w kościele lud przyjął to okrzykami. Przyszedł tam nawet prefekt i zaczął nas namawiać, żebyśmy ustąpili przynajmniej z bazyliki Porcjańskiej. Lud głośno się sprzeciwił. Prefekt odszedł więc, mówiąc, że powiadomi cesarza.
+
+4\. Następnego dnia, a była to niedziela, po czytaniach i kazaniu, gdy odesłano katechumenów, przekazywałem symbol wiary<sup>2</sup> kilku kandydatom do chrztu w baptysterium bazyliki. Tam doniesiono mi, że część ludu idzie do bazyliki Porcjańskiej, bo dowiedziano się, że z pałacu wysłano tam woźnych i że zawieszają oni zasłony<sup>3</sup>. Ja jednak pozostałem przy swojej posłudze i zacząłem odprawiać mszę<sup>4</sup>.
+
+5\. Podczas składania ofiary dowiedziałem się, że lud porwał niejakiego Kastulusa, którego arianie nazywali prezbiterem. Przechodnie natknęli się na niego na ulicy. Zacząłem gorzko płakać i w czasie samej ofiary prosić Boga, aby przyszedł z pomocą, by w sprawie Kościoła nie polała się niczyja krew, a jeśli już, to by przelano moją, nie tylko za ocalenie ludu, lecz także za samych bezbożnych. Cóż więcej? Wysłałem prezbiterów i diakonów i wyrwałem tego człowieka z rąk napastników.
+
+6\. Natychmiast zapadają najsurowsze wyroki, najpierw na cały stan kupiecki. I tak w święte dni ostatniego tygodnia, w których zwykle zdejmowano więzy dłużnikom, zgrzytają łańcuchy, zakłada się je na szyje niewinnych i żąda się dwustu funtów złota w ciągu zaledwie trzech dni. Kupcy odpowiadają, że dadzą drugie tyle albo i dwa razy więcej, jeśli się od nich tego zażąda, byle tylko mogli zachować wiarę. Więzienia były pełne kupców.
+
+7\. Wszystkim urzędnikom pałacowym, to znaczy pracownikom kancelarii, agentom cesarskim i podwładnym różnych komesów, nakazano nie wychodzić z domu, pod pozorem, że nie wolno im brać udziału w rozruchach. Dostojnikom grożono najcięższymi karami, jeśli nie wydadzą bazyliki. Prześladowanie wrzało i wydawało się, że gdyby tylko otworzyć mu drzwi, prześladowcy posuną się do każdej zbrodni.
+
+8\. Do mnie samego przychodzą komesi i trybuni i żądają, by szybko wydać bazylikę. Mówią, że cesarz korzysta ze swego prawa, bo wszystko jest w jego władzy. Odpowiedziałem, że gdyby żądał ode mnie tego, co moje, to znaczy mojej ziemi, mojego srebra, czegokolwiek, co w ten sposób do mnie należy, nie sprzeciwiałbym się, choć wszystko, co moje, należy do ubogich; to jednak, co Boże, nie podlega władzy cesarskiej. „Jeśli chodzi o majątek, zabierzcie go; jeśli o ciało, sam wyjdę wam naprzeciw. Chcecie zakuć mnie w kajdany? Chcecie prowadzić na śmierć? To dla mnie rozkosz. Nie otoczę się murem ludu ani nie będę się trzymał ołtarzy, błagając o życie, lecz chętniej dam się za ołtarze złożyć w ofierze”.
+
+9\. Drżałem bowiem w duchu, gdy się dowiedziałem, że wysłano zbrojnych, aby zajęli bazylikę Kościoła. Bałem się, że gdy będą się o nią upominać, dojdzie do rzezi, która obróci się na zgubę całego miasta. Modliłem się, bym nie musiał przeżyć pogrzebu tak wielkiego miasta, a może i całej Italii. Wzdragałem się przed odpowiedzialnością za przelaną krew, nadstawiałem własne gardło. Byli tam goccy trybuni. Zaatakowałem ich słowami: „Czy po to przyjęło was państwo rzymskie, żebyście służyli za narzędzie publicznego zamętu? Dokąd pójdziecie, jeśli to wszystko legnie w gruzach?”
+
+10\. Domagano się ode mnie, żebym uspokoił lud. Odpowiadałem, że w mojej mocy jest nie podburzać, a uśmierzyć może ręka Boga. Jeśli zresztą cesarz uważa mnie za podżegacza, powinien od razu ukarać mnie albo kazać wywieźć na jakie chce pustkowie. Po tych słowach odeszli. Ja spędziłem cały dzień w starej bazylice, a potem wróciłem do domu na spoczynek, aby ten, kto by chciał mnie uprowadzić, zastał mnie gotowego.
+
+11\. Gdy przed świtem przestąpiłem próg, żołnierze otaczali już i zajmowali bazylikę. Podobno przekazali oni cesarzowi, że jeśli chce wyjść, ma wolną drogę, a oni będą mu towarzyszyć, jeżeli zobaczą, że łączy się z katolikami; w przeciwnym razie przejdą do tego zgromadzenia, które zwoła Ambroży.
+
+12\. Z arian nikt nie odważył się wyjść, bo też nie było wśród nich nikogo z obywateli, tylko nieliczni z dworu cesarskiego i trochę Gotów. Jak dawniej domem były dla nich wozy, tak teraz ich wozem jest Kościół. Dokądkolwiek ruszy ta kobieta<sup>5</sup>, wiezie ze sobą całą swoją gromadę.
+
+13\. Że bazylikę otoczono, poznałem po jękach ludu. Ale podczas czytań donoszą mi, że także bazylika Nowa jest pełna ludzi, że tłum wydaje się większy niż wtedy, gdy wszyscy mieli swobodę, i że domagają się lektora. Cóż więcej? Nawet żołnierze, którzy, jak się zdawało, zajęli bazylikę, zaczęli przychodzić na to nasze zgromadzenie, gdy się dowiedzieli, że kazałem wyłączyć ich ze wspólnoty komunii. Na ich widok kobiety wpadły w trwogę, a jedna rzuciła się do ucieczki. Żołnierze mówili jednak, że przyszli na modlitwę, a nie na bitwę. Lud wzniósł okrzyki. Z jakim umiarem, z jaką stałością, z jaką wiarą domagał się, żebyśmy poszli do tamtej bazyliki! Podobno i w tamtej bazylice lud usilnie wzywał mojej obecności.
+
+14\. Wtedy rozpocząłem takie kazanie: „Słyszeliście, synowie, czytanie z Księgi Hioba, która zgodnie z ustalonym porządkiem przypada na ten czas. Także diabeł wiedział z doświadczenia, że będzie się głosić tę księgę, która odsłania i zdradza całą moc jego kuszenia; dlatego dzisiaj rzucił się z większą gwałtownością. Ale dzięki niech będą naszemu Bogu, który tak was umocnił wiarą i cierpliwością. Wszedłem tu, aby podziwiać jednego Hioba, a znalazłem samych Hiobów godnych podziwu. W każdym z was Hiob ożył, w każdym zajaśniała cierpliwość i cnota tamtego świętego. Cóż bowiem mężniejszego mogli powiedzieć chrześcijanie niż to, co dzisiaj powiedział w was Duch Święty: «Prosimy, Auguście, nie walczymy; nie boimy się, ale prosimy»? Chrześcijanom przystoi pragnąć spokoju i pokoju, a zarazem trwać przy wierze i prawdzie tak stale, by nie odwiodło ich od tego nawet niebezpieczeństwo śmierci. Przewodzi nam bowiem Pan, który zbawia ufających Mu (por. Ps 17, 7).
+
+15\. Przejdźmy jednak do wyznaczonych czytań. Widzicie, że diabeł otrzymuje pozwolenie na kuszenie (por. Hi 1, 12), aby dobrzy zostali wypróbowani. Niegodziwiec zazdrości postępów w dobrym i kusi na różne sposoby. Wystawił na próbę świętego Hioba w majątku, wystawił na próbę w dzieciach, wystawił na próbę w cierpieniu ciała (por. Hi 1, 13–19; 2, 7). Silniejszy doznaje próby we własnym ciele, słabszy w cudzym. Także mnie chciał zabrać moje bogactwa, które mam w was, i pragnął roztrwonić ten majątek, którym jest wasz spokój. Rwał się i do tego, by odebrać mi was samych, dobrych synów, za których codziennie ponawiam ofiarę; próbował pogrzebać was niejako pod gruzami publicznego zamętu. Przeszedłem więc już dwa rodzaje prób. A może Pan Bóg wie, że jestem słabszy, i dlatego nie dał mu dotąd władzy nad moim ciałem. Choć sam tego pragnę, choć się ofiaruję, może uważa, że jeszcze nie dorosłem do tej walki, i ćwiczy mnie rozmaitymi trudami. Hiob też nie zaczął od tej walki, lecz na niej skończył.
+
+16\. Hiob był wystawiony na próbę przez spiętrzone wieści o nieszczęściach, a potem także przez kobietę, która rzekła: «Powiedz jakieś słowo przeciw Bogu i umrzyj» (Hi 2, 9). Widzicie, ile naraz się porusza: Goci, broń, poganie, grzywna kupców, kara świętych. Rozumiecie, co się nakazuje, gdy pada rozkaz: «Wydaj bazylikę». To znaczy: «Powiedz jakieś słowo przeciw Bogu i umrzyj». I nie tylko: powiedz przeciw Bogu, ale także: uczyń coś przeciw Bogu. Rozkaz brzmi: «Wydaj ołtarze Boga».
+
+17\. Naciskają więc na nas rozkazy władcy, ale umacniają nas słowa Pisma, które odpowiada: «Przemówiłaś jak jedna z nierozumnych» (Hi 2, 10). Niemała to zatem próba, bo wiemy, że cięższe są te, które przychodzą przez kobiety. Przecież i Adam upadł przez Ewę (por. Rdz 3, 6) i tak się stało, że zboczył z drogi niebieskich przykazań. Gdy poznał swój błąd, obciążony świadomością przestępstwa, chciał się ukryć, ale ukryć się nie mógł. Dlatego Bóg rzekł do niego: «Adamie, gdzie jesteś?» (Rdz 3, 9). To znaczy: czym byłeś przedtem? Gdzie się teraz znalazłeś? Gdzie cię postawiłem? Dokąd sam przeszedłeś? Poznajesz, że jesteś nagi, bo straciłeś dobrą szatę wiary. To, czym teraz próbujesz się osłonić, to tylko liście. Odrzuciłeś owoc, chcesz się schować pod liśćmi Prawa, ale one cię zdradzą. Dla jednej kobiety zapragnąłeś odejść od Pana, Boga swego, i dlatego uciekasz przed Tym, którego dawniej chciałeś oglądać. Wolałeś ukryć się z jedną kobietą, a porzucić zwierciadło świata, mieszkanie w raju i łaskę Chrystusa.
+
+18\. A cóż powiedzieć o tym, że także Eliasza krwawo prześladowała Izebel (por. 1 Krl 19, 1–3), a Herodiada sprawiła, że zabito Jana Chrzciciela (por. Mt 14, 3–11)? Każda z nich prześladowała jednak jednego; na mnie zaś, im mniejsze mam od nich zasługi, tym cięższe przychodzą próby. Siły mam mniejsze, a niebezpieczeństwo większe. Kobiety następują jedna po drugiej, nienawiść goni nienawiść, zmieniają się zmyślone zarzuty, zwołuje się starszych, za pretekst służy zniewaga króla (por. 1 Krl 21, 8–10). Jaki więc jest powód tak ciężkiej próby zesłanej na takiego robaka jak ja, jeśli nie ten, że prześladują nie mnie, lecz Kościół?
+
+19\. Na koniec pada rozkaz: «Wydaj bazylikę». Odpowiadam: «Ani mnie nie wolno jej wydać, ani tobie, cesarzu, nie wyjdzie na dobre jej przyjąć. Żadnym prawem nie możesz naruszyć domu prywatnego człowieka, a sądzisz, że wolno ci zabrać dom Boga?». Powołują się na to, że cesarzowi wszystko wolno, że wszystko należy do niego. Odpowiadam: «Nie obciążaj się, cesarzu, myśląc, że masz jakieś cesarskie prawo do tego, co Boże. Nie wynoś się, lecz jeśli chcesz dłużej panować, bądź poddany Bogu. Napisano: Co Boże, Bogu, co cesarskie, cesarzowi (por. Mt 22, 21). Do cesarza należą pałace, do biskupa kościoły. Powierzono ci prawo do murów publicznych, nie do świętych». Cesarz miał znowu oznajmić: «I ja powinienem mieć jedną bazylikę». Odpowiedziałem: «Nie wolno ci jej mieć<sup>6</sup> (por. Mt 14, 4). Co ci do cudzołożnicy? Cudzołożnicą jest bowiem ta, która nie jest związana z Chrystusem prawowitym małżeństwem»”.
+
+20\. Gdy to wykładałem, doniesiono mi, że zwinięto cesarskie zasłony, a bazylika jest wypełniona ludem, który domaga się mojej obecności. Natychmiast skierowałem kazanie ku tej wiadomości i powiedziałem: „Jak wzniosłe i głębokie są wyrocznie Ducha Świętego! Pamiętacie, bracia, co czytano rano i na co z największym bólem serca odpowiadaliśmy: «Boże, przyszli poganie do Twojego dziedzictwa» (Ps 79, 1). I naprawdę przyszli poganie, a nawet ktoś więcej niż poganie: przyszli bowiem Goci i ludzie z różnych narodów, przyszli z bronią, otoczyli bazylikę i zajęli ją. Bolaliśmy nad tym, bo nie znaliśmy Twojej głębi, ale nasza nieroztropność myliła się w swoim sądzie.
+
+21\. Przyszli poganie, ale naprawdę przyszli do Twojego dziedzictwa, bo ci, którzy przyszli jako poganie, stali się chrześcijanami. Ci, którzy przyszli zagarnąć dziedzictwo, stali się współdziedzicami Boga. Mam obrońców w tych, których uważałem za wrogów; mam sprzymierzeńców w tych, których miałem za przeciwników. Spełniło się to, co prorok Dawid wyśpiewał o Panu Jezusie: «W pokoju jest Jego miejsce» i: «Tam połamał rogi łuków, tarczę, miecz i wojnę» (Ps 76, 3–4). Czyj to bowiem dar, czyje dzieło, jeśli nie Twoje, Panie Jezu? Widziałeś, że do Twojej świątyni idą zbrojni; że z jednej strony lud jęczy i gromadzi się tłumnie, aby nie wyglądało na to, że wydaje bazylikę Boga, a z drugiej żołnierzom nakazuje się użyć przemocy. Śmierć miałem przed oczyma. Aby w tym wszystkim szał nie mógł się rozpętać, stanąłeś, Panie, pośrodku i obie strony uczyniłeś jednością (por. Ef 2, 14). Powściągnąłeś zbrojnych, mówiąc zapewne: «Jeśli chwyta się za broń, jeśli niepokoi się tych, którzy zamknęli się w mojej świątyni, jaki pożytek z mojej krwi?» (Ps 30, 10). Dzięki Ci więc, Chryste! «Nie wysłannik ani posłaniec, ale Ty, Panie, zbawiłeś swój lud» (por. Iz 63, 9), «rozdarłeś mój wór i przepasałeś mnie radością» (Ps 30, 12)”.
+
+22\. Tak mówiłem, zdumiony, że gorliwość żołnierzy, błagania komesów i prośby ludu mogły złagodzić serce cesarza. Tymczasem doniesiono mi, że przysłano notariusza z poleceniami. Odszedłem nieco na bok, a on przekazał mi, co mu zlecono. „Co ci przyszło do głowy – zapytał – żeby postąpić wbrew postanowieniu?” Odpowiedziałem: „Jakie to postanowienie, nie wiem, i nie jest dla mnie jasne, co takiego zrobiono samowolnie”. On na to: „Dlaczego wysłałeś prezbiterów do bazyliki? Jeśli jesteś tyranem<sup>7</sup>, chcę to wiedzieć, żebym wiedział, jak się przeciw tobie przygotować”. Odparłem, że nie zrobiłem niczego, co by przesądzało sprawę Kościoła. Gdy usłyszałem, że żołnierze zajęli bazylikę, pozwoliłem sobie tylko na głośniejszy jęk, a kiedy wielu zachęcało mnie, żebym tam poszedł, powiedziałem: „Wydać bazyliki nie mogę, ale walczyć mi nie wolno”. Kiedy zaś się dowiedziałem, że usunięto stamtąd cesarskie zasłony, a lud domagał się, żebym tam poszedł, posłałem prezbiterów. Sam jednak iść nie chciałem, lecz powiedziałem: „Ufam w Chrystusie, że sam cesarz stanie po naszej stronie”.
+
+23\. Jeśli to wygląda na tyranię, to mam broń, ale w imię Chrystusa: mam moc ofiarować własne ciało. Dlaczego cesarz zwleka z ciosem, skoro uważa mnie za tyrana? Dawnym prawem kapłani władzę królewską nadawali, a nie przywłaszczali jej sobie, i powszechnie się mówi, że to cesarze częściej pragnęli kapłaństwa niż kapłani cesarstwa. Chrystus uciekł, aby nie obwołano Go królem (por. J 6, 15). Mamy i my swoją tyranię. Tyranią kapłana jest słabość: „Gdy jestem słaby – powiada – wtedy jestem mocny” (2 Kor 12, 10). Niech się jednak cesarz strzeże, żeby sam sobie nie stworzył tyrana, skoro Bóg nie wzbudził mu przeciwnika. Maksym<sup>8</sup> nie mówi, że jestem tyranem wobec Walentyniana; on się skarży, że to moje poselstwo zagrodziło mu drogę i nie mógł przejść do Italii. Dodałem, że kapłani nigdy nie byli tyranami, ale często od tyranów cierpieli.
+
+24\. Cały ten dzień upłynął nam w smutku. Cesarskie zasłony podarli jednak chłopcy dla zabawy. Nie mogłem wrócić do domu, bo wokół stali żołnierze, którzy pilnowali bazyliki. Z braćmi odmówiliśmy psalmy w mniejszej bazylice kościoła.
+
+25\. Następnego dnia, zgodnie ze zwyczajem, czytano Księgę Jonasza. Po jej zakończeniu zacząłem mówić tak: „Przeczytano, bracia, księgę, w której prorokuje się, że grzesznicy wrócą do pokuty”. Przyjęto to z nadzieją, że stanie się to już teraz. Dodałem, że sprawiedliwy mąż wolał nawet narazić się na gniew, byle nie oglądać zagłady miasta ani jej nie zapowiadać. A ponieważ wyrok ten był żałobny, zasmucił się także tym, że uschła tykwa. Bóg zaś powiedział do proroka: „Czy smucisz się z powodu tykwy?” Jonasz odpowiedział: „Smucę się”. Pan rzekł wtedy, że jeśli on boleje nad uschniętą tykwą, to o ileż bardziej Jemu powinno leżeć na sercu ocalenie tak licznego ludu (por. Jon 4, 9–11). I dlatego oddalił zagładę, którą przygotowano dla całego miasta.
+
+26\. Zaraz potem doniesiono, że cesarz kazał żołnierzom wycofać się z bazyliki, a kupcom zwrócić to, co ściągnięto z nich na mocy wyroku. Jaka była wtedy radość całego ludu! Jakie oklaski wszystkich, jakie dziękczynienie! A był to dzień, w którym Pan wydał siebie za nas i w którym w Kościele kończy się pokuta<sup>9</sup>. Żołnierze na wyścigi roznosili tę wieść, rzucali się ku ołtarzom i pocałunkami dawali znak pokoju. Poznałem wtedy, że Bóg poraził robaka, który przychodzi przed świtem, aby całe miasto ocalało (por. Jon 4, 7).
+
+27\. Tak to się odbyło, i oby już się skończyło! Jednak pełne wzburzenia słowa cesarza zapowiadają cięższe wstrząsy. Nazywają mnie tyranem, a nawet kimś gorszym niż tyran. Gdy bowiem komesi błagali cesarza, żeby poszedł do kościoła, i mówili, że czynią to na prośbę żołnierzy, odpowiedział: „Jeśli Ambroży wam rozkaże, wydacie mnie w więzach”. Pomyśl, co może nastąpić po takich słowach. Wszyscy się na nie wzdrygnęli, ale są przy nim tacy, którzy go podjudzają.
+
+28\. Wreszcie Kalligon, przełożony cesarskiej komnaty, ośmielił się przekazać mi w osobnych słowach: „Za mojego życia ty lekceważysz Walentyniana? Zetnę ci głowę”. Odpowiedziałem: „Niech Bóg ci pozwoli spełnić to, czym grozisz: ja wycierpię to, co cierpią biskupi, ty zrobisz to, co robią eunuchowie”. Oby Bóg odwrócił ich od Kościoła! Niech we mnie skierują wszystkie swoje pociski, niech moją krwią ugaszą swoje pragnienie!
+
+**Przypisy**
+
+<sup>1</sup> **bazyliki, której żądali arianie** – list opisuje wydarzenia Wielkiego Tygodnia w Mediolanie za panowania młodego Walentyniana II. Jego matka, cesarzowa Justyna, sprzyjała arianom, czyli tym, którzy nie uznawali Syna Bożego za równego Ojcu, i chciała uzyskać dla nich kościół.
+
+<sup>2</sup> **przekazywałem symbol wiary** – przed Wielkanocą biskup uroczyście uczył kandydatów do chrztu wyznania wiary, które mieli przyjąć na pamięć, a potem wyrecytować.
+
+<sup>3</sup> **zawieszają oni zasłony** – cesarskie zasłony na budynku oznaczały, że przejmuje go władca. Gdy w dalszej części listu mowa o ich zwinięciu, znaczy to, że dwór ustępuje.
+
+<sup>4</sup> **odprawiać mszę** – to jedno z najdawniejszych miejsc, w których łacińskie słowo *missa* odnosi się do Eucharystii. Pierwotnie oznaczało ono odesłanie, rozesłanie zgromadzonych.
+
+<sup>5</sup> **ta kobieta** – cesarzowa Justyna, matka Walentyniana II. Ambroży nie wymienia jej imienia, a w kazaniu przywołuje biblijne kobiety, przez które przychodziła próba: żonę Hioba, Ewę, Izebel i Herodiadę.
+
+<sup>6</sup> **Nie wolno ci jej mieć** – tymi słowami Jan Chrzciciel upominał Heroda z powodu Herodiady. Ambroży odnosi je do bazyliki, bo kościół odebrany katolikom przedstawia jako kobietę żyjącą poza małżeństwem z Chrystusem.
+
+<sup>7</sup> **tyranem** – łacińskie *tyrannus* oznaczało wtedy przede wszystkim uzurpatora, który bezprawnie sięga po władzę cesarską. Dlatego zarzut był tak groźny.
+
+<sup>8</sup> **Maksym** – uzurpator, który od 383 roku władał Galią. Ambroży posłował do niego w imieniu młodego Walentyniana II.
+
+<sup>9</sup> **kończy się pokuta** – w Wielki Czwartek publiczni pokutnicy otrzymywali pojednanie i wracali do wspólnoty Kościoła.
+
+## List 21
+
+*Ambroży usprawiedliwia się, że wezwany nie przyszedł na konsystorz: twierdzi, że w sprawie wiary lub Kościoła nie powinien sądzić nikt oprócz biskupów, i że nie jest zuchwały, gdy nie chce okryć hańbą swojego stanu. Dodaje, że Auksencjusz*<sup>1</sup> *wybierze może na sędziów Żydów albo niewierzących, czyli największych wrogów Chrystusa, a on sam nie uchyla się od rozprawy o tych sprawach w kościele lub na synodzie. Powiedziałby to wreszcie osobiście, gdyby mu nie zabronili współbiskupi i lud.*
+
+*Najłaskawszemu cesarzowi i najszczęśliwszemu Augustowi Walentynianowi biskup Ambroży*
+
+1\. Przyszedł do mnie trybun i notariusz Dalmacjusz, jak oświadczył, z polecenia twojej łaskawości, i zażądał, abym i ja wybrał sędziów, tak jak wybrał ich Auksencjusz. Nie podał jednak nazwisk tych, których zażądano. Dodał tylko, że spór odbędzie się na konsystorzu<sup>2</sup>, a rozstrzygnie go wyrok twojej pobożności.
+
+2\. Odpowiadam na to, jak sądzę, właściwie. Nikt nie powinien uważać mnie za zuchwałego, gdy obstaję przy tym, co twój ojciec dostojnej pamięci nie tylko odpowiedział słowem, ale i zatwierdził swoimi ustawami: że w sprawie wiary albo jakiegoś stanu kościelnego powinien sądzić ten, kto nie jest niższy urzędem ani odmienny prawem. Takie są słowa reskryptu; to znaczy: chciał, aby o biskupach sądzili biskupi. Co więcej, gdyby biskupa oskarżono także o coś innego i trzeba było zbadać sprawę obyczajów, również ją chciał oddać sądowi biskupów.
+
+3\. Kto więc odpowiedział twojej łaskawości zuchwale? Czy ten, kto pragnie, żebyś był podobny do ojca, czy ten, kto chce, żebyś był do niego niepodobny? Chyba że niektórzy mają za nic zdanie tak wielkiego cesarza, którego wiarę potwierdziła stałość w jej wyznawaniu, a mądrość głosi rozkwit państwa, które stało się lepsze.
+
+4\. Kiedy słyszałeś, najłaskawszy cesarzu, żeby w sprawie wiary świeccy sądzili biskupa? Czy więc tak dalece zginamy się w pochlebstwie, że zapominamy o prawie biskupów, a ja mam uważać, że to, co Bóg darował mnie, trzeba powierzyć innym? Jeśli świecki ma pouczać biskupa, co z tego wyniknie? Niech więc świecki rozprawia, a biskup słucha; niech biskup uczy się od świeckiego! A przecież, jeśli przejrzymy całe Boże Pisma albo dawne czasy, któż zaprzeczy, że w sprawie wiary, powtarzam, w sprawie wiary, to biskupi zwykli sądzić chrześcijańskich cesarzy, a nie cesarze biskupów?
+
+5\. Z Bożą pomocą dojdziesz i ty do dojrzałej starości, a wtedy ocenisz, jaki to biskup, który prawo biskupie rzuca świeckim pod nogi. Twój ojciec, z Bożej łaski mąż w dojrzalszym wieku, mówił: „Nie moja to rzecz sądzić między biskupami”. Twoja łaskawość mówi teraz: „Ja powinienem sądzić”. On, choć ochrzczony w Chrystusie, uważał, że nie udźwignie ciężaru takiego sądu. A twoja łaskawość, którą sakrament chrztu dopiero czeka i która musi się do niego przysposobić, przypisuje sobie sąd o wierze, choć nie zna jeszcze sakramentów tej wiary?
+
+6\. Jakich zaś sędziów wybrał, możemy zostawić domysłom, skoro boi się wyjawić ich nazwiska. Niech przyjdą, owszem, jeśli jacyś są, do kościoła; niech słuchają razem z ludem, nie po to, żeby ktoś zasiadał jako sędzia, lecz żeby każdy zbadał własne serce i wybrał, za kim pójdzie. Chodzi o biskupa tego Kościoła: jeśli lud go wysłucha i uzna, że lepiej rozprawia, niech idzie za jego wiarą. Nie będę zazdrościł.
+
+7\. Pomijam to, że lud sam już osądził; milczę o tym, że tego, którego ma, wyprosił u ojca twojej łaskawości; milczę i o tym, że ojciec twojej pobożności zaręczył, iż będzie spokój, jeśli wybrany przyjmie urząd biskupi. Zaufałem tej obietnicy.
+
+8\. Jeśli zaś Auksencjusz chełpi się poparciem jakichś przybyszów, niech będzie biskupem tam, skąd pochodzą ci, którzy uważają, że trzeba go obdarzyć tytułem biskupa. Ja bowiem ani go jako biskupa nie znam, ani nie wiem, skąd jest.
+
+9\. A co począć z tym, cesarzu, że sam już ogłosiłeś swój wyrok, a nawet wydałeś ustawy, aby nikomu nie było wolno sądzić inaczej? Nakazując to innym, nakazałeś i sobie, bo cesarz wydaje ustawy, których sam ma pierwszy przestrzegać. Chcesz więc, żebym sprawdził, jak wybrani sędziowie zaczną albo występować przeciw twojemu wyrokowi, albo przynajmniej się tłumaczyć, że nie mogli się sprzeciwić tak surowemu i tak stanowczemu rozkazowi cesarza?
+
+10\. Ale tak postąpiłby biskup zuchwały, a nie skromny. Oto, cesarzu, sam już po części uchylasz swoją ustawę. Obyś ją uchylił nie po części, lecz w całości! Nie chciałbym bowiem, żeby twoje prawo stało ponad prawem Bożym. Prawo Boże nauczyło nas, za czym mamy iść; prawa ludzkie nauczyć tego nie mogą. Potrafią na bojaźliwych wymusić odmianę, ale wiary natchnąć nie potrafią.
+
+11\. Któż więc, czytając, że w jednej chwili w tylu prowincjach nakazano, aby każdego, kto się sprzeciwi cesarzowi, ściąć mieczem, a każdego, kto nie wyda świątyni Boga, natychmiast zabić – któż, powtarzam, zdoła sam jeden albo wśród nielicznych powiedzieć cesarzowi: „Nie uznaję twojej ustawy”? Biskupom nie wolno tak mówić, a świeckim wolno? I będzie sądził o wierze ktoś, kto albo spodziewa się łaski, albo boi się narazić?
+
+12\. A wreszcie, czy mam dopuścić do tego, żeby wybrać świeckich sędziów, których, jeśli dochowają prawdy wiary, czeka wygnanie i utrata majątku albo śmierć, jak postanawia ustawa wydana o wierze? Mam więc wystawić ludzi albo na odstępstwo, albo na karę?
+
+13\. Ambroży nie jest tyle wart, żeby dla siebie poniżać urząd biskupi. Życie jednego człowieka nie jest warte tyle, ile godność wszystkich biskupów. To za ich radą podyktowałem te słowa, bo ostrzegali, że może i jakiś poganin albo Żyd będzie wśród wybranych przez Auksencjusza, a gdybyśmy takim powierzyli sąd o Chrystusie, wydalibyśmy im triumf nad Chrystusem. Cóż innego ich cieszy, jeśli nie słuchanie zniewag Chrystusa? Cóż innego może im się podobać, jeśli nie to, by – co niech się nie stanie! – zaprzeczono bóstwu Chrystusa? Z nimi, rzecz jasna, dobrze się zgadza arianin, który mówi, że Chrystus jest stworzeniem, bo to samo najchętniej wyznają także poganie i Żydzi.
+
+14\. To właśnie zapisano na synodzie w Rimini<sup>3</sup> i słusznie wzdrygam się przed tym zgromadzeniem, bo trzymam się nauki Soboru Nicejskiego, od której nie oderwie mnie ani śmierć, ani miecz. Za tą wiarą idzie i ją potwierdził także ojciec twojej łaskawości, najszczęśliwszy cesarz Teodozjusz<sup>4</sup>. Tę wiarę zachowuje Galia, tę wiarę zachowuje Hiszpania i obie strzegą jej razem z pobożnym wyznaniem Bożego Ducha.
+
+15\. Jeśli trzeba nauczać, nauczyłem się nauczać w kościele, jak czynili moi poprzednicy. Jeśli trzeba naradzać się o wierze, powinna to być narada biskupów, tak jak się działo za Konstantyna, władcy dostojnej pamięci, który nie ogłaszał wcześniej żadnych ustaw, lecz zostawił biskupom wolny sąd. Tak było również za Konstancjusza, cesarza dostojnej pamięci, dziedzica ojcowskiej godności; ale co się dobrze zaczęło, inaczej się skończyło. Biskupi spisali najpierw nieskażone wyznanie wiary. Gdy jednak niektórzy chcieli rozsądzać o wierze w pałacu, doprowadzili podstępem do tego, że zmieniono owe wyroki biskupów. Ci jednak natychmiast odwołali wypaczone orzeczenie. A na pewno większość w Rimini zatwierdziła wiarę Soboru Nicejskiego i potępiła postanowienia ariańskie.
+
+16\. Jeśli Auksencjusz odwołuje się do synodu, żeby rozprawiać o wierze, to gdy usłyszę, że synod się zbiera, i mnie na nim nie zabraknie. Nie trzeba by wprawdzie trudzić tylu biskupów z powodu jednego człowieka, którego, choćby był aniołem z nieba (por. Ga 1, 8), nie należałoby stawiać wyżej niż pokój Kościołów. Uchyl więc ustawę, jeśli chcesz, żeby doszło do rozprawy.
+
+17\. Przyszedłbym, cesarzu, na konsystorz twojej łaskawości, aby przedstawić to osobiście, gdyby pozwolili mi biskupi albo lud. Mówili jednak, że o wierze należy rozprawiać w kościele, wobec ludu.
+
+18\. Obyś był mi, cesarzu, nie oznajmiał, że mam iść, dokąd zechcę! Codziennie wychodziłem i nikt mnie nie pilnował. Trzeba było mnie wysłać, dokąd chciałeś, skoro sam się wszystkim wystawiałem. Teraz biskupi mówią mi: „Niewielka to różnica, czy z własnej woli opuścisz ołtarz Chrystusa, czy go wydasz, bo jeśli go opuścisz, to go wydasz”.
+
+19\. Obym miał jasną pewność, że Kościół nie zostanie wydany arianom! Sam oddałbym się do rozporządzenia twojej pobożności. Ale jeśli tylko ja jeden podnoszę wrzawę, to dlaczego nakazano zagarnąć także wszystkie inne kościoły? Oby potwierdzono, że nikt nie będzie niepokoił Kościołów! O mnie niech zapadnie wyrok, jaki się komu podoba; tego pragnę.
+
+20\. Przyjmij więc łaskawie, cesarzu, że nie mogłem przyjść na konsystorz. Na konsystorzu nauczyłem się stawać tylko w twojej obronie, a w pałacu nie mogę prowadzić sporów, bo tajemnic pałacu ani nie szukam, ani nie znam.
+
+21\. Ja, biskup Ambroży, przedłożyłem to pismo najłaskawszemu cesarzowi i najszczęśliwszemu Augustowi Walentynianowi.
+
+**Przypisy**
+
+<sup>1</sup> **Auksencjusz** – ariański biskup, którego dwór Walentyniana II popierał przeciw Ambrożemu w sporze o kościoły Mediolanu. List pochodzi z 386 roku.
+
+<sup>2</sup> **konsystorz** – rada cesarska, w której zasiadali najwyżsi urzędnicy dworu. Rozpatrywano na niej sprawy państwa i przyjmowano poselstwa.
+
+<sup>3</sup> **na synodzie w Rimini** – w 359 roku zebrani tam biskupi najpierw opowiedzieli się za wyznaniem nicejskim, a potem pod naciskiem cesarza Konstancjusza podpisali formułę przychylną arianom.
+
+<sup>4</sup> **najszczęśliwszy cesarz Teodozjusz** – władca wschodniej części cesarstwa. „Ojcem” Walentyniana II jest tu nazwany jako starszy współwładca; rodzonym ojcem, o którym mowa wcześniej w liście, był Walentynian I.
+
+## Mowa przeciw Auksencjuszowi o wydaniu bazylik
+
+*Mowa przeciw Auksencjuszowi*<sup>1</sup> *o wydaniu bazylik*
+
+*Chcąc uspokoić lud zaniepokojony rozkazem cesarskim, przedstawia swoją odpowiedź i dodaje, że nie poszedł na konsystorz*<sup>2</sup>*, bo obawiał się wydania bazyliki. Wzywa przeciwników do rozprawy w kościele i zapewnia, że oręż go nie przeraża; przypomina, co odpowiedział w sprawie świętych naczyń, i oświadcza, że jest gotów do walki. Postanowienia Bożego nie można udaremnić ani Bożej straży pokonać, lecz Bóg chce cierpieć w swoich sługach. Skoro Ambrożego dotąd nie pojmano, widać, jak daremnie burzą się heretycy. Następnie odnosi do obecnej sprawy historię Nabota i wjazd Chrystusa do Jerozolimy, gani okrutną ustawę Auksencjusza, odpiera zarzuty arian i zapowiada, że chętnie podejmie dysputę wobec ludu. Auksencjusza zaś potępili już poganie, których sam wybrał na sędziów, a także Paweł i sam Chrystus. Odwołując się do cesarza, heretyk ten zapomniał o wydarzeniach poprzedniego roku, a arianie, wzniecając niechęć do sług Chrystusa, są o wiele gorsi od Żydów: Kościół bowiem nosi obraz nie cezara, lecz Chrystusa. Na koniec dodaje kilka słów o swojej odpowiedzi i o hymnach i oświadcza, że nie jest nieposłuszny, że cesarz jest synem Kościoła, a Auksencjusz jest gorszy niż Żyd.*
+
+1\. Widzę, że nagle ogarnął was niezwykły niepokój i że mnie pilnujecie. Dziwię się, co to znaczy. Może to dlatego, że widzieliście albo słyszeliście, jak z rozkazu cesarskiego przyszli do mnie trybuni z wezwaniem, żebym odszedł stąd, dokąd zechcę, i z pozwoleniem, by poszli za mną ci, którzy tego pragną? Czy przestraszyliście się więc, że opuszczę Kościół i że z lęku o własne ocalenie was zostawię? Mogliście jednak zauważyć, co im poleciłem przekazać: że nie może powstać we mnie wola opuszczenia Kościoła, bo bardziej boję się Pana wszechświata niż cesarza tego świata; że jeśli jakaś przemoc oderwie mnie od Kościoła, można będzie usunąć stąd moje ciało, ale nie ducha; że jeśli cesarz uczyni to, co zwykła czynić władza królewska, ja jestem gotów znieść to, co zwykł znosić biskup.
+
+2\. Dlaczego więc się niepokoicie? Z własnej woli nigdy was nie opuszczę, ale zmuszony, nie umiem stawiać oporu. Będę mógł się smucić, będę mógł płakać, będę mógł wzdychać: przeciw orężowi, przeciw żołnierzom, także przeciw Gotom<sup>3</sup> moją bronią są łzy. Takie bowiem są środki obrony biskupa. Inaczej opierać się ani nie powinienem, ani nie mogę. Uciekać jednak i porzucać Kościoła nie mam w zwyczaju, żeby ktoś nie sądził, że zrobiłem to ze strachu przed cięższą karą. Sami też wiecie, że cesarzom zwykłem okazywać szacunek, ale nie ustępować, że chętnie wydaję się na męki i nie boję się tego, co mi szykują.
+
+3\. Obym mógł być pewny, że Kościół nie zostanie wydany heretykom! Chętnie poszedłbym do pałacu cesarza, gdyby to się godziło z urzędem biskupa: toczyć spór w pałacu raczej niż w kościele. Ale na konsystorzu Chrystus nie bywa oskarżonym, lecz sędzią. Kto zaprzeczy, że sprawę wiary należy rozstrzygać w kościele? Jeśli ktoś ufa swojej sprawie, niech tu przyjdzie. Niech nie szuka sądu cesarza, który jest już stronniczy i wydaną ustawą<sup>4</sup> ujawnił, że zwalcza wiarę, ani poparcia, którego się spodziewa od pewnych ludzi zabiegających o względy. Nie dopuszczę do tego, żeby ktokolwiek kupczył zniewagą Chrystusa.
+
+4\. Rozstawieni wokół żołnierze i szczęk broni, którą otoczono kościół, nie trwożą mojej wiary. Dręczy mnie jednak myśl, że gdy mnie tu zatrzymujecie, może powstać jakieś niebezpieczeństwo dla waszego życia. Sam bowiem nauczyłem się już nie bać, ale zacząłem bardziej bać się o was. Pozwólcie, proszę, waszemu biskupowi stanąć do walki. Mamy przeciwnika, który nas wyzywa, bo „przeciwnik nasz, diabeł, jak lew ryczący krąży, szukając, kogo by pożreć” (1 P 5, 8), jak powiedział Apostoł. Otrzymał, bez wątpienia otrzymał – nie zwodzą nas tu, lecz ostrzegają – władzę takiego kuszenia, by próbować, czy ranami mojego ciała nie da się mnie odwieść od wytrwania w wierze. Sami też czytaliście, że diabeł na wiele takich sposobów kusił świętego Hioba, a na koniec poprosił o taką właśnie władzę i ją otrzymał: mógł wystawić na próbę jego ciało, które okrył wrzodami (por. Hi 2, 4–7).
+
+5\. Kiedy zażądano, żebyśmy wydali już naczynia Kościoła, dałem taką odpowiedź: gdyby domagano się czegoś z mojego mienia, ziemi, domu, złota czy srebra, czegoś, co do mnie należy, chętnie bym to oddał; świątyni Bożej jednak niczego nie mogę odebrać ani wydać tego, co otrzymałem, żeby strzec, a nie żeby wydawać. Mam też na względzie zbawienie cesarza, bo ani mnie nie wyszłoby na dobre wydać, ani jemu przyjąć. Niech więc przyjmie słowo wolnego biskupa: jeśli chce swojego dobra, niech przestanie znieważać Chrystusa.
+
+6\. Słowa te są pełne pokory i, jak sądzę, pełne tego uczucia, które biskup winien jest cesarzowi. Ponieważ jednak toczymy walkę „nie tylko przeciw ciału i krwi, lecz także” – co groźniejsze – „przeciw duchowym mocom zła, które są w niebiosach” (por. Ef 6, 12), ów kusiciel diabeł przez swoje sługi zaostrza bój i uważa, że trzeba mnie wypróbować ranami mojego ciała. Wiem, bracia, że te rany, które przyjmujemy za Chrystusa, nie są ranami: życia się przez nie nie traci, lecz się je pomnaża. Pozwólcie, proszę, by doszło do walki; wam wypada być widzami. Pomyślcie: jeśli miasto ma atletę albo mistrza w innej szlachetnej sztuce, pragnie wystawić go do zawodów. Dlaczego w sprawach większych odrzucacie to, czego zwykle chcecie nawet w mniejszych? Nie lęka się oręża ani barbarzyńców ten, kto nie boi się śmierci i kogo nie trzyma żadna rozkosz ciała.
+
+7\. Z pewnością, jeśli Pan wyznaczył nas do tej walki, na próżno przez tyle nocy i dni czuwaliście bezsennie na straży: wola Chrystusa się wypełni. Wszechmocny jest bowiem nasz Pan Jezus, taka jest nasza wiara. Dlatego to, co każe uczynić, wypełni się, a nam nie wypada sprzeciwiać się Bożemu wyrokowi.
+
+8\. Słyszeliście, co dzisiaj czytano: Zbawiciel kazał apostołom przyprowadzić sobie źrebię oślicy i polecił, żeby powiedzieli, gdyby ktoś się sprzeciwiał: „Pan potrzebuje jego pracy” (por. Łk 19, 30–31). A może i teraz kazał przyprowadzić do siebie to źrebię oślicy, to znaczy potomka zwierzęcia, które zwykło dźwigać ciężkie brzemię? Taki jest los człowieka, do którego kieruje się słowa: „Przyjdźcie do Mnie wszyscy, którzy się trudzicie i jesteście obciążeni, a Ja was pokrzepię. Weźcie moje jarzmo, bo jest lekkie” (por. Mt 11, 28–30). Może więc, powtarzam, kazał teraz przyprowadzić do siebie to źrebię i posłał owych apostołów, którzy zrzucili już ciało i mają postać aniołów, nieuchwytną dla naszych oczu? Czy nie powiedzą, jeśli ktoś będzie się sprzeciwiał: „Pan potrzebuje jego pracy”? A sprzeciwiać się może żądza tego życia, może ciało i krew, może obcowanie z ludźmi w tym ciele, bo niektórym jesteśmy może mili. Kto jednak kocha nas tutaj, o wiele bardziej nas ukocha, jeśli pozwoli, byśmy się stali ofiarą Chrystusa, bo „odejść i być z Chrystusem jest o wiele lepiej, choć pozostać w ciele jest bardziej konieczne ze względu na was” (por. Flp 1, 23–24). Nie mamy się więc czego lękać, najmilsi bracia. Wiem bowiem, że cokolwiek wycierpię, wycierpię za Chrystusa. Czytałem też, że nie powinienem bać się tych, którzy mogą zabić ciało (por. Mt 10, 28). I słyszałem Tego, który mówi: „Kto straci swoje życie z mojego powodu, znajdzie je” (Mt 10, 39).
+
+9\. Jeśli więc Pan chce, to pewne, że nikt się nie sprzeciwi. A jeśli jeszcze odkłada naszą walkę, czego się boicie? Sługę Chrystusa osłania zwykle nie straż ludzka, lecz opatrzność Pana.
+
+10\. Zaniepokoiliście się, bo znaleźliście otwarte podwójne drzwi, które podobno otworzył pewien niewidomy, gdy wracał do swojego mieszkania. Poznajcie po tym, że ludzka straż nic nie pomaga. Oto jeden człowiek, który utracił dar wzroku, otworzył wszystkie wasze umocnienia i zadrwił ze straży. Pan jednak nie utracił straży swojego miłosierdzia. Czy dwa dni temu, jak pamiętacie, nie odkryto też, że po lewej stronie bazyliki było przejście, które uważaliście za zamknięte i zabezpieczone? Uzbrojeni żołnierze otoczyli przecież bazylikę, badali to jedno, to drugie wejście, a dotknęła ich ślepota, tak że nie mogli zobaczyć tego, co było otwarte. Dobrze wiecie, że stało ono otworem przez wiele nocy. Przestańcie się więc martwić, bo stanie się to, co Chrystus każe i co jest pożyteczne.
+
+11\. Przytoczę wam wreszcie przykłady z Prawa. Król Syrii szukał Elizeusza; wysłano wojsko, żeby go pojmało, i zewsząd go otoczono. Jego sługa zaczął się bać, bo był sługą, to znaczy nie miał wolnego ducha ani wolnej woli. Święty prorok poprosił, by otwarły się jego oczy, i rzekł: „Spójrz i zobacz, o ile więcej jest ich za nami niż przeciw nam”. A on spojrzał i zobaczył tysiące aniołów (por. 2 Krl 6, 14–17). Widzicie więc, że sług Chrystusa bardziej strzegą ci, których nie widać, niż ci, których widać. Ale i tamci, jeśli strzegą, strzegą dlatego, że przyzwały ich wasze modlitwy. Czytaliście przecież, że ci sami, którzy szukali Elizeusza, weszli do Samarii, do tego właśnie, którego chcieli pojmać. I nie tylko nie zdołali mu zaszkodzić, lecz ocalali dzięki wstawiennictwu tego, przeciw któremu przyszli (por. 2 Krl 6, 18–23).
+
+12\. Także apostoł Piotr niech wam da przykład jednego i drugiego. Kiedy Herod go szukał i pojmał, wtrącił go do więzienia, bo sługa Boży nie uszedł, lecz trwał na miejscu, nie znając lęku. Kościół modlił się za niego, a Apostoł spał w więzieniu, co jest znakiem, że się nie bał. Posłano anioła, żeby zbudził śpiącego; wyprowadzony przez niego z więzienia, Piotr na pewien czas uniknął śmierci (por. Dz 12, 3–11).
+
+13\. Ten sam Piotr później, po zwycięstwie nad Szymonem<sup>5</sup>, siał wśród ludu przykazania Boże i uczył czystości, i tym wzburzył pogan. Gdy go szukali, chrześcijanie błagali go, żeby na krótko ustąpił. I choć pragnął męczeństwa, ugiął się jednak ze względu na proszący lud; proszono go bowiem, żeby zachował siebie dla nauczania i umacniania ludu. Cóż więcej mówić? Nocą ruszył, by wyjść za mury, a widząc, że w bramie Chrystus idzie mu naprzeciw i wchodzi do miasta, zapytał: „Panie, dokąd idziesz?”<sup>6</sup> Chrystus odpowiedział: „Idę, by Mnie znowu ukrzyżowano”. Piotr zrozumiał, że Boża odpowiedź odnosi się do jego własnego krzyża. Chrystus bowiem nie mógł być ukrzyżowany po raz drugi, skoro przez mękę przyjętej śmierci zrzucił z siebie ciało: „To bowiem, że umarł, umarł dla grzechu raz jeden, a to, że żyje, żyje dla Boga” (Rz 6, 10). Zrozumiał więc Piotr, że Chrystus ma być znowu ukrzyżowany w swoim słudze. Dlatego z własnej woli zawrócił. Chrześcijanom, którzy go pytali, dał odpowiedź, a zaraz potem został pochwycony i przez swój krzyż oddał chwałę Panu Jezusowi.
+
+14\. Widzicie więc, że Chrystus chce cierpieć w swoich sługach. A może i temu słudze mówi: „Chcę, aby tamten pozostał, ty zaś pójdź za Mną” (por. J 21, 22), i z tego drzewa chce skosztować owocu? Skoro bowiem Jego pokarmem było pełnić wolę Ojca (por. J 4, 34), to jest Jego pokarmem także to, że syci się naszymi cierpieniami. Weźmy przykład z samego Pana: czyż nie cierpiał wtedy, kiedy chciał, i czy nie znaleziono Go, gdy Go szukano? Kiedy zaś godzina męki jeszcze nie nadeszła (por. J 7, 30), przechodził pośród tych, którzy Go szukali, a oni widzieli Go i nie mogli pojmać. To jasno pokazuje, że gdy Pan chce, każdy zostaje odnaleziony i schwytany; gdy zaś Pan rzecz odkłada, człowieka nie można pojmać, choćby stanął szukającym przed oczami.
+
+15\. Czy ja sam nie wychodziłem codziennie, czy to w odwiedziny, czy do grobów męczenników? Czy idąc i wracając, nie przechodziłem tuż obok cesarskiego pałacu? A jednak nikt mnie nie zatrzymał, chociaż zamierzali mnie wypędzić, jak to później wyjawili, mówiąc: „Wyjdź z miasta i idź, dokąd chcesz”. Spodziewałem się, przyznaję, czegoś wielkiego: miecza albo ognia dla imienia Chrystusa. Oni tymczasem zamiast cierpień ofiarowali mi rozkosze. Lecz zawodnik Chrystusa domaga się dla siebie nie rozkoszy, ale cierpień. Niech więc nikogo z was nie trwoży to, że przygotowali wóz, ani to, że z ust samego Auksencjusza, który nazywa siebie biskupem, padły słowa w jego mniemaniu groźne.
+
+16\. Wielu opowiadało, że wysłano już morderców, że zapadł wyrok śmierci. Tamtego się nie boję, a tego miejsca nie opuszczam. Dokąd bowiem pójdę, gdzie nie byłoby pełno jęku i łez, skoro we wszystkich Kościołach każe się wypędzać katolickich biskupów, opornych zabijać mieczem, a wszystkich członków rad miejskich karać konfiskatą majątku, jeśli nie wykonają rozkazu? I to wszystko biskup własną ręką napisał i własnymi ustami podyktował! Aby zaś okazać się wielkim uczonym, nie pominął starożytnego przykładu. Czytamy bowiem u proroka, że ujrzał latający sierp<sup>7</sup> (por. Za 5, 1). Auksencjusz poszedł za tym wzorem i posłał latający miecz do wszystkich miast. Także szatan podaje się za anioła światłości (por. 2 Kor 11, 14) i naśladuje jego moc, aby czynić zło.
+
+17\. Ty, Panie Jezu, w jednej chwili odkupiłeś świat, a Auksencjusz w jednej chwili wymorduje, na ile to od niego zależy, tyle ludów, jednych mieczem, drugich świętokradztwem? Sięga po moją bazylikę z krwią na ustach, z zakrwawionymi rękami. Dobrze mu odpowiedziało dzisiejsze czytanie: „Do grzesznika zaś rzekł Bóg: Czemu rozprawiasz o moich sprawiedliwych wyrokach?” (Ps 50, 16). To znaczy: nie ma zgody między pokojem a szałem, nie ma zgody między Chrystusem a Belialem (por. 2 Kor 6, 15). Pamiętacie też, co dziś czytano: Nabot, człowiek święty, właściciel swojej winnicy, został wezwany królewską prośbą, aby ją oddał, bo król chciał wyciąć winorośle i zasiać pospolite warzywa. On zaś odpowiedział: „Niech mnie Bóg broni, abym miał wydać dziedzictwo moich ojców” (por. 1 Krl 21, 3). Król zasmucił się, że słuszną odpowiedzią odmówiono mu cudzej własności, ale dał się zwieść radzie kobiety. Nabot obronił swoje winorośle nawet własną krwią (por. 1 Krl 21, 1–16). Jeśli on nie wydał swojej winnicy, to my wydamy Kościół Chrystusa?
+
+18\. Cóż więc zuchwałego było w mojej odpowiedzi? Kiedy mnie wezwano, powiedziałem: „Niech mnie Bóg broni, abym miał wydać dziedzictwo Chrystusa”. Jeśli tamten nie wydał dziedzictwa ojców, to ja wydam dziedzictwo Chrystusa? Dodałem jeszcze i to: „Niech mnie Bóg broni, abym miał wydać dziedzictwo ojców”, to znaczy dziedzictwo Dionizego<sup>8</sup>, który umarł na wygnaniu za sprawę wiary, dziedzictwo wyznawcy Eustorgiusza, dziedzictwo Miroklesa i wszystkich dawnych wiernych biskupów. Odpowiedziałem tak, jak przystoi biskupowi; niech cesarz czyni to, co przystoi cesarzowi. Prędzej odbierze mi życie niż wiarę.
+
+19\. Ale komu miałbym je wydać? Dzisiejsze czytanie Ewangelii powinno nas pouczyć, czego się żąda i kto tego żąda. Słyszeliście przecież, jak czytano, że gdy Chrystus siedział na oślęciu, dzieci wołały, a Żydzi byli oburzeni (por. Łk 19, 35–39; Mt 21, 15). Zwrócili się w końcu do Pana Jezusa, mówiąc, aby kazał im zamilknąć. Odpowiedział: „Jeśli ci zamilkną, kamienie wołać będą” (Łk 19, 40). Potem wszedł do świątyni i wyrzucił bankierów oraz tych, którzy w świątyni Bożej sprzedawali katedry<sup>9</sup> i gołębie (por. Mt 21, 12). Czytania tego nie wybraliśmy sami, wypadło przypadkiem, a dobrze pasuje do obecnych czasów. Pochwały Chrystusa są więc zawsze biczem na wiarołomnych. I teraz, gdy wychwala się Chrystusa, heretycy mówią, że wznieca się bunt; heretycy mówią, że gotuje się im śmierć. I rzeczywiście pochwały Chrystusa są dla nich śmiercią. Jakże bowiem mogą znieść pochwały Tego, którego słabość głoszą? Dlatego i dzisiaj, gdy wychwala się Chrystusa, smagane jest szaleństwo arian.
+
+20\. Gerazeńczycy nie mogli znieść obecności Chrystusa (por. Łk 8, 37); ci, gorsi od Gerazeńczyków, nie mogą ścierpieć nawet Jego pochwały. Widzą dzieci zgodnie śpiewające o chwale Chrystusa, napisano bowiem: „Z ust niemowląt i ssących przygotowałeś sobie chwałę” (Ps 8, 3). Wyśmiewają ten młodziutki wiek pełen wiary, mówiąc: „Patrzcie, czemu oni krzyczą?” Lecz Chrystus im odpowiada: „Jeśli ci zamilkną, kamienie wołać będą” (Łk 19, 40), to znaczy: będą wołać silniejsi, będą wołać i młodzieńcy, będą wołać i dojrzali, będą wołać i starcy. Oto kamienie już mocno zespolone z tym kamieniem, o którym napisano: „Kamień, który odrzucili budujący, stał się głowicą węgła” (Ps 118, 22).
+
+21\. Zaproszony tymi pochwałami, Chrystus wchodzi do swojej świątyni, bierze bicz i wyrzuca ze świątyni bankierów (por. J 2, 15). Nie pozwala bowiem, aby w Jego świątyni byli niewolnicy pieniądza; nie pozwala, aby w Jego świątyni byli ci, którzy sprzedają katedry. Czym są katedry, jeśli nie godnościami? Czym są gołębie, jeśli nie prostymi umysłami albo duszami, które idą za wiarą jasną i czystą? Czy więc ja wprowadzę do świątyni tego, którego Chrystus z niej usuwa? Każe się bowiem wyjść temu, kto sprzedaje urzędy i godności; każe się wyjść temu, kto chce sprzedawać proste umysły wiernych.
+
+22\. Auksencjusz zostaje więc wyrzucony, Merkuryn wykluczony. Potwór jest jeden, imiona dwa. Aby bowiem nie rozpoznano, kim jest, zmienił sobie imię: ponieważ był tu ariański biskup Auksencjusz<sup>10</sup>, nazwał się Auksencjuszem, żeby zwieść lud, który tamten miał w swojej władzy. Zmienił więc imię, ale nie zmienił wiarołomstwa; zdjął z siebie wilka, ale wilka przywdział. Nic mu nie pomoże, że zmienił imię: wiadomo, kim jest. Inaczej nazywał się w stronach Scytii, inaczej nazywa się tutaj; ma imiona zależnie od krainy. Ma więc już dwa, a jeśli stąd pójdzie gdzie indziej, będzie miał i trzecie. Jakże bowiem zniesie, by pozostało mu imię, które świadczy o tak wielkiej zbrodni? W Scytii dopuścił się rzeczy mniejszych i tak się zawstydził, że zmienił imię; tutaj odważył się na gorsze zbrodnie, a miałby chcieć, by dokądkolwiek pójdzie, zdradzało go własne imię? Własną ręką podpisze przelew krwi tylu ludów i zdoła zachować spokój ducha?
+
+23\. Pan Jezus usunął ze swojej świątyni niewielu, Auksencjusz nie zostawił nikogo. Jezus wyrzuca ze swojej świątyni biczem, Auksencjusz mieczem; Jezus biczem, Merkuryn toporem. Dobry Pan wypędza biczem świętokradców, niegodziwiec prześladuje żelazem pobożnych. Słusznie powiedzieliście dziś o nim: „Niech swoje prawa zabierze ze sobą!” Zabierze je, nawet jeśli nie zechce: zabierze swoje sumienie, choć nie zabiera karty; zabierze swoją duszę zapisaną krwią, choć nie zabierze listu zapisanego atramentem. „Judo, twoja wina zapisana jest żelaznym rylcem i diamentowym ostrzem, zapisana jest w twojej piersi” (por. Jr 17, 1), to znaczy zapisana tam, skąd wyszła.
+
+24\. I on, pełen krwi, pełen mordu, śmie mi jeszcze wspominać o dyspucie? On, który uważa, że tych, których nie zdoła zwieść słowem, trzeba zabijać mieczem; on, który krwawe prawa dyktuje ustami i pisze ręką, i sądzi, że prawo może ludziom nakazać wiarę? Nie usłyszał i tego, co dziś czytano: „Człowiek nie dostępuje usprawiedliwienia przez uczynki Prawa” (Ga 2, 16), ani: „Przez Prawo umarłem dla Prawa, aby żyć dla Boga” (Ga 2, 19). To znaczy: przez prawo duchowe Apostoł umarł dla cielesnego wykładu Prawa. I my przez prawo Pana naszego Jezusa Chrystusa umrzyjmy dla tego prawa, które zatwierdza postanowienia niewiary. Nie prawo zgromadziło Kościół, lecz wiara w Chrystusa. Prawo bowiem nie jest z wiary, „sprawiedliwy zaś żyje z wiary” (por. Ga 3, 11–12). Sprawiedliwym czyni więc wiara, a nie prawo, bo sprawiedliwość nie jest przez prawo, lecz przez wiarę w Chrystusa (por. Ga 2, 16. 21). Kto zaś odrzuca wiarę i dyktuje jej przepisy prawa, sam zaświadcza, że jest niesprawiedliwy, ponieważ „sprawiedliwy żyje z wiary”.
+
+25\. Czy ktokolwiek ma więc iść za tym prawem, które zatwierdza synod w Rimini<sup>11</sup>, gdzie Chrystusa nazwano stworzeniem? Mówią jednak: „Zesłał Bóg Syna swego, uczynionego z niewiasty, uczynionego pod Prawem” (Ga 4, 4). Czytają zatem „uczynionego”, to znaczy: stworzonego. Czy nie zastanawiają się nad tym właśnie, co sami przytoczyli? O Chrystusie powiedziano, że został uczyniony, ale „z niewiasty”; to znaczy, że „uczyniony” został przez narodzenie z Dziewicy Ten, który przez Boże zrodzenie narodził się z Ojca. Czytali i dzisiaj, że „Chrystus wykupił nas z przekleństwa Prawa, stawszy się za nas przekleństwem” (Ga 3, 13). Czy Chrystus jest przekleństwem w swoim Bóstwie? Dlaczego jednak nazwano Go przekleństwem, uczy cię Apostoł, mówiąc, że napisano: „Przeklęty każdy, kto wisi na drzewie” (Ga 3, 13; por. Pwt 21, 23). To znaczy: Ten, który w swoim ciele przyjął nasze ciało, w swoim ciele przyjął nasze słabości i nasze przekleństwa, aby je ukrzyżować. Nie On bowiem jest przeklęty, lecz przeklęty jest w tobie. Masz wreszcie w innym miejscu: „On nie znał grzechu, ale za nas stał się grzechem” (por. 2 Kor 5, 21), ponieważ wziął na siebie nasze grzechy, aby je zgładzić tajemnicą swojej męki.
+
+26\. O tym wszystkim, bracia, rozprawiałbym obszerniej wobec niego samego i przed wami. On jednak, pewien, że znacie się na wierze, uciekł przed waszym osądem i wybrał sobie na sędziów jakichś pogan, może czterech albo pięciu ludzi, jeśli w ogóle kogoś wybrał. Chciałbym, żeby byli tu obecni w zgromadzeniu wszystkich, nie po to, by sądzić o Chrystusie, lecz by usłyszeć o majestacie Chrystusa. Oni jednak wydali już wyrok o Auksencjuszu: przemawia do nich codziennie, a oni mu nie uwierzyli. Czy może być dla niego większe potępienie niż to, że bez przeciwnika przegrał przed własnymi sędziami? Mamy więc już także ich wyrok przeciw Auksencjuszowi.
+
+27\. Słusznie też należy go potępić za to, że wybrał pogan, bo wzgardził nakazem Apostoła. Apostoł przecież mówi: „Czy odważy się ktoś z was, gdy ma sprawę z drugim, szukać sądu u niesprawiedliwych, a nie u świętych? Czy nie wiecie, że święci będą sądzić ten świat?” (1 Kor 6, 1–2). A niżej mówi: „Czy nie ma wśród was nikogo mądrego, kto by mógł rozsądzać między braćmi? Tymczasem brat procesuje się z bratem, i to przed niewierzącymi” (1 Kor 6, 5–6). Widzisz, że to, co on zaproponował, sprzeciwia się powadze Apostoła. Wy wybierzcie, za którym nauczycielem mamy iść: za Auksencjuszem czy za Pawłem.
+
+28\. Ale po co mówić o Apostole, skoro sam Pan woła przez proroka: „Słuchajcie Mnie, ludu mój, wy, którzy umiecie sądzić, w których sercu jest moje Prawo” (Iz 51, 7). Bóg mówi: „Słuchajcie Mnie, ludu mój, wy, którzy umiecie sądzić”. Auksencjusz mówi: Nie umiecie sądzić. Czy widzicie, że gardzi w was już samym Bogiem, skoro odrzuca wyrok niebieskiej wyroczni? „Słuchajcie Mnie, ludu mój”, mówi Pan. Nie mówi: Słuchajcie, poganie. Nie mówi: Słuchajcie, Żydzi. Ten bowiem, który był ludem Boga, stał się ludem błędu, a ten, który był ludem błędu, zaczął być ludem Boga, bo uwierzył w Chrystusa. Sądzi więc ten lud, w którego sercu jest prawo Boże, nie ludzkie: prawo nie atramentem napisane, lecz Duchem Boga żywego, nie na karcie nakreślone, lecz w sercu wyciśnięte (por. 2 Kor 3, 3), prawo łaski, nie krwi. Kto zatem wyrządza wam krzywdę: ten, kto odrzuca wasz sąd, czy ten, kto go wybiera?
+
+29\. Osaczony ze wszystkich stron, ucieka się do przebiegłości swoich ojców. Chce wzbudzić niechęć, powołując się na cesarza: mówi, że sądzić powinien młodzieniec, katechumen<sup>12</sup>, nieobeznany z Pismem Świętym, i że powinien sądzić w konsystorzu. Jak gdybym w zeszłym roku<sup>13</sup>, kiedy wezwano mnie do pałacu, kiedy w obecności dostojników toczyła się sprawa przed konsystorzem, a cesarz chciał odebrać bazylikę, ugiął się wtedy na widok cesarskiego dworu, nie zachował stałości biskupa albo odszedł z uszczerbkiem naszego prawa! Czy nie pamiętają, jak lud na wieść, że udałem się do pałacu, wdarł się z taką siłą, że nie mogli powstrzymać jego naporu? A gdy komes wojskowy wyszedł z lekkozbrojnymi, żeby rozpędzić tłum, wszyscy ofiarowali się na śmierć za wiarę Chrystusa. Czy nie proszono mnie wtedy, żebym długą przemową uspokoił lud i dał słowo, że nikt nie wtargnie do bazyliki Kościoła? I choć o moją przysługę proszono jak o dobrodziejstwo, to jednak ściągnięto na mnie niechęć za to, że lud przyszedł do pałacu. W tę samą niechęć pragną mnie teraz wpędzić na nowo.
+
+30\. Odwołałem lud, a jednak niechęci nie uniknąłem. Uważam zresztą, że trzeba ją łagodzić, a nie bać się jej. Czego bowiem mielibyśmy się bać, gdy chodzi o imię Chrystusa? Chyba że powinno mnie poruszyć to, co mówią: „A więc cesarz nie ma prawa otrzymać ani jednej bazyliki, do której mógłby się udać? Ambroży chce mieć większą władzę niż cesarz, skoro odmawia cesarzowi możliwości wyjścia do kościoła?” Mówiąc tak, chcą pochwycić nas za słowo, jak Żydzi, którzy podstępną mową wystawiali Chrystusa na próbę: „Nauczycielu, czy wolno dawać podatek cezarowi, czy nie?” (por. Mt 22, 16–17). Czy zawsze na sługi Boże ściąga się niechęć, powołując się na cezara? Czy i po to sięga bezbożność, żeby rzucać oszczerstwa, zasłaniając się imieniem cesarza? I czy mogą oni twierdzić, że nie mają udziału w świętokradztwie tych, których naukę naśladują?
+
+31\. A jednak zobaczcie, o ile arianie są gorsi od Żydów. Tamci pytali, czy według Niego należy uznać prawo cezara do podatku; ci chcą dać cesarzowi prawo do Kościoła. Skoro jednak wiarołomni idą za swoim mistrzem, to i my odpowiedzmy tak, jak nas nauczył nasz Pan i Mistrz. Jezus bowiem, widząc podstęp Żydów, rzekł do nich: „Czemu wystawiacie Mnie na próbę? Pokażcie Mi denara”. A gdy Mu podali, zapytał: „Czyj nosi obraz i napis?” Odpowiedzieli: „Cezara”. I rzekł im Jezus: „Oddajcie cezarowi to, co należy do cezara, a Bogu to, co należy do Boga” (por. Mt 22, 18–21; Łk 20, 23–25). Tak i ja mówię tym, którzy stawiają mi zarzuty: Pokażcie denara. Jezus zobaczył denara cezara i powiedział: „Oddajcie cezarowi to, co należy do cezara, a Bogu to, co należy do Boga”. Czy oni, zajmując bazyliki Kościoła, mogą pokazać denara cezara?
+
+32\. W Kościele znam jednak tylko jeden obraz: obraz Boga niewidzialnego (por. Kol 1, 15), o którym Bóg powiedział: „Uczyńmy człowieka na nasz obraz i podobieństwo” (Rdz 1, 26); ten obraz, o którym napisano, że Chrystus jest „blaskiem chwały i obrazem Jego istoty” (por. Hbr 1, 3). W tym obrazie widzę Ojca, jak powiedział sam Pan Jezus: „Kto Mnie widzi, widzi i Ojca” (J 14, 9). Nie jest bowiem oddzielony od Ojca ten obraz, który nauczył mnie jedności Trójcy, mówiąc: „Ja i Ojciec jedno jesteśmy” (J 10, 30), a dalej: „Wszystko, co ma Ojciec, jest moje” (J 16, 15). Nauczył też o Duchu Świętym, mówiąc, że jest On Duchem Chrystusa i że wziął z Chrystusa, jak napisano: „On z mojego weźmie i wam oznajmi” (J 16, 14).
+
+33\. W czym więc nasza odpowiedź nie była pokorna? Jeśli cesarz żąda podatku, nie odmawiamy. Pola Kościoła płacą podatek. Jeśli cesarz pragnie pól, ma władzę je zająć; nikt z nas się nie sprzeciwia. Dla ubogich może wystarczyć z nadmiarem to, co składa lud. Niech nie wzbudzają niechęci z powodu pól; niech je zabiorą, jeśli tak się cesarzowi podoba. Nie daję ich, ale i nie odmawiam. Szukają złota? Mogę powiedzieć: Srebra i złota nie szukam (por. Dz 20, 33). Oni jednak wzbudzają niechęć o to, że złoto się rozdaje. Ale i tej niechęci się nie lękam. Mam skarbników: moimi skarbnikami są ubodzy Chrystusa, taki skarb umiem gromadzić. Oby zawsze przypisywali mi tę zbrodnię, że rozdaje się złoto ubogim! A jeśli zarzucają, że u nich szukam obrony, nie zaprzeczam, a nawet o nią zabiegam. Mam obronę, ale w modlitwach ubogich. Ci ślepi i chromi, kalecy i starcy są silniejsi od krzepkich wojowników. Dary dla ubogich czynią przecież Boga dłużnikiem, bo napisano: „Kto daje ubogiemu, pożycza Bogu” (Prz 19, 17). Zbrojne straże często nie zasługują na łaskę Bożą.
+
+34\. Mówią też, że zwiodłem lud czarem moich hymnów<sup>14</sup>. Wcale się tego nie wypieram. Wielki to czar i nie ma od niego nic potężniejszego. Cóż bowiem potężniejszego niż wyznanie Trójcy, które każdego dnia rozbrzmiewa w ustach całego ludu? Wszyscy na wyścigi starają się wyznawać wiarę; nauczyli się wierszem głosić Ojca i Syna, i Ducha Świętego. Wszyscy więc stali się nauczycielami, choć ledwie mogli być uczniami.
+
+35\. Cóż zatem może być bardziej posłuszne niż iść za przykładem Chrystusa, który „w zewnętrznej postaci uznany za człowieka, uniżył samego siebie, stawszy się posłusznym aż do śmierci” (Flp 2, 7–8)? Przez posłuszeństwo wyzwolił przecież wszystkich: „Jak bowiem przez nieposłuszeństwo jednego człowieka wielu stało się grzesznikami, tak i przez posłuszeństwo jednego wielu stanie się sprawiedliwymi” (Rz 5, 19). Jeśli więc On był posłuszny, niech przyjmą naukę posłuszeństwa, której my się trzymamy, mówiąc tym, którzy wzbudzają przeciw nam niechęć, powołując się na cesarza: Oddajemy cezarowi to, co należy do cezara, a Bogu to, co należy do Boga (por. Mt 22, 21). Podatek należy do cezara – nie odmawiamy go. Kościół należy do Boga – nie wolno go więc przyznać cezarowi, bo świątynia Boga nie może podlegać prawu cezara.
+
+36\. Nikt nie może zaprzeczyć, że powiedziano to z szacunkiem dla cesarza. Cóż bowiem przynosi cesarzowi większy zaszczyt niż to, że nazywa się go synem Kościoła? Kto tak mówi, mówi bez grzechu, mówi z życzliwością. Cesarz bowiem jest w Kościele, nie ponad Kościołem. Dobry cesarz szuka pomocy Kościoła, a nie odrzuca jej. Mówimy to z pokorą, ale też wykładamy ze stałością. Niektórzy jednak grożą ogniem, mieczem, zesłaniem. Jako słudzy Chrystusa nauczyliśmy się nie bać. Dla tych, którzy się nie boją, żadna groźba nie jest ciężka. Napisano przecież: „Ich ciosy stały się jak strzały dzieci<sup>15</sup>” (Ps 64, 8).
+
+37\. Wydaje się więc, że na postawione zarzuty odpowiedziano wystarczająco. Teraz ja pytam ich o to, o co pytał Zbawiciel: „Czy chrzest Jana pochodzi z nieba, czy od ludzi?” (por. Łk 20, 4). I Żydzi nie potrafili Mu odpowiedzieć. Jeśli Żydzi nie unieważnili chrztu Jana, to czy Auksencjusz unieważnia chrzest Chrystusa? Ten chrzest nie pochodzi przecież od ludzi, lecz z nieba; przyniósł go nam Anioł wielkiej rady<sup>16</sup> (por. Iz 9, 5), abyśmy zostali usprawiedliwieni przed Bogiem. Dlaczego więc Auksencjusz uważa, że trzeba na nowo chrzcić wierny lud, ochrzczony w imię Trójcy, skoro Apostoł mówi: „Jedna wiara, jeden chrzest” (Ef 4, 5)? I dlaczego mówi, że jest przeciwnikiem ludzi, a nie Chrystusa, skoro gardzi zamysłem Boga (por. Łk 7, 30) i potępia chrzest, który Chrystus nam darował na odkupienie naszych grzechów?
+
+**Przypisy**
+
+<sup>1</sup> **Mowa przeciw Auksencjuszowi** – kazanie z 386 roku, wygłoszone w Mediolanie, gdy dwór młodego Walentyniana II i jego matki Justyny domagał się bazyliki dla arian. Auksencjusz był ariańskim biskupem popieranym przez dwór; lud czuwał wtedy z Ambrożym w kościele otoczonym przez wojsko.
+
+<sup>2</sup> **konsystorz** – zob. wyżej, przypis do listu 21.
+
+<sup>3</sup> **przeciw Gotom** – w wojsku cesarskim służyło wielu Gotów, którzy byli arianami.
+
+<sup>4</sup> **wydaną ustawą** – ustawa Walentyniana II ze stycznia 386 roku pozwalała arianom na zgromadzenia i groziła śmiercią tym, którzy by im w tym przeszkadzali.
+
+<sup>5</sup> **po zwycięstwie nad Szymonem** – chodzi o Szymona Maga (por. Dz 8, 9–24), z którym według starożytnej tradycji Piotr zmierzył się ponownie w Rzymie.
+
+<sup>6</sup> **„Panie, dokąd idziesz?”** – po łacinie *Domine, quo vadis?*; opowieść ta nie pochodzi z Nowego Testamentu, znają ją apokryficzne Dzieje Piotra.
+
+<sup>7</sup> **latający sierp** – Ambroży czyta proroka Zachariasza według przekładu greckiego, w którym jest mowa o sierpie; tekst hebrajski mówi o latającym zwoju.
+
+<sup>8</sup> **dziedzictwo Dionizego** – Dionizy, Eustorgiusz i Mirokles byli biskupami Mediolanu przed Ambrożym. Dionizego skazał na wygnanie w 355 roku cesarz Konstancjusz II, sprzyjający arianom.
+
+<sup>9</sup> **katedry** – łacińskie *cathedra* znaczy zarówno zwykłe krzesło, jak i tron biskupa. Dlatego krzesła sprzedawców gołębi z Ewangelii oznaczają tu godności kościelne, którymi się handluje.
+
+<sup>10</sup> **ariański biskup Auksencjusz** – poprzednik Ambrożego, biskup Mediolanu w latach 355–374. Jego imię przybrał Merkuryn, przeciw któremu zwraca się ta mowa.
+
+<sup>11</sup> **synod w Rimini** – zob. wyżej, przypis do listu 21. Ustawa z 386 roku pozwalała na zgromadzenia zwolennikom przyjętej tam formuły wiary.
+
+<sup>12</sup> **młodzieniec, katechumen** – cesarz Walentynian II, który miał wtedy około piętnastu lat i nie był jeszcze ochrzczony.
+
+<sup>13</sup> **w zeszłym roku** – w 385 roku dwór zażądał od Ambrożego bazyliki dla arian, ale wobec wzburzenia ludu ustąpił.
+
+<sup>14</sup> **czarem moich hymnów** – łacińskie *carmen* znaczy zarówno „pieśń”, jak i „zaklęcie”. Przeciwnicy zarzucali Ambrożemu, że hymnami urzekł lud, a on podejmuje to słowo i odnosi je do śpiewanego wyznania wiary w Trójcę.
+
+<sup>15</sup> **jak strzały dzieci** – brzmienie dawnego łacińskiego psałterza, opartego na przekładzie greckim: ciosy wrogów są tak niegroźne jak strzały z dziecięcej zabawy.
+
+<sup>16</sup> **Anioł wielkiej rady** – tytuł zapowiedzianego Dziecięcia w greckim przekładzie Księgi Izajasza, odnoszony do Chrystusa; „anioł” znaczy tu „zwiastun”, „posłaniec”.
+
+## List 22
+
+*Donosi o odnalezieniu ciał Gerwazego i Protazego i przytacza, co powiedział do ludu: że męczennicy, tak jak apostołowie, są niebiosami, a ich wyznanie było dniem; że Pan ich uniżył, a potem podźwignął z ziemi, i że to jest ich zmartwychwstanie, skoro zdziałali tyle cudów; że podziękował Bogu za tak wielką obronę i ukazał jej wartość na przykładzie Elizeusza; że wreszcie lud przyjął z aplauzem opis relikwii i zamiar ich przeniesienia. Dołącza kazanie z następnego dnia, w którym wspomina radość katolików i piętnuje zawiść arian: odmawiając wiary oczywistemu cudowi, są podobni do Żydów i wierzą inaczej, niż wierzyli męczennicy, a nie uznając Trójcy, którą wyznawały demony, są gorsi od samych demonów.*
+
+*Pani siostrze, droższej nad życie i oczy, brat*
+
+1\. Zwykle nie pomijam przed tobą, święta siostro<sup>1</sup>, niczego, co dzieje się tu pod twoją nieobecność, wiedz więc i o tym, że odnaleźliśmy świętych męczenników. Kiedy bowiem poświęcałem bazylikę, wielu zaczęło jakby jednym głosem nalegać: „Poświęć ją tak jak bazylikę Rzymską<sup>2</sup>”. Odpowiedziałem: „Zrobię to, jeśli znajdę relikwie męczenników”. I zaraz ogarnął mnie jakby żar jakiegoś przeczucia.
+
+2\. Cóż więcej mówić? Pan udzielił łaski. Choć nawet duchowni się lękali, kazałem odgarnąć ziemię w miejscu przed kratą świętych Feliksa i Nabora. Znalazłem odpowiednie znaki. Przyprowadzono też tych, na których mieliśmy włożyć ręce<sup>3</sup>, i święci męczennicy tak wyraźnie zaczęli okazywać swą moc, że choć my jeszcze milczeliśmy, jedna z kobiet została porwana i rzucona twarzą ku ziemi w miejscu świętego grobu. Znaleźliśmy dwóch mężów zadziwiającego wzrostu, jakich wydawały dawne czasy. Wszystkie kości były nienaruszone, krwi bardzo wiele. Przez całe te dwa dni napływały ogromne tłumy. Cóż więcej mówić? Nienaruszone szczątki namaściliśmy wonnościami i ułożyliśmy w należytym porządku, a gdy już zapadał wieczór, przenieśliśmy je do bazyliki Fausty. Tam przez całą noc trwało czuwanie i wkładanie rąk. Następnego dnia przenieśliśmy je do bazyliki, którą nazywają Ambrozjańską. Podczas przenoszenia został uzdrowiony niewidomy. Do ludu wygłosiłem takie kazanie:
+
+3\. Kiedy patrzyłem na wasze zgromadzenie, tak tłumne i tak niesłychane, i na dary łaski Bożej, które zajaśniały w świętych męczennikach, czułem, wyznaję, że nie dorastam do tego zadania. Sądziłem, że nie zdołam wypowiedzieć słowami tego, co ledwie możemy ogarnąć myślą i objąć wzrokiem. Gdy jednak zaczęto czytać kolejne teksty świętych Pism, Duch Święty, który mówił przez proroków, pozwolił mi powiedzieć coś godnego tak wielkiego zgromadzenia, waszego oczekiwania i zasług świętych męczenników.
+
+4\. „Niebiosa – mówi Pismo – opowiadają chwałę Boga” (Ps 19, 2). Kiedy czyta się ten psalm, przychodzi na myśl, że godną Boga pochwałę głoszą nie tyle materialne żywioły, ile niebiańskie zasługi. Dziś jednak przypadkowe czytanie wyjaśniło, które to niebiosa opowiadają chwałę Boga. Spójrzcie na święte relikwie po mojej prawej i po mojej lewej stronie. Zobaczcie mężów, których życie było w niebie, przypatrzcie się trofeom wzniosłego ducha. To są niebiosa, które opowiadają chwałę Boga; to są „dzieła Jego rąk”, które „obwieszcza firmament<sup>4</sup>” (por. Ps 19, 2). Nie wyniosły ich bowiem ponęty świata, lecz łaska Bożego działania wyniosła ich na firmament najświętszej męki. A już na długo przedtem świadectwem obyczajów i cnót zapowiedziała w nich męczeństwo, bo na śliskiej drodze tego świata stali niewzruszenie.
+
+5\. Niebem był Paweł, który mówi: „Nasze życie jest w niebie” (Flp 3, 20). Niebiosami byli Jakub i Jan. Nazwano ich przecież „synami gromu” (Mk 3, 17), i dlatego Jan, jakby był niebem, ujrzał Słowo u Boga (por. J 1, 1). Sam Pan Jezus był niebem wiekuistej światłości, gdy opowiadał chwałę Boga, tę jednak, której nikt przedtem nie oglądał. Dlatego powiedział: „Boga nikt nigdy nie widział, tylko jednorodzony Syn, który jest w łonie Ojca, On opowiedział” (J 1, 18). A jeśli szukasz także dzieł rąk Bożych, posłuchaj, jak Hiob mówi: „Duch Boży, który mnie uczynił” (Hi 33, 4). Dlatego, umocniony przeciw pokusom diabła, szedł wytrwale i ani razu się nie potknął. Przejdźmy jednak do dalszych słów.
+
+6\. „Dzień dniowi – mówi Pismo – wylewa słowo” (Ps 19, 3). Oto prawdziwe dni, których nie przerywa żaden mrok nocy. Oto prawdziwe dni, pełne światłości i wiecznego blasku, które wylały słowo Boże nie w przelotnej mowie, lecz z głębi serca, stałe w wyznaniu, wytrwałe w męczeństwie.
+
+7\. Inny psalm, który odczytano, mówi: „Któż jest jak Pan, Bóg nasz, który mieszka na wysokościach i spogląda na to, co niskie, w niebie i na ziemi?” (Ps 113, 5–6). Zaiste, spojrzał Bóg na to, co niskie, gdy odsłonił swojemu Kościołowi relikwie świętych męczenników ukryte pod niepozorną darnią. Ich dusza jest w niebie, ciało w ziemi. On „podnosi z ziemi nędzarza i z gnoju dźwiga ubogiego” (Ps 113, 7), i widzicie, jak posadził ich „z książętami swojego ludu” (por. Ps 113, 8). Kogóż innego mamy uważać za książąt ludu, jeśli nie świętych męczenników? Do ich grona zostają teraz wyniesieni Protazy i Gerwazy, długo przedtem nieznani. Kościół mediolański był bezpłodny, nie miał męczenników, a oni chlubą i przykładem własnej męki sprawili, że raduje się już jako matka licznych dzieci (por. Ps 113, 9).
+
+8\. Nie byłoby też niezgodne z prawdziwą wiarą takie rozumienie: „Dzień dniowi wylewa słowo” (Ps 19, 3), to znaczy dusza duszy, życie życiu, zmartwychwstanie zmartwychwstaniu. „A noc nocy oznajmia wiedzę” (Ps 19, 3), to znaczy ciało ciału: ciała tych, których męka oznajmiła wszystkim prawdziwą wiedzę wiary. Dobre to noce, noce jasne, bo mają gwiazdy. „Jak bowiem gwiazda różni się od gwiazdy jasnością, tak i zmartwychwstanie umarłych” (1 Kor 15, 41–42).
+
+9\. Nie bez racji wielu nazywa to zmartwychwstaniem męczenników. Czy zmartwychwstali dla siebie, to zostawiam na inną chwilę, ale dla nas zmartwychwstali na pewno. Dowiedzieliście się, a nawet sami widzieliście, że wielu zostało oczyszczonych od demonów, a bardzo wielu, gdy tylko dotknęli rękami szaty świętych, uwolniło się od dolegliwości, na które cierpieli. Odnowiły się cuda dawnego czasu, kiedy to przez przyjście Pana Jezusa na ziemię wylała się obfitsza łaska: widzicie, że bardzo wielu uzdrowił jakby sam cień świętych ciał (por. Dz 5, 15). Ile chust się tu rzuca! Ilu szat, położonych na najświętszych relikwiach i przez samo ich dotknięcie zdolnych uzdrawiać, ludzie domagają się z powrotem! (por. Dz 19, 12). Wszyscy cieszą się, gdy dotkną choćby skrajnej nitki, a kto dotknie, będzie zdrowy (por. Mt 9, 21).
+
+10\. Dzięki Ci, Panie Jezu, że wzbudziłeś nam tak potężne duchy świętych męczenników w tym czasie, gdy Twój Kościół potrzebuje większej obrony. Niech wszyscy się dowiedzą, jakich szukam obrońców: takich, którzy potrafią bronić, a nie mają zwyczaju napadać. Takich pozyskałem dla ciebie, ludu święty: wszystkim pomagają, nikomu nie szkodzą. O takich obrońców zabiegam, takich mam żołnierzy, to znaczy nie żołnierzy tego świata, lecz żołnierzy Chrystusa. Nie boję się, że ściągną na mnie niechęć, bo ich opieka im jest większa, tym bezpieczniejsza. Życzę ich obrony nawet tym, którzy mi ich zazdroszczą. Niech więc przyjdą i zobaczą moją straż przyboczną<sup>5</sup>. Nie przeczę, że taki oręż mnie otacza: „Jedni w rydwanach, drudzy w koniach, my zaś w imieniu Pana, Boga naszego, będziemy wywyższeni” (Ps 20, 8).
+
+11\. Pismo Boże opowiada, że Elizeusz, osaczony przez wojsko Syryjczyków, powiedział zalęknionemu słudze, żeby się nie bał, „bo więcej – mówił – jest z nami niż przeciw nam” (2 Krl 6, 16). Aby tego dowieść, prosił, żeby otworzyły się oczy Gechaziego. A gdy się otworzyły, sługa zobaczył, że przy proroku stoją niezliczone wojska aniołów (por. 2 Krl 6, 17). My, choć nie możemy ich zobaczyć, czujemy jednak ich obecność. Nasze oczy były zamknięte, dopóki ciała świętych leżały ukryte pod ziemią. Pan otworzył nam oczy i zobaczyliśmy posiłki, które często nas broniły. Nie widzieliśmy ich, a jednak je mieliśmy. I tak, jakby Pan powiedział do nas, przelęknionych: „Patrzcie, jak wielkich dałem wam męczenników!”, otwartymi oczami oglądamy chwałę Pana, która w męce męczenników jest miniona, a w ich działaniu obecna. Zrzuciliśmy z siebie, bracia, niemały ciężar wstydu: mieliśmy patronów i nie wiedzieliśmy o tym. Znaleźliśmy tę jedną rzecz, w której, jak się zdaje, przewyższamy przodków: oni utracili wiedzę o świętych męczennikach, a my ją odzyskaliśmy.
+
+12\. Szlachetne relikwie wydobywa się z nieszlachetnego grobu, trofea ukazuje się niebu. Grób jest wilgotny od krwi, widać jej zwycięskie ślady, relikwie znaleziono nietknięte, na swoim miejscu i w swoim porządku, głowę oddzieloną od ramion. Teraz starcy przypominają sobie, że słyszeli kiedyś imiona tych męczenników i czytali napis. Miasto, które zagarnęło cudzych męczenników<sup>6</sup>, straciło własnych. Jest to dar Boga, a jednak nie mogę zaprzeczyć, że tej łaski Pan Jezus udzielił w czasie mojej posługi biskupiej. A ponieważ sam nie zasługuję na to, by być męczennikiem, pozyskałem dla was tych męczenników.
+
+13\. Niech zwycięskie ofiary wejdą na miejsce, gdzie ofiarą jest Chrystus. On jednak jest na ołtarzu, bo cierpiał za wszystkich, oni pod ołtarzem, bo zostali odkupieni Jego męką (por. Ap 6, 9). To miejsce przeznaczyłem dla siebie, bo godzi się, by kapłan spoczął tam, gdzie zwykł składać ofiarę. Ustępuję jednak świętym ofiarom prawą stronę: to miejsce należało się męczennikom. Złóżmy więc najświętsze relikwie, wnieśmy je do godnego ich domu i cały dzień świętujmy z wierną pobożnością.
+
+14\. Lud zawołał, żeby złożenie męczenników odłożyć do niedzieli. W końcu jednak uzyskałem zgodę, by odbyło się następnego dnia. Wtedy znowu wygłosiłem do ludu takie kazanie:
+
+15\. Wczoraj objaśniałem werset: „Dzień dniowi wylewa słowo” (Ps 19, 3), na ile pozwoliły moje zdolności. Dziś wydaje mi się, że Pismo Boże prorokowało nie tylko o dawnym czasie, lecz i o obecnym. Widzę bowiem, jak wy, ludu święty, świętujecie bez przerwy, dniem i nocą, i słowa proroczej pieśni pokazały mi, że to są te dni, wczorajszy i dzisiejszy, o których tak trafnie powiedziano: „Dzień dniowi wylewa słowo”, i że to są te noce, o których tak stosownie się mówi, że „noc nocy oznajmia wiedzę”. Cóż bowiem innego robiliście przez te dwa dni, jeśli nie wylewaliście z głębi serca słowa Bożego i nie dowiedliście, że macie wiedzę wiary?
+
+16\. Tego waszego święta zazdroszczą jednak ci, co zwykle. A ponieważ ich zawistne serca nie mogą znieść waszego święta, znienawidzili jego przyczynę. Dochodzą do takiego szaleństwa, że przeczą zasługom męczenników, choć ich dzieła wyznają nawet demony. Nic w tym jednak dziwnego, bo wiarołomstwo niewierzących jest tak wielkie, że znośniejsze bywa często wyznanie diabła. Diabeł mówił bowiem: „Jezusie, Synu Boga żywego, czemu przyszedłeś przed czasem nas dręczyć?” (por. Mt 8, 29). Żydzi to słyszeli, a mimo to sami zapierali się Syna Bożego. I teraz słyszeliście, jak demony krzyczą i wyznają męczennikom, że nie mogą znieść kar, i mówią: „Czemu przyszliście, żeby nas tak ciężko dręczyć?” A arianie mówią: „To nie są męczennicy, nie mogą dręczyć diabła ani nikogo uwolnić”, chociaż mękę demonów potwierdza ich własny głos, a dobrodziejstwa męczenników ujawnia zdrowie uleczonych i świadectwo uwolnionych.
+
+17\. Przeczą, że niewidomy odzyskał wzrok, ale on nie przeczy, że został uzdrowiony. On mówi: „Widzę, ja, który nie widziałem” (por. J 9, 25). On mówi: „Przestałem być ślepy”, i dowodzi tego faktem. Oni przeczą dobrodziejstwu, bo faktowi zaprzeczyć nie mogą. Człowiek ten jest znany: nazywa się Sewer, z zawodu jest rzeźnikiem i dopóki był zdrowy, pełnił służbę publiczną. Porzucił to zajęcie, gdy spotkało go kalectwo. Wzywa na świadectwo ludzi, których usługi go przedtem utrzymywały. Tych, którzy byli świadkami i sędziami jego ślepoty, przywołuje, by poświadczyli, że Bóg go nawiedził. Woła, że gdy tylko dotknął rąbka szaty męczenników, którą okryte są święte relikwie, został mu przywrócony wzrok.
+
+18\. Czy nie jest to podobne do tego, co czytamy w Ewangelii? Wysławiamy przecież moc jednego Sprawcy i nie ma znaczenia, czy chodzi o dzieło, czy o dar, skoro On i w dziele obdarza, i w darze działa. Co bowiem innym dał do wykonania, tego w ich dziele dokonuje Jego imię. Czytamy więc w Ewangelii, że Żydzi, widząc uzdrowienie owego niewidomego, zażądali świadectwa rodziców. Pytali: „Jakim sposobem wasz syn widzi?” (por. J 9, 19). A on mówił: „Byłem niewidomy, a teraz widzę” (J 9, 25). To samo mówi i ten człowiek: „Byłem niewidomy, a teraz widzę. Zapytajcie innych, jeśli mnie nie wierzycie; zapytajcie obcych, żebyście nie sądzili, że rodzice są ze mną w zmowie”. Upór tych ludzi jest wstrętniejszy niż upór Żydów. Tamci, gdy wątpili, pytali przynajmniej rodziców; ci pytają po kryjomu, a jawnie zaprzeczają, i odmawiają wiary już nie dziełu, lecz jego Sprawcy.
+
+19–20. Pytam jednak, w co oni nie wierzą. Czy w to, że męczennicy mogą kogoś nawiedzić? To znaczy nie wierzyć Chrystusowi, bo On sam powiedział: „I większe od tych uczynicie” (J 14, 12). A może w to, że czynią to ci właśnie męczennicy, których zasługi od dawna są żywe, a ciała niedawno odnaleziono? Pytam teraz, czy zazdroszczą mnie, czy świętym męczennikom. Jeśli mnie, to czy ja dokonuję jakichś cudów? Czy dzieją się moim działaniem, w moje imię? Czemu więc zazdroszczą mi tego, co nie jest moje? Jeśli zaś męczennikom – bo skoro nie zazdroszczą mnie, pozostaje uznać, że zazdroszczą męczennikom – to pokazują, że męczennicy byli innej wiary niż ta, którą oni sami wyznają. Nie zazdrościliby im przecież ich dzieł, gdyby nie uważali, że była w nich wiara, której sami nie mają: wiara utwierdzona tradycją przodków, której nawet demony nie mogą zaprzeczyć, a zaprzeczają jej arianie.
+
+21\. Słyszeliśmy dzisiaj, jak ci, na których wkładano ręce, mówili, że nikt nie może być zbawiony, jeśli nie uwierzy w Ojca i Syna, i Ducha Świętego; że umarły jest, że trupem jest ten, kto zaprzecza Duchowi Świętemu, kto nie wierzy we wszechmocną potęgę Trójcy. Diabeł to wyznaje, a arianie nie chcą tego uznać. Diabeł mówi: niech ten, kto zaprzecza bóstwu Ducha Świętego, cierpi takie męki, jakie on sam cierpiał od męczenników.
+
+22\. Nie przyjmuję od diabła świadectwa, lecz zeznanie. Diabeł mówił niechętnie, ale przymuszony i wzięty na męki. Co niegodziwość ukrywa, to wydobywa ból. Diabeł ustępuje pod ciosami, a arianie wciąż jeszcze ustąpić nie umieją. Ile już wycierpieli, a jak faraon twardnieją od własnych nieszczęść! Diabeł mówił, jak czytamy w Piśmie: „Wiem, kim jesteś: Ty jesteś Syn Boga żywego” (por. Mk 1, 24). Żydzi mówili: „Nie wiemy, kim jest” (por. J 9, 29). Demony mówiły dzisiaj, a także wczoraj w dzień i w nocy: „Wiemy, że jesteście męczennikami”. A arianie mówią: „Nie wiemy, nie chcemy zrozumieć, nie chcemy uwierzyć”. Demony mówią męczennikom: „Przyszliście nas zgubić” (por. Mk 1, 24). Arianie mówią: „To nie są prawdziwe męki demonów, lecz udawane i ułożone widowisko”. Słyszałem o wielu zmyśleniach, ale tego nikt nigdy nie zdołałby odegrać: udawać, że jest demonem. A to, że widzimy, jak demon miota tymi, na których wkłada się ręce? Gdzie tu miejsce na oszustwo? Gdzie podejrzenie o udawanie?
+
+23\. Ja jednak nie powołuję się na głos demonów, żeby poprzeć męczenników. Niech świętą mękę potwierdzą jej własne dobrodziejstwa. Ma ona sędziów, ale oczyszczonych; ma świadków, ale uwolnionych<sup>7</sup>. Lepszy jest głos, którym przemawia zdrowie tych, co przyszli tu chorzy; lepszy jest głos, który wydaje krew. Krew bowiem ma głos donośny, który z ziemi dociera do nieba. Czytaliście, jak Bóg mówi: „Krew brata twego woła do Mnie” (Rdz 4, 10). I ta krew woła: woła świadectwem swej barwy, woła rozgłosem swego działania, woła triumfem męki. Spełniliśmy waszą prośbę i złożenie relikwii, które miało odbyć się wczoraj, odłożyliśmy na dzisiaj.
+
+**Przypisy**
+
+<sup>1</sup> **święta siostro** – adresatką jest Marcelina, starsza siostra Ambrożego, dziewica poświęcona Bogu. Relikwie Gerwazego i Protazego odnaleziono w Mediolanie w czerwcu 386 roku.
+
+<sup>2</sup> **bazylikę Rzymską** – mediolański kościół Apostołów przy drodze do Rzymu; przy jego poświęceniu Ambroży złożył w nim relikwie.
+
+<sup>3</sup> **na których mieliśmy włożyć ręce** – chodzi o opętanych, nad którymi modlono się o uwolnienie, wkładając na nich ręce.
+
+<sup>4</sup> **firmament** – łacińskie *firmamentum* znaczy zarówno „sklepienie niebieskie”, jak i „oparcie, umocnienie”. Stąd dalej mowa o męczennikach, którzy stali niewzruszenie, i o umocnionym Hiobie.
+
+<sup>5</sup> **moją straż przyboczną** – kilka miesięcy wcześniej dwór cesarski żądał od Ambrożego wydania bazyliki dla arian, a wojsko otaczało kościoły. Biskup odpowiada przeciwnikom, że jego zbrojną ochroną są męczennicy.
+
+<sup>6</sup> **zagarnęło cudzych męczenników** – mowa o Naborze i Feliksie, żołnierzach pochodzących z Afryki. Zginęli w Lodi, a ich ciała przeniesiono do Mediolanu.
+
+<sup>7</sup> **ma świadków, ale uwolnionych** – gra słów z języka sądowego: łacińskie *absolutus* znaczy zarówno „uniewinniony”, jak i „uwolniony” od choroby. Sędziami i świadkami są ludzie uzdrowieni przy relikwiach.
+
+## List 23
+
+*Przedstawia trudność, a zarazem konieczność ustalenia dnia Paschy; dowodzi, że wolno zważać na dni, byle bez zabobonu, i wyjawia swoje zdanie. Wskazuje, co trzeba przy tym wziąć pod uwagę i w jaki sposób zachowywać Prawo. Następnie wykazuje, że należy odróżniać dzień męki od dnia zmartwychwstania, i usuwa trudności przykładem dawniejszych lat; oświadcza, że litera nas nie wiąże, a potwierdziwszy cały wywód, omawia krótko cnoty potrzebne do obchodzenia Paschy.*
+
+*Najmilszym panom braciom, biskupom w Emilii*<sup>1</sup>*, biskup Ambroży*
+
+1\. Że ustalenie dnia, w którym obchodzi się Paschę, wymaga niemałej mądrości, uczy nas i Boże Pismo, i tradycja przodków. Zebrani na soborze w Nicei, obok owych postanowień o wierze, równie prawdziwych, jak godnych podziwu, zajęli się także tym świętem: zgromadzili najbieglejszych w rachubie, zestawili obliczenie na dziewiętnaście lat i ustanowili jakby krąg, z którego miał powstać wzór na lata następne. Krąg ten nazwali enneadekaeteris<sup>2</sup>. Kierowali się tym, że co do takiego święta nie powinniśmy chwiać się pod wpływem próżnych mniemań, lecz że po znalezieniu prawdziwej rachuby pobożność wszystkich ma się tak zjednoczyć, by jednej nocy wszędzie składano ofiarę za zmartwychwstanie Pana.
+
+2\. Panowie, bracia najmilsi, nie godzi się nam tak dalece zbaczać od prawdy ani różnić się między sobą w chwiejnych pomysłach, skoro obowiązek tego obchodu nałożono na wszystkich chrześcijan. Przecież sam Pan wybrał na obchodzenie Paschy ten dzień, który zgadza się z rachubą prawdziwego obrzędu. Napisano bowiem: „Nadszedł dzień, w którym należało ofiarować Paschę. I posłał Piotra i Jana, mówiąc: «Idźcie, przygotujcie nam Paschę, abyśmy ją spożyli». A oni rzekli: «Gdzie chcesz, abyśmy przygotowali?». I powiedział do nich: «Oto gdy będziecie wchodzić do miasta, spotka was człowiek niosący dzban wody. Idźcie za nim do domu, do którego wejdzie, i powiecie gospodarzowi: Nauczyciel mówi ci: Gdzie jest izba, w której mam spożyć Paschę z uczniami? On wskaże wam na górze miejsce przestronne; tam przygotujcie»” (Łk 22, 7–12).
+
+3\. Widzimy więc, że aby obchodzić Paschę Pana, nie powinniśmy zstępować ku temu, co ziemskie, lecz szukać na górze miejsca przestronnego i usłanego. Powinniśmy też obmyć nasze zmysły jakby duchową wodą wiecznego źródła i zachować miarę pobożnego święta, a nie wypatrywać, za mniemaniem tłumu, jakichś dni księżycowych, skoro Apostoł mówi: „Zważacie na dni i miesiące, i pory, i lata; obawiam się, czy nie na próżno trudziłem się wśród was” (Ga 4, 10–11). Wtedy bowiem rzecz zaczyna się obracać w swoje przeciwieństwo.
+
+4\. Czym innym jest jednak zważać na dni zwyczajem pogan i rozstrzygać, w którym dniu księżyca co należy podjąć: na przykład że piątego należy unikać<sup>3</sup> i niczego wtedy nie zaczynać; czym innym też zalecać do załatwiania spraw różne fazy księżyca albo wystrzegać się niektórych dni, tak jak wielu ma zwyczaj omijać dni „następne” czy „egipskie”<sup>4</sup>. A czym innym jest kierować uwagę pobożnego umysłu ku temu dniowi, o którym napisano: „Oto dzień, który uczynił Pan” (Ps 118, 24). Napisano wprawdzie, że Paschę Pana należy obchodzić czternastego dnia pierwszego miesiąca, i rzeczywiście powinniśmy szukać czternastego dnia księżyca, aby obchodzić kolejne wydarzenia męki Pańskiej. Możemy jednak stąd zrozumieć, że do takiej uroczystości potrzeba doskonałości Kościoła i pełni jasnej wiary. Tak powiedział prorok, gdy mówił o Synu Bożym: „Tron Jego jak słońce przede Mną i jak księżyc w pełni będzie trwał na wieki” (por. Ps 89, 37–38).
+
+5\. Dlatego i sam Pan, gdy dokonał na ziemi przedziwnych dzieł i wiara w ludzkich umysłach była już jakby ugruntowana, oznajmił, że nadszedł czas męki, mówiąc: „Ojcze, nadeszła godzina, otocz chwałą Twego Syna, aby Twój Syn otoczył chwałą Ciebie” (J 17, 1). Że właśnie takiej chwały szuka się w obchodzeniu męki, uczy także gdzie indziej, mówiąc: „Idźcie, powiedzcie temu lisowi: Oto wyrzucam demony dzisiaj i jutro dokonuję uzdrowień, a następnego dnia dochodzę do pełni” (Łk 13, 32). Jezus dochodzi do pełni w tych właśnie, którzy zaczynają być doskonali, aby swoją wiarą przyjąć pełnię Jego bóstwa i odkupienia.
+
+6\. Szukamy więc i dnia, i godziny, tak jak nas poucza Pismo. Także prorok Dawid mówi: „Czas działać, Panie” (Ps 119, 126), gdy prosi o zrozumienie, by poznać świadectwa Pana (por. Ps 119, 125). Również Eklezjastes mówi: „Każda rzecz ma swój czas” (Koh 3, 1). Jeremiasz woła: „Turkawka i jaskółka, i polne wróble poznały czas swego przylotu” (Jr 8, 7). A cóż może być jaśniej powiedziane o męce Pana niż te słowa: „Wół poznał swego właściciela, a osioł żłób swego pana” (Iz 1, 3)? Poznajmy więc ten żłób Pana, z którego bierzemy żywność, pokarm i siły.
+
+7\. Ten zatem czas powinniśmy znać przede wszystkim, czas, w którym po całym świecie ma się wznosić zgodna modlitwa świętej nocy. Modlitwy bowiem zyskują także dzięki porze, jak napisano: „W czasie pomyślnym wysłuchałem cię i w dniu zbawienia przyszedłem ci z pomocą” (Iz 49, 8). To jest czas, o którym Apostoł powiedział: „Oto teraz czas pomyślny, oto teraz dzień zbawienia” (2 Kor 6, 2).
+
+8\. Nawet po obliczeniach Egipcjan i po ustaleniach Kościoła aleksandryjskiego, a także biskupa Kościoła rzymskiego, bardzo wielu wciąż czeka na list z moim zdaniem; musiałem więc napisać, co sądzę o dniu Paschy. Wprawdzie pytanie dotyczy dnia najbliższej Paschy, wyjaśniamy jednak także, czego, jak się zdaje, należy się trzymać na przyszłość, gdyby znów wynikła taka kwestia.
+
+9\. W uroczystości Paschy trzeba zważać na dwie rzeczy: na czternasty dzień księżyca i na pierwszy miesiąc, który nazywa się miesiącem nowych plonów. Aby więc nie wydawało się, że odstępujemy od Starego Testamentu, przytoczmy sam ustęp o dniu obchodzenia Paschy. Mojżesz upomina lud, mówiąc, że należy strzec miesiąca nowych plonów (por. Pwt 16, 1), i ogłasza, że jest to miesiąc pierwszy. Mówi bowiem: „Ten miesiąc będzie dla was początkiem miesięcy, będzie pierwszym wśród miesięcy roku; i będziesz obchodził Paschę dla Pana, Boga twego, czternastego dnia pierwszego miesiąca” (por. Wj 12, 2. 6; Pwt 16, 1).
+
+10\. „Prawo bowiem zostało dane przez Mojżesza, a łaska i prawda stały się przez Jezusa Chrystusa” (J 1, 17). Ten więc, który wypowiedział Prawo, przyszedł potem w czasach ostatecznych przez Dziewicę i dopełnił pełni Prawa, bo przyszedł nie znieść Prawo, lecz je wypełnić (por. Mt 5, 17). Obchodził też Paschę w tygodniu, w którym czternasty dzień księżyca przypadł w czwartek. Tego właśnie dnia, jak uczą słowa przytoczone wyżej, spożył Paschę z uczniami, a nazajutrz, to jest w piątek, piętnastego dnia księżyca, został ukrzyżowany. Ów wielki szabat był dniem szesnastym, a zatem siedemnastego dnia księżyca Pan powstał z martwych.
+
+11\. Stąd powinniśmy zachowywać takie prawo Paschy: czternasty dzień księżyca ma przypadać nie w dniu zmartwychwstania, lecz raczej w dniu męki albo przynajmniej w innym z dni bezpośrednio wcześniejszych, ponieważ święto zmartwychwstania obchodzi się w niedzielę. W niedzielę zaś nie możemy pościć: także manichejczyków słusznie potępiamy między innymi za post w tym dniu. Kto bowiem ogłasza prawo postu w dniu zmartwychwstania, ten nie wierzy w zmartwychwstanie Chrystusa. Prawo mówi, że Paschę należy spożywać z goryczą (por. Wj 12, 8), to jest z bólem, że przez tak wielkie świętokradztwo ludzi został zabity Sprawca zbawienia; w niedzielę natomiast, jak uczy prorok, trzeba się weselić: „Oto dzień, który uczynił Pan: weselmy się w nim i radujmy” (Ps 118, 24).
+
+12\. Powinniśmy zatem zachowywać nie tylko dzień męki, ale i dzień zmartwychwstania, abyśmy mieli i dzień goryczy, i dzień radości: w tamtym pośćmy, w tym się posilajmy. Jeśli więc czternasty dzień księżyca pierwszego miesiąca wypadnie w niedzielę, jak to będzie najbliższym razem, obchód Paschy należy odłożyć na następny tydzień. Nie powinniśmy bowiem ani pościć w niedzielę, ani przerywać postu w trzynastym dniu księżyca, który wypada w sobotę, a post trzeba zachować przede wszystkim w dniu męki. Potem następuje piętnasty dzień księżyca, w którym Chrystus cierpiał, i będzie to poniedziałek; we wtorek będzie szesnasty dzień księżyca, w którym ciało Pana spoczywało w grobie; a w środę będzie siedemnasty dzień księżyca, w którym Pan zmartwychwstał.
+
+13\. Skoro zatem najbliższym razem owe święte trzy dni wypadają w ostatnim tygodniu – trzy dni, w których Pan i cierpiał, i spoczywał, i zmartwychwstał, i o których mówi: „Zburzcie tę świątynię, a w trzech dniach ją wzniosę” (J 2, 19) – cóż może nas niepokoić i budzić wątpliwości? Jeśli kogoś trapi to, że w czternastym dniu księżyca nie obchodzimy samego dnia męki ani zmartwychwstania, to przecież i sam Pan cierpiał nie czternastego dnia księżyca, lecz piętnastego, a zmartwychwstał siedemnastego. Jeśli zaś kogoś niepokoi to, że pomijamy czternasty dzień księżyca, który wypada w niedzielę, to jest 18 kwietnia, i radzimy obchodzić święto w niedzielę następną, to istnieje na to taki oto miarodajny przykład.
+
+14\. Nie tak dawno bowiem, gdy czternasty dzień księżyca pierwszego miesiąca wypadł w niedzielę, uroczystość obchodzono dopiero w następną. W osiemdziesiątym dziewiątym roku od początku panowania Dioklecjana<sup>5</sup>, gdy czternasty dzień księżyca przypadał 24 marca, my obchodziliśmy Paschę 31 marca. Również aleksandryjczycy i Egipcjanie, jak sami napisali, gdy czternasty dzień księżyca wypadł dwudziestego ósmego dnia miesiąca Famenot, obchodzili Paschę piątego dnia miesiąca Farmuti, to jest 31 marca, a więc zgodnie z nami. I znowu w dziewięćdziesiątym trzecim roku od początku panowania Dioklecjana czternasty dzień księżyca wypadł czternastego dnia miesiąca Farmuti, to jest 9 kwietnia, a była to niedziela; Paschę obchodzono wtedy w niedzielę dwudziestego pierwszego dnia Farmuti, czyli według nas 16 kwietnia. Skoro więc mamy i rację, i przykład, nic nie powinno nas w tej sprawie niepokoić.
+
+15\. Teraz pozostaje rozwikłać jeszcze jedno: bardzo wielu sądzi, że będziemy obchodzić Paschę w drugim miesiącu, choć napisano: „Strzeż pierwszego miesiąca, miesiąca nowych plonów” (por. Pwt 16, 1). Tymczasem obchodzić Paschę poza miesiącem nowych plonów może się zdarzyć tylko tym, którzy tak trzymają się czternastego dnia księżyca według litery, że nie obchodzą jej w żadnym innym dniu. Dlatego w nadchodzącym roku Żydzi będą obchodzić Paschę w dwunastym miesiącu, a nie w pierwszym, to jest według nas 20 marca, a według Egipcjan dwudziestego czwartego dnia miesiąca Famenot, który nie jest miesiącem pierwszym, lecz dwunastym. Pierwszy miesiąc nazywa się bowiem u Egipcjan Farmuti; zaczyna się 27 marca, a kończy 25 kwietnia. Według Egipcjan będziemy więc obchodzić niedzielę Paschy w pierwszym miesiącu, to jest 25 kwietnia, w trzydziestym dniu miesiąca Farmuti.
+
+16\. Nie uważam też za niedorzeczne, żebyśmy wzór, jak zachowywać ten miesiąc, brali stamtąd, gdzie po raz pierwszy obchodzono Paschę. Dlatego i nasi przodkowie podczas obrad Soboru Nicejskiego uznali – jeśli ktoś uważnie się temu przyjrzy – że należy ustanowić ów dziewiętnastoletni cykl, i słusznie zachowali sam miesiąc nowych plonów, bo w Egipcie właśnie w tym pierwszym miesiącu ścina się nowe zboże. Miesiąc ten jest pierwszy według zbiorów Egipcjan i pierwszy według Prawa, a ósmy według naszego zwyczaju, gdyż indykcja<sup>6</sup> zaczyna się we wrześniu. Na ósmy miesiąc przypada więc 1 kwietnia. Miesiąc ten zaczyna się jednak nie według potocznej rachuby, lecz według zwyczaju znawców: od zrównania dnia z nocą, czyli 21 marca, a kończy się 21 kwietnia. Dlatego dni Paschy często obchodzono właśnie w obrębie tych trzydziestu jeden dni.
+
+17\. Skoro zaś przed sześciu laty obchodziliśmy niedzielę paschalną 21 kwietnia, to znaczy trzydziestego dnia miesiąca, oczywiście według naszej rachuby, nie powinniśmy się niepokoić, jeśli i teraz będziemy obchodzić niedzielę paschalną trzydziestego dnia miesiąca Farmuti. Ktoś może sądzić, że to już drugi miesiąc, bo niedziela paschalna wypadnie po upływie trzech dni od zakończenia miesiąca, który, jak się wydaje, kończy się 21 kwietnia. Niech jednak zważy, że czternasty dzień księżyca, o który chodzi, wypadnie 18 kwietnia, to znaczy w przepisanej liczbie dni miesiąca. Prawo zaś wymaga, żeby w obrębie pierwszego miesiąca, miesiąca nowych plonów, obchodzić dzień męki.
+
+18\. Wymaganiu temu stało się więc zadość, jeśli chodzi o pełnię księżyca, po której do końca miesiąca pozostają jeszcze trzy dni. Pascha nie przechodzi zatem na drugi miesiąc, skoro będzie obchodzona w tym samym miesiącu, to jest w pierwszym. Że zaś nie należy trzymać się litery, poucza nas już sam zwyczaj obchodzenia Paschy, ale uczy tego także Apostoł, gdy mówi: „Chrystus został ofiarowany jako nasza Pascha” (1 Kor 5, 7). Również przytoczone czytanie uczy, że nie trzeba iść za literą. Czytasz w nim bowiem: „I będziesz obchodził Paschę dla Pana, Boga twego, czternastego dnia pierwszego miesiąca” (por. Wj 12, 18; Pwt 16, 1). Mówi „dzień”, a ma na myśli księżyc. Dlatego i najlepsi znawcy obliczają miesiąc zgodnie z Prawem, według biegu księżyca. Skoro więc zdaniem wielu bieg księżyca, to znaczy jego pierwszy dzień, zaczyna się w nony<sup>7</sup>, widzisz, że nony maja można jeszcze zaliczyć do pierwszego miesiąca, miesiąca nowych plonów. A zatem także według myśli Prawa jest to pierwszy miesiąc. Zresztą Grecy nazywają księżyc „mene<sup>8</sup>” i stąd miesiące to po grecku „menes”, a naturalny zwyczaj obcych ludów każe mówić „księżyc” na oznaczenie dni.
+
+19\. Że w innym dniu trzeba obchodzić mękę, a w innym zmartwychwstanie, pokazuje także tekst Starego Testamentu. Czytasz w nim bowiem: „Będziecie mieli baranka bez skazy, czystego, doskonałego, jednorocznego samca; weźmiecie go spośród owiec i kóz i będziecie go strzec aż do czternastego dnia tego miesiąca. I zabije go wieczorem całe mnóstwo zgromadzenia synów Izraela. I wezmą z jego krwi, i pomażą nią oba odrzwia i nadproże drzwi domu, w którym będą go spożywać we własnym gronie. Tej nocy będą spożywać to mięso, upieczone w ogniu”. I dalej: „Będziecie go spożywać z niepokojem, bo jest to Pascha Pana. I przejdę tej nocy przez ziemię Egipcjan, i uderzę wszystko, co pierworodne w Egipcie, od człowieka aż do bydlęcia, i nad całą ziemią egipską dokonam pomsty, Ja, Pan. A krew będzie dla was znakiem na domach, w których będziecie. Zobaczę krew i osłonię was, i nie będzie wśród was plagi zagłady. I zetrę ziemię egipską, a dzień ten będzie dla was pamiętny i uroczysty, i będziecie go obchodzić jako święto dla Pana przez wasze pokolenia; jako wieczne prawo będziecie obchodzić to święto” (Wj 12, 5–8. 11–14).
+
+20\. Widzimy, że dzień męki został też opisany jako dzień postu, bo baranka trzeba zabić pod wieczór. Możemy wprawdzie przez wieczór rozumieć czas ostateczny, zgodnie ze słowami Jana: „Dzieci, jest już ostatnia godzina” (1 J 2, 18). Ale i w samej tajemnicy, jak wiadomo, Baranek został zabity wieczorem owego dnia, kiedy to zaraz nastały ciemności (por. Mt 27, 45). I prawdą jest, że w tym dniu trzeba zachować post, bo tak właśnie „będziecie go spożywać: z niepokojem” (por. Wj 12, 11), a poszczącym towarzyszy niepokój. W dniu zmartwychwstania natomiast radujemy się posiłkiem i weselem. W tym dniu, jak się okazuje, lud wyszedł z Egiptu, po zabiciu pierworodnych egipskich. Jeszcze wyraźniej uczą tego dalsze słowa Pisma: gdy Żydzi obeszli Paschę, jak nakazał Mojżesz, „stało się około północy, że Pan uderzył wszystko, co pierworodne w ziemi egipskiej, począwszy od pierworodnego syna faraona. I wezwał faraon w nocy Mojżesza i Aarona, i powiedział im: «Wstańcie i wyjdźcie spośród mojego ludu, wy i wasi synowie. Idźcie i służcie Panu, Bogu waszemu»” (por. Wj 12, 28–31). „I nalegali Egipcjanie na lud, spiesząc się, by go jak najszybciej wypędzić” (por. Wj 12, 33). Izraelici wyruszyli więc tak nagle, że nie zdążyli zakwasić przaśnego ciasta. Egipcjanie bowiem ich wyrzucili i nie mogli oni czekać na zapasy, które przygotowali sobie na drogę (por. Wj 12, 39).
+
+21\. Jest więc jasne, że dzień zmartwychwstania trzeba obchodzić po dniu męki i że nie powinien on wypadać czternastego dnia księżyca, lecz później, jak mówi Stary Testament. Dniem zmartwychwstania jest bowiem ten, w którym lud, wychodząc z Egiptu, „ochrzczony w morzu i w obłoku”, jak mówi Apostoł, zwyciężył śmierć, przyjmując duchowy chleb i czerpiąc duchowy napój ze skały (por. 1 Kor 10, 2–4). Jasne jest też, że męki Pańskiej nie można obchodzić w niedzielę i że jeśli czternasty dzień księżyca wypadnie w niedzielę, trzeba dodać jeszcze jeden tydzień. Tak zrobiono w siedemdziesiątym szóstym roku od objęcia władzy przez Dioklecjana. Obchodziliśmy wtedy niedzielę paschalną dwudziestego ósmego dnia miesiąca Farmuti, czyli 23 kwietnia, a nasi przodkowie nie mieli co do tego żadnych wątpliwości. Przemawia za tym również bieg księżyca i rachuba, bo najbliższą Paschę trzeba obchodzić dwudziestego pierwszego dnia księżyca, a właśnie do dwudziestego pierwszego dnia zwykło się ją przesuwać.
+
+22\. Skoro więc zbiega się tyle świadectw prawdy, za przykładem przodków obchodźmy radośnie i z uniesieniem święto powszechnego zbawienia. Barwmy wiarą w mękę Pańską nasze odrzwia, tam gdzie są „drzwi słowa”, o których otwarcie prosi dla siebie Apostoł (por. Kol 4, 3). O tych drzwiach mówi także Dawid: „Postaw, Panie, straż moim ustom i drzwi wokół moich warg” (Ps 141, 3), abyśmy nie mówili o niczym innym, jak tylko o krwi Chrystusa, przez którą zwyciężyliśmy śmierć, przez którą zostaliśmy odkupieni. Niech unosi się w nas woń Chrystusa (por. 2 Kor 2, 15). Jego słuchajmy, ku Niemu kierujmy oczy umysłu i ciała, podziwiając Jego dzieła, głosząc Jego dobrodziejstwa. Niech na nadprożu naszych drzwi jaśnieje wyznanie świętego odkupienia. Z płonącym duchem przyjmujmy sakrament w przaśnym chlebie szczerości i prawdy (por. 1 Kor 5, 8), w pobożnej nauce zgodnie opiewając chwałę Ojca i Syna i niepodzielny majestat Ducha.
+
+**Przypisy**
+
+<sup>1</sup> **biskupom w Emilii** – Emilia to kraina w północnej Italii, na południe od Padu. Podane w liście daty wskazują na Wielkanoc 25 kwietnia 387 roku; tamtej nocy paschalnej Ambroży ochrzcił w Mediolanie Augustyna.
+
+<sup>2</sup> **enneadekaeteris** – greckie słowo ἐννεακαιδεκαετηρίς (*enneakaidekaetēris*), „okres dziewiętnastu lat”. Po takim czasie fazy księżyca wracają na te same dni roku słonecznego.
+
+<sup>3</sup> **piątego należy unikać** – echo rady Wergiliusza dla rolników: „unikaj piątego” dnia księżyca (*Georgiki* I, 277).
+
+<sup>4</sup> **dni „następne” czy „egipskie”** – Rzymianie uważali za niepomyślne dni następujące po kalendach, nonach i idach. Dniami egipskimi nazywano inne dni pechowe, zaznaczane w kalendarzach.
+
+<sup>5</sup> **od początku panowania Dioklecjana** – w Egipcie liczono lata od objęcia władzy przez tego cesarza w 284 roku. Wspomniane tu święta przypadły w latach 373 i 377.
+
+<sup>6</sup> **indykcja** – rok podatkowy i urzędowy późnego cesarstwa, liczony od 1 września. Według tej rachuby kwiecień jest ósmym miesiącem.
+
+<sup>7</sup> **nony** – w kalendarzu rzymskim piąty albo siódmy dzień miesiąca. Jeśli czternasty dzień księżyca przypada 18 kwietnia, pierwszy wypada 5 kwietnia, w nony; nony maja to 7 maja.
+
+<sup>8</sup> **mene** – greckie μήνη (*mene*), „księżyc”, i μήν (*men*), „miesiąc”, są spokrewnione. Po łacinie dni miesiąca księżycowego liczono słowem *luna*, „księżyc”: „czternasty księżyc” to czternasty dzień od nowiu.
+
+## List 24
+
+*Wyjaśnia, dlaczego zdaje sprawę ze swojego poselstwa. Opowiada, jak zmuszony wejść na konsystorz, odmówił przyjęcia pocałunku Maksyma i jak obrócił przeciw niemu samemu jego oskarżenia, że został przez Ambrożego oszukany i że Bauto sprowadził na cesarstwo barbarzyńców. Następnie przedstawia, z jaką śmiałością przeciwstawił łagodność Walentyniana okrucieństwu Maksyma i domagał się wydania ciała Gracjana oraz jak został wyrzucony, gdy wypomniał tyranowi zabójstwo Waliona. Na koniec wyraża troskę nie tyle o własne niebezpieczeństwo, ile o wygnanie Hygina.*
+
+*Ambroży cesarzowi Walentynianowi*
+
+1\. Wierność, z jaką wypełniłem poprzednie poselstwo<sup>1</sup>, uznałeś za tak pewną, że nie żądałeś ode mnie sprawozdania. Już samo to, że przez kilka dni zatrzymano mnie w Galii, dostatecznie pokazało, że nie przyjąłem tego, co podobało się Maksymowi, ani nie przystałem na nic, co służyłoby bardziej jego woli niż pokojowi. Nie powierzyłbyś mi zresztą drugiego poselstwa, gdybyś nie był zadowolony z pierwszego. Ponieważ jednak, gdy przybyłem tam ponownie, Maksym zmusił mnie do starcia ze sobą, uznałem, że powinienem w tym liście przedstawić ci przebieg mojego poselstwa. Nie chcę, by czyjaś opowieść wplotła między prawdę zmyślenia, zanim mój powrót ukaże rzecz w całości, z wyciśniętą na niej pieczęcią szczerej prawdy.
+
+2\. Gdy przybyłem do Trewiru, następnego dnia udałem się do pałacu. Wyszedł do mnie przełożony komnaty cesarskiej, człowiek rodem z Galii, eunuch dworski. Poprosiłem o posłuchanie. Zapytał, czy mam reskrypt twojej łaskawości. Odpowiedziałem, że mam. Oświadczył, że mogę zostać przyjęty tylko na konsystorzu<sup>2</sup>. Powiedziałem, że nie jest to zwyczaj stosowany wobec biskupów, a są przecież sprawy, o których powinienem poważnie porozmawiać z jego władcą. Cóż więcej? Poszedł go zapytać, ale uznał za właściwe powtórzyć mi to samo, tak że stało się jasne, iż także pierwsza odpowiedź wyszła z jego woli. Powiedziałem, że nie godzi się to wprawdzie z moim urzędem, ale nie uchylę się od podjętego obowiązku, a upokorzenie jest mi miłe, zwłaszcza w twojej sprawie, która w istocie jest sprawą braterskiej miłości.
+
+3\. Gdy zasiadł na konsystorzu, wszedłem. Wstał, żeby mnie pocałować. Ja stanąłem wśród członków konsystorza. Inni zaczęli mnie zachęcać, żebym podszedł wyżej, on zaś mnie wzywał. Odpowiedziałem: „Dlaczego chcesz całować kogoś, kogo nie uznałeś? Gdybyś mnie bowiem uznał, nie oglądałbyś mnie w tym miejscu”. „Jesteś wzburzony, biskupie” – powiedział. „Nie z powodu zniewagi – odrzekłem – lecz ze wstydu, że stoję nie na swoim miejscu”. „Także podczas pierwszego poselstwa wszedłeś na konsystorz” – powiedział. „I to nie był mój błąd – odparłem. – Wina leży po stronie tego, kto wzywa, nie tego, kto wchodzi”. „Dlaczego więc wszedłeś?” – zapytał. „Bo wtedy – odpowiedziałem – prosiłem o pokój dla kogoś niższego, a teraz dla równego”. „Równego z czyjej łaski?” – zapytał. Odpowiedziałem: „Z łaski Boga wszechmogącego, który zachował Walentynianowi królestwo, jakie mu dał”.
+
+4\. W końcu wybuchnął: „Bo zadrwiliście ze mnie, ty i ten Bauto<sup>3</sup>, który pod osłoną chłopca chciał zdobyć władzę dla siebie, a nawet nasłał na mnie barbarzyńców! Jakbym ja nie miał kogo sprowadzić, skoro tyle tysięcy barbarzyńców służy w moim wojsku i ode mnie dostaje żołd! Gdyby mnie wtedy, kiedy przybyłeś, nie powstrzymano, kto by się oparł mnie i mojej potędze?”
+
+5\. Odpowiedziałem na to łagodnie: „Nie musisz się unosić, bo nie ma do tego powodu. Wysłuchaj raczej cierpliwie, co mam na to do powiedzenia. Przybyłem właśnie dlatego, że – jak twierdziłeś – podczas pierwszego poselstwa zaufałeś mi i zostałeś przeze mnie oszukany. Nawet to jest dla mnie chlubą, skoro chodziło o ocalenie cesarza sieroty. Kogóż bowiem my, biskupi, mamy bronić bardziej niż sierot? Napisano przecież: «Oddajcie sprawiedliwość sierocie, brońcie praw wdowy i wyrwijcie z ucisku krzywdzonego» (por. Iz 1, 17). A w innym miejscu: «Sędziowie wdów i ojcowie sierot» (por. Ps 68, 6)”.
+
+6\. „Nie będę jednak wypominał Walentynianowi mojej przysługi. Mówiąc prawdę, gdzież to ja zastąpiłem drogę twoim legionom, żebyś nie wdarł się do Italii? Jakimi skałami? Jakim szykiem? Jakimi oddziałami? Czy może własnym ciałem zamknąłem przed tobą Alpy? Oby to było moją zasługą! Nie bałbym się tego zarzutu, nie lękałbym się twoich oskarżeń. Jakimi obietnicami cię zwiodłem, żebyś zgodził się na pokój? Czy w Galii, w pobliżu Moguncji, nie spotkał mnie komes Wiktor, którego wysłałeś, żeby prosił o pokój? W czym więc oszukał cię Walentynian, którego ty poprosiłeś o pokój, zanim on sam go zażądał? W czym oszukał cię Bauto, który okazał oddanie swojemu cesarzowi? Czy w tym, że nie zdradził swego władcy?”
+
+7\. „W czym ja cię podszedłem? Gdy tylko przybyłem, mówiłeś, że Walentynian powinien przyjść do ciebie jak syn do ojca. Odpowiedziałem, że nie jest rzeczą słuszną, by chłopiec z matką wdową przeprawiał się przez Alpy w czasie srogiej zimy. A czy miał bez matki, w tak niepewnej sytuacji, zostać wydany na trudy takiej podróży? Mówiłem, że powierzono nam poselstwo w sprawie pokoju, a nie obietnicę jego przyjazdu. To pewne, że nie mogliśmy przyrzec czegoś, czego nam nie zlecono, i że ja niczego nie przyrzekłem; sam przecież mówiłeś: «Poczekajmy, jaką odpowiedź przyniesie Wiktor». Wiadomo zaś, że gdy mnie zatrzymano, on dotarł do Mediolanu i że odmówiono mu tego, czego żądał. Powiedziano mu, że zgodne są tylko dążenia do pokoju, a nie do przyjazdu cesarza, który nie powinien ruszać się z miejsca. Byłem na miejscu, kiedy Wiktor wrócił. Jakże więc mogłem odwieść Walentyniana od podróży? Posłowie wysłani ponownie do Galii, by oznajmić, że nie przyjedzie, zastali mnie w Walencji w Galii. Wracając, spotkałem żołnierzy obu stron, którzy strzegli górskich przełęczy. Które twoje wojska wtedy odwołałem? Które orły zawróciłem z Italii? Jakich barbarzyńców nasłał komes Bauto?”
+
+8\. „A cóż by w tym było dziwnego, gdyby Bauto, człowiek zza Renu, rzeczywiście to zrobił? Przecież ty sam grozisz cesarstwu rzymskiemu posiłkami barbarzyńców i oddziałami zza granicy, których zaopatrzenie opłacano z podatków mieszkańców prowincji. Zobacz jednak, jaka jest różnica między twoimi groźbami a łagodnością Walentyniana, młodziutkiego Augusta. Ty rwałeś się do tego, by wtargnąć do Italii w otoczeniu barbarzyńskich hord. Walentynian Hunów i Alanów, którzy zbliżali się do Galii, zawrócił przez ziemie Alamanów. Cóż w tym oburzającego, że Bauto kazał barbarzyńcom walczyć z barbarzyńcami? Gdy ty zajmowałeś rzymskiego żołnierza, gdy stawał on po obu stronach sam przeciw sobie, w samym sercu cesarstwa rzymskiego Jutungowie<sup>4</sup> pustoszyli Recję. Dlatego przeciw Jutungom wezwano Hunów. A jednak, gdy miażdżyli oni Alamanię tuż przy twojej granicy i bliskość tej klęski parzyła już Galię, musieli porzucić swoje zwycięstwa, żebyś ty się nie bał. Porównaj postępowanie was obu: ty sprawiłeś, że najeżdżano Recję, Walentynian własnym złotem kupił ci pokój”.
+
+9\. „Spójrz też na tego, który stoi po twojej prawej stronie. Walentynian mógł na nim pomścić swój ból, a pozwolił mu wrócić do ciebie z honorami. Miał go na swojej ziemi, a jednak nawet w chwili, gdy nadeszła wieść o zamordowaniu brata, pohamował gniew. Nie odpłacił ci tym samym, choć miał w ręku człowieka, który godnością nie dorównywał wprawdzie Gracjanowi, ale tobie był równie bliski jak tamten jemu. Porównaj więc postępowanie was obu i sam bądź sędzią. On odesłał ci twojego brata żywego, ty oddaj mu jego brata choćby umarłego. Dlaczego odmawiasz mu szczątków brata, skoro on nie odmówił ci pomocy przeciw sobie samemu?”
+
+10\. „Boisz się jednak, że powrót zwłok odnowi ból żołnierzy; tak się przecież tłumaczysz. Czy będą bronić zabitego, skoro opuścili go żywego? Czemu boisz się umarłego, którego zabiłeś, choć mogłeś go ocalić? Mówisz: «Zabiłem swojego wroga». Nie on był twoim wrogiem, lecz ty jego. On już nie czuje, że ktoś go broni, ale ty rozważ sprawę. Gdyby ktoś chciał dziś przywłaszczyć sobie w tych stronach władzę cesarską i wystąpił przeciw tobie, pytam: czy powiedziałbyś, że ty jesteś jego wrogiem, czy że on jest twoim? Jeśli się nie mylę, to uzurpator wszczyna wojnę, a cesarz broni swojego prawa. Odmawiasz więc szczątków tego, którego nie powinieneś był zabijać? Niech cesarz Walentynian otrzyma przynajmniej zwłoki brata jako zakładnika twojego pokoju. I jak możesz twierdzić, że nie kazałeś zabić tego, którego nie pozwalasz pogrzebać? Czy ktoś uwierzy, że nie żałowałeś życia temu, komu żałujesz nawet grobu?”
+
+11\. „Ale wrócę do siebie. Słyszę, że się skarżysz, iż ludzie cesarza Walentyniana udali się raczej do cesarza Teodozjusza. A czego się spodziewałeś, skoro ty domagałeś się kary dla zbiegów, a schwytanych zabijałeś, Teodozjusz zaś obsypywał ich darami i obdarzał zaszczytami?” „Kogo zabiłem?” – zapytał. Odpowiedziałem mu: „Waliona. A cóż to był za człowiek! Jaki wojownik! Czy to był słuszny powód, by go zgubić, że dochował wierności swemu cesarzowi?” „Ja nie kazałem go zabić” – powiedział. Odpowiedziałem: „Słyszeliśmy, że wydano rozkaz, by go zabić”. „Gdyby sam nie zadał sobie śmierci – odrzekł – to rozkazałem odprowadzić go do Cabillonum<sup>5</sup> i tam spalić żywcem”. Odpowiedziałem: „Właśnie dlatego uwierzono i w to, że ty go zabiłeś. A któż mógłby sądzić, że zostanie oszczędzony, skoro zabito dzielnego wojownika, wiernego żołnierza, pożytecznego komesa?” Odszedłem wtedy, a on powiedział, że się nad tym zastanowi.
+
+12\. Potem, gdy zobaczył, że unikam biskupów, którzy byli z nim w komunii albo domagali się śmierci dla pewnych ludzi, co prawda odstępujących od wiary<sup>6</sup>, rozgniewał się i kazał mi bezzwłocznie wracać. Ja zaś chętnie wyruszyłem w drogę, chociaż wielu nie wierzyło, że ujdę zasadzki. Przejmował mnie tylko jeden ból: dowiedziałem się, że prowadzą na wygnanie biskupa Hygina, starca, w którym kołatało się już tylko ostatnie tchnienie. Gdy zwróciłem się w jego sprawie do komesów Maksyma, żeby nie pozwolili wyrzucić starca bez odzienia i bez posłania z pierza, sam zostałem wyrzucony.
+
+13\. Oto sprawozdanie z mojego poselstwa. Bądź zdrów, cesarzu, i miej się na baczności przed człowiekiem, który wojnę okrywa płaszczem pokoju.
+
+**Przypisy**
+
+<sup>1</sup> **poprzednie poselstwo** – w 383 roku przeciw cesarzowi Gracjanowi wystąpił uzurpator Magnus Maksym; Gracjan, opuszczony przez wojsko, został zabity. Ambroży pojechał wtedy do Maksyma w imieniu Walentyniana II, młodszego brata Gracjana, a później udał się do niego po raz drugi, między innymi po ciało zabitego.
+
+<sup>2</sup> **na konsystorzu** – zob. wyżej, przypis do listu 21. Ambroży oczekiwał, że jako biskup zostanie przyjęty na rozmowie prywatnej, a nie na oficjalnym posłuchaniu.
+
+<sup>3</sup> **Bauto** – wódz pochodzenia frankijskiego w służbie rzymskiej, jeden z najważniejszych ludzi na dworze młodego Walentyniana II.
+
+<sup>4</sup> **Jutungowie** – lud germański spokrewniony z Alamanami. Recja, którą pustoszyli, leżała na północ od Italii, w Alpach i nad górnym Dunajem.
+
+<sup>5</sup> **Cabillonum** – dzisiejsze Chalon nad Saoną we Francji.
+
+<sup>6</sup> **pewnych ludzi, co prawda odstępujących od wiary** – chodzi o zwolenników Pryscyliana, hiszpańskiego ascety oskarżonego o herezję. Niektórzy biskupi domagali się dla nich na dworze Maksyma kary śmierci.
+
+## List 25
+
+*Studiuszowi, który pyta, czy wolno mu wydawać wyroki na winnych, odpowiada, że użycie miecza jest mu wprawdzie dozwolone, lepiej jednak, by okazywał łagodność. Przytacza na to przykład Chrystusa, który uwolnił cudzołożną kobietę, i wyjaśnia, dlaczego sędziom orzekającym karę śmierci nie należy odmawiać komunii.*
+
+*Ambroży Studiuszowi*
+
+1\. Rozpoznaję w tobie szczere usposobienie umysłu, gorliwość wiary i bojaźń Pana naszego, Jezusa Chrystusa. Sam także lękałbym się dać odpowiedź w tej sprawie, bo z jednej strony wiąże mnie to, że powierzono wam straż nad prawami, z drugiej zaś miłosierdzie i łaska. Masz w tym jednak powagę Apostoła: „Nie na próżno nosi miecz ten, kto sądzi; jest bowiem mścicielem Boga wobec tych, którzy źle czynią” (por. Rz 13, 4).
+
+2\. Choć o tym wiedziałeś, uznałeś, że warto zapytać. Są bowiem tacy, co prawda poza Kościołem, którzy nie dopuszczają do komunii niebieskich sakramentów tych, co uznali za konieczne wydać na kogoś wyrok śmierci. Wielu też powstrzymuje się od niej z własnej woli. Zasługują na pochwałę i my także nie możemy ich nie chwalić, choć powagę Apostoła zachowujemy o tyle, że nie śmiemy odmawiać im komunii.
+
+3\. Widzisz więc, na co pozwala władza, a do czego skłania miłosierdzie. Będziesz miał usprawiedliwienie, jeśli to zrobisz, a pochwałę, jeśli nie zrobisz. Jeśli zaś nie zdołasz się na to zdobyć, a przy tym nie będziesz dręczył winnych w brudzie więzienia, lecz ich uwolnisz, ja jako biskup pochwalę to bardziej. Może się bowiem zdarzyć, że po zbadaniu sprawy oskarżony stanie do wyroku, a potem albo wyprosi sobie przebaczenie, albo przynajmniej bez wielkiej surowości, jak ktoś powiedział, „zamieszka w więzieniu”. Wiem zresztą, że wielu pogan chlubiło się tym, że z zarządu prowincji przywieźli topór nieskrwawiony<sup>1</sup>. Jeśli tak postępują poganie, co powinni czynić chrześcijanie?
+
+4\. Na wszystko jednak przyjmij odpowiedź Zbawiciela. Gdy Żydzi schwytali cudzołożnicę, przyprowadzili ją do Zbawiciela i zastawili na Niego pułapkę (por. J 8, 3–6). Gdyby ją uwolnił, wydawałoby się, że znosi Prawo, a przecież powiedział: „Nie przyszedłem znieść Prawa, lecz je wypełnić” (por. Mt 5, 17). Gdyby ją potępił, wydawałoby się, że działa wbrew celowi, dla którego przyszedł. Pan Jezus przewidział to, schylił głowę i pisał na ziemi. A cóż pisał, jeśli nie owe słowa proroka: „Ziemio, ziemio, zapisz tych mężów jako odrzuconych” (por. Jr 22, 29–30)? Tak napisano o Jechoniaszu u proroka Jeremiasza.
+
+5\. Gdy wnoszą skargę Żydzi, imiona Żydów zapisuje się na ziemi; gdy przychodzą chrześcijanie, imiona wiernych zapisuje się nie na ziemi, lecz w niebie (por. Łk 10, 20). Na ziemi zaś zapisuje się tych, których odrzucił własny ojciec, bo wystawiają ojca na próbę i znieważają Sprawcę zbawienia. Gdy Żydzi wnoszą skargę, Jezus schyla głowę, a ponieważ nie ma, gdzie by głowę oparł (por. Mt 8, 20), znów ją podnosi, jakby miał ogłosić wyrok, i mówi: „Kto jest bez grzechu, niech pierwszy rzuci w nią kamieniem” (por. J 8, 7). I znów schylił głowę, i pisał na ziemi.
+
+6\. Oni, gdy to usłyszeli, zaczęli wychodzić jeden po drugim, poczynając od starszych (por. J 8, 9): albo dlatego, że ci, którzy długo żyli, mieli na sumieniu więcej przewinień, albo dlatego, że jako roztropniejsi pierwsi pojęli siłę tego wyroku i ci, co przyszli oskarżać o cudzą zbrodnię, zaczęli raczej opłakiwać własne grzechy.
+
+7\. Gdy więc odeszli, Jezus pozostał sam. Podniósł głowę i powiedział do kobiety: „Gdzie są ci, którzy cię oskarżali? Nikt cię nie ukamienował?” A ona odpowiedziała: „Nikt”. Mówi do niej Jezus: „I Ja cię nie potępię. Idź i uważaj, byś odtąd nie grzeszyła” (por. J 8, 9–11). Nie potępia, bo jest odkupieniem; poprawia, bo jest życiem; obmywa, bo jest źródłem. A ponieważ Jezus, kiedy się schyla, schyla się po to, by podnieść leżących, dlatego Ten, który jest odpuszczeniem grzechów, mówi: „I Ja cię nie potępię”.
+
+8\. Masz, za czym iść. Może się przecież zdarzyć, że dla tego przestępcy jest jeszcze nadzieja poprawy: jeśli jest nieochrzczony, może otrzymać odpuszczenie, a jeśli ochrzczony, może czynić pokutę i ofiarować swoje ciało za Chrystusa. Jak wiele jest dróg do zbawienia!
+
+9\. Dlatego przodkowie woleli być dla sędziów bardziej pobłażliwi, aby lęk przed ich mieczem powściągał szał zbrodni, a nie go podsycał. Gdyby bowiem odmawiano im komunii, wydawałoby się, że bierze się na nich odwet za karę wymierzoną przestępcom. Woleli więc nasi poprzednicy, żeby powstrzymanie się od komunii zależało raczej od woli człowieka niż od przymusu prawa. Bądź zdrów i kochaj nas, bo i my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **topór nieskrwawiony** – topory niesione przed rzymskim namiestnikiem były znakiem jego władzy karania śmiercią; przywieźć je nieskrwawione znaczyło, że nikogo nie stracono.
+
 ## List 26
 
 *Powtórzywszy temat poprzedniego listu, wraca do Żydów, którzy postawili przed Chrystusem cudzołożnicę, i porównuje z nimi biskupów, którzy domagają się śmierci oskarżonych. Następnie, objaśniając miejsce, w którym przyprowadzono kobietę, wiele mówi o odpuszczeniu grzechów. Na koniec przechodzi kolejno poszczególne części tego opowiadania z Ewangelii i je wyjaśnia.*
@@ -177,6 +2289,90 @@ To nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty.
 <sup>4</sup> **jak w pełni księżyca** – w miesiącu księżycowym pełnia przypada na piętnasty dzień, stąd piętnaście dni Pawła u Piotra Ambroży łączy z pełnią światła.
 
 <sup>5</sup> **heretyków** – chodzi o arian, którzy ze słów o niewiedzy Syna co do dnia sądu (Mk 13, 32) i o tym, że nie do Niego należy dać miejsce po prawicy (Mt 20, 23), wyprowadzali, że Syn jest niższy od Ojca.
+
+## List 27
+
+*Poucza Ireneusza, że tym, czym brzydzą się Egipcjanie, są trzody; stąd widać, że pobożność i cnota nie podobają się niegodziwym, a więc ludzie dobrzy powinni oddawać się temu, co tamtym przeciwne. Objaśnia to na przykładzie żon Jakuba, które zgodziły się uciec od ojca i pójść za mężem; w tej alegorii wykłada, co powinni czynić ci, którzy przystępują do Kościoła.*
+
+*Ambroży Ireneuszowi pozdrowienie*
+
+1\. Dałeś mi znać, że zaniepokoiły cię przeczytane słowa: „Złóżmy Bogu w ofierze to, co budzi wstręt u Egipcjan” (por. Wj 8, 22). Miałeś jednak czym rozwiązać tę trudność, bo w Księdze Rodzaju napisano, że Egipcjanie brzydzili się pasterzem trzód (por. Rdz 46, 34), oczywiście nie ze względu na człowieka, lecz ze względu na trzody. Oni bowiem orali ziemię pługiem, Abraham zaś i Jakub, a potem Mojżesz i Dawid byli pasterzami i w tym zajęciu przyswajali sobie jakby królewską karność.
+
+2\. Egipcjanie nienawidzili więc składanych ofiar, to znaczy doskonałego i pełnego karności starania o cnoty. To zatem, czego nienawidzą ludzie występni, u dobrych uchodzi za czyste i pobożne. Rozpustnik nienawidzi dzieła cnoty, żarłok przed nim ucieka. Tak i egipskie ciało, które kocha ponęty, odwraca się od cnót duszy, brzydzi się jej władzą, ucieka od karności cnót i od wszystkich podobnych dzieł.
+
+3\. Przed czym więc ucieka Egipcjanin – Egipcjanin, a nie człowiek – tego ty się trzymaj, bo wiesz, co znaczy być człowiekiem. Unikaj zaś tego, za czym tamci idą i co wybierają, bo dwie te rzeczy, roztropność i głupota, nie mogą się ze sobą zgodzić. Jak więc roztropność i wstrzemięźliwość wyrzekają się tego, co stanowi jakby majątek nieroztropności i nieumiarkowania, tak żaden człowiek głupi i niewstrzemięźliwy nie ma udziału w tym, co należy do dóbr i dziedzictwa człowieka mądrego i wstrzemięźliwego.
+
+4\. Tak właśnie owe kobiety, święte dzięki takiemu małżeństwu, Lea i Rachela – jedna to „trudząca się”, druga to „tchnienie Mocnego”<sup>1</sup> – uciekały nie od więzów rodu, lecz od niezgodności obyczajów. Gdy dowiedziały się od Jakuba, męża zaprawionego w cnocie, że chce odejść, by uniknąć zawiści i gnuśności Labana i jego synów, odpowiedziały: „Czy mamy udział albo dziedzictwo w domu naszego ojca? Czy nie jesteśmy uważane przez niego za obce? Sprzedał nas bowiem i pochłonął zapłatę za nas” (por. Rdz 31, 14–15). Oto najpierw widać, że człowiek gnuśny i zawistny odsuwa od siebie tę, która się trudzi i trwa w karności, ucieka przed nią i chce się od niej oddzielić. Widzi, że są mu ciężarem, uważa więc, że zyskał, skoro się ich pozbył, i to poczytuje za swoją zapłatę i za owoc swojej przyjemności.
+
+5\. Posłuchajmy teraz, jak gnuśność nie ma tego, co ma cnota. Mówią bowiem: „Całe bogactwo i chwała, które Bóg zabrał naszemu ojcu, będą dla nas i dla naszych synów” (por. Rdz 31, 16). Słusznie mówią, że zostało to zabrane z wyroku Boga, bo On sam jest dawcą dóbr, a gnuśni zostają ogołoceni z Jego łaski: ludzie niegodziwi i słabi nie potrafią przyjąć piękna Bożego dziedzictwa. Obejmuje je natomiast człowiek wytężony, który ma w sobie ducha Mocnego. A któż jest mocny, jeśli nie sam Bóg, który wszystko utrzymuje i wszystkim rządzi?
+
+6\. Takim więc należy się dziedzictwo Boga. Dlatego i Izajasz mówi: „Jest dziedzictwo dla wierzących w Pana” (por. Iz 54, 17). I pięknie mówi: „Jest dziedzictwo”, bo tylko ono jest dziedzictwem, innego nie ma. Ślepy skarb nie jest dziedzictwem, a rzeczy przemijające nie dają pożytku, jaki daje dziedzictwo. Jedynym dziedzictwem jest to, w którym udziałem jest Bóg. Dlatego święty Pański mówi: „Udziałem moim jest Pan” (por. Ps 119, 57), a w innym miejscu: „Stałem się dziedzicem Twoich świadectw” (por. Ps 119, 111). Widzisz, co posiada sprawiedliwy: przykazania Boga, Jego wyrocznie, Jego nakazy. W nich jest bogaty, nimi się karmi, nimi się rozkoszuje jak wszelkim bogactwem (por. Ps 119, 14).
+
+7\. Lea i Rachela, skoro to posiadały, nie dopominały się o majątek ojca, w którym była fałszywa moneta o bezrozumnym wizerunku, pozbawiona duchowej mocy. Same bogate i wolne, uważały go nie za bogacza, lecz za nędzarza. Każdy bowiem, kto ma udział w naukach dobrych i godnych człowieka wolnego, nikogo z głupców nie uważa za bogatego, lecz za biednego i potrzebującego, a nawet za nikczemnego, choćby opływał w królewskie bogactwa i pyszniąc się złotem, chełpił się swoją potęgą.
+
+8\. Należy więc uciekać od towarzystwa takich ludzi, nawet gdyby łączyły nas z nimi jakieś więzy rodu. Szkodliwe jest bowiem obcowanie z głupimi: zaraża i odbarwia trzeźwy umysł. Jak przy świętym będziesz święty, tak z przewrotnym będziesz przewrotny (por. Ps 18, 26–27). Często się przecież zdarza, że ktoś wbrew swemu postanowieniu słucha człowieka nieumiarkowanego i choć sam chce zachować karność wstrzemięźliwości, nabiera barwy głupoty. Słusznie więc karność i rozpasanie są sobie przeciwne i ze sobą walczą.
+
+9\. Dlatego gdy mąż zaprawiony w cnocie pytał je o zdanie, wydały głos cnoty wypróbowanej już długim ćwiczeniem: „Czy mamy udział albo dziedzictwo w domu naszego ojca?” (por. Rdz 31, 14). To znaczy: Pytasz nas, czy chcemy od niego odejść? Tak jakbyś nie wiedział, że wcale nie pragniemy jego towarzystwa i że nie trzyma nas ani miła tak wielu żądza bogactw tego świata, ani uciechy zbytku. To właśnie uznałyśmy za nędzne i nam obce, to uważamy za pełne biedy i niedostatku.
+
+10\. Dodają też przyczynę odejścia: Laban utracił prawdziwą chwałę i zasoby dobrego skarbu, w których się rodzimy. Dana nam została moc umysłu i dobra moneta obrazu Bożego i podobieństwa (por. Rdz 1, 26), bo jest to moneta duchowa. Utracił je, bo wybrał raczej to, co lśni na tym świecie, niż to, co prawdziwe i pożyteczne dla jego życia. Piękno tych rzeczy uchodzi uwagi człowieka, który nie ma udziału w dobrach Bożych, bo oszukuje on i zwodzi sam siebie tym, co uważa za piękne. Posłuchaj więc jego słów i osądź.
+
+11\. Ruszył w pościg za świętym Jakubem i swoimi córkami. Szukał, czy nie znajdzie u nich czegoś ze swoich wad, by mieć prawo wezwać je z powrotem do siebie. Oskarżał sprawiedliwego, choć sam został pokonany słusznym dowodem i nie mógł odpowiedzieć ani przytoczyć nic, czym miałby go zatrzymać. „Gdybyś mi oznajmił – mówi – odprawiłbym cię” (por. Rdz 31, 27). Zdradził tym, czego sprawiedliwy unikał: żeby tamten mu nie towarzyszył, żeby go nie odprowadzał, żeby nie musiał iść w otoczeniu takiego orszaku. Po pierwsze dlatego, że nie powinien był oddawać się w niewolę wielu panów, tak by Laban odprawiał go niczym sługę. Po drugie dlatego, że jako mąż oddany ćwiczeniu, który pragnął iść prawdziwą drogą do cnoty, szukał nie człowieka za przewodnika, lecz niebieskich wyroczni. „One – mówi – nakazały mi stąd odejść i one teraz towarzyszą mi w drodze.
+
+12\. A zresztą jak byś mnie odprawił? Czy z tą twoją radością, która pełna jest smutku? Z bębnami i instrumentami, co bez miary wybijają miarę, ze słodkimi dźwiękami piszczałek, co niesłodkim odzywają się echem, z brzmieniem bez współbrzmienia, z łoskotem bez składu, z głosami, które są nieme, z cymbałami, które ranią duszę? Uwierzyłeś, że to może mnie zachwycić, że to może mnie zawrócić? Właśnie przed tym uciekłem i nie boję się twoich niechętnych słów. Uciekłem, żeby takie rzeczy za mną nie szły, żebym odchodząc, nie wziął niczego, co twoje”.
+
+13\. Nie z takimi bowiem przewodnikami dochodzi się do Kościoła Chrystusowego. Do niego zdążał Jakub, by tam przyprowadzić rzesze ludów, wnieść bogactwa narodów i wszczepić swoje potomstwo. Uciekał od cieni rzeczy próżnych, nad nieczułe posągi przedkładał żywe, oddychające piękno cnót, a nad to, co zbiera oklaski – to, co poważne. Widzisz przecież, jak poganie urządzają uczty i ogłaszają święta. Pobożnym umysłom takie święta są jednak raczej wrogie, bo wielu daje się przez nie zwieść: łowią ich słodkie potrawy, łowią korowody tancerzy, a od naszych postów uciekają, bo uważają je za przykre, szkodliwe i uciążliwe dla ciała.
+
+14\. „A może sądziłeś, że pragnę twojego złota? Ty jednak nie masz złota wypróbowanego w ogniu, którym próbuje się sprawiedliwych (por. Ps 12, 7; Mdr 3, 6). A może, że pożądam srebra? Ale nie masz srebra, skoro nie masz blasku niebieskiego słowa. A może miałem nadzieję, że dodasz mi do posługi swoich niewolników? Ja jednak szukam wolnych, a uciekam od niewolników grzechu (por. J 8, 34). A może potrzebni mi byli towarzysze podróży i przewodnicy? Oby mogli iść za mną! Pokazałbym im drogi Pana. Wy zaś, którzy nie znacie Boga, skąd mielibyście znać Jego drogi? Jego drogami idą wybrani Pana. Nie każdy na nie wchodzi, a jednak nikt nie jest wykluczony.
+
+15\. Niech idzie za mną, kto jest gotów, niech wejdzie na drogę, która prowadzi do Mezopotamii. Kto do niej zmierza, niech przejdzie przez wody, wody Tygrysu i Eufratu, męstwa i sprawiedliwości<sup>2</sup>, przez łzy pokuty, przez chrzest łaski. Tam jest droga wojska Bożego (por. Rdz 32, 2–3), bo wszyscy, którzy są w Kościele, służą Bogu jak żołnierze. Tam jest owa trzoda naznaczona różnymi cnotami, którą wybrał sobie Jakub (por. Rdz 30, 32–42). Każda bowiem dusza bez znaku jest nieuczona i nieokrzesana, nie zna karności; naznaczona zaś jest bogata w dzieła i obfituje w łaski.
+
+16\. Kto do niej przychodzi, niech najpierw pojedna się z rozgniewanym bratem (por. Rdz 33, 1–11; Mt 5, 24). Kto do niej przychodzi, niech zamieszka w Sychem, w owej cennej i czynnej pracowni cnót, gdzie zranioną czystość spotyka surowa pomsta (por. Rdz 34, 1–31). Kto do niej przychodzi, niech zmaga się z Bogiem (por. Rdz 32, 25–31), aby ćwiczył się w naśladowaniu Go, aby zmierzył się z pokorą Chrystusa i z Jego cierpieniami. Niech weźmie swój krzyż i idzie za Chrystusem (por. Mt 16, 24). Dobry zapaśnik wreszcie nie zazdrości, nie unosi się pychą (por. 1 Kor 13, 4), a nawet błogosławi temu, kto się z nim zmaga, i daje mu taki właśnie dar”.
+
+17\. Idźmy więc za świętym Jakubem i jego drogami, abyśmy doszli do tych cierpień, do tych zmagań, abyśmy doszli do barku<sup>3</sup>, abyśmy doszli do cierpliwości, matki wierzących<sup>4</sup>, i do ojca Izaaka, czyli do tego, który potrafi się weselić i przelewa się radością. Gdzie bowiem jest już cierpliwość, tam jest i radość, bo po uciskach przychodzi cierpliwość, a cierpliwość rodzi wypróbowanie, w którym jest nadzieja, a ona nie przynosi nam wstydu (por. Rz 5, 3–5). Kto bowiem nie wstydzi się krzyża Chrystusa, tego i Chrystus nie będzie się wstydził (por. Mk 8, 38). Bądź zdrów, synu, i nie wstydź się pytać ojca, skoro nie wstydzisz się chlubić cierpieniami Chrystusa (por. Ga 6, 14).
+
+**Przypisy**
+
+<sup>1</sup> **„trudząca się”, druga to „tchnienie Mocnego”** – Ambroży objaśnia imiona Lei i Racheli, jak to było w zwyczaju dawnych komentatorów, i na tych znaczeniach opiera dalszy wykład: trud i Boża moc stoją naprzeciw gnuśności Labana.
+
+<sup>2</sup> **wody Tygrysu i Eufratu, męstwa i sprawiedliwości** – cztery rzeki raju (Rdz 2, 10–14) Ambroży wiąże z czterema cnotami głównymi; Tygrys oznacza u niego męstwo, a Eufrat sprawiedliwość.
+
+<sup>3</sup> **doszli do barku** – hebrajska nazwa Sychem znaczy „bark”; chodzi więc o miasto, o którym była mowa wyżej, rozumiane jako obraz trudu i czynu.
+
+<sup>4</sup> **do cierpliwości, matki wierzących** – mowa o Rebece, matce Jakuba, której imię tłumaczono jako „cierpliwość”; imię jej męża, Izaaka, wiąże się ze śmiechem i radością (Rdz 21, 6).
+
+## List 28
+
+*Pitagorejska zasada, by unikać wspólnej drogi, została zaczerpnięta z ksiąg świętych; wynika z niej, że kapłan powinien stronić od drogi pospólstwa. Ambroży zachęca więc Ireneusza, by uciekał od opinii i żądz tłumu, wszedł w bramy Pana i kroczył drogą wąską, która prowadzi wzwyż.*
+
+*Ambroży Ireneuszowi pozdrowienie*
+
+1\. W pismach niektórych autorów znajdujemy pochwałę nakazu Pitagorasa<sup>1</sup>, który zabronił swoim uczniom wchodzić na drogę wspólną, uczęszczaną przez lud. Skąd to wziął, nie jest tajemnicą. Skoro bowiem, jak wielu sądzi, wywodził swój ród z ludu żydowskiego<sup>2</sup>, to z jego nauki zaczerpnął także zasady, których uczył jako mistrz. Słusznie też uchodził wśród filozofów za wielkiego i, jak mówią, ledwie znalazł równego sobie. Czytał więc w Księdze Wyjścia, że głos Boży nakazał Mojżeszowi: „Zdejmij sandały z nóg” (Wj 3, 5). To samo nakazano Jozuemu, synowi Nuna (por. Joz 5, 15): ci, którzy pragną iść drogą Pana, mieli strząsnąć z siebie pył drogi wydeptanej i pospolitej. Czytał też, że temuż Mojżeszowi nakazano wejść na górę z kapłanami, lud zaś miał stać osobno (por. Wj 24, 1–2. 13–14). Oddzielił więc Bóg kapłanów od ludu, a potem samemu Mojżeszowi kazał wejść w głąb obłoku (por. Wj 24, 18).
+
+2\. Widzisz te podziały? Widzisz, że od kapłanów nie oczekuje się niczego pospolitego, niczego, co podoba się tłumowi, niczego, co byłoby wspólne z upodobaniami, nawykami i obyczajami bezładnej gromady? Godność kapłańska domaga się dla siebie powagi trzeźwej i dalekiej od tłumu, życia poważnego, szczególnej wagi. Jak bowiem lud ma szanować kogoś, kto niczym się od ludu nie odróżnia i w niczym nie jest niepodobny do tłumu? Co ma w tobie podziwiać, jeśli rozpoznaje w tobie to, co jego własne, jeśli nie widzi w tobie niczego, co by go przerastało, jeśli to, czego wstydzi się w sobie, spotyka w tobie, którego uważa za godnego czci?
+
+3\. Wznieśmy się więc ponad opinie pospólstwa, omijajmy utarte szlaki stadnego życia, koleiny wyjeżdżonej drogi i grunt pospolitej ścieżki, po której biegnie ten, czyje życie jest lżejsze niż goniec i o kim powiedziano: „Przemknął i nie zobaczył” (por. Hi 9, 25). Szukajmy sobie drogi niedostępnej dla słów zuchwalców, nieprzebytej dla uczynków ludzi nieumiejętnych, drogi, której nie wydeptuje nikt splamiony. Splamiony to ten, kogo pokrywa brud własnej gnuśności i sadza nieprawości, kto ma duszę pełną ciemności i walących się murów. Nie zakosztował on nigdy słodyczy cnoty albo w każdym razie uznał, że wystarczy patrzeć na nią z ukosa, zamiast przyjąć ją ze szczerym uczuciem i otwartym sercem. I jak to lubi wielu, którzy we własnych oczach uchodzą za dowcipnych i wytwornych, a piękno mądrości przemieniają w szpetotę przebiegłości, nie dostrzega on prawdziwego wdzięku i jakby pogrążony w nocy nie wierzy tym, którzy żyją w świetle dnia. Należy bowiem do Temanitów i Sabejczyków, którzy odstępują od prawdy i odwracają się od niej. O nich mówi Hiob: „Spójrzcie na drogi Temanitów i na ścieżki Sabejczyków, bo okryją się wstydem ci, którzy pokładają nadzieję w miastach i bogactwach. Tak i wy powstaliście przeciwko mnie bez miłosierdzia; dlatego zobaczcie moją ranę i ulęknijcie się” (Hi 6, 19–21).
+
+4\. Porzućmy więc manowce ludzi, którzy zbaczają z drogi, i pył tych odstępców, którzy z powodu swej pożądliwości tylekroć padali na pustyni (por. Lb 11, 34). Zawróćmy i idźmy drogą mądrości, po której nie stąpali synowie ludzi chełpliwych i pysznych (por. Hi 28, 8), której nie zna zagłada i o której nie wie śmierć, bo wytyczył ją Bóg (por. Hi 28, 22–23). „Otchłań rzekła: «Nie ma jej we mnie»; morze rzekło: «Nie ma jej u mnie»” (Hi 28, 14). Jeśli zaś szukasz drogi mądrości i karności, to mądrością jest czcić Boga i być Mu poddanym, a karnością powstrzymywać się od grzechów (por. Hi 28, 28).
+
+5\. Cóż więc nam do drogi tego świata, na której czyha pokusa? Co więcej, samo życie człowieka jest pokusą (por. Hi 7, 1) i jest błahsze niż bajanie (por. Hi 7, 6). Cóż nam do tego, by mieszkać w domach z gliny (por. Hi 4, 19), dnie i noce trawić na zyskach, o zyskach wciąż rozmyślać, jak najemnicy szukać dziennej zapłaty (por. Hi 7, 1–2) i karmić się, jak to mówią o cykadach<sup>3</sup>, jakimś powiewem żądz? Zaprawdę, tacy ludzie są jak cykady: żyją z dnia na dzień i pękają od własnej skargi<sup>4</sup>. Czymże bowiem są ludzie bez żadnej wagi i bez żadnej karności, jeśli nie czymś na kształt cykad, zrodzonych po to, by umrzeć jeszcze tego samego dnia, i raczej hałasujących niż mówiących? W skwarze rozpalonych żądz umilają sobie czas śpiewem, który im samym szkodzi, i zaraz giną, nie przynosząc żadnego owocu i nie mając żadnego wdzięku. Ich drogi są więc zgubne i kręte jak drogi węży, które wloką swe ciało jadowitym ślizgiem, zwijają się w kłąb nieprawości i nie potrafią podnieść się ku temu, co niebieskie.
+
+6\. My zaś wejdźmy w bramy Pana, bramy sprawiedliwości; sprawiedliwy, który w nie wejdzie, wysławia Pana (por. Ps 118, 19–20). Lecz niewielu tędy wchodzi, dlatego Pan mówi: „Ciasna jest brama i wąska droga, która prowadzi do życia, i niewielu jest takich, którzy ją znajdują” (Mt 7, 14). Szeroka zaś brama i przestronna droga, którą kroczy wielu, zmierza ku śmierci i tam prowadzi swoich wędrowców (por. Mt 7, 13).
+
+7\. Niech więc nasza droga będzie węższa, a cnota obfitsza, szlak ciaśniejszy, a wiara wznioślejsza, przejście węższe, a siła umysłu przelewająca się przez brzegi. Niech ścieżki będą proste, bo śladów cnót nie da się skrzywić. Dlatego Salomon mówi: „O, ci, którzy opuścili proste ścieżki!” (Prz 2, 13).
+
+8\. Niech nasz krok zmierza wzwyż, bo lepiej jest wstępować. Przecież dziś właśnie czytano<sup>5</sup>: „Biada tym, którzy zstępują do Egiptu!” (Iz 31, 1). Nie jest oczywiście występkiem przejść do Egiptu, lecz przejść do obyczajów Egipcjan, przejść do ich okrutnego wiarołomstwa i szpetnej rozpusty. Kto tam przechodzi, zstępuje, a kto zstępuje, upada. Unikajmy więc Egipcjanina, który jest człowiekiem, a nie Bogiem (por. Iz 31, 3). Nawet sam król Egipcjan został bowiem wydany w moc własnych wad. W porównaniu z nim Mojżesza uznano za Boga, bo panował nad królestwami i poddawał sobie potęgi. Dlatego czytamy, że powiedziano do niego: „Uczynię cię Bogiem dla króla, faraona” (Wj 7, 1). Bądź zdrów i kochaj nas jak syn, tak jak to czynisz.
+
+**Przypisy**
+
+<sup>1</sup> **nakazu Pitagorasa** – Pitagoras, grecki filozof z VI wieku przed Chr., pozostawił uczniom krótkie, zagadkowe zasady; jedna z nich zabraniała chodzić uczęszczanymi drogami.
+
+<sup>2</sup> **wywodził swój ród z ludu żydowskiego** – w starożytności żydowscy i chrześcijańscy autorzy chętnie wiązali mądrość Greków z Mojżeszem; już Józef Flawiusz pisał, że Pitagoras przejął wiele z nauk żydowskich.
+
+<sup>3</sup> **jak to mówią o cykadach** – starożytni wierzyli, że cykady żywią się samym powietrzem i rosą i że żyją bardzo krótko.
+
+<sup>4</sup> **pękają od własnej skargi** – gra słów: łacińskie *questus* („skarga”, tu jękliwy śpiew cykad) brzmi niemal tak samo jak *quaestus* („zysk”), o którym była mowa przed chwilą.
+
+<sup>5</sup> **dziś właśnie czytano** – mowa o czytaniu z Księgi Izajasza, którego słuchano tego dnia w kościele.
 
 ## List 29
 
@@ -252,6 +2448,204 @@ To nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty.
 
 <sup>9</sup> **Kto łagodny, niech powstanie jako wojownik** – Ambroży cytuje Księgę Joela według greckiej Septuaginty; w tekście hebrajskim tych słów nie ma, a na nich opiera się obraz „łagodnego wojownika”.
 
+## List 30
+
+*Poucza, że nie należy mieszkać w miejscach nisko położonych, jak to czynią ludzie oddani zbytkowi, lecz na wzór świętych wysoko, tam gdzie trzeba budować świątynię Panu, to znaczy we własnych umysłach. Ludzie zbytku nie budują tej świątyni, której szczyt mierzymy sprawiedliwością. Mówi, komu odmawia się prawa do zbudowania sobie grobu i do wejścia do domu Bożego oraz jakimi groźbami i jakimi obietnicami pobudza się ludzi do wznoszenia tego domu.*
+
+*Ambroży Ireneuszowi pozdrowienie*
+
+1\. Kiedy skończyłem poprzedni list i oddałem go, aby ci go doręczono, przyszło mi na myśl to, co Pan powiedział przez proroka Aggeusza: „Czy to dla was czas, by mieszkać w domach rzeźbionych<sup>1</sup>?” (Ag 1, 4). Cóż to znaczy, jeśli nie to, że trzeba mieszkać wysoko, a nie w siedzibach położonych w dolinach i pod ziemią? Ci bowiem, którzy mieszkają pod ziemią, nie mogą budować świątyni Bożej i mówią: „Nie nadszedł czas, by budować dom Pański” (Ag 1, 2). Szukanie podziemi jest przecież rzeczą ludzi oddanych zbytkowi, którzy w lecie gonią za chłodem: rozleniwieni wygodami, nie potrafią inaczej znieść upału i dlatego potrzebują cienistych zakamarków. Bywa też, że gnuśni spędzają pod ziemią czas na leniwej bezczynności. Wreszcie bardziej cieszą ich miejsca ciemne i mroczne, bo wierzą, że zakryją one ich występki, zgodnie ze słowami: „Ciemności otaczają mnie jak ściany, kogóż mam się lękać?” (por. Syr 23, 18). Daremna to jednak nadzieja, skoro Bóg widzi głębiny otchłani i to, co ukryte, i wszystko odkrywa, zanim się stanie (por. Syr 23, 19–20).
+
+2\. Ani Eliasz, ani Elizeusz nie mieszkali w podziemiach. Pierwszy zaniósł zmarłego syna wdowy do górnej izby, w której zwykł przebywać, i tam go wskrzesił (por. 1 Krl 17, 19–22). Drugiemu owa wielka niewiasta, Szunemitka, jak świadczy Pismo, przygotowała gościnę w górnej izbie; tam otrzymała przywilej poczęcia potomstwa, którego nie miała, i tam ujrzała cud wskrzeszenia tego dziecka (por. 2 Krl 4, 8–37). A co powiedzieć o Piotrze, który około szóstej godziny wszedł na górę i poznał tajemnicę chrztu pogan (por. Dz 10, 9–48)? Natomiast Absalom, który nastawał na życie ojca, postawił sobie pomnik w Dolinie Królewskiej, a gdy został zabity, wrzucono go do dołu (por. 2 Sm 18, 17–18). Święci zatem wstępują do Pana, a nikczemni zstępują ku wadom; święci są na górach, zbrodniarze w dolinach. „Bóg bowiem jest Bogiem gór, a nie Bogiem dolin” (por. 1 Krl 20, 28).
+
+3\. Ci więc, którzy mieszkali tam, to znaczy w domach w dolinach, gdzie Bóg nie mieszka, nie mogli mieć w sobie domu Bożego. A takiego właśnie domu żądał od nich Pan: aby budowali samych siebie i z żywych kamieni wiary wznosili w sobie świątynię Bożą (por. 1 P 2, 5). Nie pragnął przecież budowli o ziemskich ścianach ani dachów z leśnego drewna, które, gdyby nawet stanęły, zburzyłaby ręka wroga. Szukał tej świątyni, która miała powstać w umysłach ludzi, tak by można im było powiedzieć: „Wy jesteście świątynią Boga” (1 Kor 3, 16). W niej miał zamieszkać Pan Jezus i z niej wyjść, aby odkupić wszystkich. Tak w łonie Dziewicy miał się znaleźć święty dwór, w którym zamieszkałby Król niebios, a ludzkie ciało miało się stać świątynią Bożą, która nawet zburzona zostałaby po trzech dniach wskrzeszona (por. J 2, 19–21).
+
+4\. Tego domu nie budują jednak ludzie oddani zbytkowi, którzy mieszkają w domach rzeźbionych i lubują się w rzeźbionym srebrze. Jak bowiem gardzą srebrem gładkim, tak samo gardzą prostym mieszkaniem. Zataczają coraz szersze kręgi swoich domów, wciąż coś do nich dodają, łącząc dom z domem i posiadłość z posiadłością (por. Iz 5, 8). Przekopują ziemię, aby i ten żywioł ustąpił miejsca ich siedzibom, aby jak synowie ziemi mogli się schować w jej łonie i ukryć w jej wnętrzu. To z pewnością o nich mówi Jeremiasz: „Biada tym, którzy budują swój dom bez sprawiedliwości!” (por. Jr 22, 13). Kto bowiem buduje ze sprawiedliwością, ten buduje nie w tym, co ziemskie, lecz w tym, co niebieskie.
+
+5\. „Zbudowałeś dom – mówi prorok – wymierz jego górne komnaty, przewiewne, z rzędami okien, wyłożone cedrem i pomalowane czerwienią” (por. Jr 22, 14). Górne komnaty wymierza ten, kto wpatrzony w sąd Boży, rozsądza sprawę pokornego i sprawę ubogiego (por. Jr 22, 16). Kto zaś ma na oku chciwy zysk i krew niewinnego (por. Jr 22, 17), nie buduje górnych komnat według słusznego sądu i nie zachowuje miary, bo nie ma Chrystusa. Nie czeka też na powiew Bożej łaski ani nie szuka blasku pełnego światła. Nie ma również górnych izb pomalowanych czerwienią ten, komu nie można powiedzieć: „Jak szkarłatna wstążka są twoje wargi” (Pnp 4, 3).
+
+6\. „Taki człowiek – mówi prorok – nie będzie pogrzebany” (por. Jr 22, 19). Kto bowiem za życia zakopał się pod ziemią i pochował się tam jak w grobie, ten sam sobie odebrał spoczynek, jaki grób daje umarłemu. Złożony w dolinie cielesnych rozkoszy, nie znajduje grobu, z którego mógłby zmartwychwstać. Taki człowiek nie buduje też świątyni Bogu, bo nie rozpoznał czasu swojej poprawy. Jakże bowiem mogą budować świątynię tacy ludzie, którzy niczym dzikie bestie chronią się w jaskiniach i legowiskach zwierząt, zanurzają się w jamach jak węże i zakopują się w ziemi zwyczajem podstępnego lisa?
+
+7\. Ale nie buduje sobie także grobu ten, kto umiera przed czasem, bo choć żyje, jest umarły (por. 1 Tm 5, 6). Nie słyszy głosu Aggeusza, to znaczy „ucztującego”<sup>2</sup>, jak tłumaczy się to imię, bo nie wchodzi do namiotu Bożego „wśród głosu radości i dziękczynienia, wśród dźwięków ucztującego” (por. Ps 42, 5). Jakże bowiem ma usłyszeć jego głos ten, kto nie widzi jego dzieł? Gdyby je widział, usłyszałby słowo, które przyszło przez jego rękę, i rozkoszowałby się jego czynami. To nimi słowo zapukało, otworzono mu i zstąpiło do jego duszy, aby spożywać w nim ucztę szczerości i prawdy (por. 1 Kor 5, 8).
+
+8\. Ponieważ więc nie usłyszał, słowo przychodzi po raz drugi przez rękę Aggeusza i mówi: Podnieście się z domów rzeźbionych, które złość pogrążyła w dole, i wstąpcie na górę niebiańskich Pism. Zetnijcie drzewo mądrości, drzewo życia, drzewo poznania. Wyprostujcie swoje drogi, uporządkujcie swoje czyny, aby miały należny sobie ład, który jest potrzebny i pożyteczny do budowania domu Pańskiego (por. Ag 1, 7–8).
+
+9\. Jeśli bowiem tego nie uczynicie, niebo nie da swojej rosy (por. Ag 1, 10). To znaczy: słowo niebieskie, które zstępuje jak rosa na trawę (por. Pwt 32, 2), nie złagodzi gorących poruszeń cielesnych namiętności i nie ugasi ognistych pocisków rozmaitych żądz (por. Ef 6, 16). Także ziemia, to znaczy dusza, nie wyda swoich owoców, bo usycha, jeśli nie nasyci jej strumień słowa Bożego i nie zrosi jej rosa niebieska, obfitość duchowej łaski.
+
+10\. A ponieważ Pan wiedział, że mieszkańcy podziemi i ciemnych nor rozkoszy są gnuśni, powiedział: „Wzbudzę im ducha Zorobabela z pokolenia Judy i Jezusa, syna Josadaka<sup>3</sup>, arcykapłana” (por. Ag 1, 14), aby ich pobudzić do budowania domu Bożego. Jeśli bowiem Pan nie zbuduje sobie domu, na próżno trudzą się ci, którzy go budują (por. Ps 127, 1). To On jest Zorobabelem, nieustannie przelewającą się obfitością<sup>4</sup>, bo jest źródłem życia i Słowem Boga, przez które wszystko, z którego wszystko i w którym wszystko istnieje (por. Kol 1, 16–17). Ta właśnie Obfitość mówi: „Jeśli ktoś jest spragniony, niech przyjdzie do Mnie i pije” (J 7, 37), a jest to strumień, który nigdy nie przestaje płynąć. Czytamy też o nocnym strumieniu, Zabulonie, i jest to strumień proroczy. Lecz i on już rozbłysnął, gdy wlał się w niego ten nurt (por. Mt 4, 15–16). Przez Niego znikł ów strumień marności w Izebel, która była wroga prawdzie i sprzeciwiała się słowom proroków. Psy tak ją rozszarpały, że nie został po niej żaden ślad; zginęła całym swoim ciałem, wraz ze wszystkim, czym mogło się szczycić jej potomstwo (por. 2 Krl 9, 33–37). On więc jest Zorobabelem z pokolenia Judy, On jest Jezusem arcykapłanem, wskazanym i przez pokolenie, i przez imię. Wydaje się, że mowa o dwóch, a ukazany jest jeden. On sam bowiem narodził się jako Mocny z Mocnego i jako Odkupiciel wyszedł z Dziewicy. Ten sam w odrębności obu różnych natur, zbawczy olbrzym<sup>5</sup>, wypełnił prawdę jednego Syna Bożego.
+
+11\. Mając więc wskrzesić z martwych świętego Zorobabela, mówi: „Jeszcze raz poruszę niebo i ziemię, i morza, i pustynię” (por. Ag 2, 6. 21). Poruszył je już przedtem, gdy wyzwalał swój lud z Egiptu: na niebie stał słup ognia (por. Wj 13, 21), wśród fal była ziemia, w morzu mur, w wodzie droga (por. Wj 14, 22), na pustyni mnożyło się codzienne żniwo niebieskich plonów (por. Wj 16, 13–21), a skała rozpływała się w źródła wód (por. Wj 17, 6). Poruszył je jednak i później, podczas męki Pana Jezusa: niebo okryły ciemności, słońce się cofnęło, skały popękały, groby się otworzyły, umarli zostali wskrzeszeni (por. Mt 27, 45. 51–52; Łk 23, 44–45). Smok, pokonany we własnych falach, zobaczył rybaków ludzi, jak nie tylko żeglują po morzu, lecz także chodzą po nim bezpiecznie (por. Mt 4, 19; 14, 29).
+
+12\. Poruszyła się także pustynia, gdy nieurodzajny lud pogan zaczął się złocić żniwem pobożności i wiary. A pustynia i narody poruszyły się tak bardzo, że nauczanie apostołów, których Pan posłał, by wezwali pogan, stało się potężne i żarliwe: „po całej ziemi rozszedł się ich głos i aż po krańce świata ich słowa” (Ps 19, 5). Tak wielkie, powtarzam, było poruszenie pustyni, że opuszczona miała więcej synów niż ta, która miała męża (por. Iz 54, 1), i że pustynia zakwitła jak lilia (por. Iz 35, 1). To, co wybrane spośród narodów, weszło do tych, którzy pozostali z ludu (por. Ag 2, 7), aby reszta została zbawiona dzięki wybraniu przez łaskę (por. Rz 11, 5).
+
+13\. „I napełnię – mówi – ten dom moim srebrem i złotem” (por. Ag 2, 7–8), to znaczy słowami niebieskimi, które są „jak srebro wypróbowane w ogniu” (Ps 12, 7), i jasnością prawdziwego światła, które niby duchowe złoto lśni w skrytości umysłów świętych. Takie bogactwa daje swojemu Kościołowi. Napełniają one duchowe skarbce, a chwała domu wzrasta ponad dawną chwałę, którą miał lud wybrany (por. Ag 2, 9).
+
+14\. Pokój bowiem i cisza duszy są ponad wszelką chwałę domu, bo „pokój przewyższa wszelki umysł” (por. Flp 4, 7; Ag 2, 9). To jest pokój ponad pokojem, który zostanie dany po trzecim poruszeniu nieba, morza, ziemi i pustyni, gdy Pan zniszczy wszystkie Potęgi i Zwierzchności (por. 1 Kor 15, 24). Niebo bowiem i ziemia przeminą (por. Mt 24, 35), i cała postać tego świata (por. 1 Kor 7, 31). Każdy powstanie z mieczem przeciw swemu bratu (por. Ag 2, 22), to znaczy ze słowem przenikającym do szpiku duszy (por. Hbr 4, 12), aby zostało zniszczone wszystko, co wrogie: „rydwan z Efraima i koń z Jeruzalem”, jak powiedział Zachariasz (por. Za 9, 10). I tak pokój zapanuje we wszystkim, bo nie będą mu się opierać namiętności ciała ani przeszkody stawiane przez niewierny umysł. Chrystus stanie się wszystkim we wszystkich, oddając Ojcu poddane Mu serca wszystkich ludzi (por. 1 Kor 15, 28; Kol 3, 11).
+
+15\. Dlatego tylko do Niego mówi się w sensie tajemnym: „Wezmę cię, Zorobabelu, i uczynię cię jakby pieczęcią, bo ciebie wybrałem” (por. Ag 2, 23). Kiedy bowiem nasza dusza stanie się pełna pokoju, tak że będzie można jej powiedzieć: „Wróć, wróć, Szulamitko” (Pnp 7, 1), co znaczy „pełna pokoju”, czyli – by posłużyć się twoim imieniem – „ireniczna”<sup>6</sup>, wtedy przyjmie w siebie jak pieczęć Chrystusa, to znaczy obraz Boga (por. Kol 1, 15), aby sama była na ten obraz (por. Rdz 1, 27). „Jaki bowiem jest Niebieski, tacy i niebiescy” (1 Kor 15, 48). I my powinniśmy nosić obraz Niebieskiego (por. 1 Kor 15, 49), to znaczy pokój.
+
+16\. A żebyśmy wiedzieli, że to prawda, masz w Pieśni nad Pieśniami, na końcu, słowa skierowane do duszy już doskonałej. Oby i do ciebie powiedział je Pan Jezus: „Połóż Mnie jak pieczęć na twoim ramieniu” (Pnp 8, 6), aby w twoim sercu jaśniał pokój, a w twoich czynach Chrystus, i aby ukształtowały się w tobie mądrość, sprawiedliwość i odkupienie (por. 1 Kor 1, 30). Bądź zdrów, synu, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **w domach rzeźbionych** – łacińskie *caelatus* znaczy „rzeźbiony, żłobiony”, a odpowiadające mu słowo greckiej Biblii zawiera przymiotnik „wklęsły, wydrążony”. Dlatego Ambroży widzi tu zarazem domy ozdobne i domy zagłębione w ziemi.
+
+<sup>2</sup> **„ucztującego”** – imię Aggeusz wywodzi się od hebrajskiego słowa oznaczającego święto.
+
+<sup>3</sup> **Jezusa, syna Josadaka** – to arcykapłan, którego polskie przekłady Biblii nazywają Jozuem. W Biblii greckiej i łacińskiej nosi on to samo imię co Jezus i na tym opiera się ten wywód.
+
+<sup>4</sup> **nieustannie przelewającą się obfitością** – Ambroży objaśnia tu imiona według dawnych wykładów ich znaczenia: Zorobabel to „nieustanna obfitość”, Zabulon „nocny strumień”, a Izebel „strumień marności”.
+
+<sup>5</sup> **zbawczy olbrzym** – nawiązanie do psalmu, w którym słońce wybiega na drogę jak olbrzym (Ps 19, 6). Ambroży odnosi ten obraz do Chrystusa także w hymnie na Boże Narodzenie, gdzie nazywa Go olbrzymem o dwóch naturach.
+
+<sup>6</sup> **„ireniczna”** – w oryginale stoi greckie słowo εἰρηνικήν (*eirēnikēn*), „pełną pokoju”. Pochodzi ono od tego samego rdzenia co imię Ireneusz, a imię Szulamitki łączono z hebrajskim słowem „pokój”.
+
+## List 31
+
+*Na pytanie Ireneusza, czy Bóg inną miłością kocha tych, którzy uwierzyli już w dzieciństwie, a inną tych, którzy uwierzyli w wieku dojrzalszym, odpowiada, że według Pisma Bóg bolał nad upadkiem Synagogi, która przedtem była wierna, potem jednak przeniósł swoją miłość na Kościół; oznaczają to dwie żony Dawida oraz słowa Mojżesza o kobiecie wziętej do niewoli.*
+
+*Ambroży Ireneuszowi pozdrowienie*
+
+1\. Słusznie uznałeś, że warto zapytać, czy Bóg inaczej miłuje tych, którzy uwierzyli od dziecka, a inaczej tych, którzy uwierzyli w młodości albo w późniejszym wieku. Pismo Boże i tego nie pominęło ani nie zostawiło bez odpowiedzi. Nie bez powodu Pan, nasz Bóg, mówi do proroka Joela: „Zapłacz przede Mną nad oblubienicą przepasaną worem z powodu jej dziewiczego męża” (Jl 1, 8). Boleje nad Synagogą, która przedtem w swoim dziewictwie była zaślubiona Słowu Bożemu, a w każdym razie nad duszą, która utraciła dobre zasługi. Przez haniebne grzechy upadła tak ciężko, że ściągnęła na siebie nienawiść, a splamiona bezbożnością i zbrukana wiarołomstwem stała się nędzna i wzgardzona. Jakże daleko odeszła od wdzięku tamtej oblubienicy, która wcześniej zasłużyła na słowa: „Poślubię cię sobie w wierze, sprawiedliwości i miłosierdziu” (por. Oz 2, 21–22).
+
+2\. I nie bez racji nazwano ją godną opłakiwania. Straciła bowiem tak cenne dary i poniosła tak wielki uszczerbek w posagu cnót, że odebrano jej dziewiczego Oblubieńca. Od naszych bowiem zasług zależy, czy Słowo Boże dla nas żyje, czy umiera. Jeśli nasze dążenia i czyny są dobre, Słowo Boże żyje w nas i działa; jeśli nasze myśli i uczynki są pełne ciemności, zachodzi dla nas słońce sprawiedliwości (por. Ml 3, 20). Dlatego Bóg nakazał lament nad tą duszą. Jak bowiem ci, z którymi jest Oblubieniec, powinni się radować i ucztować, tak powinna płakać dusza, której Oblubieńca zabrano. Tak napisano w Ewangelii o apostołach: „Gdy zostanie im zabrany Oblubieniec, wtedy, w owe dni, będą pościć” (por. Mt 9, 15).
+
+3\. Także ta dusza miała więc przedtem radość i wesele, gdy miała dziewicze Słowo<sup>1</sup>. Nie pościła, bo były to dni uczty i posiłku: był przy niej Oblubieniec, który tym, z którymi przebywał, przynosił obfitość dóbr, dostatek niebieskiego pokarmu i strumienie wina rozweselającego serca ludzi (por. Ps 104, 15). Odkąd jednak przez własne czyny utraciła Oblubieńca, ma w worze pokutować za swoje grzechy i opłakiwać samą siebie, bo umarł dla niej i został za nią ukrzyżowany Chrystus, który jest dziewiczym Słowem.
+
+4\. Jeśli dusza złączyła się z Nim od najwcześniejszych lat i nie zaznała związku z nikim innym, lecz od początku poświęciła Chrystusowi dziewiczy kwiat swojej wiary, jeśli związały ją z Nim pierwsze tajemnice pobożności i już jako młoda dziewczyna przyjęła święte obrzędy, to jest nią dusza izraelska, ze starożytnego rodu patriarchów. Gdyby bez potknięcia dokończyła biegu wiary, byłaby oblubienicą dziewiczego Słowa, pełną wielkich zasług, jak ta dusza, która osiąga sprawiedliwość: „wyjdzie jej ona naprzeciw jak matka i przyjmie ją jak żona poślubiona w dziewictwie” (por. Syr 15, 1–2).
+
+5\. Jest też druga, pozyskana spośród pogan, i obie są oblubienicami jednego Słowa, co jest wielką tajemnicą (por. Ef 5, 32). Ukazuje ci to Księga Królewska<sup>2</sup>: Dawid miał dwie żony, Achinoam z Jizreel i Abigail, którą pozyskał później (por. 1 Sm 25, 42–43). Tamta była surowsza, ta pełna miłosierdzia i wdzięku. To dusza gościnna i hojna, która z odsłoniętą twarzą ujrzała Ojca, wpatrując się w Jego chwałę (por. 2 Kor 3, 18), i przyjęła ową Bożą rosę ojcowskiej łaski, jak wskazuje znaczenie jej imienia. A czym jest rosa Ojca<sup>3</sup>, jeśli nie Słowem Bożym, które napełniło serca wszystkich wilgocią wiary i sprawiedliwości?
+
+6\. Pięknie więc prawdziwy Dawid mówi do tej duszy to, co powiedziano owej Abigail: „Błogosławiony Pan, Bóg Izraela, który posłał cię dziś na moje spotkanie, i błogosławione twoje obyczaje” (por. 1 Sm 25, 32–33). I znowu mówi do niej: „Wstąp w pokoju do swojego domu. Oto wysłuchałem już twojego głosu i uszanowałem twoje oblicze” (por. 1 Sm 25, 35). Także w Pieśni nad Pieśniami są takie słowa Oblubieńca do oblubienicy: „Ukaż mi swoją twarz i daj mi usłyszeć swój głos” (Pnp 2, 14).
+
+7\. Wtedy została odesłana, bo miała innego męża, człowieka twardego, który po hebrajsku nazywał się Nabal, czyli głupi: niegościnnego, nieludzkiego, niewdzięcznego, który nie umiał odpłacać za przysługi. Gdy jednak jej mąż umarł i była już wolna od prawa męża (por. Rz 7, 2), prorok Dawid wziął ją sobie za żonę. Ten związek oznacza tajemnicę Kościoła, który miał uwierzyć spośród pogan. Po stracie męża, z którym był wcześniej złączony, przeszedł on do Chrystusa, bogaty mieniem pobożności, wyposażony w dziedzictwo pokory, wiary, a także miłosierdzia.
+
+8\. W tym miejscu jednak opłakuje się nie Abigail, lecz ową Achinoam, która źle użyła siły przeciw bratu, i dlatego brat stał się dla niej wstrząsem<sup>4</sup>. Stąd w imieniu takich dusz powiedziano: „Uczyniłeś nas przysłowiem wśród pogan, sprawiłeś, że ludy potrząsają nad nami głową” (por. Ps 44, 15). Gdy diabeł zastał ją chwiejącą się, powalił ją jak lew i odebrał jej radość: zniszczył jej winnicę i figowiec, pod którymi dawniej odpoczywała, i sprawił, że uschły jej owoce (por. Jl 1, 6–7. 12; Mi 4, 4).
+
+9\. Bóg ulitował się nad tymi owocami, wyschłymi i zbielałymi od zbytniej suszy, i mówi do proroka: „Zapłacz przede Mną nad oblubienicą przepasaną worem i nad jej dziewiczym mężem” (por. Jl 1, 8), to znaczy nad zmarłym mężem takiej duszy albo Synagogi. W innym miejscu robi jej wyrzuty, że zapomniała o swoim postanowieniu (por. Oz 4, 6), zapomniała o miłości, nie pamiętała o łasce, zeszła z drogi karności i utraciła dawne uczucie żony. Słusznie gani ją jej własnymi słowami, przypominając i przywołując jej czułości i serdeczne imiona, którymi Go nazywała: „Czy nie nazywałaś Mnie swoim domownikiem, ojcem i tym, który dał początek twojemu dziewictwu?” (por. Jr 3, 4).
+
+10\. Dla tej więc duszy, dla której przez jej własny brak umiaru umarło Słowo Boże, dla której zgasło owo dziewicze Słowo, Bóg ogłasza żałobę i posyła orędownika, aby ją wezwano do pokuty i aby dzięki niej mogła dostąpić miłosierdzia. Inaczej jest z tą, która jest roztropna i bardzo piękna (por. 1 Sm 25, 3) i którą, jak Abigail, pozyskał sobie w walce. Pokonał przeciwników, a umarł jej mąż, który otoczony duchowymi mocami zła (por. Ef 6, 12) walczył i stawiał opór, żeby nie odebrano mu pięknej żony. Tę duszę On, jako zwycięzca i kochający Oblubieniec, obdarza radością i wdziękiem. Oczyszcza ją ze wszystkiego, co przeszkadza jej pięknu, i zdejmuje z niej szaty niewoli. Ma ona odrzucić wszystkie włosy swojej głowy, to znaczy kosmyki grzechów, które są jakby czymś zbędnym w naszym ciele, „bo jeśli mężczyzna zapuszcza włosy, jest to dla niego hańbą” (por. 1 Kor 11, 14). Ma dążyć do tego, by w jedności wiary dojść do człowieka doskonałego, do miary wieku pełni Chrystusa (por. Ef 4, 13), odrzucić wszelki niepokój ducha i, ugruntowana w miłości, wzrastać w Panu Jezusie, a z Niego czerpać wzrost dla całego ciała (por. Ef 3, 17; 4, 15–16).
+
+11\. To jest owa dusza, którą Prawo ukazuje ci pod postacią dobrej kobiety. Jeśli zobaczysz ją wśród łupów i zapragniesz wziąć ją sobie za żonę, „wprowadzisz ją – mówi – do swojego domu” (por. Pwt 21, 11–12). Masz powierzyć jej całe wnętrze swojego domu, oddać jej na własność całe swoje serce, usunąć to, co w niej zbędne, i ściąć jej upadki; brzytwą nie nazbyt ostrą, by nie działała podstępnie (por. Ps 52, 4), masz odciąć to, co zostało z twoich namiętności, i puste myśli. Dlatego Prawo mówi: „Ogolisz jej głowę” (por. Pwt 21, 12), aby nic nie przesłaniało oczu mędrca, które są w jego głowie (por. Koh 2, 14). „I będzie siedziała – mówi – przez trzydzieści dni<sup>5</sup> w twoim domu” (por. Pwt 21, 13), opłakując grzechy własnego urodzenia i zmyślenia najgorszego ojca, diabła, który chce zgromadzić to, czego nie zrodził (por. Jr 17, 11). Tak obmyta oczyszczeniem tej mistycznej liczby, ma otrzymać klucze małżeństwa.
+
+12\. I pięknie mówi: „Potem wejdziesz do niej” (por. Pwt 21, 13). Masz cały wejść w swoją duszę, skupić się w jej wnętrzu, w niej mieszkać, u niej przebywać, w niej prowadzić całe swoje życie, tak abyś był nie w ciele, lecz w duchu (por. Rz 8, 9). Masz postanowić, że złączysz ją ze sobą jako towarzyszkę życia, wiedząc, że będzie dzielić z tobą dobra (por. Mdr 8, 9). A gdy nacieszysz się jej wdziękiem, powiesz: „Byłem chłopcem zdolnym i przypadła mi w udziale dusza dobra” (por. Mdr 8, 19). Ona zaś niech ci odpowie: „Wezmę cię i wprowadzę do domu mojej matki, do komnaty tej, która mnie poczęła” (por. Pnp 3, 4; 8, 2). Dobrą matką dusz jest owo Jeruzalem, które jest w niebie (por. Ga 4, 26).
+
+13\. Będzie więc twoją żoną, a gdy cię spotka, ucałuje cię (por. Pnp 8, 1). A jeśli potem przestanie ci się podobać (por. Pwt 21, 14), bo karci swoje ciało i bierze je w niewolę (por. 1 Kor 9, 27), nie pozwolisz, by była niewolnicą, to znaczy by służyła rozkoszom ciała, i nie poddasz jej ciału, lecz pozwolisz jej pozostać wolną. Nie oddasz jej w obce ręce, bo to właśnie znaczy sprzedać. Nie wzgardzisz nią, ale pozwolisz jej służyć swojemu Bogu w czystości wiary i w umiarze dobrych czynów. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **dziewicze Słowo** – Ambroży używa tu greckich słów παρθενικὸς λόγος (*parthenikòs lógos*). Grecki *logos* („słowo”) jest rodzaju męskiego, więc łatwo utożsamić „dziewiczego męża” z księgi Joela z Chrystusem, Słowem Bożym.
+
+<sup>2</sup> **Księga Królewska** – w dawnej numeracji cztery Księgi Królewskie obejmowały także dwie Księgi Samuela; historia Dawida, Nabala i Abigail znajduje się dziś w Pierwszej Księdze Samuela.
+
+<sup>3</sup> **rosa Ojca** – tak Ambroży objaśnia hebrajskie imię Abigail; jego pierwsza część, *ab*, znaczy „ojciec”.
+
+<sup>4</sup> **brat stał się dla niej wstrząsem** – Ambroży nawiązuje do imienia Achinoam, w którym słyszy hebrajskie słowo „brat” i słowo oznaczające poruszenie. Łacińskie *commotio* znaczy zarówno „wstrząs”, jak i „potrząsanie” głową, o którym mówi przytoczony zaraz psalm.
+
+<sup>5</sup> **trzydzieści dni** – według Prawa kobieta wzięta do niewoli miała przez miesiąc opłakiwać ojca i matkę, zanim Izraelita mógł ją poślubić. Ambroży odnosi tę żałobę do grzechów duszy i do diabła jako jej złego ojca.
+
+## List 32
+
+*Uczy, że podstępność i pożądliwość kuropatwy są obrazem szatana. Wyjaśnia, jak szatan wołaniem zgromadził sobie ludy, a Chrystus, również wołając, wezwał je z powrotem do siebie, i jak zgadza się to z naturą kuropatwy. Wnioskuje stąd, że Chrystus nie wołał na próżno i że gdy diabeł zostanie całkiem ograbiony, wtedy ów głupi, którego Bóg wybrał, będzie zbawiony.*
+
+*Ambroży Ireneuszowi pozdrowienie*
+
+1\. „Zawołała kuropatwa, zgromadziła to, czego nie zrodziła” (Jr 17, 11). Wolno mi przecież z zakończenia poprzedniego listu<sup>1</sup> zapożyczyć początek następnego. To bardzo znane zagadnienie. Aby więc móc je rozwiązać, przyjrzyjmy się, co przyrodnicy opowiadają o naturze tego ptaka. Rozważanie takich rzeczy wymaga bowiem niemałej roztropności, skoro i Salomon poznał naturę zwierząt i mówił o bydle, o ptakach, o gadach i o rybach (por. 1 Krl 5, 13).
+
+2\. Mówi się zatem, że ptak ten jest pełen podstępu, oszustwa i fałszu: umie zwodzić myśliwego i zna sztuczki, którymi odciąga go od swoich piskląt. Nie pomija żadnej przebiegłej próby, byle odwieść łowcę od gniazda i legowiska. Jeśli zauważy, że ten nie ustępuje, zwodzi go tak długo, aż da potomstwu znak i sposobność do ucieczki. A gdy poczuje, że młode uszły, wtedy i sam się wymyka, i zostawia prześladowcę oszukanego zręczną sztuczką.
+
+3\. Opowiadają też, że ptaki te łączą się bez wyboru: samce rzucają się na samice, walcząc między sobą zawzięcie, i płoną nieokiełznaną żądzą. Dlatego uważa się, że to nieczyste, złośliwe i podstępne zwierzę należy porównać z przeciwnikiem i oszustem rodzaju ludzkiego, z największym kłamcą i sprawcą nieczystości.
+
+Zawołała więc kuropatwa, która wzięła nazwę od gubienia<sup>2</sup>, to jest ów szatan, którego imię znaczy po łacinie „Przeciwnik”. Zawołał najpierw w Ewie (por. Rdz 3, 4–5), zawołał w Kainie, zawołał w faraonie (por. Wj 5, 2), w Datanie, Abiramie i Korachu (por. Lb 16, 1–3). Zawołał w Żydach, kiedy zażądali, by im uczyniono bogów, podczas gdy Mojżesz otrzymywał Prawo (por. Wj 32, 1). Zawołał znowu, kiedy powiedzieli o Zbawicielu: „Niech będzie ukrzyżowany, niech będzie ukrzyżowany!” oraz: „Krew Jego na nas i na synów naszych” (Mt 27, 23. 25). Zawołał, kiedy zażądali, by im ustanowiono króla, i tak odstąpili od swego króla, Pana Boga (por. 1 Sm 8, 5–7). Zawołał w każdym człowieku próżnym i wiarołomnym.
+
+4\. Tymi wołaniami zgromadził sobie ludy, których nie stworzył. To Bóg bowiem uczynił człowieka na swój obraz i podobieństwo (por. Rdz 1, 26–27), a diabeł przywiązał człowieka do siebie oszustwem swego głosu. Zgromadził sobie ludy pogańskie, zdobywając bogactwa bez słusznego sądu (por. Jr 17, 11). Stąd i przysłowie mówi o bogatym skąpcu, że ta kuropatwa gromadzi bogactwa bez słusznego sądu. Natomiast mój Jezus jak dobry sędzia wszystko czyni ze słusznym sądem, On, który przyszedł, mówiąc, jak jest napisane: „Ja głoszę sprawiedliwość i sąd zbawienia” (Iz 63, 1).
+
+5\. Dlatego złupił ową kuropatwę, diabła, odebrał mu źle zgromadzone bogactwa – mnóstwo ludzi – i odwołał od błędu dusze pogan i umysły zbłąkanych narodów. A ponieważ wiedział, że zwiódł ich głos diabła, zawołał i On sam, aby rozwiązać więzy i pęta dawnego błędu. Zawołał najpierw w Ablu, którego głos krwi wołał (por. Rdz 4, 10). Zawołał w Mojżeszu, któremu powiedział: „Czemu wołasz do Mnie?” (Wj 14, 15). Zawołał w Jozuem, synu Nuna (por. Joz 1, 1). Zawołał w Dawidzie, który mówi: „Zawołałem do Ciebie, wybaw mnie” (Ps 119, 146). Zawołał też we wszystkich prorokach. Dlatego i do Izajasza mówi: „Wołaj”, a ten odpowiada: „Co mam wołać?” (Iz 40, 6). Zawołał w Salomonie, gdy Mądrość zwoływała najdonioślejszym wezwaniem: „Przyjdźcie, jedzcie z moich chlebów i pijcie wino, które wam zmieszałam” (Prz 9, 5). Zawołał także w swoim ciele jak skarabeusz na drzewie<sup>3</sup> (por. Ha 2, 11). Zawołał, aby zmylić i podejść czyhającego wroga, mówiąc: „Boże, Boże mój, czemuś Mnie opuścił?” (Mt 27, 46). Zawołał, aby go ograbić, gdy odpowiedział łotrowi: „Zaprawdę, zaprawdę, powiadam ci: Dziś ze Mną będziesz w raju” (Łk 23, 43). Gdy więc zawołał Jezus, natychmiast ową kuropatwę opuścili w połowie jej dni ci, których zgromadziła (por. Jr 17, 11).
+
+6\. Dlatego niektórzy uznali, że do natury kuropatwy należy i to, że porywa cudze jaja, ogrzewa je własnym ciałem i tym oszustwem stara się zdobyć cudze potomstwo. Ale, jak to mówią, trafia kosa na kamień<sup>4</sup>, bo i ptaki mają swoje sztuki. Gdy spostrzeże to samica, której porwano pojedyncze jaja albo naruszono gniazdo, albo zwabiono pisklęta, zmylone podobieństwem i oszukane udawaną postacią, wtedy, choć słabsza siłami, przywdziewa zbroję przebiegłości. Kiedy cały trud karmienia wyczerpie już tę, która młode wychowuje, i pisklęta zaczną dorastać, wtedy wydaje głos i jakby trąbą macierzyńskiej miłości przyzywa swoje potomstwo. Ono zaś, pobudzone jakimś wrodzonym słuchem, rozpoznaje matkę i porzuca tę, która matkę udaje. W ten sposób kuropatwa, chcąc zgromadzić to, czego nie zrodziła, traci tych, których w swoim mniemaniu miała wykarmić.
+
+7\. Nie na próżno więc zawołał i Jezus. Lud całego świata, zwiedziony głosem kuropatwy, jej pochlebstwem, sztuką i pozorem, odszedł od własnego Stwórcy i poddał się zwodniczym sztuczkom. Jezus zawołał, aby lud ten, odwołany głosem prawdziwego Rodzica, porzucił kłamcę i opuścił oszusta w połowie jego dni, to znaczy przed końcem tego świata, z którego wyrwał nas Pan Jezus i wezwał do życia wiecznego. Dlatego teraz, umarli dla świata, żyjemy dla Boga (por. Rz 6, 8–11).
+
+8\. Gdy więc fałszywe dzieci całkiem opuszczą tę kuropatwę, wtedy ów głupi, którego Bóg wybrał, zawstydzając mędrca, będzie zbawiony, bo „Bóg wybrał to, co głupie w oczach świata” (1 Kor 1, 27). Dlatego „jeśli ktoś uchodzi za mądrego na tym świecie, niech się stanie głupim, aby być mądrym” (1 Kor 3, 18). Bądź zdrów, synu, i kochaj nas, jak to czynisz, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **z zakończenia poprzedniego listu** – pod koniec listu 31 Ambroży nawiązał do tego samego wersetu Jeremiasza, pisząc o diable, który chce zgromadzić to, czego nie zrodził.
+
+<sup>2</sup> **wzięła nazwę od gubienia** – Ambroży wywodzi łacińską nazwę kuropatwy, *perdix*, od czasownika *perdere*, „gubić”, „niszczyć”.
+
+<sup>3</sup> **jak skarabeusz na drzewie** – w greckim przekładzie Księgi Habakuka i w zależnych od niego dawnych wersjach łacińskich z drzewa woła skarabeusz, a tekst hebrajski mówi o belce. Ambroży odnosi ten obraz do Chrystusa wołającego z drzewa krzyża.
+
+<sup>4</sup> **trafia kosa na kamień** – w oryginale stoi początek rzymskiego przysłowia o wykłuciu oka wronie, znanego między innymi z mów Cycerona; mówiono tak, gdy ktoś przechytrzył chytrego.
+
+## List 33
+
+*Ireneuszowi, który wyznał obawę, że ktoś na podstawie miejsca Pisma o dwóch żonach uzna, iż w tym samym człowieku są dwie dusze, odpisuje, że wskazano tam różne właściwości duszy: żona kochana jest obrazem duszy oddanej przyjemności, a znienawidzona – duszy, która dąży do surowszych cnót. Że zaś pierworodni należą tylko do tej drugiej, widać zarówno z innego miejsca, jak i z tego, o które pytano.*
+
+*Ambroży Ireneuszowi pozdrowienie*
+
+1\. W poprzednim liście<sup>1</sup> napisaliśmy, że trzeba uwolnić naszą duszę od przeciwników i wejść z nią w nierozerwalną wspólnotę życia. A ponieważ przykład na poparcie tej myśli wzięliśmy z Księgi Powtórzonego Prawa, gdzie zaraz potem mowa jest o mężu, który miał dwie żony, jedną znienawidzoną, a drugą kochaną (por. Pwt 21, 15), poważnie cię, jak widać, zaniepokoiło, czy ktoś nie zrozumie tego tak, że ów człowiek przyjął do siebie dwie dusze. To zaś jest zupełnie niemożliwe.
+
+2\. Sam jednak dobrze wiesz, że gdy Pismo mówi alegorycznie, odnosi niekiedy jedno do obrazu Synagogi, a drugie do Kościoła, jedno do duszy, a drugie do tajemnicy Słowa, jeszcze inne do różnych postaci i właściwości dusz. Rozróżnia to ten, kto rozsądza duchem (por. 1 Kor 2, 14–15). Dlatego sądzę, że w następnym rozdziale Prawa nie chodzi o dwie dusze, lecz o różne właściwości jednej duszy. Jest bowiem kochana postać duszy: ta, która pożąda przyjemności, ucieka od trudu, unika skruchy, nie zważa na sąd Boży. Jest kochana dlatego, że na krótko wydaje się słodka i miła, bo umysłu nie dręczy, lecz go bawi. Ta druga natomiast jest smutniejsza, bo trawi ją gorliwość o Boga. Jest jak surowa żona: nie chce, by jej towarzysz oddawał się rozpuście, nie znosi tego i nie dopuszcza; w niczym nie pobłaża ciału, w niczym nie folguje przyjemności i uciesze, wyrzeka się tego, co haniebne i ukryte (por. 2 Kor 4, 2), podejmuje ciężkie trudy i groźne niebezpieczeństwa.
+
+3\. „Jeśli więc obie urodzą mu synów – mówi Pismo – nie będzie mógł przy ustanawianiu dziedzictwa przedłożyć pierwszego syna kochanej nad pierwszego syna znienawidzonej, skoro wie, że to syn znienawidzonej jest pierwszy” (por. Pwt 21, 15–17). Sądzę, że nie tyle wskazano tu po prostu na pierwszeństwo jednego z dwóch pierwszych synów, ile wyrażono to, że tylko syn znienawidzonej ma przywilej pierwszego. Pierwszy bowiem to pierworodny, pierworodnymi zaś są święci, bo „każdy potomek męski, który otwiera łono, będzie nazwany świętym dla Pana” (Łk 2, 23; por. Wj 13, 2). Nie każdy jednak pierworodny jest święty: nie był przecież święty Ezaw, choć był pierworodnym.
+
+4\. Święci natomiast są pierworodnymi. Czytasz przecież w Księdze Liczb: „Oto wziąłem lewitów spośród synów Izraela w zamian za każdego pierworodnego, który otwiera łono, od synów Izraela. W dniu bowiem, w którym pobiłem wszystko, co pierworodne w Egipcie, uświęciłem dla siebie wszystko, co pierworodne w Izraelu” (Lb 3, 12–13). Wziął więc lewitów zamiast pierworodnych, jako świętych. O tym, że święci są pierworodnymi, wiemy bowiem z Listu do Hebrajczyków, w którym czytamy: „Wy zaś przystąpiliście do góry Syjon i do miasta Jeruzalem, i do dziesięciu tysięcy aniołów, i do Kościoła pierworodnych” (Hbr 12, 22–23). Jak więc pierworodni Kościoła są święci, tak święci są i lewici, bo i oni są pierworodnymi. Są święci nie przez kolejność narodzin, lecz przez dar uświęcenia: Lewi był przecież trzecim synem Lei, a nie pierwszym (por. Rdz 29, 34).
+
+5\. Kto zaś zostaje uświęcony, ten otwiera łono. Jakie łono? Posłuchaj, co mówi Pismo: „Zbłądzili grzesznicy, od łona odeszli<sup>2</sup>” (Ps 58, 4). Zrozumiałeś już, kim jest pierworodny, który otwiera łono; zrozum więc, że chodzi o łono dobrej matki, od którego nie święci odchodzą w błąd, lecz grzesznicy. Lewici zaś zostają zabrani spośród Izraela, bo nie mają nic wspólnego z ludem, którego światowe pierworództwo ulega zagładzie. To bowiem, co pierworodne w świecie, pochodzi od innej matki. Od jej łona został oddzielony Paweł, gdy powołano go do łaski Bożej (por. Ga 1, 15). I dlatego, oddzielony spośród ludu, przyjął Słowo, które jest pośrodku naszego serca. Stąd i owe słowa: „Pośród was stoi Ten, którego wy nie widzicie” (J 1, 26).
+
+6\. Nie było więc bezcelowe nasze przejście z jednego miejsca Prawa do drugiego. Mieliśmy pokazać, że pierworodny nie jest synem owej kochanej, to znaczy pobłażliwej i oddanej przyjemnościom, choć wyrażają to już same słowa omawianego rozdziału. Pismo mówi bowiem: „Nie będzie mógł przedłożyć syna kochanej jako pierwszego, skoro wie, że to syn znienawidzonej jest pierwszy” (por. Pwt 21, 16–17). Prawdziwie pierwszy jest ten, kto jest świętym owocem świętej matki, tak jak prawdziwą matką jest ta, od której łona nie odchodzą w błąd prawdziwi synowie, lecz grzesznicy. Tamten więc nie jest synem prawdziwej matki ani nie jest prawdziwie pierwszy. Jako rzekomo pierwszy dostaje wsparcie, by nie cierpiał niedostatku, ale nie zaszczyt, który by go wzbogacił. Ten zaś otrzymał ze wszystkiego podwójną część, aby opływał w dostatek (por. Pwt 21, 17). Podobnie czytasz w Księdze Rodzaju, że brat Józef obdarował każdego z patriarchów podwójną szatą, gdy odsyłano ich do ojca (por. Rdz 45, 22), aby oznajmili ojcu, że odnalazł się Józef, którego ojciec uważał za zmarłego.
+
+7\. Pierworodny otrzymał zatem przywilej dziedzictwa, bo Pismo mówi: „On jest początkiem jego synów i jemu należą się prawa pierworodztwa” (Pwt 21, 17). Od pierworodnego więc Syna Bożego święci są pierworodnymi. I od Niego jako Początku – bo On sam jest Początkiem i Końcem (por. Ap 1, 8; 22, 13) – święty nazywany jest początkiem, początkiem nazywany jest syn, któremu należy się przywilej pierwocin, zgodnie ze słowami skierowanymi do Abrahama: „Wypędź niewolnicę i jej syna, bo syn niewolnicy nie będzie dziedzicem razem z moim synem Izaakiem” (Rdz 21, 10).
+
+8\. Że odnosi się to raczej do dziedzictwa cnót niż pieniędzy, uczy Boża wyrocznia, bo Pan mówi: „We wszystkim, cokolwiek powie ci Sara, słuchaj jej głosu, gdyż od Izaaka będzie nazwane twoje potomstwo” (Rdz 21, 12). Jakież inne dziedzictwo było w Izaaku niż dziedzictwo świętości, które miało uszlachetnić ojca? Syna niewolnicy postawił wprawdzie Bóg nad narodami (por. Rdz 21, 13), jakby przyznając mu pojedynczą część majątku, synowi Sary dał jednak podwójną: otrzymał on nie tylko dobra doczesne, lecz także niebieskie i wieczne. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **W poprzednim liście** – chodzi o list 31, w którym Ambroży odniósł do duszy przepis o poślubieniu branki wojennej (Pwt 21, 10–14); przepis o dwóch żonach następuje zaraz po nim.
+
+<sup>2</sup> **od łona odeszli** – słowa psalmu zwykle rozumie się o czasie: grzesznicy błądzą już od narodzenia. Ambroży rozumie je o oddaleniu się od łona dobrej matki.
+
+## List 34
+
+*Horoncjana, który pyta, czy dusza, o której filozofowie mają błędne mniemania, jest substancji niebiańskiej, odsyła najpierw do ksiąg Ezdrasza. Potem świadectwem Pawła ukazuje jej godność i wyjaśnia, w jakim sensie Apostoł mówi tam, że całe stworzenie wzdycha i że ma zostać wyzwolone.*
+
+*Ambroży Horoncjanowi pozdrowienie*
+
+1\. Zapytałeś mnie, czy dusza jest, moim zdaniem, substancji niebiańskiej. Nie sądzisz przecież, że dusza to krew, ogień albo harmonia ścięgien<sup>1</sup>, jak tłumaczy to pospólstwo filozofów. Nie uważasz też za duszę tego, co samo siebie porusza, a przez nic innego nie jest poruszane, jak rozprawia ów patrycjuszowski ród<sup>2</sup> filozofów, ród Platona. Nie przyjąłeś wreszcie owego piątego rodzaju elementu, który wprowadził bystry umysł Arystotelesa, czyli entelechii<sup>3</sup>, by z niego złożyć i niejako ulepić substancję duszy.
+
+2\. Radzę ci przeczytać o tym księgę Ezdrasza<sup>4</sup>. Wzgardził on owymi błahostkami filozofów i dzięki głębszej mądrości, którą zaczerpnął z objawienia, krótko wskazał, że dusze są wyższej substancji.
+
+3\. Także Apostoł, choć nie powiedział tego wyraźnie, dał nam jednak do zrozumienia, że nasze dusze są stworzeniem wyższego rzędu i mają naturę szczególnie wzniosłą. Jak dobry nauczyciel i duchowy rolnik pobudzał umysły uczniów ukrytymi ziarnami nauki. Gdy bowiem mówi, że „stworzenie zostało poddane marności nie z własnej woli, ale ze względu na Tego, który je poddał w nadziei, bo i samo stworzenie zostanie wyzwolone z niewoli zepsucia do wolności chwały dzieci Bożych” (Rz 8, 20–21), ukazuje, że niemała jest łaska dusz. To dzięki ich sile i mocy rodzaj ludzki wznosi się ku przybraniu za synów Bożych, bo ma w sobie to, co otrzymał na podobieństwo i obraz Boga (por. Rdz 1, 26). Dusz nie można przecież uchwycić żadnym dotykiem ani zobaczyć oczami ciała. Dlatego noszą na sobie podobieństwo do owej bezcielesnej i niewidzialnej natury, a swoją substancją przewyższają to, co cielesne i podległe zmysłom. To bowiem, co widzialne, jest doczesne (por. 2 Kor 4, 18), oznacza rzeczy doczesne i do rzeczy doczesnych przywiera. To zaś, co niewidzialne, lgnie do owego wiecznego i najwyższego Dobra, w Nim żyje, jest i porusza się (por. Dz 17, 28), i jeśli dobrze rozważa, nie pozwala się od Niego odłączyć ani oddzielić.
+
+4\. Każda więc dusza, która widzi, że jest zamknięta w tej ciasnej lepiance ciała, a jednak nie wyrodziła się przez wspólnotę z tym ziemskim mieszkaniem, wzdycha, obciążona związkiem z ciałem (por. 2 Kor 5, 4). „Ciało zniszczalne obciąża bowiem duszę, a ziemskie mieszkanie przygniata umysł pełen wielu myśli” (Mdr 9, 15). Wie ona zarazem, że postępuje według wiary, a nie według widzenia, dlatego chce opuścić ciało i być przy Panu (por. 2 Kor 5, 7–8).
+
+5\. Zwróćmy więc uwagę, w jaki sposób stworzenie zostało poddane marności: nie z własnej woli, lecz z postanowienia Boga, który rozporządził, że dusze mają się łączyć z ciałami ze względu na swoją nadzieję, aby spodziewając się dóbr, okazały się godne niebieskiej nagrody. „Wszyscy bowiem musimy stanąć przed trybunałem Chrystusa, aby każdy odebrał to, co właściwe jego ciału” (2 Kor 5, 10). Dlatego dusza każdego z nas niech ma przed oczami zapłatę, jaką otrzyma za swoje postępowanie. I pięknie mówi Apostoł: „co właściwe jego ciału”, to znaczy temu, które dusza otrzymała, by nim rządzić. Jeśli rządziła dobrze, odbierze nagrodę, dla której została poddana w nadziei; jeśli źle – karę, bo nie pokładała nadziei w Bogu i nie dążyła do owego przybrania za synów ani do wolności prawdziwej chwały.
+
+6\. Apostoł pouczył nas zatem, że stworzenie, jakim jest rodzaj ludzki, zostało poddane marności. Cóż bowiem jest tak bardzo człowiekiem jak jego dusza? O tych, którzy dzielą jej los, mówi: „Gdy jesteśmy w tym ciele, wzdychamy obciążeni” (2 Kor 5, 4). Także Dawid mówi: „Człowiek stał się podobny do marności” (Ps 144, 4) oraz: „Całkowitą marnością jest każdy żyjący człowiek” (Ps 39, 6). Życie człowieka na tym świecie jest więc marnością i tej marności poddana jest dusza. Dlatego święty, gdy czyni to, co należy do ciała, nie czyni tego z własnej woli ani z upodobania, lecz ze względu na Tego, który go poddał w nadziei: czyni to, aby Mu być posłusznym. Od tego przykładu duszy przejdźmy do pozostałych stworzeń.
+
+7\. Pomyśl o słońcu, księżycu i gwiazdach. Te światła nieba, choć jaśnieją wspaniałym blaskiem, są jednak stworzeniami. Wschodzą i zachodzą, by pełnić codzienną posługę, służą rozporządzeniu wiecznego Stwórcy, użyczają blasku, w który są przyodziane, i świecą dniem i nocą. Ileż razy słońce okrywają chmury! Ileż razy znika zasłonięte przez ziemię albo promień jego światła zostaje odbity naprzeciw niego i powstają zaćmienia! Pismo mówi też: „Księżyc zna swoje zachody<sup>5</sup>” (Ps 104, 19). Wie, kiedy ma świecić pełną tarczą, a kiedy uszczuploną. Także gwiazdy nikną, gdy zasnują je chmury. One również znoszą trud tej posługi w świecie, z pewnością nie z własnej woli, ale w nadziei, bo i za ten trud spodziewają się łaski od Tego, który je poddał. Znoszą go zatem ze względu na Niego, to znaczy ze względu na Jego wolę.
+
+8\. I nic dziwnego, że znoszą go cierpliwie, skoro wiedzą, że ich Pan, Stwórca wszystkiego, co jest w niebie i co jest na ziemi, przyjął słabość naszego ciała i niewolę naszego stanu. Dlaczego więc nie miałyby cierpliwie znosić niewoli swojego zepsucia, skoro Pan wszystkich uniżył się za cały świat aż do śmierci, przyjął postać sługi (por. Flp 2, 7–8), stał się grzechem świata, a nawet przekleństwem za nas (por. 2 Kor 5, 21; Ga 3, 13)? Stworzenia niebieskie naśladują więc Jego dobroć i choć wzdychają, że są poddane marności tego świata, pocieszają się jednak tym, że zostaną wyzwolone z niewoli zepsucia do wolności chwały, gdy nadejdzie przybranie za synów Bożych, które jest odkupieniem wszystkich. „Gdy bowiem wejdzie pełnia narodów, wtedy cały Izrael będzie zbawiony” (Rz 11, 25–26). Jakiemuż bowiem ludowi nie przebaczy Ten, który przebacza nawet swojemu prześladowcy, temu, który wołał: „Ukrzyżuj, ukrzyżuj Go!” (J 19, 6) i: „Krew Jego na nas i na synów naszych” (Mt 27, 25)? Skoro jednak marności poddane jest także stworzenie niebieskie, choć w nadziei, to miłosierdzie Prawdy i odkupienie wszystkiego pozwolą, by przebaczenie objęło również niewiarę i zamroczenie tych ludzi, w które popadli przez marność tego świata.
+
+9\. Zakończmy więc: i owo słońce, tak wielkie i tak wspaniałe, i ów księżyc, którego nie okrywają ciemności nocy, i owe gwiazdy, które są ozdobą nieba, znoszą teraz niewolę zepsucia, bo zniszczalne jest każde ciało. Przecież i niebiosa przeminą (por. Ps 102, 27), i „niebo i ziemia przeminą” (Mt 24, 35). Potem jednak i słońce, i księżyc, i pozostałe światła gwiazd odpoczną w chwale synów Bożych, gdy Bóg będzie „wszystkim we wszystkich” (1 Kor 15, 28). Oby był On także w tobie i w nas przez swoją pełnię i miłosierdzie.
+
+10\. A czy sądzimy, że sami aniołowie, którzy wśród trudów tego świata pełnią rozmaite posługi, jak czytamy w Apokalipsie Jana (por. Ap 8, 2 nn.), nie wzdychają, gdy używa się ich do wymierzania kar i siania zniszczenia? Mają przecież życie szczęśliwe i z pewnością woleliby je spędzać w owym wyższym stanie swojego pokoju, niż przerywać je karami, które są pomstą za nasze grzechy. Skoro bowiem cieszą się z odkupienia jednego grzesznika (por. Łk 15, 10), to z pewnością wzdychają nad niedolą tylu grzeszników.
+
+11\. Jeśli więc nawet stworzenia niebieskie i Władze znoszą niewolę zepsucia, ale w nadziei, że potem będą się radować z naszego powodu i razem z nami, to i my szukajmy pociechy w cierpieniach obecnego czasu, mając nadzieję przyszłej chwały i oczekując jej (por. Rz 8, 18). Bądź zdrów, synu, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **harmonia ścięgien** – podobny przegląd poglądów na duszę podaje Cyceron w *Rozmowach tuskulańskich*: krwią była ona dla Empedoklesa, ogniem dla stoika Zenona, a harmonią ciała, jak w strunach instrumentu, dla Arystoksenosa.
+
+<sup>2</sup> **patrycjuszowski ród** – patrycjusze byli najstarszą arystokracją Rzymu. Cyceron nazwał żartobliwie „plebejskimi” filozofów, którzy nie zgadzali się z Platonem i Sokratesem; Ambroży rozwija ten sam obraz.
+
+<sup>3</sup> **entelechii** – w tekście greckie słowo ἐντελέχεια (*entelecheia*), którym Arystoteles określał duszę jako urzeczywistnienie ciała zdolnego do życia. Z piątym elementem, z którego miałaby się składać dusza, łączył podobny termin już Cyceron.
+
+<sup>4</sup> **księgę Ezdrasza** – chodzi o tak zwaną Czwartą Księgę Ezdrasza, żydowską apokalipsę spoza kanonu Pisma, która opisuje między innymi losy dusz po śmierci.
+
+<sup>5</sup> **Księżyc zna swoje zachody** – w psalmie słowa o znajomości zachodu odnoszą się do słońca, a księżyc jest wymieniony tuż przed nimi. Ambroży mówi tu o fazach księżyca.
+
 ## List 35
 
 *W tym liście najpierw pyta, dlaczego w słowach Apostoła nie całe stworzenie jest nazwane poddanym zepsuciu, a jednak mówi się, że całe wzdycha razem. Następnie na podstawie dalszych słów tego samego miejsca mówi o Duchu przybrania za synów, o wielkości niebieskich nagród, o wzdychaniu świętych, o pierwocinach Ducha, o przybraniu za synów i o nadziei, która zbawia.*
@@ -303,6 +2697,1242 @@ To nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty.
 <sup>5</sup> **rózgami liktorskimi** – pęki rózg noszone przed rzymskimi urzędnikami przez liktorów jako znak władzy.
 
 <sup>6</sup> **Chaldejczyk** – w starożytności nazwa astrologa, bo sztukę wróżenia z gwiazd wywodzono z Chaldei, czyli Babilonii.
+
+## List 36
+
+*Na pytanie, o jakim duchu Paweł napisał, że prosi za nami w niewypowiedzianych westchnieniach, odpowiada, że chodzi wyłącznie o Ducha Świętego, który kieruje naszymi modlitwami i wzdycha z powodu naszych grzechów westchnieniem niewypowiedzianym, to znaczy niebieskim.*
+
+*Ambroży Horoncjanowi*
+
+1\. Nasze listy łączą się ze sobą<sup>1</sup> jak ogniwa łańcucha, tak że wydaje się, jakbyśmy rozmawiali twarzą w twarz: mnie twoje pytania, a tobie moje wyjaśnienia dostarczają tematu do pisania.
+
+2\. Dałeś mi znać, że nurtuje cię pytanie, o jakim duchu powiedziano: „Prosi za nami w niewypowiedzianych westchnieniach” (Rz 8, 26). Wróćmy więc do słów wcześniejszych, aby sam tekst ukazał to, czego szukamy: „Podobnie – mówi Apostoł – i Duch wspomaga słabość naszej modlitwy” (por. Rz 8, 26). Czy nie sądzisz, że to Duch Święty, skoro jest naszym wspomożycielem, tak jak Ten, do którego mówimy: „Tyś moim wspomożycielem, nie opuszczaj mnie i nie gardź mną, Boże, mój Zbawco” (Ps 27, 9)?
+
+3\. Jaki bowiem inny duch mógłby uczyć Pawła, o co ma się modlić? Duch Chrystusa uczy przecież Jego uczniów modlitwy, tak jak uczył ich sam Chrystus (por. Łk 11, 1). A któż miałby uczyć po Chrystusie, jeśli nie Jego Duch, którego On sam posłał, aby uczył nas i kierował naszymi modlitwami? Modlimy się bowiem duchem, modlimy się i umysłem (por. 1 Kor 14, 15). Aby umysł mógł modlić się dobrze, Duch idzie przed nim i wprowadza go na prostą drogę (por. Ps 143, 10), żeby nie wkradły się do modlitwy sprawy cielesne ani zbyt małe, ani też takie, które przerastają siły. „Każdemu bowiem dane jest objawienie się Ducha dla pożytku” (1 Kor 12, 7). Napisano też: „Proście o rzeczy wielkie<sup>2</sup>, a małe będą wam dodane. Proście o niebieskie, a ziemskie będą wam dodane” (por. Mt 6, 33).
+
+4\. Chce więc, abyśmy prosili o rzeczy większe, a nie zatrzymywali się przy ziemskich. Sam zaś wie, czego ma udzielić, „rozdzielając każdemu tak, jak chce” (1 Kor 12, 11). Znając miarę, której my nie znamy, mówi czasem: „Teraz nie możecie tego przyjąć” (por. J 16, 12). Proszę dla siebie o mękę męczeństwa. Duch Święty jest ochoczy<sup>3</sup> (por. Mt 26, 41), ale widzi słabość mojego ciała. Abym więc, pragnąc rzeczy większych, nie utracił mniejszych, mówi: „Nie możesz tego przyjąć”. Ile miałem sposobności! I niemal od samej mety zostałem zawrócony. Dobry lekarz wie bowiem, jaki pokarm jest odpowiedni w jakiej chorobie i w jakim czasie pomaga wrócić do sił. Niekiedy pokarm podany w porę przywraca zdrowie, a jeśli ktoś przyjmie go nie w porę albo przyjmie nieodpowiedni, naraża się na niebezpieczeństwo.
+
+5\. Skoro więc nie wiemy, o co i jak należy się modlić, prosi za nami Duch Święty (por. Rz 8, 26). Jest to bowiem Duch Jezusa, naszego Orędownika (por. 1 J 2, 1). A prosi w niewysłowionych westchnieniach, bo i Chrystus cierpi za nas (por. Iz 53, 4). Także Bóg Ojciec mówi: „Boli Mnie moje wnętrze” (Jr 4, 19). Często też czytamy, że gniewa się i boleje. Duch zaś wzdycha, aby zgładzić nasze grzechy i nauczyć nas pokuty. Jest bowiem westchnienie pobożne i pełne mocy, o którym mówi Prorok<sup>4</sup>: „A moje westchnienie nie jest ukryte przed Tobą” (Ps 38, 10). On bowiem nie krył się jak Adam (por. Rdz 3, 8), lecz mówił: „Oto ja, pasterz, a ta trzoda cóż zawiniła? To ja zgrzeszyłem, mnie ukarz” (por. 2 Sm 24, 17; 1 Krn 21, 17).
+
+6\. Stąd więc pochodzi westchnienie Ducha Bożego, stąd i owo westchnienie Proroka: słusznie niewysłowione, bo niebieskie. Także to, co Paweł usłyszał w niebie, było niewysłowione (por. 2 Kor 12, 4), tak że ludziom nie wolno tego wypowiadać. Lecz co ukryte przed ludźmi, jest znane Bogu. Wie bowiem wszystko Ten, który bada serca, a bada to, co oczyścił Duch (por. Rz 8, 27). Wie zatem Bóg, o co prosi Duch i jaka jest mądrość Ducha, która wstawia się za świętymi, jak czytasz: „Bo i Duch wstawia się za nami” (por. Rz 8, 26–27). Za kogo bowiem Chrystus cierpiał i kogo oczyścił swoją krwią, za tym wstawia się i Duch. Bądź zdrów i kochaj nas jak syn, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Nasze listy łączą się ze sobą** – Ambroży odpowiadał Horoncjanowi na pytania związane z ósmym rozdziałem Listu do Rzymian także w liście 34, o stworzeniu, które wzdycha i czeka na wyzwolenie.
+
+<sup>2</sup> **Proście o rzeczy wielkie** – tych słów w takim brzmieniu nie ma w Ewangeliach. Jako wypowiedź Jezusa przytaczają je także starożytni pisarze greccy, między innymi Orygenes.
+
+<sup>3</sup> **Duch Święty jest ochoczy** – Ambroży nawiązuje do słów Jezusa z Ogrójca: „duch ochoczy, ale ciało słabe”, i odnosi je do Ducha Świętego oraz do własnej słabości.
+
+<sup>4</sup> **mówi Prorok** – chodzi o Dawida, uważanego za autora psalmów. Przytoczone dalej słowa o pasterzu i trzodzie wypowiedział on, gdy po zarządzonym przez niego spisie ludności na lud spadła zaraza.
+
+## List 37
+
+*Symplicjan zapewnił Ambrożego, że pożytecznie zrobi, jeśli będzie wykładał ludowi coś z pism Apostoła. Święty mąż obiecuje spełnić i to jego życzenie, zwłaszcza że wie, iż znajdzie w nim życzliwego sędziego. Posyła mu więc to, co wyłożył pod jego nieobecność: że nasza wolność polega na mądrości. Tą myślą, jak mówi, chełpią się filozofowie, ale przekazali ją już Ojcowie, czego dowodzi słowami Salomona oraz przykładami Jakuba i Józefa. Na ich podstawie wykazuje, że nikt nie staje się niewolnikiem przez sprzedaż, każdy natomiast staje się wolny przez mądrość. Wyjaśnia, kto jest wolny, a kto nie, i orzeka, że tylko ten jest panem samego siebie, kto nie działa pod przymusem; wnosi stąd, że służba łączy się niekiedy z wolnością. Następują przykłady i opisy ludzi prawdziwie wolnych, a po nich wniosek, że wolnością cieszy się dopiero ten, kto żyje według praw. Potem przytacza kilka argumentów przeciw filozofom i ich bohaterom przeciwstawia chrześcijan. Wreszcie potwierdza, że ludzie służący złym namiętnościom nie są wolni, i poucza, w jaki sposób nasze członki mają służyć sprawiedliwości.*
+
+*Ambroży Symplicjanowi pozdrowienie*
+
+1\. Niedawno, gdy zwyczajem dawnej miłości toczyliśmy przyjacielską rozmowę, dałeś mi do zrozumienia, że cieszy cię, kiedy biorę coś z pism apostoła Pawła, aby wyłożyć to ludowi. Głębię jego zamysłów trudno bowiem pojąć, a wzniosłość jego zdań podnosi słuchacza i zapala mówcę. Ponadto w wielu miejscach sam siebie tak objaśnia własnymi słowami, że ten, kto go wykłada, nie znajduje nic, co mógłby dodać od siebie, a jeśli chce coś powiedzieć, pełni raczej zadanie gramatyka niż kaznodziei.
+
+2\. Rozpoznaję w tym jednak uczucie dawnej przyjaźni i, co więcej, miłość płynącą z ojcowskiej życzliwości<sup>1</sup>: dawną znajomość można bowiem dzielić z wieloma, ojcowskiej miłości nie można. Uznałeś też, że to, o co prosisz, robiłem już wcześniej nie bez pożytku. Będę więc posłuszny twojej woli, tym bardziej że zachęca mnie i pobudza mój własny przykład. Nie jest to dla mnie bardzo trudne, bo będę naśladował nie kogoś wielkiego, lecz samego siebie, skoro wracam do swoich własnych, wcale nie wielkich zwyczajów.
+
+3\. Co do zamysłów Apostoła, to gdy w naszym kazaniu kreśliliśmy obraz i podobieństwo szczęśliwego życia, ujęliśmy je, jak sądzę, w taką całość, że może i wielu innych, a na pewno ty, który nas kochasz, nie odmówi nam uznania. Trudniej wprawdzie zadowolić twój sąd niż sąd wielu, ale ty ciężar sądu łagodzisz uczuciem, i tym się pocieszam.
+
+4\. Ten zaś list, który zastaje cię z dala od nas, mówi o zdaniach apostoła Pawła. Wzywa nas on z niewoli do wolności słowami: „Za cenę zostaliście kupieni, nie stawajcie się niewolnikami ludzi” (1 Kor 7, 23), i pokazuje, że nasza wolność polega na poznaniu mądrości. Tę wielką myśl filozofowie roztrząsali i obracali na wszystkie strony z ogromnym nakładem dowodów, mówiąc, że każdy mędrzec jest wolny, a każdy nierozumny jest niewolnikiem<sup>2</sup>.
+
+5\. O wiele wcześniej powiedział to jednak syn Dawida<sup>3</sup>: „Głupiec zmienia się jak księżyc” (Syr 27, 11). Mędrca bowiem nie łamie strach, nie odmienia władza, nie wynosi powodzenie, nie pogrąża smutek. Gdzie jest mądrość, tam jest moc ducha, tam stałość i męstwo. Mędrzec pozostaje więc w duchu ten sam: zmienność rzeczy ani go nie umniejsza, ani nie powiększa. Nie chwieje się jak dziecko i nie daje się unosić każdemu powiewowi nauki (por. Ef 4, 14), lecz trwa doskonały w Chrystusie (por. Kol 1, 28), ugruntowany w miłości, zakorzeniony w wierze (por. Ef 3, 17). Mędrzec nie zna zatem ubywania i nie wie, co to zmienne koleje ducha, lecz zajaśnieje jak Słońce sprawiedliwości, które jaśnieje w królestwie swego Ojca (por. Mt 13, 43; Ml 3, 20).
+
+6\. Zastanówmy się jednak, skąd filozofia zaczerpnęła tę myśl obficiej: z jakiej nauki i roztropności Ojców. Czy nie pierwszy był Noe? Gdy spostrzegł, że jego syn Cham nierozumnie śmiał się z obnażonego ojca, przeklął go, mówiąc: „Przeklęty Cham, będzie sługą domowym swoich braci” (Rdz 9, 25), i ustanowił nad nim panami jego braci, którzy mądrze uznali, że starość ojca trzeba uszanować.
+
+7\. A czy Jakub, owo źródło wszelkich nauk, nie wlał obfitości tego wykładu w serca wszystkich? Dzięki mądrości został przecież wyniesiony ponad starszego brata (por. Rdz 27, 29). Dobry ojciec w ojcowskim uczuciu wahał się między dwoma synami, ale w sądzie ich rozróżniał, bo uczucie daje się ze względu na pokrewieństwo, sąd zaś kształtuje się według zasług. Jednemu udzielił łaski, drugiemu miłosierdzia: mądremu łaski, nierozumnemu miłosierdzia. Ten bowiem nie mógł o własnych siłach wznieść się ku cnocie ani z własnej woli postąpić naprzód. Pobłogosławił go więc tak, by służył swemu bratu i był jego sługą (por. Rdz 27, 40). Pokazał przez to, że nierozum jest gorszy od niewoli, i to do tego stopnia, że niewola jest dla niego lekarstwem. Głupiec nie potrafi bowiem sam sobą kierować i jeśli nie ma przewodnika, własne zachcianki strącają go w przepaść.
+
+8\. Kochający i troskliwy ojciec uczynił go zatem sługą brata, aby kierowała nim jego rada. Dlatego też nierozważnym ludom daje się na rządców ludzi mądrych, aby własną siłą kierowali nierozumem tłumu i panowali z całą okazałością władzy, a jej powagą nawet opornych skłaniali do słuchania roztropniejszych i do uległości wobec praw. Nałożył więc nierozumnemu jarzmo jak nieujarzmionemu zwierzęciu i odmówił wolności temu, któremu zapowiedział, że będzie żył ze swego miecza (por. Rdz 27, 40). Aby nie upadł przez zuchwałość, postawił nad nim brata, by poddany jego powadze i umiarkowaniu czynił postępy ku nawróceniu. A że służba bywa różna – słabsza jest ta z konieczności, mocniejsza ta z woli, bo piękniejsze jest dobro, które czyni się nie z konieczności, lecz z woli (por. Flm 14) – nałożył mu najpierw jarzmo konieczności, a potem udzielił błogosławieństwa dobrowolnego poddania.
+
+9\. Nie natura zatem czyni niewolnikiem, lecz nierozum, i nie wyzwolenie czyni wolnym, lecz nauka. Ezaw urodził się przecież wolny, a stał się sługą; Józef został sprzedany w niewolę (por. Rdz 37, 28), a wybrano go do władzy (por. Rdz 41, 41), aby rozkazywał tym, którzy go kupili. Nie gardził jednak gorliwą służbą, a przy tym trwał na szczycie cnoty, zachowywał wolność niewinności i powagę nieskazitelności. Pięknie więc mówi psalmista: „Na niewolnika został sprzedany Józef; upokorzyli jego nogi kajdanami” (Ps 105, 17–18). „Na niewolnika – powiada – został sprzedany”, a nie: stał się niewolnikiem. „Upokorzyli jego nogi”, a nie jego duszę.
+
+10\. Jakże bowiem mogła zostać upokorzona dusza, o której mówi: „Przez żelazo przeszła jego dusza” (Ps 105, 18)? Dusze innych przeszywa grzech, bo żelazo to grzech, który przenika do wnętrza. Dusza świętego Józefa natomiast tak dalece nie stała przed grzechem otworem, że to raczej ona przeszła przez grzech. Nie ugiął się przed pochlebstwami i ponętami swojej pani, i nic dziwnego, że nie poczuł płomieni pożądania, skoro płonął większym żarem Bożej łaski. Dlatego i to pięknie o nim powiedziano: „Słowo Pana rozpaliło go” (Ps 105, 19). Nim właśnie zgasił ogniste strzały diabła (por. Ef 6, 16).
+
+11\. Jakże mógł być niewolnikiem ten, który przy owym rozdziale zboża pouczał książąt ludu (por. Ps 105, 22), aby myśleli o przyszłym niedostatku i zawczasu mu zaradzili? Albo jakże mógł być niewolnikiem ten, który nabył całą ziemię i cały lud egipski obrócił w niewolę (por. Rdz 47, 20–21)? Nie po to, by narzucić mu stan haniebnej niewoli, lecz by ustanowić daninę. Wyjął spod niej jednak posiadłości kapłanów i zachował je wolne od danin (por. Rdz 47, 22. 26), aby także u Egipcjan świętość kapłaństwa uważano za nienaruszalną.
+
+12\. Sprzedaż nie uczyniła go więc niewolnikiem, choć przecież został sprzedany kupcom. Jeśli zaś patrzysz na cenę, znajdziesz wielu takich, którzy kupili sobie dziewczęta wyjątkowej urody, a potem, zniewoleni miłością do nich, oddali się w haniebną służbę. Widziano, jak Apame, nałożnica króla Dariusza<sup>4</sup>, siedząc po jego prawicy, zdejmowała mu z głowy diadem i wkładała na swoją, a lewą dłonią biła go po twarzy. Król zaś wpatrywał się w nią z otwartymi ustami i cieszył się, ilekroć ta kobieta się do niego uśmiechnęła, a gdy się gniewała, uważał się za nieszczęśliwego i zgnębionego. Zniżał wtedy swój królewski majestat, obsypywał ją pieszczotliwymi słowami i błagał, by się z nim pogodziła (por. 3 Ezd 4, 29–31).
+
+13\. Ale po co przytaczać to tak rozwlekle? Czy nie widzimy często, jak dzieci wykupują za pieniądze rodziców, którzy wpadli w moc piratów albo okrutnych barbarzyńców? Czy prawa pieniądza są ważniejsze od praw natury? Czy i miłość rodzinna idzie przez to w niewolę? Wielu kupuje lwy, a przecież nad lwami nie panuje. Przeciwnie, sami są im tak poddani, że gdy zobaczą, jak rozdrażnione strząsają grzywę na karku<sup>5</sup>, uciekają i kryją się. O niczym więc nie przesądza pieniądz, który nieraz sam sobie kupuje panów, o niczym nie przesądzają akty licytacji, którymi często to kupujący zostaje przysądzony i wydany w cudze ręce. Umowa nie zmienia urodzenia i nie odbiera mądrości wolności. Mądremu słudze, jak napisano, służy wielu wolnych (por. Syr 10, 25), a bywa i rozumny niewolnik, który rządzi głupimi panami (por. Prz 17, 2).
+
+14\. Kogo więc uważasz za bardziej wolnego? Wolna jest tylko mądrość, która ubogich stawia nad bogatymi i sprawia, że słudzy pożyczają na procent własnym panom (por. Prz 22, 7). Pożyczają nie pieniądze, lecz zrozumienie; pożyczają talent z owego Pańskiego, wiecznego skarbca, który nigdy nie niszczeje i od którego nawet odsetki są cenne; pożyczają owo duchowe srebro niebieskich słów, o którym Prawo mówi: „Będziesz pożyczał narodom, sam zaś nie będziesz brał pożyczek” (Pwt 15, 6). Tego właśnie Hebrajczyk użyczył narodom, sam zaś nie przyjął nauki od ludów, lecz ją przekazał. Jemu Pan otworzył swój skarbiec (por. Pwt 28, 12), aby deszczem swego słowa zrosił narody i stał się ich księciem, sam zaś żadnego księcia nad sobą nie miał.
+
+15\. Wolny jest zatem ten, kto jest mądry, kupiony za cenę niebieskich wyroczni, za owo złoto, za owo srebro Bożego słowa; kupiony za cenę krwi – niemało bowiem znaczy poznać tego, kto nas kupił – kupiony za cenę łaski; ten, kto usłyszał i zrozumiał Mówiącego: „Wy, którzy pragniecie, idźcie do wody, a wy wszyscy, którzy nie macie srebra, idźcie, kupujcie, pijcie i jedzcie” (Iz 55, 1).
+
+16\. Wolny jest ten, kto wyruszył na wojnę, zobaczył kobietę pięknego wyglądu i, zabrawszy jako łup bogactwa swoich nieprzyjaciół, zapragnął tej, którą tam znalazł, a potem usunął to, co zbyteczne, zdjął z niej szatę niewoli i pojął ją za żonę<sup>6</sup>, już nie niewolnicę, lecz wolną (por. Pwt 21, 10–13). Rozumie bowiem, że roztropność i nauka nie podlegają niewoli. Dlatego Prawo mówi: „Nie będzie sprzedana za pieniądze” (Pwt 21, 14), bo żadna kosztowność nie jest jej godna (por. Prz 8, 11). A Hiob mówi: „Wciągnij mądrość do swego wnętrza. Nie dorówna jej topaz Etiopii” (Hi 28, 18–19), który uchodzi za cenniejszy od złota i srebra.
+
+17\. Lecz wolny jest nie tylko ten, kto nie zaznał pana, który by go wylicytował, i nie widział, jak ktoś podnosi palec. Bardziej wolny jest ten, kto jest wolny w swoim wnętrzu, kto jest wolny na mocy praw natury i wie, że prawo natury zostało dane obyczajom, a nie stanom, i że miara obowiązków zgadza się nie z ludzkim upodobaniem, lecz z nauką natury. Czy więc taki człowiek wydaje ci się tylko wolny, czy raczej jest jakby cenzorem i stróżem obyczajów? Słusznie zatem mówi Pismo, że ubodzy będą przełożonymi bogatych, a więc i ludzie prywatni – przełożonymi tych, którzy sprawują urzędy (por. Prz 22, 7).
+
+18\. A może wolny wydaje ci się ten, kto za pieniądze kupuje sobie głosy, kto bardziej szuka oklasków ludu niż osądu ludzi roztropnych? Czy więc wolny jest ten, kim porusza powiew przychylności tłumu, kto drży przed jego gwizdami? Nie jest to jednak ta wolność, którą otrzymuje wyzwoleniec i którą zyskuje obdarowany uderzeniem dłoni liktora<sup>7</sup>. Uważam bowiem, że wolność nie jest darem, lecz cnotą: nie przyznają jej cudze głosy, ale zdobywa ją i posiada własna wielkość ducha. Mędrzec bowiem zawsze jest wolny, zawsze otoczony czcią, zawsze stoi ponad prawami. Przecież „Prawo nie jest ustanowione dla sprawiedliwego, lecz dla niesprawiedliwego” (1 Tm 1, 9). Sprawiedliwy sam jest dla siebie prawem i nie musi szukać daleko wzoru cnoty, bo nosi go zamknięty w sercu. Dzieło Prawa ma wypisane na tablicach swojego serca (por. Rz 2, 14–15; Prz 3, 3), a powiedziano mu: „Pij wodę z twoich naczyń i ze źródeł twoich studni” (Prz 5, 15). Cóż bowiem jest nam tak bliskie jak słowo Boga? To jest słowo w naszym sercu i na naszych ustach (por. Pwt 30, 14; Rz 10, 8): nie widzimy go, a mamy je w sobie.
+
+19\. Mędrzec jest więc wolny, bo wolny jest ten, kto robi, co chce. Nie każda jednak wola jest dobra, a mędrzec chce wszystkiego, co dobre: nienawidzi zła, bo wybrał dobro. Skoro zaś wybrał dobro, to sam rozstrzyga o wyborze, a wybierając, jest wolny w działaniu, bo robi, co chce. Mędrzec jest zatem wolny. Wszystko, co mędrzec robi, robi dobrze. Kto zaś wszystko robi dobrze, wszystko robi słusznie; a kto wszystko robi słusznie, ten oczywiście robi wszystko bez potknięcia i bez nagany, bez szkody i bez wewnętrznego zamętu. Komu więc dane jest robić wszystko bez potknięcia i bez nagany, bez wewnętrznego zamętu i bez szkody, ten niczego nie robi niemądrze, lecz wszystko mądrze. Kto zaś postępuje mądrze, nie ma się czego lękać, bo lęk tkwi w grzechu. Gdzie nie ma trwogi, tam jest wolność; gdzie wolność, tam możność robienia tego, co się chce. Tylko mędrzec jest więc wolny.
+
+20\. Kogo bowiem nie można ani zmusić, ani powstrzymać, ten w żadnym razie nie jest niewolnikiem. Mędrca zaś nie można ani zmusić, ani powstrzymać; mędrzec nie jest więc niewolnikiem. Powstrzymywany jest ten, kto nie osiąga tego, czego pragnie. A czego pragnie mędrzec, jeśli nie tego, co należy do cnoty i karności, bez których nie może istnieć? One są w nim samym i nie dają się od niego oderwać. Gdyby zostały oderwane, nie byłby już mędrcem, skoro nie praktykowałby cnoty i karności; sam by się ich pozbawiał, gdyby nie był dobrowolnym wyrazicielem cnoty. Jeśli zaś ktoś jest zmuszany, to jasne, że działa wbrew woli. Otóż wśród wszystkich czynów jedne są czynami prawymi i pochodzą od cnoty, inne są upadkami i pochodzą od zła, jeszcze inne są pośrednie, czyli obojętne<sup>8</sup>. Mędrzec pełni cnotę nie z przymusu, lecz dobrowolnie, bo wszystko, co robi, robi z upodobania, a od zła ucieka i nawet snu o nim do siebie nie dopuszcza. Rzeczy obojętne tak mało go poruszają, że żaden ciężar nie przechyla go to w jedną, to w drugą stronę, jak przechyla pospolitych ludzi. Jego umysł trwa w równowadze jak szale na wadze: nie skłania się ku temu, co przyjemne, i nawet lekko nie zwraca swego pragnienia ku temu, czego należy unikać, lecz pozostaje niewzruszony w swoich uczuciach. Widać z tego, że mędrzec niczego nie robi wbrew woli i nie ulega przymusowi. Gdyby był niewolnikiem, ulegałby mu; mędrzec jest więc wolny.
+
+21\. Tak samo określa to Apostoł, gdy mówi: „Czyż nie jestem wolny? Czyż nie jestem apostołem?” (1 Kor 9, 1). Był zaś tak wolny, że gdy wkradli się jacyś ludzie, aby wystawić na próbę jego wolność, on – jak sam mówi – ani na chwilę nie ustąpił i nie poddał się im, aby głoszono prawdę Ewangelii (por. Ga 2, 4–5). Kto więc nie ustąpił, głosił z własnej woli. Gdzie jest wola, tam jest nagroda za wolę; gdzie konieczność, tam posłuszeństwo wobec konieczności. Lepsza jest zatem wola niż konieczność. Chcieć jest rzeczą mędrca, ulegać i służyć – rzeczą niemądrego.
+
+22\. Tak też określa to Apostoł w słowach: „Jeśli bowiem czynię to z własnej woli, będę miał nagrodę; jeśli zaś wbrew woli, to powierzono mi zarządzanie” (1 Kor 9, 17). Mędrzec otrzymuje więc nagrodę, a mędrzec działa z własnej woli; według Apostoła mędrzec jest zatem wolny. Dlatego i on sam woła: „Wy bowiem zostaliście powołani do wolności, tylko nie dawajcie tej wolności jako sposobności dla ciała” (Ga 5, 13). Oddziela chrześcijanina od Prawa, aby się nie wydawało, że ulega on Prawu wbrew woli, i wzywa go do Ewangelii, którą ludzie głoszą i wypełniają z własnej woli. Żyd jest pod Prawem, chrześcijanin żyje przez Ewangelię. W Prawie jest niewola, w Ewangelii wolność, bo w niej jest poznanie mądrości. Każdy więc, kto przyjmuje Chrystusa, jest mędrcem; kto zaś jest mędrcem, jest wolny. Każdy chrześcijanin jest zatem i wolny, i mądry.
+
+23\. Apostoł nauczył mnie jednak, że ponad samą wolnością jest coś jeszcze: że służyć to także wolność. Mówi: „Choć byłem wolny od wszystkich, stałem się niewolnikiem wszystkich, aby tym więcej ludzi pozyskać” (1 Kor 9, 19). Co jest ponad wolnością, jeśli nie to, że się ma Ducha łaski, że się ma miłość? Wolność bowiem czyni człowieka wolnym wobec ludzi, miłość czyni go przyjacielem Boga. Dlatego Chrystus mówi: „Was zaś nazwałem przyjaciółmi” (J 15, 15). Dobra jest miłość, o której powiedziano: „Przez miłość Ducha służcie sobie nawzajem” (Ga 5, 13). Służył także Chrystus, aby wszystkich uczynić wolnymi. „Jego ręce służyły przy koszu<sup>9</sup>” (Ps 81, 7). On, który „nie uznał za grabież tego, że jest równy Bogu, przyjął postać sługi” (Flp 2, 6–7) i stał się wszystkim dla wszystkich, aby wszystkim przynieść zbawienie (por. 1 Kor 9, 22). Naśladował Go Paweł: żył jakby pod Prawem i jakby bez Prawa dla pożytku tych, których pragnął pozyskać. Dla słabych z własnej woli stawał się słaby, aby ich umocnić (por. 1 Kor 9, 20–22). Biegł, aby zdobyć nagrodę, i poskramiał swoje ciało (por. 1 Kor 9, 24–27), aby w Chrystusie zatriumfować nad mocami powietrza (por. Ef 2, 2; Kol 2, 15).
+
+24\. Dla mędrca więc nawet służba jest wolnością. Wynika z tego, że dla głupca nawet panowanie jest niewolą, a co gorsza, rządząc niewieloma, służy on panom liczniejszym i surowszym. Służy bowiem własnym namiętnościom, służy swoim żądzom, a przed ich panowaniem nie może uciec ani w nocy, ani w dzień, bo panów ma w sobie i w sobie znosi niewolę nie do wytrzymania. Są bowiem dwa rodzaje niewoli: jedna ciała, druga duszy. Panami ciała są ludzie, panami duszy – złe skłonności i namiętności. Od nich uwalnia mędrca tylko wolność ducha i pozwala mu wyjść z niewoli.
+
+25\. Szukajmy więc tego prawdziwego mędrca, człowieka prawdziwie wolnego, który choć żyje pod władzą bardzo wielu, mówi swobodnie: „Kim jest ten, kto chce się ze mną prawować? Ty tylko oddal ode mnie swoją rękę, Ty, przed którego obliczem nie zdołam się ukryć, i niech mnie nie powala lęk przed Tobą” (por. Hi 13, 19–21).
+
+26\. Za nim poszedł król Dawid, gdy powiedział: „Przeciw Tobie samemu zgrzeszyłem” (Ps 51, 6). Wyniesiony bowiem na szczyt królewskiej godności, jako pan praw nie odpowiadał przed prawami; był winny tylko wobec Boga, który jest Panem władców.
+
+27\. Posłuchaj innego wolnego człowieka: „Dla mnie zaś jest rzeczą najmniejszej wagi, czy osądzicie mnie wy, czy ludzki dzień sądu. Ale nawet sam siebie nie osądzam. Niczego bowiem nie mam sobie do zarzucenia, lecz Tym, który mnie osądza, jest Pan” (por. 1 Kor 4, 3–4). Prawdziwa jest wolność człowieka duchowego, bo on rozsądza wszystko, a sam nie jest sądzony przez nikogo (por. 1 Kor 2, 15). Wie, że nie podlega nikomu, kto ma udział w stworzeniu, lecz jedynie Bogu, który jeden jest bez grzechu. O Nim mówi Hiob: „Żyje Pan, który tak mnie sądzi” (Hi 27, 2). Sprawiedliwego może bowiem sądzić tylko Ten, w którego oczach niebo nie jest czyste, a światła gwiazd nie są ani czyste, ani jasne (por. Hi 15, 15; 25, 5).
+
+28\. Czy ktoś przytoczy tu wiersze Sofoklesa<sup>10</sup>, które mówią: „Jowisz jest moim zwierzchnikiem, a z ludzi nikt”? O ileż starszy jest Hiob, o ileż dawniejszy Dawid! Niech więc uznają, że od naszych wzięli wszystko, co powiedzieli najlepszego.
+
+29\. Kto więc jest mędrcem, jeśli nie ten, kto dotarł do samych tajników Bóstwa i poznał objawione mu ukryte sprawy mądrości (por. Ps 51, 8)? Jedynym mędrcem jest zatem ten, kogo sam Bóg poprowadził do poznania najskrytszych komnat prawdy; kto, choć jest śmiertelnym człowiekiem, stał się przez łaskę dziedzicem i następcą nieśmiertelnego Boga (por. Rz 8, 17), a także uczestnikiem Jego radości, jak jest napisane: „Dlatego namaścił Cię Bóg, Twój Bóg, olejkiem radości hojniej niż Twoich towarzyszy” (Ps 45, 8).
+
+30\. Jeśli ktoś przyjrzy się temu z bliska, pozna, jak wiele rzeczy pomaga mędrcowi, a jak wiele tych samych rzeczy przeszkadza niemądremu, bo temu pierwszemu wolność jest pomocą, a temu drugiemu niewola – zawadą. Mędrzec powstaje bowiem jak zwycięzca, który pokonał żądzę, strach, gnuśność, smutek i inne wady i odbył nad nimi triumf, aż usunie je z posiadłości swego umysłu, wypędzi poza wszystkie jej granice i nie dopuści z powrotem. Jest bowiem ostrożnym wodzem i umie się strzec napadów rozbójników oraz wojennych podstępów, jakich najzacieklejsi wrogowie naszej duszy często próbują, miotając ogniste pociski (por. Ef 6, 16). Mamy bowiem i w pokoju pewne walki, i w walce pokój. Dlatego i Apostoł mówi: „Na zewnątrz walki, wewnątrz obawy” (2 Kor 7, 5). „Ale w tym wszystkim zwyciężamy ze względu na Tego, który nas umiłował” (Rz 8, 37). Mówi, że nie przerażają go ani uciski, ani prześladowania, ani głód, ani niebezpieczeństwo, ani śmierć (por. Rz 8, 35).
+
+31\. A kto się tego boi, kto drży przed śmiercią, czy nie jest niewolnikiem? Jest nim z pewnością, i to w nędznej niewoli. Nic bowiem tak nie wtrąca duszy we wszelką niewolę jak strach przed śmiercią. Jakże ma się podnieść umysł przygnębiony, lichy i nikczemny, skoro żądza tego życia pogrążyła go w otchłani wszelkiej słabości? Zobacz, jaki to niewolnik: „Skryję się – mówi – i będę jęczał i drżał na ziemi; i każdy, kto mnie spotka, zabije mnie” (por. Rdz 4, 14). Dlatego jak niewolnik otrzymał znamię (por. Rdz 4, 15), a jednak i tak nie zdołał uniknąć śmierci z cudzej ręki<sup>11</sup>. Grzesznik służy więc strachowi, służy też żądzy, służy chciwości, służy rozpuście, służy złości, służy gniewowi. Taki człowiek wydaje się sobie wolny, a jest większym niewolnikiem, niż gdyby żył pod władzą tyranów.
+
+32\. Wolni zaś są ci, którzy żyją według praw. Prawdziwym prawem jest prawe słowo; prawdziwe prawo nie jest wyryte na tablicach ani wycięte w spiżu, lecz odciśnięte w umysłach i utrwalone w sercach. Mędrzec bowiem nie jest pod prawem, ale sam jest dla siebie prawem, bo nosi w swoim sercu dzieło Prawa, nakreślone rylcem samej natury i jakby w nim wypisane (por. Rz 2, 14–15). Czy jesteśmy więc aż tak ślepi, że nie widzimy wyraźnych odbić rzeczy i obrazów cnót? Jakże to niegodne: całe ludy są posłuszne ludzkim prawom, aby mieć udział w wolności, a mędrcy lekceważą i porzucają prawdziwe prawo natury, odciśnięte na obraz Boga, i prawdziwy rozum, który niesie sztandar wolności! A przecież jest w nim tak wielka wolność, że jako dzieci nie umiemy służyć wadom: obcy jest nam gniew, wolni jesteśmy od chciwości, nie znamy rozpusty. Jakże to więc żałosne, że rodzimy się w wolności, a umieramy w niewoli!
+
+33\. Dzieje się tak jednak przez lekkość ducha i słabość obyczajów: zaprzątają nas próżne troski i trudzimy się tym, co zbędne. Tymczasem serce mędrca, jego czyny i dzieła powinny być zakorzenione i niewzruszone. Uczył tego Mojżesz, gdy ręce stawały mu się tak ciężkie, że ledwie podtrzymywał je Jozue, syn Nuna<sup>12</sup> (por. Wj 17, 12). Dlatego lud zwyciężał, gdy dzieła dokonywały się nie powierzchownie, lecz z pełną wagą i mocą, nie w chwiejności ducha i niepewności uczuć, lecz w stałości ugruntowanego umysłu. Mędrzec zatem wyciąga ręce, głupiec zaś je cofa, jak napisano: „Głupiec założył ręce i pożarł własne ciało” (Koh 4, 5), bo myśli raczej o tym, co cielesne, niż o tym, co duchowe. Nie tak postąpiła córka Judy, która wyciągnęła ręce i zawołała do Pana: „Ty wiesz, że składają przeciwko mnie fałszywe świadectwo” (Dn 13, 43). Uznała, że lepiej nie zgrzeszyć, choćby miała paść ofiarą oszczerstw oskarżycieli, niż dopuścić się grzechu pod osłoną bezkarności. Gardząc śmiercią, ocaliła więc niewinność. Nie tak postąpiła też córka Jeftego, która ślub ojca, że złoży ją w ofierze, potwierdziła własną zgodą, a nawet zachętą (por. Sdz 11, 36).
+
+34\. Mówiąc o pogardzie śmierci, nie sięgam przecież po księgi filozofów ani po indyjskich gimnosofistów<sup>13</sup>, spośród których najbardziej chwali się Kalanosa za odpowiedź daną Aleksandrowi, gdy ten kazał mu iść ze sobą: „Jakiej pochwały będę godny – powiedział – ja, od którego żądasz, by udał się do Grecji, jeśli można mnie zmusić do zrobienia tego, czego nie chcę?” Zaiste, słowa pełne powagi, ale jeszcze bardziej umysł pełen wolności. Napisał też list:
+
+Kalanos Aleksandrowi.
+
+35\. „Przyjaciele namawiają cię, byś podniósł rękę na filozofów indyjskich i użył wobec nich przymusu, choć nawet we śnie nie widzieli naszych czynów. Ciała bowiem przeniesiesz z miejsca na miejsce, ale dusz nie zmusisz do zrobienia tego, czego nie chcą, tak samo jak nie zmusisz kamieni i drewna, by wydały głos. Największy ogień zadaje żywym ciałom palący ból i niesie zniszczenie; my jesteśmy ponad nim, bo dajemy się spalić żywcem. Nie ma króla ani władcy, który by wymusił na nas zrobienie tego, czego sami nie postanowiliśmy. Nie jesteśmy też podobni do filozofów Grecji, którzy dla rozgłosu i sławy ćwiczyli się w słowach zamiast w czynach. U nas czyny idą w parze ze słowami, a słowa z czynami; czyny są szybkie, a mowy krótkie. W cnocie mamy szczęśliwą wolność”.
+
+36–37. Wspaniałe słowa, ale tylko słowa; wspaniała stałość, ale mężczyzny; wspaniały list, ale filozofa. U nas zaś nawet dziewczęta w pragnieniu śmierci wzniosły aż do nieba wysokie stopnie cnót. Po cóż mam wymieniać Teklę, Agnieszkę, Pelagię<sup>14</sup>, które wyrastając jak szlachetne latorośle, pospieszyły na śmierć jakby do nieśmiertelności? Dziewica radowała się pośród lwów i nieustraszona patrzyła na ryczące bestie. A żeby porównać to, co nasze, z indyjskimi gimnosofistami: czym tamten chlubił się w słowach, tego święty Wawrzyniec dowiódł czynem, gdy palono go żywcem, a on, trwając wśród płomieni, mówił: „Obróć i jedz<sup>15</sup>”. Nie mniej szlachetna była walka synów Abrahama i młodzieńców machabejskich: jedni śpiewali ponad płomieniami (por. Dn 3, 24. 51), drudzy, gdy ich palono, nie prosili o litość, lecz rzucali oskarżenia, aby prześladowca jeszcze bardziej zapłonął gniewem (por. 2 Mch 7, 1–41). Mędrzec jest więc wolny.
+
+38\. A cóż wznioślejszego niż święta Pelagia? Otoczona przez prześladowców, zanim jeszcze stanęła przed ich oczami, mówiła: „Umieram z własnej woli. Nikt nie dotknie mnie ręką, nikt bezwstydnym okiem nie znieważy dziewicy. Zabiorę ze sobą czystość, zabiorę nienaruszoną skromność. Napastnicy nie będą mieli żadnego zysku ze swojego zuchwalstwa. Pelagia pójdzie za Chrystusem. Nikt nie odbierze jej wolności, nikt nie zobaczy w niewoli wolnej wiary, znakomitej czystości i dziedzictwa roztropności. To, co niewolne, pozostanie tutaj i nikomu już do niczego nie posłuży”. Wielka jest zatem wolność pobożnego dziewictwa, które otoczone zastępami prześladowców, wśród największych niebezpieczeństw dla czystości i życia, wcale się nie ugięło.
+
+39\. Nie jest natomiast wolny ten, nad kim panuje gniew, bo poddaje się jarzmu grzechu; „człowiek gniewny wykopuje grzech” (Prz 29, 22), a „kto popełnia grzech, jest niewolnikiem grzechu” (J 8, 34). Nie jest wolny ten, kto służy chciwości, bo nie potrafi władać własnym naczyniem (por. 1 Tes 4, 4). Nie jest wolny ten, kto służąc żądzom i rozkoszom, miota się w błędnej tułaczce. Nie jest wolny ten, kogo zgina ambicja, bo służy cudzej władzy. Wolny jest ten, kto może powiedzieć: „Wszystko mi wolno, ale nie wszystko mi służy; wszystko mi wolno, ale ja nie dam się poddać niczyjej władzy. Pokarm dla żołądka, a żołądek dla pokarmów” (1 Kor 6, 12–13). Wolny jest ten, kto mówi: „Dlaczego bowiem naszą wolność ma sądzić niewierzące sumienie?” (1 Kor 10, 29).
+
+40\. Wolność przystoi zatem mędrcowi, nie głupcowi, bo „kto przywiązuje kamień do procy, podobny jest do tego, kto obdarza głupca chwałą” (Prz 26, 8): rani samego siebie i ciskając pocisk, ściąga niebezpieczeństwo raczej na siebie. Jak siła wyrzutu zaostrza i podwaja szkodę, którą wyrządza upadek kamienia, tak i upadek głupca jest gwałtowniejszy, gdy cieszy się on wolnością. Trzeba więc głupcowi ukrócić władzę, a nie przydawać wolności, bo przystoi mu niewola. Dlatego Pismo dodało: „Ciernie wyrastają w ręce pijaka, a niewola w ręce głupca” (Prz 26, 9). Jak bowiem pijaka ranią jego kielichy, tak głupca jego czyny. Tamten, pijąc, wplątuje się w grzech, ten, działając, sam się skazuje na winę i własne czyny wloką go w niewolę. Paweł widział, że prawo grzechu wlecze go do niewoli, i dlatego, aby się wyzwolić, uciekł się do łaski wolności (por. Rz 7, 23–25).
+
+41\. Nie są więc wolni głupcy, do których powiedziano: „Nie bądźcie jak koń i muł, które nie mają rozumu. Wędzidłem i uzdą ściśnij szczęki tych, którzy nie zbliżają się do Ciebie. Liczne są bicze na grzeszników” (Ps 32, 9–10). Licznych bowiem biczów potrzeba, by powściągnąć ich głupotę. Wymaga tego karność, a nie okrucieństwo. Przecież „kto oszczędza swojej laski, nienawidzi swego syna” (Prz 13, 24). A zarazem każdego jeszcze ciężej biczują jego własne grzechy. Ciężkie są bowiem brzemiona występków, ciężkie razy zbrodni: przygniatają jak wielki ciężar, zostawiają na duszy blizny i sprawiają, że ropieją rany umysłu (por. Ps 38, 5–6).
+
+42\. Zrzućmy więc tak ciężkie brzemię niewoli, wyrzeknijmy się rozpusty i uciech, które krępują nas jakby więzami żądz i zakuwają w kajdany. Uciechy bowiem nic nie dają głupcowi (por. Prz 19, 10), a kto od dzieciństwa oddaje się uciechom, pozostanie w niewoli (por. Prz 29, 21), tak że za życia będzie umarły (por. 1 Tm 5, 6). Niech więc rozpusta zostanie przycięta, niech uciechy zostaną odcięte, a jeśli ktoś był rozpustny, niech pożegna się z przeszłością. Winnica przycięta przynosi owoc, przycięta połowicznie idzie w liście, zaniedbana dziko się rozrasta<sup>16</sup>. Dlatego napisano: „Człowiek głupi jest jak rola, a człowiek ubogi w rozum jak winnica; jeśli go zostawisz, spustoszeje” (Prz 24, 30–31). Uprawiajmy zatem to nasze ciało, karćmy je, bierzmy w niewolę (por. 1 Kor 9, 27), ale nim nie gardźmy.
+
+43\. Nasze członki są bowiem orężem sprawiedliwości, ale bywają też orężem grzechu (por. Rz 6, 13). Jeśli się wznoszą, są orężem sprawiedliwości, tak że grzech w nich nie panuje. Jeśli nasze ciało umrze dla grzechu, nie będzie w nim królowała wina, a nasze członki będą wolne od grzechu. Nie bądźmy więc posłuszni żądzom ciała i nie oddawajmy naszych członków grzechowi jako oręża nieprawości (por. Rz 6, 12–13). Jeśli spojrzałeś na kobietę, aby jej pożądać (por. Mt 5, 28), twoje członki są orężem grzechu. Jeśli odezwałeś się do niej, aby ją uwieść, twój język i twoje usta są członkami grzechu. Jeśli usunąłeś granice wyznaczone przez ojców (por. Prz 22, 28), twoje członki są orężem grzechu. Jeśli pobiegłeś szybkim krokiem, by przelać krew niewinnych (por. Iz 59, 7), twoje członki są orężem nieprawości.
+
+44\. Przeciwnie, jeśli zobaczyłeś ubogiego i wprowadziłeś go do swego domu (por. Iz 58, 7), twoje członki są orężem sprawiedliwości. Jeśli ocaliłeś tego, kto doznawał krzywdy, albo tego, kogo prowadzono na śmierć (por. Prz 24, 11), jeśli podarłeś zapis dłużny swego dłużnika (por. Iz 58, 6), twoje członki są orężem sprawiedliwości. Jeśli wyznałeś Chrystusa – bo „orężem rozumu są wargi mądrości” (Prz 14, 7) – twoje wargi są członkami sprawiedliwości. Kto może powiedzieć: „Byłem okiem niewidomych, stopą chromych, ojcem słabych” (Hi 29, 15–16), tego członki są członkami sprawiedliwości.
+
+45\. Uwolnieni więc od grzechu, jakby wykupieni za cenę krwi Chrystusa, nie poddawajmy się w niewolę ludziom ani namiętnościom (por. 1 Kor 7, 23). Nie wstydźmy się wyznać naszego grzechu. Zobacz, jak wolny był ten, kto mógł powiedzieć: „Nie uląkłem się mnóstwa ludu, by nie wyznać wobec wszystkich mojego grzechu” (Hi 31, 33–34). Kto bowiem wyznaje grzech przed Panem, zrzuca z siebie niewolę: „Sprawiedliwy na początku mowy oskarża samego siebie” (Prz 18, 17). Jest nie tylko wolny, lecz także sprawiedliwy; sprawiedliwość zaś jest w wolności, a wolność w wyznaniu, bo gdy tylko ktoś wyzna, otrzymuje rozgrzeszenie. Czytamy przecież: „Powiedziałem: Wyznam przeciwko sobie moją nieprawość Panu, a Ty odpuściłeś bezbożność mego serca” (Ps 32, 5). Rozgrzeszenie czeka zatem jedynie na wyznanie: za wyznaniem idzie odpuszczenie grzechów. Mędrcem jest więc ten, kto wyznaje; wolnym ten, komu grzech odpuszczono i kto nie zaciąga już długów grzechu. Bądź zdrów i kochaj nas, jak to czynisz, bo i ja ciebie kocham.
+
+**Przypisy**
+
+<sup>1</sup> **ojcowskiej życzliwości** – Symplicjan, kapłan starszy od Ambrożego, był jego duchowym ojcem i nauczycielem w wierze, a po jego śmierci w 397 roku został biskupem Mediolanu.
+
+<sup>2</sup> **każdy mędrzec jest wolny, a każdy nierozumny jest niewolnikiem** – słynny paradoks stoików, który omawiał między innymi Cyceron; Ambroży dowodzi, że Pismo Święte głosiło tę myśl wcześniej niż filozofowie.
+
+<sup>3</sup> **syn Dawida** – Salomon; w starożytności łacińscy autorzy często przypisywali mu także Księgę Syracha, z której pochodzi ten cytat.
+
+<sup>4</sup> **Apame, nałożnica króla Dariusza** – opowiadanie z Trzeciej Księgi Ezdrasza, pisma spoza kanonu, które dawni autorzy chętnie czytali i cytowali; młodzieniec z królewskiej straży dowodzi tam potęgi kobiet.
+
+<sup>5</sup> **strząsają grzywę na karku** – słowa z *Eneidy* Wergiliusza (XII, 6–7), z porównania Turnusa do zranionego lwa.
+
+<sup>6</sup> **pojął ją za żonę** – Prawo pozwalało Izraelicie poślubić brankę wojenną, ale zabraniało mu ją potem sprzedać; Ambroży widzi w niej obraz mądrości, którą człowiek zdobywa i z którą się łączy.
+
+<sup>7</sup> **uderzeniem dłoni liktora** – przy uroczystym wyzwoleniu niewolnika w Rzymie liktor, urzędnik towarzyszący dostojnikowi, dotykał go rózgą; zwyczajowo wymierzano mu też lekki policzek na znak, że odtąd jest wolny.
+
+<sup>8</sup> **pośrednie, czyli obojętne** – stoicy dzielili czyny i rzeczy na dobre, złe i obojętne, to znaczy takie, które same nie czynią człowieka ani lepszym, ani gorszym, jak bogactwo czy zdrowie.
+
+<sup>9</sup> **służyły przy koszu** – psalm mówi o niewolniczej pracy Izraelitów w Egipcie, gdzie w koszach noszono glinę i cegły. Ambroży odnosi te słowa do Chrystusa, który przyjął postać sługi.
+
+<sup>10</sup> **wiersze Sofoklesa** – Sofokles to ateński tragik z V wieku przed Chrystusem. Pogląd, że greccy poeci i filozofowie czerpali z Pisma Świętego, był wśród dawnych pisarzy żydowskich i chrześcijańskich bardzo rozpowszechniony.
+
+<sup>11</sup> **nie zdołał uniknąć śmierci z cudzej ręki** – mowa o Kainie. Księga Rodzaju nie opisuje jego śmierci, ale dawna tradycja, oparta na słowach Lameka (Rdz 4, 23–24), mówiła, że to Lamek go zabił.
+
+<sup>12</sup> **ledwie podtrzymywał je Jozue, syn Nuna** – w Księdze Wyjścia ręce Mojżesza podtrzymują Aaron i Chur, a Jozue dowodzi w tym czasie walką z Amalekitami (Wj 17, 10–13).
+
+<sup>13</sup> **gimnosofistów** – „nagich mędrców”, jak Grecy nazywali indyjskich ascetów. Opowieść o Kalanosie i jego list do Aleksandra Wielkiego przytacza wcześniej żydowski filozof Filon z Aleksandrii w piśmie o wolności człowieka prawego.
+
+<sup>14</sup> **Teklę, Agnieszkę, Pelagię** – dziewice czczone w starożytnym Kościele. Tekla według tradycji była uczennicą świętego Pawła i wyszła cało spośród dzikich zwierząt; do niej odnosi się zdanie o dziewicy wśród lwów.
+
+<sup>15</sup> **Obróć i jedz** – słowa, które według tradycji święty Wawrzyniec, diakon rzymski umęczony w 258 roku, skierował do prześladowcy, gdy przypiekano go na ruszcie.
+
+<sup>16</sup> **dziko się rozrasta** – po łacinie *luxuriat*, słowo pokrewne *luxuria*, „rozpusta”: Ambroży mówi o winnicy i o człowieku tym samym językiem.
+
+## List 38
+
+*Pisze, że mędrzec jest bogaty i że nie wyłącza się tu żadnej płci; nauczył się tego z listu Piotra, którego fragment objaśnia. Pokój i inne cnoty są bogate, a do bogatych trzeba zaliczyć Henocha i Eliasza. Na koniec porównuje Achaba z Nabotem i tak potwierdza postawioną tezę.*
+
+*Ambroży Symplicjanowi*<sup>1</sup> *pozdrowienie*
+
+1\. Niedawno, jak się zdaje, wdaliśmy się w rozważania filozoficzne, gdy wychodząc od listu apostoła Pawła, omawialiśmy zdanie, że każdy mędrzec jest wolny<sup>2</sup>. Później jednak, czytając list apostoła Piotra, zauważyłem, że każdy mędrzec jest także bogaty. Apostoł nie wyłączył przy tym żadnej płci, skoro napisał, że cała ozdoba kobiet jest nie w kosztownych naszyjnikach, lecz w dobrych obyczajach: „Nie zewnętrzne – mówi – splatanie włosów ani obwieszanie się złotem, ani strojność szat, lecz ów ukryty człowiek serca” (1 P 3, 3–4).
+
+2\. Są tu więc dwie myśli: że w człowieku jest człowiek i że bogaty jest ten, kto dla siebie nie potrzebuje żadnych bogactw. Pięknie zaś nazwał go Piotr człowiekiem serca, bo cały należy on do mądrości i jest ukryty, tak jak sama mądrość, której się nie widzi, lecz którą się pojmuje. Nikt przed Piotrem nie użył takiego wyrażenia, nikt nie powiedział „człowiek serca”. Człowiek zewnętrzny ma bowiem wiele członków, natomiast wewnętrzny człowiek serca cały jest pełen mądrości, pełen łaski, pełen piękna.
+
+3\. „W nieskażoności – mówi – cichego i skromnego ducha, który jest bogaty przed Bogiem” (1 P 3, 4). I naprawdę bogaty jest ten, kto może się okazać bogaty w oczach Boga, przed którym ziemia jest mała, a sam świat ciasny. Bóg zaś uznaje za bogatego tylko tego, kto jest bogaty wiecznością, kto gromadzi owoce nie majątku, lecz cnót. A kto jest bogaty przed Bogiem, jeśli nie duch cichy i skromny, który nigdy nie ulega skażeniu? Czy nie wydaje ci się bogaty ten, kto ma pokój ducha i spokojne wytchnienie, tak że niczego nie pożąda, nie miotają nim burze żądz, nie nudzi się tym, co stare, i nie szuka nowego, i nie staje się przez ciągłe pragnienia nędzarzem pośród największych bogactw?
+
+4\. To jest pokój naprawdę bogaty, ten, „który przewyższa wszelki umysł” (Flp 4, 7). Bogaty jest pokój, bogata skromność, bogata wiara, bo „dla wierzącego cały świat jest posiadłością<sup>3</sup>” (Prz 17, 6). Bogata jest prostota; są bowiem i bogactwa prostoty (por. 2 Kor 8, 2), która niczego nie roztrząsa, niczego nie uważa za małoduszne, podejrzane czy podstępne, lecz wylewa się czystym uczuciem.
+
+5\. Bogata jest dobroć: kto ją zachowa, żywi się bogactwami niebieskiego dziedzictwa. Sięgnijmy też po starsze przykłady z Pisma: „Błogosławiony – mówi – mąż, którego Pan karci. Nie odrzucaj upomnienia Bożego… W głodzie wybawi cię od śmierci, w bitwie wybawi cię z mocy żelaza i ukryje cię przed biczem języka… Dzikie zwierzęta będą z tobą w pokoju i poznasz, że dom twój będzie w pokoju” (Hi 5, 17. 20–24). Gdy bowiem poskromisz wady tego ciała i namiętności, które zwykle walczą przeciw duszy, twoje namioty będą wolne od niepokoju, dom od potknięcia, potomstwo od wygaśnięcia; twoi następcy będą jak woń bujnego pola (por. Rdz 27, 27), a pogrzeb jak żniwo (por. Hi 5, 25–26). Kiedy bowiem inni myślą, że nadchodzi ich kres, wtedy stóg twojej pszenicy, już dojrzały, wnoszony jest do spichlerzy w górze.
+
+6\. Słusznie więc sprawiedliwy zawsze pożycza innym (por. Ps 37, 26), a niegodziwy cierpi niedostatek. Sprawiedliwy użycza sprawiedliwości, użycza Bożego przykazania ubogim i potrzebującym; głupiec natomiast nie posiada nawet tego, co mu się wydaje, że ma (por. Łk 8, 18). Czy sądzisz, że posiada coś ten, kto dniem i nocą ślęczy nad swoim skarbem i dręczy się chciwą, nędzną troską? Tak naprawdę żyje on w niedostatku i choć innym wydaje się bogaty, dla siebie jest ubogi, bo nie korzysta z tego, co ma, a wciąż grabi jedno i pożąda drugiego. Gdzie bowiem żądza nie zna miary, tam jaki może być pożytek z bogactw? Nikt nie jest bogaty, jeśli tego, co ma, nie może stąd zabrać ze sobą. Co się bowiem tutaj zostawia, nie jest nasze, lecz cudze.
+
+7\. Bogaty był Henoch, który to, co miał, przeniósł ze sobą i cały ów majątek swojej dobroci złożył w niebieskich skarbcach; dlatego został zabrany, „aby złość nie odmieniła jego serca” (por. Rdz 5, 24; Mdr 4, 11). Bogaty był Eliasz, który na ognistym wozie wwiózł skarby swoich cnót do wysokich siedzib nieba (por. 2 Krl 2, 11). A przecież i dziedzicowi zostawił niemałe bogactwa, sam ich nie tracąc. Kto nazwałby go ubogim nawet wtedy, gdy nie miał na codzienne utrzymanie i został posłany do wdowy, aby go żywiła? Przecież na jego głos niebo się zamykało i otwierało, a na jego słowo przez trzy lata nie wyczerpały się dzban mąki i naczynie oliwy, lecz były pełne; nie ubywało z nich od używania, ale wciąż się napełniały (por. 1 Krl 17, 1. 9–16; 18, 1. 41–45). Kto nazwałby ubogim człowieka, na którego życzenie zstępował ogień (por. 2 Krl 1, 10–14), któremu nie zagrodziły drogi rzeki dla innych nie do przebycia, lecz cofały się do swego źródła, aby prorok przeszedł suchą stopą (por. 2 Krl 2, 8)?
+
+8\. Dawna historia opisuje dwóch sąsiadów, króla Achaba i ubogiego Nabota (por. 1 Krl 21, 1 nn.). Którego z nich uznamy za uboższego, a którego za bogatszego? Jeden, wsparty królewskimi bogactwami, niesyty i nienasycony w swoim dostatku, zapragnął małej winnicy ubogiego. Drugi gardził w duchu „ociekającym złotem losem królów<sup>4</sup>” i skarbami władców i poprzestawał na własnej winorośli. Czy nie on wydaje się bardziej bogaty, bardziej królem, skoro miał u siebie pod dostatkiem i tak królował nad swoimi żądzami, że nie pożądał niczego cudzego? A czy nie był największym nędzarzem tamten, dla którego własne złoto było bez wartości, a cudza winorośl najcenniejsza? Posłuchaj zaś, dlaczego był największym nędzarzem: bo bogactwa zebrane niesprawiedliwie człowiek z siebie wymiotuje (por. Hi 20, 15), korzeń zaś sprawiedliwych trwa (por. Prz 12, 12) i kwitnie jak palma (por. Ps 92, 13).
+
+9\. Czyż nie jest uboższy od ubogiego ten, kto przemija jak cień (por. Ps 144, 4)? Dziś bezbożny się wynosi, jutro go nie będzie i nie znajdzie się nawet miejsca po nim (por. Ps 37, 35–36). Czym zatem jest bogactwo, jeśli nie obfitością? A kto żyje w obfitości, jeśli ma ducha skurczonego? Kto zaś ma ducha skurczonego, temu z pewnością jest ciaśniej; jaka więc obfitość w ciasnocie? Nie jest zatem bogaty ten, kto nie ma obfitości. Dlatego pięknie mówi Dawid: „Bogaci cierpieli niedostatek i głód” (Ps 34, 11). Choć bowiem mieli skarby niebieskich Pism, cierpieli niedostatek, bo ich nie zrozumieli, i cierpieli głód, bo nie skosztowali żadnego pokarmu duchowej łaski.
+
+10\. Nic więc nie jest bogatsze niż serce mędrca, nic uboższe niż serce głupca. Skoro bowiem do ubogich należy królestwo Boże (por. Mt 5, 3), cóż może być zasobniejszego? Dlatego wspaniale mówi Apostoł: „O głębokości bogactw mądrości i wiedzy Boga!” (Rz 11, 33). Wspaniale mówi i Dawid, który radował się drogą niebieskich świadectw jak wszelkimi bogactwami (por. Ps 119, 14). Wyraźnie mówi też Mojżesz: „Neftali, sytość tych, którzy otrzymują” (Pwt 33, 23). Neftali znaczy bowiem w naszym języku „obfitość” albo „poszerzenie”<sup>5</sup>. Obfitość jest więc tam, gdzie sytość; gdzie zaś głód żądz, gdzie nienasycone pragnienie, tam oczywiście ubóstwo. A ponieważ żądza pieniędzy i rzeczy tego świata prawie nigdy nie zna sytości, Mojżesz dodał: „I napełni się błogosławieństwem” (Pwt 33, 23).
+
+11\. Zgodnie z tym apostoł Piotr określił, że ozdoba kobiet jest nie w złocie, srebrze i szatach, lecz w tajemnym i ukrytym człowieku serca (por. 1 P 3, 3–4). Niech więc żadna nie zdejmuje z siebie stroju pobożności<sup>6</sup>, ozdoby łaski, dziedzictwa życia wiecznego. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Symplicjanowi** – zob. wyżej, pierwszy przypis do listu 37. Rozmowę z Symplicjanem opisuje Augustyn w ósmej księdze *Wyznań*.
+
+<sup>2</sup> **każdy mędrzec jest wolny** – to temat listu 37, także do Symplicjana. Zdanie, że tylko mędrzec jest bogaty, również należało do paradoksów stoików.
+
+<sup>3</sup> **dla wierzącego cały świat jest posiadłością** – tych słów nie ma w hebrajskim tekście Księgi Przysłów, a więc i w dzisiejszych przekładach z hebrajskiego; Ambroży zna je z Biblii greckiej.
+
+<sup>4</sup> **ociekającym złotem losem królów** – te słowa Ambroży wtrąca po grecku: βασιλέων τὰς πολυχρύσους τύχας (*basileōn tas polychrysous tychas*).
+
+<sup>5</sup> **„obfitość” albo „poszerzenie”** – Ambroży korzysta ze starożytnych objaśnień imion hebrajskich. Księga Rodzaju wiąże imię Neftali z walką (Rdz 30, 8).
+
+<sup>6</sup> **stroju pobożności** – łacińskie *cultus* znaczy zarówno „strój”, jak i „cześć, kult”, więc wyrażenie to można rozumieć także jako „oddawanie czci Bogu”.
+
+## List 39
+
+*Upomina Faustyna, który po śmierci siostry unika ludzi: krzywdzi tym samą siostrę, a śmierć jest wspólnym losem nie tylko ludzi, lecz także miast. Zmarłej należą się więc już tylko modlitwy, Apostoł bowiem nie pozwala, byśmy znali kogokolwiek według ciała, lecz każe znać nowe stworzenie. Ambroży rozważa, czym ono jest i w jaki sposób sam ma obowiązek pocieszać Faustyna.*
+
+*Ambroży Faustynowi pozdrowienie*
+
+1\. Wiedziałem, że śmierć siostry sprawi ci gorzki ból. Nie sądziłem jednak, że się od nas oddalisz; myślałem, że raczej do nas wrócisz. Pociecha bywa bowiem dla pogrążonych w smutku niezbyt miła, ale niekiedy jest konieczna. Ty tymczasem odszedłeś w górskie ustronia i mieszkasz między jaskiniami dzikich zwierząt. Wyrzekłeś się wszelkiego obcowania z ludźmi, a co gorsza, także własnego rozsądku.
+
+2\. Czy na to zasłużyła sobie u ciebie siostra? Ludzka natura, która wydała tak niezwykłą kobietę, powinna ze względu na nią stać w twoich oczach wyżej, a tymczasem z jej powodu znaczy dla ciebie mniej. Ona, odchodząc z życia, z pewnością koiła się tą pociechą, że zostawia po sobie ciebie: ojca dla siostrzeńców, opiekuna dla maleńkich, wspomożyciela dla opuszczonych. Ty zaś tak odmawiasz siebie i siostrzeńcom, i nam, że nie odczuwamy owocu tamtej pociechy. Te drogie dzieci, które po sobie zostawiła, wzywają cię nie po to, byś się smucił, lecz byś pocieszał. Niech na twój widok nie wierzą, że umarła im matka. Niech w tobie ją rozpoznają, w tobie zachowają jej obecność, niech myślą, że w tobie trwa dla nich jej życie.
+
+3\. Bolejesz jednak nad tym, że ta, która niedawno była w pełnym rozkwicie, nagle zgasła. Ale ten los dzielimy nie tylko z ludźmi, lecz także z miastami i z samymi krainami. Przecież kiedy jechałeś z Bolonii<sup>1</sup>, zostawiałeś za sobą Klaternę, samą Bolonię, Modenę i Regium<sup>2</sup>. Po prawej miałeś Brixillum, przed sobą Placencję<sup>3</sup>, która samym imieniem wciąż jeszcze głosi dawną świetność. Po lewej z litością patrzyłeś na odłogi Apeninów, przyglądałeś się warowniom ludów niegdyś tak kwitnących i z bolesnym uczuciem wspominałeś ich dzieje. Tyle więc trupów na wpół zburzonych miast<sup>4</sup>, tyle pogrzebów całych krain, wystawionych na jeden widok! Czy nie przypominają ci one, że odejście jednej kobiety, choćby świętej i godnej podziwu, łatwiej ukoić? Tamte przecież legły i runęły na zawsze, ona zaś została nam zabrana tylko na pewien czas, a tam prowadzi lepsze życie.
+
+4\. Uważam więc, że trzeba ją nie tyle opłakiwać, ile wspierać modlitwami. Sądzę, że nie należy jej zasmucać twoimi łzami, lecz raczej ofiarami<sup>5</sup> polecać jej duszę Panu.
+
+5\. Powiesz może, że jesteś pewny jej zasług i wiary, ale nie możesz znieść tęsknoty, bo nie widzisz jej już według ciała, i to sprawia ci największy ból. Czy nie poruszają cię słowa Apostoła: „Odtąd nikogo nie znamy według ciała. A jeśli nawet znaliśmy Chrystusa według ciała, to teraz już Go tak nie znamy” (2 Kor 5, 16)? Nasze ciało nie może bowiem być wieczne ani długotrwałe. Musi upaść, aby powstać; musi się rozpaść, aby odpocząć i aby nastąpił jakiś kres grzechu. Dlatego i my wielu znaliśmy według ciała, ale teraz już ich tak nie znamy. „Samego Pana Jezusa – mówi Apostoł – znaliśmy według ciała, ale teraz już Go tak nie znamy” (por. 2 Kor 5, 16). Zdjął już bowiem szatę ciała, już nie było Go widać w ludzkiej postaci. Już umarł za wszystkich i wszyscy w Nim umarli, ale po to, by przez Niego odnowieni i ożywieni duchem, żyli już nie dla siebie, lecz dla Chrystusa (por. 2 Kor 5, 14–15). Dlatego ten sam Apostoł mówi gdzie indziej: „Żyję już nie ja, żyje zaś we mnie Chrystus” (Ga 2, 20).
+
+6\. I słusznie. Ten, który przedtem znał Chrystusa według ciała, teraz rozpoznawał Jego niewidzialne działanie i badał już nie Jego ciało, lecz moc. Dawniej jako prześladowca z zaciekłą nienawiścią nękał uczniów człowieka i tych, którzy szli za ciałem; potem, gdy stał się nauczycielem narodów, zaczął czcicieli Jego majestatu pouczać i kształtować do głoszenia Ewangelii. Dlatego dodał: „Jeśli ktoś jest w Chrystusie, jest nowym stworzeniem” (2 Kor 5, 17). To znaczy: kto jest doskonały w Chrystusie, jest nowym stworzeniem, bo kto jest ciałem, jest niedoskonały. Sam Pan mówi przecież: „Nie pozostanie duch mój w tych ludziach, bo są ciałem” (Rdz 6, 3). Człowiek cielesny nie jest więc w Chrystusie. Jeśli zaś ktoś jest w Chrystusie, jest nowym stworzeniem, ukształtowanym nie przez nowość natury, lecz przez nowość łaski. To zatem, co dawne, co było według ciała, przeminęło, a wszystko stało się nowe (por. 2 Kor 5, 17). Cóż to takiego, jeśli nie to, co zna uczony w Piśmie, wykształcony w sprawach królestwa niebieskiego? Podobny jest on do owego gospodarza, który ze swego skarbca wydobywa rzeczy nowe i stare (por. Mt 13, 52): ani starych bez nowych, ani nowych bez starych. Dlatego i Kościół mówi: „Nowe i stare zachowałam dla ciebie” (Pnp 7, 14). Przeminęło jednak to, co stare, to znaczy ukryte tajemnice Prawa; w Chrystusie wszystko stało się nowe.
+
+7\. To jest nowe stworzenie, o którym Apostoł mówi do Galatów: „W Chrystusie Jezusie bowiem ani obrzezanie nic nie znaczy, ani nieobrzezanie, lecz nowe stworzenie” (por. Ga 5, 6; 6, 15). Dzięki niemu odnowione ciało już kwitnie i znajduje owoc łaski, choć przedtem rodziło ciernie zastarzałego występku. Czemu więc mamy się smucić, skoro już powiedziano do duszy: „Odnowi się jak u orła twoja młodość” (Ps 103, 5)? Czemu mamy wzdychać nad umarłymi, skoro świat już został pojednany z Bogiem Ojcem przez Pana Jezusa (por. 2 Kor 5, 18–19)?
+
+8\. Skoro więc mamy dobrodziejstwa Chrystusa, w Jego imieniu sprawujemy poselstwo zarówno wobec wszystkich, jak i wobec ciebie (por. 2 Kor 5, 20). Chcemy, byś wiedział, że Jego dary są nieodwołalne (por. Rz 11, 29), byś wierzył w to, w co zawsze wierzyłeś, i nie podawał w wątpliwość swego przekonania przez nadmierny smutek. Pan Jezus bowiem po to stał się grzechem, by zgładzić grzech świata (por. J 1, 29) i byśmy wszyscy byli w Nim sprawiedliwością Bożą (por. 2 Kor 5, 21): już nie poddani winie, lecz pewni nagrody za sprawiedliwość. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **kiedy jechałeś z Bolonii** – opis podróży wzdłuż podupadłych miast nawiązuje do słynnego listu, w którym Serwiusz Sulpicjusz pocieszał Cycerona po śmierci córki Tulii; tam żeglujący patrzy na ruiny Eginy, Megary, Pireusu i Koryntu.
+
+<sup>2</sup> **Klaternę, samą Bolonię, Modenę i Regium** – miasta przy rzymskiej drodze Emilijskiej w północnej Italii; Klaterna leżała na wschód od Bolonii i później zanikła, Regium to dzisiejsze Reggio nell’Emilia, a Brixillum – Brescello nad Padem.
+
+<sup>3</sup> **Placencję** – dzisiejsza Piacenza; jej łacińska nazwa *Placentia* wiąże się z czasownikiem *placere*, „podobać się”.
+
+<sup>4</sup> **trupów na wpół zburzonych miast** – obraz „trupów miast” pochodzi z tego samego listu Sulpicjusza do Cycerona.
+
+<sup>5</sup> **ofiarami** – chodzi o ofiarę składaną przy ołtarzu za zmarłych.
+
+## List 40
+
+*Prosi cesarza o wysłuchanie: mówi, że u władcy chwali się przystępność, że sam nie może milczeć bez niebezpieczeństwa dla nich obu i że królom nie jest niemiła swoboda słowa, a cesarz, choć pobożny, może dać się zwieść. Wyrok nakazujący odbudowę synagogi jest niebezpieczny, bo naraża biskupa na męczeństwo albo na odstępstwo. Przytacza przykład Juliana i obala powody reskryptu, zwłaszcza że Żydzi spalili wiele kościołów. Mówi o świątyni walentynianów, których uznaje za gorszych od pogan, pomniejsza wartość darów wotywnych, które rzekomo zabrano, i wykazuje, że Żydom otwiera się drzwi do oszczerstw przeciw Chrystusowi i daje triumf. Wprowadza w przenośni samego Pana, który czyni cesarzowi wyrzuty. Potem przestrzega Teodozjusza przykładem Maksyma, upomina go, by nie mścił się za Żydów ani heretyków, i znów zachęca do łaskawości.*
+
+*Najłaskawszemu władcy i najszczęśliwszemu cesarzowi Teodozjuszowi Augustowi*<sup>1</sup> *biskup Ambroży*
+
+1\. Niemal bez przerwy nękają mnie troski, najszczęśliwszy cesarzu, nigdy jednak nie byłem w takiej rozterce jak teraz, gdy widzę, że muszę się strzec, by nie przypisano mi czegoś, co grozi nawet świętokradztwem. Proszę więc, abyś cierpliwie wysłuchał moich słów. Bo jeśli nie jestem godny, byś ty mnie słuchał, nie jestem też godny składać za ciebie ofiary, ja, któremu powierzasz swoje śluby i swoje modlitwy. Czy więc sam nie wysłuchasz tego, o którym chcesz, by był wysłuchany, gdy modli się za ciebie? Nie wysłuchasz, gdy mówi we własnej sprawie, tego, którego wysłuchałeś, gdy mówił w sprawie innych? I nie lękasz się własnego sądu: że uznając go za niegodnego, byś go słuchał, uczynisz go niegodnym wysłuchania, gdy prosi za ciebie?
+
+2\. Nie przystoi jednak cesarzowi odmawiać swobody słowa ani biskupowi przemilczać tego, co myśli. Nic bowiem w was, cesarzach, tak nie zjednuje ludu i nie budzi takiej miłości, jak to, że cenicie wolność nawet u tych, których służba zobowiązuje wobec was do posłuszeństwa. Bo ta jest różnica między dobrymi a złymi władcami, że dobrzy kochają wolność, a źli niewolę. I nic też u biskupa nie jest tak niebezpieczne przed Bogiem, a tak haniebne przed ludźmi, jak nie wypowiadać swobodnie tego, co myśli. Napisano przecież: „I mówiłem o Twoich świadectwach w obecności królów, i nie doznawałem wstydu” (Ps 119, 46). A w innym miejscu: „Synu człowieczy, ustanowiłem cię stróżem domu Izraela – po to, mówi – aby, jeśli sprawiedliwy odwróci się od swojej sprawiedliwości i popełni grzech, ponieważ go nie pouczyłeś – to znaczy: nie powiedziałeś mu, czego ma się strzec – nie zachowano pamięci o jego sprawiedliwości, a jego krwi zażądam z twojej ręki. Jeśli zaś ty pouczysz sprawiedliwego, żeby nie grzeszył, i on nie zgrzeszy, sprawiedliwy będzie żył, bo mu powiedziałeś, a ty ocalisz swoją duszę” (por. Ez 3, 17. 20–21).
+
+3\. Wolę więc, cesarzu, mieć z tobą udział w dobru niż w złu. Dlatego twojej łaskawości powinno się nie podobać milczenie biskupa, a podobać jego swoboda. Moje milczenie wciąga cię bowiem w niebezpieczeństwo, a dobro, jakim jest swoboda słowa, przynosi ci pomoc. Nie wtrącam się zatem natrętnie w to, co do mnie nie należy, nie mieszam się w cudze sprawy, lecz spełniam powinność i jestem posłuszny przykazaniom naszego Boga. Czynię to przede wszystkim z miłości do ciebie, z życzliwości dla ciebie, z pragnienia, by zachować twoje ocalenie. A jeśli mi się w to nie wierzy albo się tego zabrania, to mówię po prostu z lęku przed obrazą Boga. Gdyby bowiem moje niebezpieczeństwo ciebie uwalniało, cierpliwie, choć niechętnie, ofiarowałbym za ciebie siebie; wolę bowiem, żebyś bez mojego niebezpieczeństwa był miły Bogu i okryty chwałą. Skoro jednak wina milczenia i udawania, że nic się nie stało, i mnie obciąża, i ciebie nie uwalnia, wolę, byś mnie uznał za zbyt natrętnego niż za bezużytecznego albo podłego. Napisał przecież święty apostoł Paweł, którego nauki nie możesz odeprzeć: „Nalegaj w porę, nie w porę, upominaj, proś, karć, z całą cierpliwością i nauką” (2 Tm 4, 2).
+
+4\. Mamy więc i my Kogoś, komu jeszcze niebezpieczniej jest się nie podobać. Tym bardziej że i cesarzom nie jest niemiłe, gdy każdy pełni swój urząd: cierpliwie słuchacie każdego, kto doradza w zakresie swoich obowiązków, a nawet go karcicie, jeśli nie trzyma się porządku swojej służby. Czy zatem to, co chętnie przyjmujecie od tych, którzy wam służą, może wydawać się przykre u biskupów, skoro mówimy nie to, co chcemy, lecz to, co nam nakazano? Znasz bowiem słowa: „Gdy staniecie przed królami i namiestnikami, nie zastanawiajcie się, co macie mówić; będzie wam bowiem dane w owej godzinie, co macie mówić. Bo nie wy mówicie, lecz mówi w was Duch Ojca waszego” (por. Mt 10, 18–20). A przecież gdybym mówił o sprawach państwa, choć i w nich trzeba zachować sprawiedliwość, nie dręczyłby mnie taki lęk, że nie zostanę wysłuchany. W sprawie Bożej zaś kogo wysłuchasz, jeśli nie wysłuchasz biskupa, dla którego grzech jest groźniejszy? Kto ośmieli się powiedzieć ci prawdę, jeśli nie ośmieli się biskup?
+
+5\. Wiem, że jesteś pobożny, łaskawy, łagodny i spokojny, że nosisz w sercu wiarę i bojaźń Pana; często jednak coś nas zwodzi. Niektórzy „mają gorliwość dla Boga, lecz nie według poznania” (por. Rz 10, 2). Sądzę więc, że trzeba uważać, by i to nie wkradło się do dusz wierzących. Znam twoją pobożność wobec Boga i łagodność wobec ludzi; sam jestem zobowiązany wobec ciebie za dobrodziejstwa twojej przychylności. Dlatego tym bardziej się lękam i tym mocniej niepokoję, byś i ty nie potępił mnie później własnym sądem za to, że przez moje udawanie, iż nic się nie stało, albo przez moje pochlebstwo nie uniknąłeś upadku. Gdybym widział, że grzeszy się przeciwko mnie, nie powinienem milczeć, bo napisano: „Jeśli twój brat zgrzeszy przeciwko tobie, najpierw go upomnij, potem skarć przy dwóch albo trzech świadkach. Jeśli cię nie usłucha, powiedz Kościołowi” (por. Mt 18, 15–17). Czy mam więc przemilczeć sprawę Boga? Rozważmy zatem, czego się lękam.
+
+6\. Komes wojskowy Wschodu doniósł, że spalono synagogę i że stało się to z namowy biskupa. Rozkazałeś ukarać pozostałych, a synagogę odbudować samemu biskupowi. Nie obstaję przy tym, że należało zaczekać na wyjaśnienie biskupa. Biskupi bowiem uśmierzają zamieszki i zabiegają o pokój, chyba że i nimi wstrząśnie zniewaga Boga albo obelga wyrządzona Kościołowi. Przypuśćmy jednak, że ten biskup był zbyt gorliwy przy paleniu synagogi, a przed sądem okaże się zbyt lękliwy. Nie obawiasz się, cesarzu, że podporządkuje się twojemu wyrokowi? Nie lękasz się, że stanie się odstępcą?
+
+7\. A nie boisz się też tego, co na pewno nastąpi: że odpowie twojemu komesowi odmową? Komes będzie więc musiał zrobić z niego odstępcę albo męczennika. Jedno i drugie obce jest twoim czasom, jedno i drugie przypomina prześladowanie, czy to zmusza się go do odstępstwa, czy do poniesienia męczeństwa. Widzisz, ku czemu zmierza koniec tej sprawy. Jeśli uważasz biskupa za mężnego, strzeż się męczeństwa mężnego; jeśli za chwiejnego, nie dopuść do upadku słabego. Cięższą bowiem winę zaciąga ten, kto słabego zmusił do upadku.
+
+8\. Myślę, że postawiony wobec takiego wyboru biskup powie, że sam rozniecił ogień, zebrał tłumy i sprowadził ludzi, aby nie stracić okazji do męczeństwa i zamiast słabych wydać mocniejszego. O szczęśliwe kłamstwo, które innym zdobywa uwolnienie, a jemu samemu łaskę! O to właśnie, cesarzu, i ja prosiłem: abyś ukarał raczej mnie, a jeśli uważasz to za zbrodnię, abyś przypisał ją mnie. Po co nakazujesz sąd nad nieobecnymi? Masz winnego przed sobą, masz takiego, który się przyznaje. Głośno oświadczam: to ja podpaliłem synagogę, a przynajmniej ja im to nakazałem, żeby nie było miejsca, w którym by się wypierano Chrystusa. Gdyby mi zarzucono: „Czemu nie podpaliłeś jej tutaj?”, odpowiem: już zaczęła płonąć z wyroku Bożego i dla mnie nie zostało nic do zrobienia. A jeśli chodzi o prawdę, byłem mniej gorliwy, bo nie sądziłem, że będzie się za to karać. Po co miałem robić coś, co bez karzącego nie przyniosłoby nagrody? Takie słowa ranią skromność, ale przywracają łaskę, aby nie stało się nic, co ściągnęłoby obrazę najwyższego Boga.
+
+9\. Niech jednak nikt nie wzywa biskupa do tego obowiązku, bo prosiłem o to twoją łaskawość. I choć sam nie czytałem jeszcze, że rozkaz odwołano, przyjmijmy, że go odwołano. Cóż jednak, jeśli inni, bardziej bojaźliwi, z lęku przed śmiercią zaofiarują odbudowę synagogi z własnego majątku? Albo jeśli komes, dowiedziawszy się o pierwotnym postanowieniu, sam każe ją wznieść za pieniądze chrześcijan? Będziesz miał, cesarzu, komesa odstępcę. I temu, kto odbuduje synagogę, która nie zna Chrystusa, powierzysz zwycięskie sztandary, powierzysz labarum<sup>2</sup>, uświęcone imieniem Chrystusa? Każ wnieść labarum do synagogi, a zobaczymy, czy się nie sprzeciwią.
+
+10\. Czy więc z łupów zdartych z Kościoła powstanie miejsce dla niewiary Żydów, a majątek, który chrześcijanie zdobyli dzięki przychylności Chrystusa, zostanie obrócony na dary świątynne niewiernych? Czytamy, że w starożytności budowano świątynie bożkom z łupów na Cymbrach<sup>3</sup> i ze zdobyczy na innych wrogach. Taki napis umieszczą Żydzi na froncie swojej synagogi: „Świątynia bezbożności zbudowana z łupów na chrześcijanach”.
+
+11\. Ale kieruje tobą, cesarzu, wzgląd na dyscyplinę. Cóż więc jest ważniejsze: pozór dyscypliny czy sprawa religii? Surowość musi ustąpić pobożności.
+
+12\. Czy nie słyszałeś, cesarzu, że gdy Julian<sup>4</sup> kazał odbudować świątynię w Jerozolimie, ludzie, którzy oczyszczali plac, spłonęli od Bożego ognia? Czy nie obawiasz się, że i teraz tak się stanie? Jak bardzo nie powinieneś był wydawać takiego nakazu, widać już z tego, że wydał go Julian.
+
+13\. Cóż cię jednak porusza? To, że w ogóle spalono budynek publiczny, czy to, że było to miejsce synagogi? Jeśli porusza cię pożar całkiem lichej budowli (bo co innego mogło stać w tak mało znanej warowni?), czy nie pamiętasz, cesarzu, ile domów prefektów spalono w Rzymie i nikt tego nie ukarał? Co więcej, jeśli któryś z cesarzy chciał surowiej ukarać taki czyn, tylko pogarszał sprawę tego, kto poniósł tak wielką stratę. Co zatem bardziej zasługiwałoby na karę, gdyby już trzeba było karać: pożar kilku budynków w warowni Kallinikum czy pożar w mieście Rzymie? W Konstantynopolu spalono niedawno dom biskupa<sup>5</sup>, a twój syn wstawił się u ciebie, swego ojca, prosząc, abyś nie karał ani zniewagi wyrządzonej jemu, to jest synowi cesarza, ani podpalenia domu biskupiego. Czy nie bierzesz pod uwagę, cesarzu, że gdy każesz ukarać także ten czyn, on znów się wstawi, żeby go nie karano? Dobrze jednak, że syn uzyskał tamto od ojca, bo wypadało, żeby najpierw sam darował zniewagę, która go spotkała. Dobrze też rozdzielono tam łaskę: syna proszono o darowanie jego własnej krzywdy, a ojca o darowanie krzywdy syna. Tutaj nie masz niczego, co miałbyś zachować dla syna; bacz więc, byś nie ujął czegoś Bogu.
+
+14\. Nie ma więc wystarczającego powodu do takiego poruszenia, by za spalenie budynku tak surowo karać lud; tym bardziej że spalono synagogę, miejsce niewiary, dom bezbożności, schronienie szaleństwa, które sam Bóg potępił. Tak bowiem czytamy, gdy Pan, nasz Bóg, mówi przez usta Jeremiasza: „I uczynię domowi, nad którym wzywano mojego imienia i w którym wy pokładacie ufność, oraz miejscu, które dałem wam i waszym ojcom, tak jak uczyniłem Szilo. I odrzucę was sprzed mojego oblicza, jak odrzuciłem waszych braci, całe potomstwo Efraima. A ty nie módl się za tym ludem, nie proś dla nich o miłosierdzie i nie przystępuj do Mnie w ich sprawie, bo cię nie wysłucham. Czy nie widzisz, co oni czynią w miastach Judy?” (Jr 7, 14–17). Bóg zabrania prosić Go za tymi, których ty chcesz pomścić.
+
+15\. A przecież gdybym się powoływał na prawo narodów, powiedziałbym, ile bazylik Kościoła spalili Żydzi za panowania Juliana. Dwie w Damaszku: jedną z nich ledwie odbudowano, i to na koszt Kościoła, nie synagogi; druga straszy bezkształtnymi ruinami. Spalono bazyliki w Gazie, w Aszkelonie, w Bejrucie i niemal we wszystkich miejscowościach tamtych stron, a nikt nie domagał się kary. Poganie i Żydzi spalili też bazylikę w Aleksandrii, która przewyższała wszystkie inne. Kościoła nie pomszczono, a synagoga zostanie pomszczona?
+
+16\. Czy pomszczone zostanie także spalenie świątyni walentynian<sup>6</sup>? Czym bowiem jest, jeśli nie pogańską świątynią, skoro zbierają się w niej poganie? Zresztą poganie mówią o dwunastu bogach, a ci czczą trzydzieści dwa eony, które nazywają bogami. Dowiedziałem się bowiem, że i o nich złożono doniesienie i że nakazano ukarać mnichów. Mnisi ci, śpiewając psalmy, szli według dawnego zwyczaju na uroczystość męczenników machabejskich<sup>7</sup>, a walentynianie zagrodzili im drogę. Oburzeni tą zuchwałością, spalili ich świątynię, skleconą naprędce w jakiejś wiosce.
+
+17\. Iluż będzie gotowych się ofiarować, gdy staną przed takim wyborem i przypomną sobie, że za czasów Juliana ten, kto obalił ołtarz i zakłócił ofiarę, został skazany przez sędziego i poniósł męczeństwo! Dlatego sędziego, który go sądził, nigdy nie uważano za nikogo innego, jak tylko za prześladowcę. Nikt nie uznał go za godnego spotkania, nikt nigdy – pocałunku. Gdyby już nie umarł, bałbym się, cesarzu, że to ty go ukarzesz, choć nie uszedł kary z nieba: przeżył własnego dziedzica.
+
+18\. Słychać jednak, że zlecono sędziemu śledztwo i napisano mu, że powinien był nie składać doniesienie, lecz karać, i że trzeba też odzyskać zabrane wota. Pominę inne sprawy: Żydzi spalili bazyliki Kościoła i niczego nie zwrócono, niczego nie zażądano, o nic nie pytano. A cóż mogła mieć synagoga w warowni na krańcu państwa, skoro wszystkiego jest tam niewiele i nie ma nic cennego ani żadnych dostatków? I cóż wreszcie pożar mógł zabrać podstępnym Żydom? To są sztuczki Żydów, którzy chcą rzucać oszczerstwa: gdy się na to skarżą, ma zostać zarządzony nadzwyczajny, surowy sąd wojskowy i ma być wysłany żołnierz, który może powie to, co kiedyś, przed twoim przybyciem, cesarzu, powiedział tu pewien żołnierz: „Jakże Chrystus będzie mógł nam pomóc, skoro walczymy za Żydów przeciw Chrystusowi, skoro posyła się nas, byśmy mścili Żydów? Swoje wojska zgubili, chcą zgubić i nasze”.
+
+19\. Do jakich ponadto oszczerstw się nie posuną ci, którzy nawet na Chrystusa rzucali oszczerstwa fałszywymi świadectwami (por. Mt 26, 59–61)? Do jakich oszczerstw nie posuną się ludzie, którzy kłamią nawet w sprawach Bożych? Kogo nie nazwą sprawcą rozruchów? Na kogo nie uderzą, choćby go nawet nie rozpoznawali? A wszystko po to, by oglądać niezliczone szeregi skutych łańcuchami chrześcijan, by widzieć karki wiernego ludu w niewoli, by słudzy Boży szli do ciemnych lochów, by ginęli pod toporem, by oddawano ich na spalenie albo zsyłano do kopalń, żeby kara nie minęła zbyt szybko.
+
+20\. Taki triumf nad Kościołem Bożym dasz Żydom? Takie zwycięstwo nad ludem Chrystusa? Taką radość, cesarzu, niewiernym? Takie święto Synagodze, taką żałobę Kościołowi? Lud żydowski wpisze tę uroczystość między swoje dni świąteczne i z pewnością zaliczy ją do tych, w których triumfował nad Amorytami albo Kananejczykami, albo mógł się uwolnić z ręki faraona, króla Egiptu, czy Nabuchodonozora, króla Babilonu. Doda do nich to święto na znak, że odbył triumf nad ludem Chrystusa.
+
+21\. Sami twierdzą, że prawa rzymskie ich nie wiążą, i to do tego stopnia, że uważają te prawa za zbrodnię; a teraz sądzą, że na mocy praw rzymskich trzeba ich pomścić. Gdzie były te prawa, kiedy oni sami podpalali dachy poświęconych bazylik? Jeśli Julian nie pomścił Kościoła, bo był odstępcą, to czy ty, cesarzu, pomścisz krzywdę synagogi, dlatego że jesteś chrześcijaninem?
+
+22\. A co potem powie ci Chrystus? Czy nie pamiętasz, co przez proroka Natana przekazał świętemu Dawidowi (por. 2 Sm 7, 8–16)? „To Ja wybrałem ciebie, młodszego spośród twoich braci, i ze zwykłego obywatela uczyniłem cię cesarzem. Ja twojego potomka posadziłem na cesarskim tronie. Ja poddałem ci ludy barbarzyńskie, Ja dałem ci pokój, Ja wydałem ci w niewolę twojego wroga. Nie miałeś zboża na wyżywienie wojska: rękami samych wrogów otworzyłem ci bramy, otworzyłem spichlerze i twoi wrogowie oddali ci zapasy, które przygotowali dla siebie. Ja pomieszałem plany twojego wroga, tak że sam się obnażył. Ja samego uzurpatora<sup>8</sup> tak spętałem i tak związałem mu umysł, że choć mógł jeszcze uciec, sam się zamknął ze wszystkimi swoimi, jakby w obawie, by ktoś z nich ci nie przepadł. Ja jego komesa i wojsko z drugiego żywiołu, które przedtem rozproszyłem, by nie połączyły się do wspólnej walki, zgromadziłem na dopełnienie twojego zwycięstwa. Ja twojemu wojsku, zebranemu z wielu nieokiełznanych ludów, nakazałem zachować wierność, spokój i zgodę, jakby było jednym narodem. Ja, gdy groziło największe niebezpieczeństwo, że wiarołomne zamysły barbarzyńców przenikną przez Alpy, dałem ci zwycięstwo w obrębie samego wału Alp, abyś zwyciężył bez strat. Ja więc dałem ci triumf nad twoim wrogiem, a ty dajesz moim wrogom triumf nad moim ludem?”
+
+23\. Czy nie dlatego Maksym został opuszczony? Na krótko przed wyprawą usłyszał, że w Rzymie spalono synagogę, i wysłał do Rzymu edykt, jakby był obrońcą porządku publicznego. Lud chrześcijański mówił wtedy: „Nic dobrego go nie czeka. Ten król stał się Żydem”. Słyszeliśmy o nim jako o obrońcy porządku, a wkrótce wystawił go na próbę Chrystus, który umarł za grzeszników (por. Rz 5, 6). Jeśli tak powiedziano o samych słowach, co się powie o karze? Zaraz więc pokonali go Frankowie i lud Saksonów, pokonano go na Sycylii, pod Siscją, pod Petowioną<sup>9</sup>, wszędzie na ziemi. Cóż wspólnego ma pobożny z wiarołomnym? Razem z bezbożnikiem trzeba usunąć także przykłady bezbożności. Tego, co mu zaszkodziło i czym zawinił zwyciężony, zwycięzca nie powinien naśladować, lecz potępić.
+
+24\. Wyliczyłem ci to nie jako niewdzięcznikowi; wymieniłem to jako dary słusznie ci udzielone, abyś ty, któremu więcej dano, pamiętając o nich, więcej miłował. Gdy właśnie tak odpowiedział Szymon, Pan Jezus rzekł do niego: „Słusznie osądziłeś” (Łk 7, 43). I zaraz, zwróciwszy się ku kobiecie, która namaściła Mu stopy olejkiem i była obrazem Kościoła, powiedział do Szymona: „Dlatego mówię ci: odpuszczone są jej liczne grzechy, ponieważ bardzo umiłowała. A komu mniej się odpuszcza, mniej miłuje” (Łk 7, 47). To jest kobieta, która weszła do domu faryzeusza i wyrzuciła Żyda, a zyskała Chrystusa. Kościół bowiem usunął Synagogę. Dlaczego znów się próbuje, by u sługi Chrystusa, to znaczy z serca pełnego wiary, z domu Chrystusa, Synagoga usunęła Kościół?
+
+25\. Zebrałem to wszystko w tej mowie, cesarzu, z miłości i przywiązania do ciebie. Zobowiązują mnie bowiem twoje dobrodziejstwa: na moją prośbę uwolniłeś bardzo wielu od wygnania, od więzienia, od kary śmierci. Dlatego dla twojego zbawienia powinienem raczej nie lękać się nawet twojej urazy ani tego, że w jednej chwili stracę przychylność, na którą każdy biskup pracuje tyle lat. Nikt przecież nie mówi z większą ufnością niż ten, kto szczerze kocha, i na pewno nikt nie powinien ranić tego, kto się o niego troszczy. A jednak to nie utratę przychylności chcę odwrócić, lecz niebezpieczeństwo dla zbawienia.
+
+26\. Zresztą czy to tak wiele, cesarzu, byś nie uważał za konieczne dochodzić i karać tego, czego do dziś nikt nie dochodził i nikt nigdy nie karał? Ciężka to rzecz narażać swoją wiarę dla Żydów. Gdy Gedeon zabił poświęconego cielca, poganie powiedzieli: „Niech bogowie sami pomszczą swoją krzywdę” (por. Sdz 6, 31). Kto ma pomścić Synagogę? Chrystus, którego zabili, którego się zaparli? Czy może pomści ich Bóg Ojciec, skoro nie przyjęli Syna, a więc nie przyjmują i Ojca (por. 1 J 2, 23)? Kto ma pomścić herezję walentynian? Jakże pomści ją twoja pobożność, skoro sama kazała ich wykluczyć i odebrała im możność zbierania się? Jeśli postawię ci przed oczy Jozjasza, króla, który podobał się Bogu (por. 2 Krl 22, 2), czy potępisz u tych ludzi to, co u niego zostało pochwalone?
+
+27\. Jeśli jednak mnie zbyt mało ufasz, każ przybyć biskupom, których uznasz za właściwych. Niech się rozważy, cesarzu, co należy uczynić bez szkody dla wiary. Jeśli w sprawach pieniężnych radzisz się swoich komesów, o ileż słuszniej jest, byś w sprawie religii radził się biskupów Pańskich!
+
+28\. Niech twoja łaskawość rozważy, jak wielu Kościół ma takich, którzy czyhają na niego w zasadzce, jak wielu szpiegów. Jeśli znajdą choćby małą szczelinę, wbiją w nią żądło. Mówię po ludzku; lecz Boga trzeba się bać bardziej niż ludzi, bo słusznie stawia się Go nawet ponad cesarzami. Jeśli ktoś uważa, że trzeba ustępować przyjacielowi, ojcu czy krewnemu, to ja słusznie uznałem, że trzeba ustępować Bogu i stawiać Go ponad wszystkich. Zadbaj o siebie, cesarzu, albo pozwól, że ja zadbam o siebie.
+
+29\. Co później odpowiem, jeśli się okaże, że na mocy wydanego stąd upoważnienia chrześcijanie ginęli od miecza, od kijów albo od biczów z ołowiem? Jak się oczyszczę z tego czynu? Jak wytłumaczę to przed biskupami? Już teraz ciężko wzdychają, bo prezbiterów, którzy pełnili swój urząd przez trzydzieści lat i przez lata niezliczone, a także inne sługi Kościoła odrywa się od świętej posługi i przydziela do kurii<sup>10</sup>. Jeśli bowiem tych, którzy służą wam w wojsku, zatrzymuje się na oznaczony czas służby, o ileż bardziej powinniście mieć wzgląd na tych, którzy służą Bogu! Jak, powtarzam, wytłumaczę to przed biskupami, którzy skarżą się w sprawie duchownych i piszą, że ciężki ucisk pustoszy Kościoły?
+
+30\. Chciałem jednak, by twoja łaskawość o tym wiedziała. W tej sprawie zechciej zaradzić i złagodzić, co trzeba, według swojego uznania. Tamto zaś, co mnie dręczy, i to słusznie dręczy, odsuń i odrzuć. Ty sam czynisz wszystko, co kazałeś uczynić. A nawet jeśli komes tego nie uczyni, wolę, byś to ty okazał się łaskawy, niż żeby on nie wykonał rozkazu.
+
+31\. Masz tych, dla których powinieneś jeszcze wypraszać i zyskiwać łaskawość Pana dla cesarstwa rzymskiego; masz tych, dla których spodziewasz się więcej niż dla siebie. Niech wzgląd na nich, niech ich ocalenie przemówi do ciebie w tych słowach. Boję się, że powierzysz swoją sprawę cudzemu osądowi. Wszystko jest jeszcze w twoich rękach. Ręczę w tym za ciebie przed naszym Bogiem; nie obawiaj się przysięgi. Czy może się Bogu nie spodobać to, co się poprawia dla Jego czci? Nie musisz niczego zmieniać w tamtym liście, czy już go wysłano, czy jeszcze nie; każ podyktować inny, pełen wiary, pełen pobożności. Ty możesz jeszcze naprawić, ja nie mogę już milczeć.
+
+32\. Antiocheńczykom darowałeś zniewagę<sup>11</sup>, którą ci wyrządzili. Córki swojego nieprzyjaciela sprowadziłeś i oddałeś na wychowanie krewnemu, matce swojego wroga posłałeś z własnego skarbca środki na utrzymanie. Tę tak wielką pobożność, tak wielką wiarę w Boga zaćmi ten jeden czyn. Skoro więc oszczędziłeś uzbrojonych wrogów i ocaliłeś swoich nieprzyjaciół, nie dąż, proszę, z taką gorliwością do karania chrześcijan.
+
+33\. Proszę cię teraz, cesarzu, byś nie wzgardził moimi słowami, gdy lękam się i o ciebie, i o siebie. Święty bowiem woła: „Po cóż się narodziłem? Czy po to, by oglądać zagładę mojego ludu” (1 Mch 2, 7), by ściągnąć na siebie obrazę Boga? Ja w każdym razie uczyniłem to, co można było uczynić z największym szacunkiem: chciałem, byś wysłuchał mnie raczej w pałacu, abyś w razie konieczności nie musiał mnie słuchać w kościele.
+
+**Przypisy**
+
+<sup>1</sup> **Teodozjuszowi Augustowi** – list powstał pod koniec 388 roku, gdy cesarz przebywał w Mediolanie. W Kallinikum nad Eufratem chrześcijanie spalili synagogę, a mnisi świątynię walentynianów, i Teodozjusz nakazał miejscowemu biskupowi odbudować synagogę.
+
+<sup>2</sup> **labarum** – sztandar wojskowy z monogramem Chrystusa, wprowadzony przez Konstantyna Wielkiego.
+
+<sup>3</sup> **z łupów na Cymbrach** – Cymbrów, lud germański, pokonał w 101 roku przed Chrystusem Gajusz Mariusz i z tej zdobyczy zbudował w Rzymie świątynię Honoru i Męstwa.
+
+<sup>4</sup> **Julian** – cesarz z lat 361–363, który porzucił chrześcijaństwo i przywracał kult pogański. Odbudowę świątyni w Jerozolimie, podjętą w 363 roku, przerwał ogień, o którym pisze także pogański historyk Ammian Marcellin.
+
+<sup>5</sup> **spalono niedawno dom biskupa** – w 388 roku, podczas wojny Teodozjusza z Maksymem, arianie na fałszywą wieść o klęsce cesarza podpalili dom Nektariusza, biskupa Konstantynopola. Wstawił się za nimi syn cesarza, Arkadiusz.
+
+<sup>6</sup> **walentynian** – zwolennicy gnostyka Walentyna z II wieku, nie cesarza Walentyniana. Uczyli o wielu boskich istotach, zwanych eonami, które wyłaniają się z najwyższej zasady.
+
+<sup>7</sup> **męczenników machabejskich** – siedmiu braci i ich matka, zamęczeni za wierność Prawu (2 Mch 7). Chrześcijanie czcili ich jak własnych męczenników.
+
+<sup>8</sup> **uzurpatora** – Magnus Maksym, który w 383 roku przejął władzę w Galii, a w 387 roku zajął Italię. Teodozjusz pokonał go latem 388 roku; Maksym zamknął się w Akwilei i tam zginął.
+
+<sup>9</sup> **pod Siscją, pod Petowioną** – dzisiejszy Sisak w Chorwacji i Ptuj w Słowenii, miejsca zwycięstw Teodozjusza nad wojskami Maksyma w 388 roku.
+
+<sup>10</sup> **przydziela do kurii** – kuria to rada miejska. Jej członkowie odpowiadali własnym majątkiem za podatki i świadczenia miasta, dlatego władze ściągały do niej także duchownych.
+
+<sup>11</sup> **Antiocheńczykom darowałeś zniewagę** – w 387 roku mieszkańcy Antiochii, oburzeni nowym podatkiem, obalili posągi cesarza i jego rodziny. Teodozjusz ostatecznie im przebaczył.
+
+## List 41
+
+*Powiadamia siostrę o tym, co zaszło w sprawie wspomnianej wyżej synagogi i świątyni. Opowiada, jak po objaśnieniu słów Jeremiasza o kapłańskiej lasce wyłożył czytanie z Ewangelii i pokazał, że zaleca ono miłosierdzie Pana, który żąda od nas, byśmy Go w nim naśladowali; jak pouczył, w jaki sposób mamy iść w ślady ewangelicznej grzesznicy, obmywając, ocierając, namaszczając i całując stopy Pana, bo inaczej spadnie na nas nagana proroka; jak wreszcie zwrócił się w kazaniu do Teodozjusza i uzyskał w końcu odwołanie edyktu.*
+
+*Brat siostrze*
+
+1\. Raczyłaś mi, święta siostro, napisać, że wciąż jesteś niespokojna, ponieważ pisałem ci o swoim niepokoju. Dziwię się więc, że nie dotarł do ciebie mój list, w którym donosiłem, że odzyskałem spokój. Otóż gdy doniesiono, że chrześcijanie za sprawą biskupa spalili synagogę Żydów<sup>1</sup>, a także miejsce zebrań walentynian, wydano rozkaz – byłem wtedy w Akwilei – żeby biskup odbudował synagogę i żeby ukarano mnichów, którzy podpalili budynek walentynian. Ponieważ mimo wielokrotnych starań niewiele osiągnąłem, wysłałem do cesarza list, który ci zarazem przesyłam. A kiedy cesarz przyszedł do kościoła, wygłosiłem takie kazanie:
+
+2\. W księdze proroka napisano: „Weź sobie laskę orzechową<sup>2</sup>” (por. Jr 1, 11). Powinniśmy się zastanowić, dlaczego Pan powiedział to prorokowi, bo nie zapisano tego bez powodu. Przecież i w Pięcioksięgu czytamy, że orzechowa laska kapłana Aarona, choć długo leżała odłożona, zakwitła (por. Lb 17, 23). Laska zdaje się oznaczać, że proroctwo i powaga kapłańska powinny być proste i nakłaniać nie tyle do tego, co przyjemne, ile do tego, co pożyteczne.
+
+3\. Dlatego prorok otrzymuje nakaz, by wziąć laskę orzechową: owoc tego drzewa jest gorzki w łupinie, twardy w skorupie, a wewnątrz pożywny. Na jego podobieństwo także prorok ma podawać to, co gorzkie i twarde, i nie lękać się zapowiadać rzeczy smutnych. Podobnie i kapłan: jego nauka może się niektórym przez pewien czas wydawać gorzka i jak laska Aarona długo leżeć odłożona w uszach tych, którzy udają, że nie słyszą, a jednak kiedyś, gdy już się myśli, że uschła, zakwita.
+
+4\. Stąd i Apostoł mówi: „Czego chcecie? Czy mam przyjść do was z laską, czy z miłością i w duchu łagodności?” (1 Kor 4, 21). Najpierw wymienił laskę i jakby laską orzechową uderzył błądzących, aby ich potem pocieszyć w duchu łagodności. Toteż tego, którego laska odsunęła od niebieskich sakramentów, łagodność do nich przywróciła (por. 1 Kor 5, 3–5; 2 Kor 2, 6–8). Podobne wskazania dał także uczniowi: „Upominaj, proś, karć” (2 Tm 4, 2). Dwa z tych słów są twarde, jedno łagodne. Twarde są jednak po to, żeby i one zmiękczały. Ciałom chorym z nadmiaru żółci gorzki pokarm czy napój wydaje się słodki, a słodycz potraw jest dla nich gorzka. Tak samo zraniony duch choruje, gdy go pieścić miłym pochlebstwem, a gorycz napomnienia przywraca mu równowagę.
+
+5\. Tyle zaczerpnijmy z czytania proroka. Zastanówmy się teraz, co zawiera czytanie z Ewangelii: „Pewien faryzeusz zaprosił Pana Jezusa, aby z nim jadł. Wszedł On do domu faryzeusza i zajął miejsce przy stole. A oto kobieta, która w mieście była grzesznicą, gdy się dowiedziała, że Jezus jest przy stole w domu faryzeusza, przyniosła alabastrowe naczynie olejku i stanąwszy z tyłu u Jego stóp, zaczęła łzami oblewać Jego stopy” (Łk 7, 36–38). I odczytałem dalszy ciąg aż do słów: „Twoja wiara cię ocaliła, idź w pokoju” (Łk 7, 50). Jakże proste w słowach, dodałem, a jak głębokie w zamysłach jest to czytanie z Ewangelii! A skoro są to słowa wielkiego Doradcy (por. Iz 9, 5), rozważmy ich głębię.
+
+6\. Pan nasz Jezus Chrystus uznał, że dobrodziejstwa mogą silniej niż strach związać ludzi i pobudzić ich do dobrych czynów i że do poprawy więcej pomaga miłość niż lęk. Dlatego najpierw posłał łaskę: przyszedł, zrodzony z Dziewicy, aby w chrzcie darować grzechy i przez to uczynić nas bardziej wdzięcznymi. Potem na przykładzie tej kobiety ogłosił, że jeśli odpłacimy Mu tak, jak przystoi ludziom wdzięcznym, wszyscy otrzymamy nagrodę za samą wdzięczność. Gdyby bowiem darował nam tylko dawne długi, wydawałby się raczej ostrożny niż łaskawy i bardziej zatroskany o naszą poprawę niż hojny w nagradzaniu. Tylko wabić – to przebiegłość ciasnego ducha. Bogu zaś przystoi, by tych, których przez łaskę zaprosił, prowadził dalej, pomnażając tę łaskę. Dlatego najpierw obdarowuje nas przez chrzest, a potem tym, którzy dobrze Mu służą, daje jeszcze obficiej. Tak więc dobrodziejstwa Chrystusa są i zachętą do cnoty, i nagrodą za nią.
+
+7\. Niech jednak nikogo nie przeraża słowo „lichwiarz”<sup>3</sup> (por. Łk 7, 41). Byliśmy przedtem w mocy lichwiarza okrutnego, którego nasycić i zaspokoić mogła jedynie śmierć dłużnika. Przyszedł Pan Jezus i zobaczył, że jesteśmy związani ciężką lichwą. Nikt nie mógł spłacić swojego długu z majątku własnej niewinności. Nie mogłem mieć nic własnego, czym bym się wykupił. On przyniósł mi nowy rodzaj uwolnienia: miałem zmienić wierzyciela, ponieważ nie miałem z czego spłacić lichwy. Dłużnikami zaś uczyniła nas nie natura, lecz wina. To przez własne grzechy zaciągnęliśmy ciężkie długi i z wolnych staliśmy się zobowiązanymi. Dłużnikiem jest bowiem ten, kto wziął coś z pieniędzy lichwiarza, a grzech pochodzi od diabła. Takie to bogactwa ma ów bezbożnik jakby w swoim majątku: jak bogactwem Chrystusa są cnoty, tak bogactwem diabła są zbrodnie. Wtrącił on ludzkość w wieczystą niewolę przez ciężką lichwę ciążącą na dziedzictwie, bo nasz zadłużony praojciec przekazał ją potomnym wraz z obdłużonym spadkiem. Przyszedł Pan Jezus, ofiarował swoją śmierć za śmierć wszystkich, przelał swoją krew za krew wszystkich ludzi.
+
+8\. Zmieniliśmy więc wierzyciela, ale nie uwolniliśmy się od niego. A raczej uwolniliśmy się, bo dług pozostaje, lecz lichwa przepadła. Pan Jezus powiedział przecież do tych, którzy są w więzach: „Wyjdźcie”, i do tych, którzy są w więzieniu: „Wystąpcie” (por. Iz 49, 9). Zostały wam zatem odpuszczone grzechy. Odpuścił więc wszystkim i nie ma nikogo, komu by nie darował. Tak bowiem napisano: że darował „wszystkie przewinienia, wymazując zapis dłużny, który nas obciążał na mocy postanowienia” (por. Kol 2, 13–14). Dlaczego więc trzymamy zapisy dłużne innych i chcemy ściągać cudze długi, skoro sami korzystamy z darowania własnych? Ten, który darował wszystkim, od wszystkich wymaga, aby każdy odpuścił drugiemu to, co – jak pamięta – jemu samemu odpuszczono.
+
+9\. Uważaj, żebyś jako wierzyciel nie znalazł się w gorszym położeniu niż jako dłużnik, tak jak ów człowiek z Ewangelii. Pan darował mu cały dług, a on zaczął potem ściągać od współsługi to, czego sam nie zapłacił. Rozgniewany pan zażądał więc od niego, wśród największych upokorzeń, tego, co mu przedtem podarował (por. Mt 18, 23–34). Strzeżmy się zatem, by i nam się to nie przydarzyło: byśmy, nie darując tego, co się nam należy, nie zaczęli spłacać i tego, co nam darowano. Tak bowiem napisano, a są to słowa Pana Jezusa: „Tak i wam uczyni Ojciec mój, który jest w niebie, jeżeli każdy z was nie odpuści swemu bratu z serca” (Mt 18, 35). Odpuśćmy więc niewiele my, którym wiele darowano, i zrozumiejmy, że tym milsi będziemy Bogu, im więcej darujemy, bo tym milsi jesteśmy Bogu, im więcej nam odpuszczono.
+
+10\. W końcu Pan zapytał faryzeusza: „Który z nich bardziej go miłuje?” Ten odpowiedział: „Sądzę, że ten, któremu więcej darował”. A Pan mu rzekł: „Słusznie osądziłeś” (Łk 7, 42–43). Sąd faryzeusza zyskuje pochwałę, ale jego serce naganę. O innych sądzi dobrze, lecz sam nie wierzy w to, co o innych mniema. Słyszysz, jak Żyd chwali karność Kościoła, jak wysławia jego prawdziwą łaskę, jak okazuje cześć biskupom Kościoła. Gdy go jednak zachęcasz, żeby uwierzył, odmawia. Tak więc tego, co w nas chwali, sam nie naśladuje. Niepełna jest zatem jego pochwała, choć usłyszał od Chrystusa: „Słusznie osądziłeś”. Przecież i Kain słusznie złożył ofiarę, ale niesłusznie ją podzielił<sup>4</sup>. Dlatego Bóg powiedział mu: „Jeśli słusznie składasz ofiarę, lecz niesłusznie dzielisz, zgrzeszyłeś, uspokój się” (por. Rdz 4, 7). Tak i ten słusznie złożył ofiarę, bo uznał, że chrześcijanie powinni bardziej miłować Chrystusa, skoro darował nam wiele grzechów. Niesłusznie jednak podzielił, bo sądził, że Ten, który ludziom odpuszczał grzechy, mógł o ludzkich grzechach nie wiedzieć (por. Łk 7, 39).
+
+11\. Dlatego Pan mówi do Szymona: „Widzisz tę kobietę? Wszedłem do twego domu, a nie podałeś Mi wody do stóp; ona zaś łzami oblała moje stopy” (Łk 7, 44). Wszyscy jesteśmy jednym ciałem Chrystusa. Jego głową jest Bóg, a my jesteśmy członkami (por. 1 Kor 11, 3; 12, 12. 27). Jedni są może oczami, jak prorocy, inni zębami, jak apostołowie, którzy napełnili nasze serca pokarmem ewangelicznego przepowiadania. Słusznie więc napisano: „Oczy jego radosne od wina, a zęby bielsze niż mleko” (Rdz 49, 12). Jego rękami są ci, których widzimy przy pełnieniu dobrych uczynków. Jego brzuchem są ci, którzy udzielają ubogim posilnego pożywienia. Są więc i tacy, którzy są Jego stopami, i obym zasłużył na to, by być Jego piętą! Wodę zatem wylewa na stopy Chrystusa ten, kto nawet najniżej postawionym daruje grzechy. Choć uwalnia ludzi prostych, obmywa jednak stopę Chrystusa.
+
+12\. Wylewa wodę na stopy Chrystusa i ten, kto oczyszcza swoje sumienie z brudu grzechów, bo Chrystus przechadza się w sercu każdego (por. 2 Kor 6, 16). Strzeż się więc, żebyś nie miał skalanego sumienia i nie zaczął brudzić stóp Chrystusa. Strzeż się, żeby Chrystus, gdy się w tobie przechadza, nie natrafił na cierń nieprawości i nie zranił sobie pięty. Faryzeusz dlatego nie podał wody do stóp Chrystusa, że nie miał ducha czystego od brudu niewiary. Jakże bowiem mógł oczyścić swoje sumienie ten, kto nie przyjął wody Chrystusa? Kościół natomiast ma i wodę, i łzy: wodę chrztu i łzy pokuty. Wiara bowiem, która opłakuje dawne grzechy, zwykle wystrzega się nowych. Faryzeusz Szymon nie miał więc wody, a zatem nie miał i łez. Skąd miałby mieć łzy, skoro nie czynił pokuty? Nie wierzył w Chrystusa, więc i łez nie miał. Gdyby je miał, obmyłby sobie oczy, żeby zobaczyć Chrystusa, którego wciąż nie widział, choć razem z Nim siedział przy stole. Gdyby Go bowiem zobaczył, z pewnością nie wątpiłby w Jego moc.
+
+13\. Nie miał włosów faryzeusz, który nie umiał rozpoznać Nazarejczyka<sup>5</sup>. Miał je Kościół, który Nazarejczyka szukał. Włosy uważa się za coś w ciele zbytecznego. Jeśli jednak się je namaści, wydają miłą woń i są ozdobą głowy, a nienamaszczone olejkiem ciążą. Tak i bogactwa są ciężarem, jeśli nie umiesz z nich korzystać i nie skrapiasz ich wonią Chrystusa. Jeśli zaś żywisz ubogich, obmywasz ich rany i ocierasz z brudu, to na pewno otarłeś stopy Chrystusa.
+
+14\. „Nie dałeś Mi pocałunku, a ona, odkąd wszedłem, nie przestaje całować moich stóp” (Łk 7, 45). Pocałunek jest oczywiście znakiem miłości. Skąd więc miałby mieć pocałunek Żyd, który nie poznał pokoju i nie przyjął go od Chrystusa, gdy Ten mówił: „Pokój mój daję wam, pokój mój zostawiam wam” (por. J 14, 27)? Nie ma pocałunku Synagoga. Ma go Kościół, który czekał, który umiłował, który powiedział: „Niech mnie ucałuje pocałunkami ust swoich” (Pnp 1, 2). Chciał bowiem Jego pocałunkiem gasić kropla po kropli żar długiej tęsknoty, która rozpaliła się w oczekiwaniu na przyjście Pana, i tym darem zaspokoić swoje pragnienie. Dlatego święty prorok mówi: „Otworzysz moje usta, a będą głosić Twoją chwałę” (Ps 51, 17). Kto więc chwali Pana Jezusa, ten Go całuje, a kto chwali, ten na pewno wierzy. Sam Dawid mówi przecież: „Uwierzyłem, dlatego przemówiłem” (Ps 116, 10), a wcześniej: „Niech usta moje napełnią się Twoją chwałą, abym opiewał Twoją wspaniałość” (por. Ps 71, 8).
+
+15\. To samo Pismo poucza cię także o wylaniu szczególnej łaski: Chrystusa całuje ten, kto przyjmuje Ducha. Mówi bowiem święty prorok: „Otworzyłem moje usta i zaczerpnąłem Ducha” (Ps 119, 131). Całuje więc Chrystusa ten, kto Go wyznaje: „Sercem bowiem wierzy się ku sprawiedliwości, a ustami składa się wyznanie ku zbawieniu” (Rz 10, 10). Stopy Chrystusa Pana całuje zaś ten, kto czytając Ewangelię, poznaje czyny Pana Jezusa i podziwia je z pobożną miłością. Takim nabożnym pocałunkiem dotyka jakby śladów przechadzającego się Pana. Całujemy zatem Chrystusa pocałunkiem komunii: „Kto czyta, niech rozumie” (Mt 24, 15).
+
+16\. Skąd ten pocałunek u Żyda? Kto nie uwierzył w Jego przyjście, nie uwierzył też w Jego mękę. Jakże bowiem ma wierzyć, że cierpiał Ten, w którego przyjście nie uwierzył? Faryzeusz nie miał więc pocałunku, chyba że pocałunek zdrajcy Judasza. Ale i Judasz go nie miał. Dlatego gdy chciał dać Żydom obiecany pocałunek jako znak zdrady, Pan mówi do niego: „Judaszu, pocałunkiem wydajesz Syna Człowieczego?” (Łk 22, 48). To znaczy: dajesz pocałunek, choć nie masz w sobie pocałunku miłości; dajesz pocałunek, choć nie znasz tajemnicy pocałunku. Szuka się pocałunku nie warg, lecz serca i umysłu.
+
+17\. Powiesz jednak: „Pocałował Pana”. Owszem, pocałował, ale wargami. Taki pocałunek ma lud żydowski i dlatego powiedziano: „Ten lud czci Mnie wargami, lecz serce ich daleko jest ode Mnie” (Mt 15, 8). Nie ma więc pocałunku ten, kto nie ma wiary i miłości, bo w pocałunku odciska się moc miłości. Gdzie nie ma miłości, nie ma wiary, nie ma umiłowania, jakaż może być słodycz pocałunków?
+
+18\. Kościół zaś nie przestaje całować stóp Chrystusa. Dlatego w Pieśni nad Pieśniami pragnie nie jednego, lecz wielu pocałunków (por. Pnp 1, 2). Jak święta Maryja wsłuchuje się we wszystkie Jego słowa, przyjmuje każdą Jego wypowiedź, gdy czyta się Ewangelię lub proroka, i wszystko to zachowuje w swoim sercu (por. Łk 2, 51). Tylko Kościół ma więc pocałunki, jako oblubienica, bo pocałunek jest jakby zadatkiem zaślubin i przywilejem małżeństwa. Skąd pocałunki u Żyda, który nie wierzy w Oblubieńca? Skąd pocałunki u Żyda, który nie wie, że Oblubieniec już przyszedł?
+
+19\. Brak mu zresztą nie tylko pocałunków, lecz także oliwy, którą mógłby namaścić stopy Chrystusa (por. Łk 7, 46). Gdyby miał oliwę, najpierw zmiękczyłby nią przecież własny kark. Mojżesz mówi bowiem: „Ten lud jest twardego karku” (por. Wj 34, 9). Pan zaś opowiada, że lewita i kapłan przeszli obok i żaden z nich nie wlał oliwy ani wina w rany człowieka pobitego przez zbójców (por. Łk 10, 31–34). Nie mieli bowiem czego wlać: gdyby mieli oliwę, wlaliby ją także we własne rany. Izajasz zaś woła: „Nie można przyłożyć okładu ani oliwy, ani opatrunku” (Iz 1, 6).
+
+20\. Kościół natomiast ma oliwę, którą łagodzi rany swoich dzieci, aby stwardnienie rany nie sięgnęło w głąb. Ma oliwę, którą otrzymał w ukryciu. Tą oliwą Aser obmył swoją stopę, jak napisano: „Błogosławiony syn Aser: będzie miły swoim braciom i zanurzy stopę w oliwie” (Pwt 33, 24). Tą oliwą Kościół namaszcza karki swoich dzieci, aby przyjęły jarzmo Chrystusa. Tą oliwą namaścił męczenników, aby zetrzeć z nich pył tego świata. Tą oliwą namaścił wyznawców, aby nie ustąpili przed trudem, aby nie upadli ze zmęczenia, aby nie pokonał ich żar tego świata. Namaścił ich po to, by pokrzepić ich duchową oliwą.
+
+21\. Synagoga nie ma tej oliwy, bo nie ma drzewa oliwnego i nie zrozumiała owej gołębicy, która po potopie przyniosła gałązkę oliwną (por. Rdz 8, 11). Ta sama gołębica zstąpiła bowiem później, gdy Chrystus przyjmował chrzest, i spoczęła na Nim, jak świadczy w Ewangelii Jan, mówiąc: „Ujrzałem Ducha, który zstępował z nieba jak gołębica i spoczął na Nim” (J 1, 32). Jakże więc mógł ujrzeć gołębicę ten, kto nie ujrzał Tego, na którego Duch zstąpił jak gołębica?
+
+22\. Kościół zatem obmywa stopy Chrystusa i ociera je swoimi włosami, namaszcza oliwą i oblewa olejkiem. Nie tylko bowiem leczy zranionych i krzepi znużonych, lecz także skrapia ich słodką wonią łaski. Tę samą łaskę wylewa nie tylko na bogatych i możnych, lecz także na ludzi z prostego rodu. Wszystkich waży na równej wadze, wszystkich przyjmuje w te same ramiona i tuli do tego samego łona.
+
+23\. Chrystus raz umarł i raz został pogrzebany, a jednak chce, aby codziennie wylewano olejek na Jego stopy. Na jakie więc stopy Chrystusa wylewamy olejek? Stopami Chrystusa są ci, o których On sam mówi: „Co uczyniliście jednemu z tych najmniejszych, Mnie uczyniliście” (Mt 25, 40). Te stopy orzeźwia owa kobieta z Ewangelii, te stopy oblewa swoimi łzami (por. Łk 7, 38), gdy najniższym odpuszcza się grzech, obmywa winę i daruje przebaczenie. Te stopy całuje ten, kto miłuje nawet najniższych spośród świętego ludu. Te stopy namaszcza olejkiem ten, kto także słabszym okazuje łaskę swojej łagodności. W nich odbierają cześć męczennicy, w nich apostołowie, w nich sam Pan Jezus, jak to oznajmia.
+
+24\. Widzisz, jak Pan wychowuje: własnym przykładem pobudza cię do dobroci. Wychowuje także wtedy, gdy oskarża. Czyniąc wyrzuty Żydom, mówi: „Ludu mój, cóż ci uczyniłem, czym cię zasmuciłem albo czym ci się uprzykrzyłem? Odpowiedz Mi! Czy tym, że wyprowadziłem cię z ziemi egipskiej i wybawiłem cię z domu niewoli?” (Mi 6, 3–4). I dodał: „I posłałem przed tobą Mojżesza, Aarona i Miriam” (Mi 6, 4). „Pamiętaj, co zamyślał przeciw tobie Balak (por. Mi 6, 5), ten, który szukał pomocy w sztuce magicznej; Ja jednak nie pozwoliłem mu ci zaszkodzić (por. Lb 22–24). Byłeś przecież uciskany jako wygnaniec w obcej ziemi, przygniatały cię ciężkie brzemiona. Posłałem przed tobą Mojżesza, Aarona i Miriam, i najpierw ten, który ograbił wygnańca, sam został ograbiony (por. Wj 12, 35–36). Ty, który straciłeś swoje, zyskałeś cudze. Uwolniony od otaczających cię wrogów, bezpieczny pośród wód, ujrzałeś zagładę swoich nieprzyjaciół, gdy ta sama fala, która rozstąpiła się wokół ciebie i niosła cię naprzód, wróciła i zatopiła wroga (por. Wj 14, 22–30). Czy gdy szedłeś przez pustynię i brakło ci pożywienia, nie dałem ci karmiącego deszczu i obfitych zapasów, dokądkolwiek się udałeś (por. Wj 16, 4–35)? Czy nie pokonałem wszystkich twoich nieprzyjaciół i nie wprowadziłem cię do krainy Winnego Grona<sup>6</sup> (por. Lb 13, 23–24)? Czy nie wydałem ci Sichona, króla Amorytów (por. Lb 21, 21–26), czyli pysznego, wodza tych, którzy drażnią<sup>7</sup>? Czy nie wydałem ci żywcem króla Aj, którego przybiłeś do drzewa, wyniosłeś na krzyż i skazałeś na dawne przekleństwo (por. Joz 8, 23. 29; Pwt 21, 23)? A cóż powiedzieć o rozgromionych wojskach pięciu królów, którzy próbowali odmówić ci należnej ziemi (por. Joz 10, 5–26)? A teraz za to wszystko czegóż innego żąda się od ciebie, człowiecze, jak nie tego, byś postępował według prawa i sprawiedliwości, miłował miłosierdzie i był gotów iść z Panem, Bogiem twoim?” (por. Mi 6, 8).
+
+25\. A jakie wyrzuty uczynił Bóg przez proroka Natana samemu królowi Dawidowi, owemu pobożnemu i łagodnemu władcy (por. 2 Sm 12, 7–14)? „To Ja – mówi – wybrałem ciebie, najmłodszego spośród twoich braci. Ja napełniłem cię duchem łagodności. Ja przez Samuela, w którym byłem Ja i moje imię, namaściłem cię na króla. Ja usunąłem poprzedniego króla, którego zły duch podburzał, by prześladował kapłanów Pana, i z wygnańca uczyniłem cię zwycięzcą. Ja osadziłem na twoim tronie twojego potomka najpierw jako współwładcę<sup>8</sup>, a dopiero potem jako dziedzica. Ja poddałem ci nawet obcych, aby ci, którzy z tobą walczyli, służyli tobie. A ty moje sługi wydasz w moc moich nieprzyjaciół? Ty zabierzesz to, co należało do mojego sługi, przez co i ciebie napiętnuje grzech, i moi przeciwnicy będą mieli się czym chlubić?”
+
+26\. Dlatego, cesarzu – bo chcę już mówić nie tylko o tobie, lecz także do ciebie – skoro widzisz, jak surowo Pan zwykł upominać, wiedz, że im większą zyskałeś chwałę, tym większą cześć powinieneś oddawać Temu, któremu ją zawdzięczasz. Napisano bowiem: „Gdy Pan, Bóg twój, wprowadzi cię do cudzej ziemi i będziesz spożywał cudze owoce, nie mów: «Moja moc i moja sprawiedliwość mi to dały», lecz: «Pan Bóg mi to darował, Chrystus udzielił mi tego w swoim miłosierdziu»” (por. Pwt 8, 17–18; 9, 4). Miłując więc Jego ciało, to jest Kościół, podaj wodę Jego stopom, całuj Jego stopy. Nie tylko uwolnij od winy tych, których przyłapano na grzechu, ale też obdarz ich swoim pokojem i przywróć zgodzie i spokojowi. Wylej olejek na Jego stopy, aby cały dom, w którym Chrystus spoczywa przy stole, napełnił się twoim olejkiem (por. J 12, 3) i aby wszyscy, którzy z Nim spoczywają, radowali się twoją wonią. To znaczy: tak uszanuj ostatnich, aby z ich uwolnienia radowali się aniołowie, jak radują się z jednego grzesznika, który pokutuje (por. Łk 15, 10), aby weselili się apostołowie i cieszyli prorocy. Nie mogą bowiem oczy powiedzieć ręce: „Nie potrzebujemy twojej pracy”, ani głowa nogom: „Nie jesteście mi potrzebne” (por. 1 Kor 12, 21). Skoro więc wszyscy są potrzebni, chroń całe ciało Pana Jezusa, aby i On w swojej niebiańskiej łaskawości strzegł twojego królestwa.
+
+27\. Gdy zszedłem<sup>9</sup>, cesarz powiedział do mnie: „Mówiłeś o nas”. Odpowiedziałem: „Mówiłem o tym, co miało ci przynieść pożytek”. Wtedy rzekł: „Rzeczywiście, w sprawie odbudowy synagogi przez biskupa postanowiłem zbyt surowo, ale to już poprawiono. Mnisi popełniają wiele zbrodni”. Wtedy Timazjusz<sup>10</sup>, dowódca jazdy i piechoty, zaczął gwałtownie występować przeciw mnichom. Odpowiedziałem mu: „Z cesarzem rozmawiam tak, jak należy, bo wiem, że ma w sobie bojaźń Pańską. Z tobą jednak, który mówisz tak szorstko, trzeba rozmawiać inaczej”.
+
+28\. Potem stałem przez jakiś czas i powiedziałem do cesarza: „Spraw, abym mógł ze spokojem złożyć za ciebie ofiarę, zdejmij mi ten ciężar z serca”. Cesarz siedział i przytakiwał, ale wyraźnie niczego nie obiecywał. Ponieważ nadal stałem, powiedział, że poprawi reskrypt. Od razu zacząłem nalegać, aby zniósł całe dochodzenie, bo inaczej komes<sup>11</sup> mógłby pod jego pozorem dręczyć chrześcijan i wyrządzać im krzywdę. Obiecał, że tak się stanie. Mówię mu: „Przystępuję, polegając na twoim słowie”. I powtórzyłem: „Przystępuję, polegając na twoim słowie”. „Przystępuj – odrzekł – polegając na moim słowie”. I tak podszedłem do ołtarza, a nie podszedłbym, gdyby mi tego w pełni nie obiecał. I naprawdę tak wielka była łaska tej ofiary, że sam odczułem, iż dar ten był naszemu Bogu szczególnie miły i że nie zabrakło Bożej obecności. Wszystko więc poszło po naszej myśli.
+
+**Przypisy**
+
+<sup>1</sup> **spalili synagogę Żydów** – zob. wyżej, pierwszy przypis do listu 40. To właśnie list 40 Ambroży wysłał do cesarza i dołączył do listu do siostry.
+
+<sup>2</sup> **laskę orzechową** – w hebrajskim tekście Jeremiasza jest to gałązka drzewa migdałowego; także na lasce Aarona dojrzały migdały (Lb 17, 23).
+
+<sup>3</sup> **„lichwiarz”** – słowo z przypowieści, którą Jezus opowiedział faryzeuszowi Szymonowi: pewien lichwiarz darował dług dwóm dłużnikom (Łk 7, 41–42). W wykładzie Ambrożego dobrym wierzycielem jest Chrystus, a okrutnym diabeł.
+
+<sup>4</sup> **niesłusznie ją podzielił** – Ambroży idzie za greckim przekładem Księgi Rodzaju (Rdz 4, 7), w którym Bóg zarzuca Kainowi niewłaściwy podział ofiary.
+
+<sup>5</sup> **Nazarejczyka** – łacińskie *Nazaraeus* oznacza i Jezusa z Nazaretu, i nazirejczyka, czyli człowieka poświęconego Bogu ślubem, który nie strzygł włosów (Lb 6, 5). Stąd skojarzenie z włosami.
+
+<sup>6</sup> **krainy Winnego Grona** – Ambroży ma na myśli dolinę Eszkol, której nazwa znaczy po hebrajsku „grono”. Zwiadowcy Mojżesza ucięli tam gałąź z tak wielkim gronem, że nieśli ją we dwóch na drążku.
+
+<sup>7</sup> **pysznego, wodza tych, którzy drażnią** – Ambroży objaśnia znaczenie imion: Sichona rozumie jako „pysznego”, a Amorytów jako „drażniących”, czyli buntowników pobudzających do gniewu.
+
+<sup>8</sup> **najpierw jako współwładcę** – Salomon został królem jeszcze za życia Dawida. Słowa te pasują także do słuchającego kazania Teodozjusza, który w 383 roku nadał synowi Arkadiuszowi tytuł augusta.
+
+<sup>9</sup> **Gdy zszedłem** – tu kończy się kazanie, a Ambroży opowiada siostrze o rozmowie z cesarzem, która odbyła się w kościele, zanim biskup przystąpił do ołtarza.
+
+<sup>10</sup> **Timazjusz** – jeden z najwyższych dowódców wojskowych Teodozjusza, konsul w 389 roku.
+
+<sup>11</sup> **komes** – wysoki urzędnik cesarski; tu ten, który prowadziłby dochodzenie w sprawie spalenia synagogi.
+
+## List papieża Syrycjusza do Kościoła mediolańskiego
+
+*List papieża Syrycjusza do Kościoła mediolańskiego.*
+
+*Poucza mediolańczyków, że to zawiść diabła sprawiła, iż do Kościoła wkradły się nowe herezje. Ukazuje, jak bardzo są zgubne, i donosi, że ich twórcy, wymienieni kolejno z imienia, zostali potępieni na zgromadzeniu kościelnym.*
+
+*Syrycjusz Kościołowi mediolańskiemu*
+
+1\. Zawsze pragnąłbym, najdrożsi bracia, przesyłać waszej szczerej miłości i waszemu pokojowi radosne wieści, tak aby listy krążyły między nami i krzepiły nas wiadomością, że jesteście zdrowi. Nie pozwala nam jednak odpocząć od swoich napaści odwieczny wróg, od początku kłamca, nieprzyjaciel prawdy (por. J 8, 44), zazdrosny o człowieka: aby go zwieść, najpierw zwiódł sam siebie. Przeciwnik czystości, nauczyciel rozpusty, karmi się okrucieństwem, wstrzemięźliwość jest dla niego karą. Nienawidzi postów i ustami swoich sług głosi, że są zbędne, bo nie ma nadziei na przyszłość. Uderza w niego zdanie Apostoła, który mówi: „Jedzmy i pijmy, bo jutro pomrzemy” (1 Kor 15, 32).
+
+2\. O nieszczęsna zuchwałości! O przebiegłości zrozpaczonego umysłu! Nieznana dotąd mowa heretyków szerzyła się już wewnątrz Kościoła jak rak (por. 2 Tm 2, 17), aby opanować serce, a potem całego człowieka strącić w śmierć. I gdyby Pan Zastępów nie zerwał sidła, które zastawili (por. Ps 124, 7), widowisko tak wielkiego zła i jawnie szerzona obłuda pociągnęłyby do upadku serca wielu prostych ludzi. Umysł ludzki łatwo bowiem daje się przeciągnąć na gorszą stronę: woli bujać po szerokich przestrzeniach, niż z trudem przemierzać wąską drogę (por. Mt 7, 13–14).
+
+3\. Dlatego było rzeczą całkiem konieczną, najmilsi, podać do waszej wiadomości to, co się tutaj wydarzyło, aby przez niewiedzę któregoś z biskupów nie skaziła Kościoła zaraza najgorszych ludzi, którzy wdzierają się do niego pod osłoną pobożnego imienia. Tak jest napisane, a mówi to Pan: „Wielu przychodzi do was w odzieniu owiec, a wewnątrz są drapieżnymi wilkami. Po ich owocach ich poznacie” (Mt 7, 15–16). Są to mianowicie ci, którzy w lichym odzieniu chełpią się, że są chrześcijanami. Kroczą pod osłoną świętego imienia, wchodzą do domu modlitwy i sączą słowa wężowej dysputy, aby „w ciemności razić strzałami ludzi prawego serca” (Ps 11, 2), na sposób diabła odwodzić ich od prawdy katolickiej, wciągać w szaleństwo swojej nauki i oszukiwać prostotę owiec.
+
+4\. Złośliwość wielu herezji znamy od czasów apostołów aż po dziś dzień, doświadczyliśmy jej i przekonaliśmy się o niej. Nigdy jednak tajemnicy Kościoła nie nękały szczekaniem takie psy jak ci, którzy teraz nagle się wdarli, wyrośli z nauki niewiary, wrogowie wiary; czyimi są uczniami, zdradzili owocem swoich słów. Inni heretycy wybierali sobie pojedyncze zagadnienia i, źle je rozumiejąc, usiłowali wyrwać je z Bożych ustanowień i rozszarpać. Ci zaś, nie mając szaty weselnej (por. Mt 22, 11–12), ranią katolików, bo, jak powiedziałem, przewrotnie wypaczają wstrzemięźliwość, której uczy Nowy i Stary Testament, i wykładają ją w duchu diabelskim. Uwodzicielską i kłamliwą mową zaczęli już pustoszyć dusze niektórych chrześcijan i wciągać ich do swojego obłędu, a jadu swojej niegodziwości nie trzymają w sobie. Ich wybrani ujawnili swoje bluźnierstwa w zuchwałym piśmie i, gnani szałem zrozpaczonego umysłu, rozgłosili je wszędzie ku uciesze pogan.
+
+5\. O ich szaleństwie wierni chrześcijanie, mężowie znakomitego rodu i wybitnej pobożności, donieśli niespodziewanie mojej niskości, przekazując to przerażające pismo, aby sąd biskupi odsłonił naukę przeciwną Bożemu prawu, a duchowy wyrok ją zniweczył. My oczywiście nie gardzimy ślubami małżeńskimi: przyjmujemy je i uczestniczymy w nich przy nałożeniu welonu<sup>2</sup>. Większą jednak czcią otaczamy poświęcone Bogu dziewice, które rodzą się z małżeństw.
+
+6\. Zebrało się więc zgromadzenie prezbiterów i stwierdzono, że ich pogląd jest sprzeczny z naszą nauką, to znaczy z prawem chrześcijańskim. Dlatego, idąc za nakazem Apostoła, wyłączyliśmy ich ze wspólnoty, ponieważ głosili coś innego, niż otrzymaliśmy (por. Ga 1, 8–9). Wiedzcie zatem, że wszyscy, prezbiterzy i diakoni, a także całe duchowieństwo, wydaliśmy jeden wyrok: Jowinian<sup>1</sup>, Auksencjusz, Genialis, Germinator, Feliks, Prontyn, Marcjan, Januariusz i Ingeniosus, w których rozpoznano podżegaczy nowej herezji i bluźnierstwa, mają wyrokiem Bożym i naszym sądem, potępieni na zawsze, pozostać poza Kościołem.
+
+7\. Nie wątpię, że wasza świątobliwość będzie tego przestrzegać. Pismo to przesyłam przez moich braci i prezbiterów: Krescensa, Leoparda i Aleksandra, którzy, płonąc duchem, potrafią wypełnić pobożny obowiązek wiary.
+
+**Przypisy**
+
+<sup>1</sup> **Jowinian** – mnich działający w Rzymie, który nauczał, że dziewictwo, wdowieństwo i małżeństwo mają u ochrzczonych równą zasługę, a post nie jest lepszy od jedzenia z dziękczynieniem. Potępiono go na początku lat dziewięćdziesiątych IV wieku; obszerne pismo przeciw niemu napisał Hieronim.
+
+<sup>2</sup> **przy nałożeniu welonu** – podczas błogosławieństwa małżeństwa kapłan okrywał nowożeńców welonem.
+
+## List 42
+
+*Synod mediolański chwali Syrycjusza za to, że broni Kościoła przed wilkami. Pod pozorem obrony małżeństwa srożą się one przeciw dziewictwu, choć Paweł każe stawiać je wyżej od małżeństwa. Tych samych heretyków, którzy przeczą, że Chrystus mógł narodzić się z Dziewicy, odpiera się świadectwami Pisma. Po krótkiej pochwale wdowieństwa i wstrzemięźliwości, którym byli wrodzy, ojcowie oświadczają, że jako manichejczycy zostali obłożeni klątwą.*
+
+*Najmilszemu panu i bratu, papieżowi Syrycjuszowi, Ambroży, Sabin, Bassjan i pozostali*
+
+1\. W liście twojej świątobliwości rozpoznaliśmy czujność dobrego pasterza. Wiernie strzeżesz powierzonej ci bramy i z pobożną troską pilnujesz owczarni Chrystusa (por. J 10, 7 nn.), godny tego, by owce Pana słuchały cię i szły za tobą. A ponieważ znasz owieczki Chrystusa, łatwo rozpoznasz wilki i jak przezorny pasterz zabiegniesz im drogę, aby kąsaniem swojej niewiary i złowrogim wyciem nie rozproszyły owczarni Pańskiej.
+
+2\. Chwalimy to, panie i bracie nam najmilszy, i całym sercem wspólnie sławimy. Nie dziwimy się też, że trzoda Pańska zadrżała przed wściekłością wilków, skoro nie rozpoznała w nich głosu Chrystusa. Dzikim bowiem wyciem jest nie zachowywać żadnego względu dla dziewictwa ani żadnego porządku czystości, chcieć wszystko bez różnicy pomieszać, znosić stopnie rozmaitych zasług i wprowadzać jakieś ubóstwo niebieskich nagród, jak gdyby Chrystus miał do rozdania tylko jedną palmę, a nie obfitość wielorakich tytułów do nagrody.
+
+3\. Udają, że oddają przysługę małżeństwu. Lecz jaka może być pochwała małżeństwa, jeśli dziewictwo nie ma żadnej chwały? My przecież nie przeczymy, że małżeństwo zostało uświęcone przez Chrystusa, skoro głos Boży mówi: „Będą oboje jednym ciałem” (Mt 19, 5) – i jednym duchem. Wcześniejsze jest jednak to, czym się urodziliśmy, niż to, czym się staliśmy, i o wiele wspanialsza jest tajemnica Bożego dzieła niż lekarstwo na ludzką słabość. Słusznie chwali się dobrą żonę, lecz jeszcze słuszniej wyżej stawia się pobożną dziewicę, bo Apostoł mówi: „Kto wydaje za mąż swoją dziewicę, dobrze czyni, a kto nie wydaje, lepiej czyni; ta bowiem myśli o tym, co Boże, tamta o tym, co światowe” (por. 1 Kor 7, 38. 34). Tamta jest skrępowana więzami małżeńskimi, ta od więzów wolna; tamta pod Prawem, ta pod łaską (por. Rz 6, 14). Dobre jest małżeństwo, dzięki któremu znalazło się potomstwo i trwa następstwo ludzkich pokoleń, ale lepsze dziewictwo, dzięki któremu zdobyto dziedzictwo królestwa niebieskiego i znalazło się następstwo niebieskich zasług. Przez kobietę nastała troska, przez Dziewicę przyszło zbawienie. Chrystus wreszcie wybrał dla siebie dziewictwo jako szczególny dar, okazał dar nienaruszonej czystości i urzeczywistnił w sobie to, co wybrał w Matce.
+
+4\. Jakże wielki obłęd kryje się w tym złowieszczym szczekaniu! Ci sami mówią, że Chrystus nie mógł się narodzić z Dziewicy, którzy twierdzą, że kobiety po wydaniu na świat ludzkiego potomstwa pozostają dziewicami. Czy więc Chrystus daje innym to, czego, jak mówią, nie mógł dać sobie? On zaś, chociaż przyjął ciało, chociaż stał się człowiekiem, aby człowieka odkupić i odwołać od śmierci, to jednak jako Bóg przyszedł na ziemię niezwykłą drogą. Jak bowiem powiedział: „Oto czynię wszystko nowe” (Iz 43, 19; por. Ap 21, 5), tak też miał się narodzić z niepokalanej Dziewicy, aby wierzono, że jest, jak napisano, „Bogiem z nami” (por. Iz 7, 14; Mt 1, 23). Oni jednak, idąc drogą przewrotności, zdradzają się słowami: „Jako dziewica poczęła, ale nie jako dziewica zrodziła”. Mogła więc jako dziewica począć, a nie mogła jako dziewica zrodzić, choć zawsze poczęcie poprzedza, a poród następuje po nim?
+
+5\. Jeśli jednak nie wierzy się nauce biskupów, niech się uwierzy wyroczniom Chrystusa, niech się uwierzy pouczeniom aniołów, którzy mówią: „Dla Boga bowiem żadne słowo nie będzie niemożliwe” (Łk 1, 37). Niech się uwierzy Składowi Apostolskiemu<sup>1</sup>, którego Kościół rzymski zawsze strzeże i który zachowuje nieskażony. Maryja usłyszała głos anioła i Ta, która przedtem powiedziała: „Jakże się to stanie?” (Łk 1, 34) – a pytała nie dlatego, że wątpiła w to zrodzenie – potem odpowiedziała: „Oto służebnica Pańska, niech mi się stanie według twego słowa” (Łk 1, 38). To jest Dziewica, która poczęła w łonie, Dziewica, która porodziła Syna. Tak bowiem jest napisane: „Oto dziewica pocznie w łonie i porodzi syna” (Iz 7, 14). Prorok powiedział więc nie tylko, że dziewica pocznie, ale i że dziewica porodzi.
+
+6\. A czym jest owa brama świątyni, owa brama zewnętrzna zwrócona ku wschodowi, która pozostaje zamknięta? „I nikt – mówi – nie przejdzie przez nią, tylko sam Bóg Izraela” (por. Ez 44, 1–2). Czyż tą bramą nie jest Maryja, przez którą Odkupiciel wszedł na ten świat? To jest brama sprawiedliwości (por. Ps 118, 19), jak On sam powiedział: „Pozwól nam wypełnić wszelką sprawiedliwość” (Mt 3, 15). Tą bramą jest błogosławiona Maryja, o której napisano, że „Pan przejdzie przez nią i będzie zamknięta” (por. Ez 44, 2) po porodzie, bo jako dziewica poczęła i zrodziła.
+
+7\. Cóż zaś niewiarygodnego w tym, że Maryja porodziła wbrew zwykłemu porządkowi narodzin i pozostaje dziewicą, skoro wbrew zwykłemu porządkowi natury morze ujrzało i uciekło, a nurty Jordanu wróciły do swego źródła (por. Ps 114, 3)? Nie przekracza więc wiary to, że dziewica porodziła, skoro czytamy, że skała wyrzuciła z siebie wodę (por. Wj 17, 6), a fala morska stężała na kształt muru (por. Wj 14, 22). Nie przekracza więc wiary to, że człowiek wyszedł z dziewicy, skoro ze skały trysnęło obfite źródło (por. Lb 20, 11), żelazo pływało po wodzie (por. 2 Krl 6, 6), a człowiek chodził po wodzie (por. Mt 14, 25–29). Jeśli więc fala uniosła człowieka, czy dziewica nie mogła zrodzić człowieka? I to jakiego człowieka! Tego, o którym czytamy: „I pośle im Pan człowieka, który ich zbawi, i Pan da się poznać Egipcjanom” (Iz 19, 20–21). Tak więc w Starym Testamencie dziewica hebrajska<sup>2</sup> przeprowadziła zastęp przez morze, w Nowym Testamencie Dziewica, pałac niebieskiego Króla, została wybrana dla zbawienia.
+
+8\. Cóż dalej? Dołączmy jeszcze pochwałę wdowieństwa, skoro w Ewangelii po przesławnym porodzie Dziewicy pojawia się wdowa Anna, „która od swego dziewictwa żyła z mężem siedem lat, a była wdową liczącą osiemdziesiąt cztery lata; nie odchodziła ona ze świątyni, służąc w postach i błaganiach dniem i nocą” (Łk 2, 36–37).
+
+9\. I nic dziwnego, że gardzą oni wdowieństwem, które zwykło zachowywać posty. Boleją, że i oni sami kiedyś się nimi umartwiali; mszczą się za własną krzywdę i codziennymi ucztami oraz oddawaniem się zbytkowi pragną odpędzić od siebie trud wstrzemięźliwości. Nic słuszniejszego nie robią niż to, że sami potępiają się własnymi ustami.
+
+10\. Boją się nawet, żeby im tamtego postu nie policzono. Niech wybierają, co chcą: jeśli kiedyś pościli, niech pokutują za swój dobry uczynek; jeśli nigdy, niech sami wyznają swoje nieumiarkowanie i rozpustę. Dlatego też mówią, że Paweł był nauczycielem rozpusty. Kto jednak będzie nauczycielem trzeźwości, jeśli rozpusty uczył ten, który poskramiał swoje ciało i brał je w niewolę (por. 1 Kor 9, 27) i który wspominał, że licznymi postami oddawał Chrystusowi należną cześć (por. 2 Kor 11, 27), nie po to, by chwalić siebie i swoje czyny, ale by nas pouczyć, za czym mamy iść? Czy więc rozpusty uczył ten, który mówi: „Po co jeszcze, jakbyście żyli z tego świata, stanowicie zasady? Nie dotykajcie, nie kalajcie się, nie kosztujcie<sup>3</sup>: wszystko to prowadzi do zepsucia” (por. Kol 2, 20–22)? Mówi on też, że trzeba żyć nie w pobłażaniu ciału, nie w jakiejś czci okazywanej ciału przez sycenie go i dbałość o nie, nie w zwodniczych pożądaniach, lecz w Duchu, który nas odnawia (por. Kol 2, 23; Ef 4, 22–23).
+
+11\. Jeśli za mało tego, co powiedział Apostoł, niech posłuchają proroka, który mówi: „I okryłem postem moją duszę” (Ps 69, 11). Kto zatem nie pości, jest nieokryty i nagi, wystawiony na zranienie. Gdyby wreszcie Adam okrył się postem, nie stałby się nagi (por. Rdz 3, 7). Niniwa postem uwolniła się od śmierci (por. Jon 3, 5–10). A sam Pan mówi: „Tego rodzaju demonów nie wyrzuca się inaczej, jak tylko modlitwą i postem” (Mt 17, 21).
+
+12\. Po cóż jednak mówić więcej do mistrza i nauczyciela? Tamci odebrali już przecież godną zapłatę za swoją niewiarę: po to przybyli aż tutaj, żeby nie zostało miejsce, w którym by ich nie potępiono. Naprawdę dowiedli, że są manichejczykami<sup>4</sup>, skoro nie wierzą, że Chrystus rzeczywiście przyszedł z Dziewicy. Cóż to za szaleństwo nowych Żydów, niemal równe manichejskiemu? Jeśli nie wierzy się, że przyszedł, nie wierzy się też, że przyjął ciało. A zatem jako zjawa był widziany, jako zjawa został ukrzyżowany. Dla nas jednak prawdziwie został ukrzyżowany i prawdziwie jest naszym Odkupicielem.
+
+13\. Manichejczykiem jest ten, kto zapiera się prawdy, kto przeczy ciału Chrystusa. Dlatego nie ma dla nich odpuszczenia grzechów, jest za to bezbożność manichejczyków, którą przeklął także najłaskawszy cesarz. A wszyscy, którzy ich widzieli, uciekali od nich jak od zarazy. Świadkami są nasi bracia i współprezbiterzy Krescens, Leopard i Aleksander, płonący Duchem Świętym: to oni wypędzili ich z miasta Mediolanu jak zbiegów, obłożonych powszechnym przekleństwem.
+
+14\. Wiedz więc, że Jowinian, Auksencjusz, Germinator, Feliks, Plotyn, Genialis, Marcjan, Januariusz i Ingeniosus, których potępiła twoja świątobliwość, zgodnie z twoim wyrokiem zostali potępieni także u nas. Niech nasz wszechmogący Bóg strzeże cię w zdrowiu i pełnej pomyślności, panie i najmilszy bracie. Następują podpisy.
+
+Ja, biskup Ewencjusz, pozdrawiam twoją świątobliwość w Panu i podpisałem ten list.
+
+Biskup Maksym.
+
+Biskup Feliks.
+
+Biskup Bassjan.
+
+Biskup Teodor.
+
+Biskup Konstancjusz.
+
+Z polecenia pana biskupa Geminiana i w jego obecności podpisałem ja, prezbiter Aper.
+
+Biskup Eustazjusz; podpisały też wszystkie stany duchowne.
+
+**Przypisy**
+
+<sup>1</sup> **Składowi Apostolskiemu** – to jedno z najstarszych świadectw tej nazwy. Chodzi o wyznanie wiary Kościoła rzymskiego, w którym mowa o narodzeniu Chrystusa z Maryi Dziewicy.
+
+<sup>2</sup> **dziewica hebrajska** – Miriam, siostra Mojżesza i Aarona, która po przejściu przez morze prowadziła śpiew kobiet (Wj 15, 20–21). Jej imię jest hebrajską postacią imienia Maryi.
+
+<sup>3</sup> **Nie dotykajcie, nie kalajcie się, nie kosztujcie** – w Liście do Kolosan słowa te zwykle rozumie się jako przytoczone przez Pawła cudze zakazy. Tutaj są zachętą samego Apostoła do wstrzemięźliwości.
+
+<sup>4</sup> **manichejczykami** – manichejczycy, zwolennicy nauki Maniego z III wieku, uważali materię za dzieło zła i głosili, że Chrystus miał ciało tylko pozorne.
+
+## List 43
+
+*Horoncjan pyta, dlaczego człowiek został stworzony później niż inne rzeczy, które tak bardzo przewyższa, i dlaczego ani sam Ambroży, ani Mojżesz nie podali tego przyczyny. Ambroży odpowiada, że Mojżesz nie chciał mieszać własnych domysłów z księgami Bożymi, i zapowiada, że sam przedstawi stosowne racje. Posługuje się więc przykładem uczty, przygotowanej ze względu na człowieka, a następnie zawodów, w których człowiek jako zawodnik ma stoczyć różne walki. Wreszcie stwierdza, że zwykle to, co najznakomitsze, umieszcza się na początku i na końcu; skoro więc niebo stworzono jako pierwsze, wypadało stworzyć człowieka jako ostatniego. Porównuje człowieka z niebem, ukazuje dane mu przymioty oraz jego władzę nad żywiołami i zwierzętami, i wnioskuje stąd, że inne stworzenia słusznie go poprzedziły.*
+
+*Ambroży Horoncjanowi*
+
+1\. Dałeś mi do zrozumienia, że po lekturze *Heksaemeronu*<sup>1</sup>, który napisałem, nurtuje cię pewne pytanie. Zauważyłeś, że zarówno tok Bożego Pisma, jak i moje słowa przyznają człowiekowi tak wiele, jak żadnej innej istocie żyjącej na tej ziemi. A jednak ziemia i woda wydały wszystkie stworzenia latające, lądowe i wodne wcześniej, niż powstał człowiek, dla którego je stworzono. Pytasz mnie o przyczynę tego, o której i Mojżesz zamilczał, i ja nie odważyłem się wspomnieć.
+
+2\. Być może ów tłumacz Bożej wyroczni zamilkł celowo, aby się nie wydawało, że czyni siebie sędzią i doradcą niebieskiego zamysłu. Czym innym jest bowiem mówić to, co wlewał Duch Boży, a czym innym wyjaśniać wolę Boga. My natomiast nie występujemy jako tłumacze Boga, lecz z ludzkiego zwyczaju zbieramy jakby zalążki rozumowania. Sądzimy, że z tego, co sam Pan wszczepił ludzkiemu zwyczajowi w innych sprawach, możemy wnosić, iż wypadało stworzyć człowieka na końcu.
+
+3\. Kto bowiem wyprawia ucztę, jak ów bogacz z Ewangelii (por. Łk 14, 16–17) – trzeba przecież zestawiać rzeczy Boże z Bożymi, abyśmy mogli trafniej wnioskować – ten najpierw wszystko przygotowuje, zabija woły i tuczne zwierzęta, a dopiero potem zaprasza przyjaciół na wieczerzę (por. Mt 22, 4). Najpierw więc przygotowuje się to, co mniej ważne, a potem zaprasza się tego, komu należy się większa cześć. Dlatego i Pan najpierw przygotował człowiekowi pokarm z innych istot żywych, a potem jego samego jak przyjaciela wezwał na swoją ucztę. I był to naprawdę przyjaciel, bo uczestnik Bożej miłości i dziedzic chwały. Do niego też mówi: „Przyjacielu, jakże tu przyszedłeś na gody?” (Mt 22, 12). To zatem, co idzie przodem, jest posługą; przyjacielem jest ten, kogo zaprasza się na końcu.
+
+4\. Posłuchaj innego przykładu. Czym jest świat, jeśli nie igrzyskami pełnymi zmagań? Dlatego i w Apokalipsie Pan mówi: „Zwycięzcy dam wieniec życia” (por. Ap 2, 10), a Paweł powiada: „Stoczyłem dobrą walkę” (2 Tm 4, 7), i gdzie indziej: „Nikt nie otrzymuje wieńca, jeśli nie walczył prawidłowo” (2 Tm 2, 5). Te igrzyska ustanowił oczywiście Bóg wszechmogący. Czyż więc ten, kto na tym świecie podejmuje się urządzenia igrzysk, nie przygotowuje najpierw wszystkiego, co jest do nich potrzebne, a dopiero potem, gdy gotowe są wstęgi dla nagrodzonych, wzywa zawodników, by walczyli o wieniec? Czyni tak, aby zwycięzca nie musiał czekać, lecz odszedł obdarowany nagrodą. Nagrodami człowieka są więc płody ziemi i światła nieba: tamte służą życiu obecnemu, te – nadziei życia wiecznego.
+
+5\. Jako zawodnik zatem człowiek wchodzi na igrzyska ostatni. Podnosi oczy ku niebu i widzi, że także stworzenie niebieskie „zostało poddane marności nie z własnej woli, ale ze względu na Tego, który je poddał w nadziei” (Rz 8, 20). Widzi, że całe stworzenie wzdycha, oczekując odkupienia (por. Rz 8, 22–23). Widzi, że trud czeka wszystkich. Podnosi oczy, widzi wieńce świateł, przygląda się kręgom księżyca i gwiazd: „Bo sprawiedliwi, którzy zwyciężą, będą jak gwiazdy na niebie” (por. Dn 12, 3). I poskramia swoje ciało, aby nie było mu przeciwnikiem w walce (por. 1 Kor 9, 27): namaszcza je oliwą miłosierdzia<sup>2</sup>, ćwiczy się codziennie w palestrze cnoty, naciera się pyłem, biegnie do mety stadionu, lecz nie jakby na oślep, wymierza ciosy, wyrzuca ramiona, ale nie w próżnię (por. 1 Kor 9, 26). Uderza przeciwnika, którego nie widzi, bo patrzy tylko na Tego, przed którym ustępują wszyscy, także niewidzialni, i na którego imię pierzchały moce powietrzne. On więc bierze zamach, a Chrystus uderza; on podnosi stopę do kopnięcia, a Chrystus kieruje ją tak, by zadała ranę. Paweł również nie widział tych, których bił, a jednak nie bił jakby w powietrze (por. 1 Kor 9, 26), bo głosząc Chrystusa, ranił wszystkie duchowe siły zła, które mu się przeciwstawiały. Nie bez racji więc człowiek wszedł na stadion ostatni: przygotowywano dla niego wieniec, aby poprzedzało go niebo jako jego nagroda.
+
+6\. Lecz toczymy zapasy nie tylko przeciw duchowym siłom zła na wyżynach niebieskich, ale także przeciw ciału i krwi (por. Ef 6, 12). Są to zapasy z sytością, zapasy z samymi płodami ziemi, zapasy z winem, którym upił się nawet mąż sprawiedliwy (por. Rdz 9, 21) i które powaliło całe wojsko Żydów (por. Wj 32, 6). Są to zapasy z dzikimi zwierzętami, zapasy z ptactwem nieba, bo ciała nim utuczonego nie da się wziąć w niewolę (por. 1 Kor 9, 27). Są to zapasy z niebezpieczeństwami dróg i niebezpieczeństwami rzek, jak mówi Paweł (por. 2 Kor 11, 26), zapasy z gałęziami drzew, bo rózgami bito apostołów (por. Dz 16, 22). Widzisz, jak wielkie to zmagania. Ziemia jest więc dla człowieka miejscem ćwiczeń, niebo – wieńcem. Skoro zatem jest przyjacielem, musiała go poprzedzić posługa; skoro zawodnikiem – nagrody.
+
+7\. Spójrz na jeszcze jeden przykład. We wszystkich rzeczach najznakomitsze są początek i koniec. Jeśli przyjrzysz się domowi, ważniejsze od wszystkiego są fundamenty i szczyt; jeśli polu – siew i żniwo, sadzenie i winobranie. Jak miłe są szczepy drzew, jak upragnione owoce! Tak więc i niebo stworzono jako pierwsze, a człowieka jako ostatniego, niczym jakieś niebieskie stworzenie na ziemi. Choć bowiem ciałem przyrównuje się go do zwierząt, duchem zalicza się jednak do istot niebieskich. Jak bowiem nosiliśmy obraz człowieka ziemskiego, tak nosimy też obraz niebieskiego (por. 1 Kor 15, 49). Jakże nie miałby być niebieski ten, kto został uczyniony na obraz i podobieństwo Boga (por. Rdz 1, 26)?
+
+8\. Słusznie więc przy tworzeniu świata niebo jest pierwsze i niebo jest ostatnie, a w tym ostatnim jest to, co ponad niebem: Bóg nieba. Dlatego raczej o człowieku rozumie się słowa: „Niebo jest moim tronem” (Iz 66, 1). Bóg bowiem nie zasiada na żywiole, lecz w sercu człowieka. Stąd i Pan mówi: „Przyjdziemy do niego i uczynimy u niego mieszkanie” (J 14, 23). Początkiem więc dzieła świata jest niebo, a końcem człowiek.
+
+9\. Niebo pochodzi ze świata, człowiek jest ponad światem: tamto jest cząstką świata, ten – mieszkańcem raju, własnością Chrystusa. Niebo uchodzi za niezniszczalne, a przemija; człowieka uważa się za zniszczalnego, a przyobleka się w niezniszczalność (por. 1 Kor 15, 53). Postać nieba ginie, człowiek zmartwychwstaje jako nieśmiertelny. Jedno i drugie uczyniły jednak ręce Pana, jak świadczy Pismo. O niebiosach bowiem czytamy: „I dziełem Twoich rąk są niebiosa” (Ps 102, 26), a podobnie i człowiek mówi: „Twoje ręce mnie uczyniły i ukształtowały” (Ps 119, 73). Czytamy też: „Niebiosa opowiadają chwałę Boga” (Ps 19, 2). Jak niebo lśni blaskiem gwiazd, tak i ludzie jaśnieją światłem zasług, a ich uczynki świecą przed ich Ojcem, który jest w niebie (por. Mt 5, 16). Tamten firmament<sup>3</sup> nieba jest w górze, lecz podobny firmament jest i tutaj; o nim powiedziano: „Na tej skale zbuduję mój Kościół” (Mt 16, 18). Tamten jest firmamentem żywiołów, ten – firmamentem cnót. I ten jest znakomitszy: „Ssali oliwę z mocnej skały” (Pwt 32, 13). Skałą bowiem jest ciało Chrystusa, które odkupiło niebo i cały świat (por. 1 Kor 10, 4).
+
+10\. Po co mam jeszcze dodawać, pędząc cię jakby przez cały stadion, że Bóg uczynił człowieka uczestnikiem Boskiej natury, jak czytamy w Liście Piotra (por. 2 P 1, 4)? Stąd nie bez racji ktoś mówi<sup>4</sup>: „Jesteśmy też z Jego rodu” (Dz 17, 28). Dał nam bowiem udział w swoim pokrewieństwie, mianowicie w naturze rozumnej, abyśmy szukali tego, co Boskie, co niedaleko jest od każdego z nas i w czym żyjemy, jesteśmy i poruszamy się (por. Dz 17, 27–28).
+
+11\. Gdy więc obdarzył człowieka tym, co jest największą z łask, oddał mu – jako istocie najdroższej i domownikowi – wszystko, co jest na tym świecie (por. Rdz 1, 28), aby nie brakowało mu niczego, co potrzebne jest do życia albo do dobrego życia. Jednego miała dostarczać obfitość ziemskich zasobów, by cieszył się przyjemnością; drugiego – poznanie tajemnic niebieskich, które rozpala umysł człowieka miłością i pragnieniem nauk, dzięki którym możemy dojść do owych wzniosłych Bożych tajników. Jedno i drugie jest więc czymś najznakomitszym. Człowiek miał mieć pod sobą wszystkie bogactwa świata, wszystkie stworzenia latające i lądowe, także ryby, i korzystać z morza jako król żywiołów; bez trudu i bez niedostatku, na wzór i podobieństwo czcigodnego Stwórcy, miał opływać we wszystko i żyć w największej obfitości. A zarazem miał sobie otwierać drogi i przystawiać stopnie, po których wstąpi do królewskiego pałacu nieba.
+
+12\. Wędrowca na tej trudnej drodze łatwo rozpoznasz w człowieku, którego postanowienie ducha i wola tak ukształtowały, że z własnym ciałem łączy go jak najmniejsza zażyłość. Nie wchodzi on głęboko w towarzystwo wad i nie daje się wygładzać słowami pochlebców. Wyniesiony na kołach pomyślnych czasów, nie gardzi pokornymi, nie ucieka od tego, co smutne, nie odtrąca i nie pomniejsza chwały świętych. Nie wypala też całego swego pragnienia w żarze sławy ani w przedwczesnej nadziei na pieniądze. Jego ducha nie ugina smutek, nie łamie krzywda, nie niepokoi żadne podejrzenie; nie pobudza go pożądliwość, nie zdobywają namiętności ciała, nie burzy mu spokoju pragnienie marności ani powab rozkoszy. Dodaj do tego cnoty: czystość, trzeźwość i umiarkowanie. Niech potrafi z łatwością powściągać niepohamowane porywy płochych namiętności, niech wyznacza miarę swoim upodobaniom i żądzom, niech słusznym osądem rozstrzyga to, co dwuznaczne, a spokojem umysłu porządkuje to, co wątpliwe. Niech jak dobry rozjemca, który załagodził wszystkie spory ciała i umysłu, zachowuje nienaruszoną zgodę człowieka zewnętrznego i wewnętrznego, uspokajając ich obu w sobie samym. A jeśli sprawa będzie tego wymagać, niech żaden zły doradca nie odwiedzie go strachem od wieńca męczeństwa<sup>5</sup>. Taki człowiek zostanie przyjęty przez Ojca już nie tylko jako przyjaciel, lecz także jako syn, aby osiągnął bogactwa Jego chwały i dziedzictwa (por. Ef 1, 18).
+
+13\. Słusznie więc człowiek jest ostatni: ukształtowany do sprawiedliwości i postawiony wśród innych istot żywych jako rozjemca tego, co sprawiedliwe, jest jakby celem natury. Jest nim, jeśli wolno użyć takiego porównania, tak jak wśród ludzi celem Prawa jest Chrystus, ku sprawiedliwości dla każdego wierzącego (por. Rz 10, 4). I my jesteśmy jak bydlęta w porównaniu z Panem, bo tak mówi Prorok: „Stałem się u Ciebie podobny do bydlęcia<sup>6</sup>”, to znaczy: „Uznano mnie u Ciebie za bydlę” (Ps 73, 22). A jednak cóż to za porównanie, skoro On odkupił ginących, a my zabijamy na ofiarę? On niewolników wezwał do wolności, a my na wolnych nakładamy niewolę? Lecz któż jest podobny do Boga (por. Ps 89, 7)?
+
+14\. Wystąpił jednak człowiek jako ostatni ze wszystkich stworzeń, pełen wdzięku w swojej postaci, wzniosły umysłem, tak że podziwiało go całe stworzenie. Miał w sobie, na podobieństwo wiecznego Boga, niewidzialny umysł<sup>7</sup>, odziany w ludzką postać. Ten umysł to siła duszy: jako władca rości sobie prawo do panowania nad duszą i ciałem. Inne istoty żywe wprawdzie go nie widzą, a jednak się go lękają, tak jak my boimy się Boga, którego nie widzimy, i tym bardziej się lękamy, że nie widzimy.
+
+15\. Ośmielmy się bowiem powiedzieć, że człowiek jest na Jego obraz i podobieństwo, jak napisano (por. Rdz 1, 26). Bóg rozlewa się pełnią swojego majestatu i widzi wszystko: niebo, powietrze, ziemię, morze; ogarnia całość i przenika każdą rzecz z osobna, tak że nic Mu nie umyka i nie ma niczego, co by w Nim nie trwało, od Niego nie zależało i nie było Go pełne, jak sam mówi: „Ja napełniam niebo i ziemię, mówi Pan” (Jr 23, 24). Podobnie umysł człowieka widzi wszystko, a sam nie jest widziany, bo ma niewidzialną istotę. Dzięki naukom, rozwadze i zmysłom pojmuje to, co ukryte, przenika tajniki morza i rozległe zakątki wszystkich ziem. Bada naturę lądu i morza na podobieństwo najwyższego Boga, którego naśladuje i za którym idzie, a którego obraz odbija się w każdym człowieku w drobnej cząstce. Wznosi się też w powietrze, mija jego chmury i kieruje się ku wysokościom nieba, wiedziony pragnieniem poznania i żarem mądrości. Tam na chwilę zastyga w podziwie dla gwiazd niebieskich i zachwyca się blaskiem świateł. Spogląda z góry na sprawy tego świata, przenosi się ku Gwieździe Wieczornej, ku Arkturowi i ku innym owym niebłądzącym gwiazdom błędnym<sup>8</sup>. Widzi, że nic nie zakłóca tego ich błądzenia: zdają się splatać swoje drogi i błąkać po to, by tym lepiej, bez żadnego błędu, obejść wszystko. Wtedy z jeszcze większym pragnieniem wznosi się aż na samo łono Ojca, gdzie jest jednorodzony Syn Boży, który opowiada tajemnice Boga (por. J 1, 18), mające się kiedyś objawić twarzą w twarz (por. 1 Kor 13, 12). Już teraz jednak tym, których uzna za godnych, ukazuje je po części i w zagadce, a zarazem ze swojego Ducha i ze swojego oblicza wylewa jak potok blask światła, tak że oświecony nim człowiek mówi: „I był ogień płonący w moich kościach, i cały osłabłem, i nie mogę tego znieść” (Jr 20, 9). A Dawid mówi: „Niech od Twojego oblicza wyjdzie wyrok o mnie” (Ps 17, 2).
+
+16\. Wracam do tego, od czego odszedłem. Tą siłą umysłu człowiek podbija to, co na zewnątrz niego, widzi to, co oddzielone i odległe, i podporządkowuje sobie zwierzęta silniejsze od siebie. Nią też wzbudził w innych stworzeniach tak wielką cześć dla siebie, że na wyścigi są mu posłuszne jak królowi i słuchają jego głosu. Choć są nierozumne, uznają rozum i przyswajają sobie karność, której natura im nie dała. Dzikie zwierzęta, widząc jego łagodność, łagodnieją na jego rozkaz. Nieraz wstrzymywały kły, gdy odwołał je dźwięk ludzkiego głosu. Widzimy, jak psy chwytają zające zębem, który nie szkodzi i nie rani; jak nawet lwy wypuszczają zdobycz, gdy rozlegnie się głos człowieka; jak okrzyki podniecają i odwołują lamparty i niedźwiedzie; jak konie rżą, gdy ludzie klaszczą, a gdy zapada cisza, zwalniają bieg. Często zresztą konie niebite wyprzedzają te, które się bije: o tyle mocniej pobudza je bicz języka.
+
+17\. A co powiedzieć o darach? Baran hoduje runo, żeby podobać się człowiekowi, i zanurza się w rzece, żeby dodać mu blasku. Owce wybierają lepszą paszę, żeby ich dorodne wymiona nabrzmiały słodszym mlekiem, i znoszą bóle rodzenia, żeby przynieść człowiekowi swoje dary. Woły przez cały dzień jęczą przy pługu wciśniętym w bruzdy<sup>9</sup>. Wielbłądy nie tylko posłusznie dźwigają ciężary, lecz także dają się strzyc jak barany. Tak różne zwierzęta składają człowiekowi jak królowi swoją daninę i płacą coroczny podatek. Koń, chlubiąc się tak znakomitym jeźdźcem, dumnie przebiera nogami, a gdy pan go dosiada, wygina grzbiet i podstawia go pod pańskie siodło. A jeśli kogoś jeszcze niepokoi, że człowiek został stworzony ostatni, niech ten sam koń nas pouczy, że nie należy tego uważać za ujmę, lecz za zaszczyt. Nosi on tego, który powstał później od niego, a nie gardzi nim, lecz się go lęka i własnym trudem obwozi go po różnych stronach. W jednej chwili człowiek dociera do dalekich miejsc i przemierza odległe krainy, czasem na pojedynczym koniu, a czasem w triumfalnej kwadrydze.
+
+18\. A skoro wspomniałem o triumfalnych kwadrygach, muszę dołączyć do nich wóz Eliasza, który uniósł go przez powietrze (por. 2 Krl 2, 11), i wozy zaprzężone w słonie<sup>10</sup>: zwycięzca stoi na nich ostatni, a jednak kieruje tymi, które są przed nim. Tak samo sternik okrętu siedzi na rufie i kieruje całym okrętem. Myślę więc, że nie bez powodu czytamy w Ewangelii, że Pan Jezus spał na rufie, a zbudzony rozkazał wichrowi i morzu i uciszył burzę (por. Mt 8, 24–26; Mk 4, 38–39). Pokazał przez to, że przyszedł ostatni, ponieważ przyszedł jako sternik. Dlatego Apostoł mówi: „Pierwszy człowiek, Adam, stał się duszą żyjącą, ostatni Adam – duchem ożywiającym. Nie to jednak jest pierwsze, co duchowe, ale to, co zmysłowe, a potem to, co duchowe” (1 Kor 15, 45–46). I dodał: „Pierwszy człowiek z ziemi – ziemski, drugi człowiek z nieba – niebieski” (1 Kor 15, 47).
+
+19\. Słusznie więc człowiek jest ostatni: jest jakby zwieńczeniem całego dzieła, jakby przyczyną świata, bo dla niego wszystko powstało. Jest jakby mieszkańcem wszystkich żywiołów: żyje wśród dzikich zwierząt, pływa z rybami, wzlatuje ponad ptaki, obcuje z aniołami. Mieszka na ziemi, a służbę pełni dla nieba; pruje morze, karmi się powietrzem. Uprawia rolę, wędruje po głębinach, łowi ryby w falach i ptaki w powietrzu, w niebie jest dziedzicem, współdziedzicem Chrystusa (por. Rz 8, 17). Tyle o tym, co osiąga własną pilnością.
+
+20\. Posłuchaj też o tym, co przekracza naturę człowieka. Mojżesz przeszedł po dnie morza (por. Wj 14, 29), a apostołowie po jego powierzchni (por. Mt 14, 29). Habakuk latał bez skrzydeł<sup>11</sup> (por. Dn 14, 36). Eliasz zwyciężył na ziemi (por. 1 Krl 18, 20–40), a triumfował w niebie (por. 2 Krl 2, 11). Bądź zdrów, synu, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Heksaemeronu** – dzieło Ambrożego o sześciu dniach stworzenia świata, które powstało z kazań głoszonych w Mediolanie. Tytuł pochodzi z greki i znaczy „sześć dni”.
+
+<sup>2</sup> **namaszcza je oliwą miłosierdzia** – starożytni zapaśnicy przed walką nacierali ciało oliwą i posypywali je pyłem, a ćwiczyli się w palestrze. Ambroży przenosi te zwyczaje na walkę duchową, rozwijając obraz z Pierwszego Listu do Koryntian (1 Kor 9, 24–27).
+
+<sup>3</sup> **firmament** – łacińskie *firmamentum* oznacza zarówno sklepienie nieba, jak i podporę, mocną podstawę. Dlatego Ambroży może nazwać tak również skałę, na której stoi Kościół, i przejść do słów o „mocnej skale” (*firma petra*).
+
+<sup>4</sup> **ktoś mówi** – w mowie na Areopagu święty Paweł przytacza te słowa jako wypowiedź greckich poetów. Pochodzą z poematu Aratosa *Fajnomena* (III wiek przed Chrystusem).
+
+<sup>5</sup> **wieńca męczeństwa** – łacińskie *passio* oznacza i namiętność, i mękę, męczeństwo. Kto nie uległ namiętnościom (*passiones*), jest gotów przyjąć wieniec męczeństwa (*passionis corona*).
+
+<sup>6</sup> **Stałem się u Ciebie podobny do bydlęcia** – Ambroży przytacza ten werset najpierw po grecku (κτηνώδης ἐγενήθην παρὰ σοί, *ktēnōdēs egenēthēn para soi*), a potem sam podaje jego łaciński odpowiednik.
+
+<sup>7</sup> **niewidzialny umysł** – Ambroży używa tu greckiego słowa νοῦς (*nous*), którym filozofowie nazywali najwyższą, poznającą i kierowniczą władzę duszy.
+
+<sup>8</sup> **niebłądzącym gwiazdom błędnym** – grecka gra słów: planety to dosłownie „błąkające się”, a gwiazdy stałe nazywano „niebłądzącymi”. Ambroży łączy oba określenia, bo wędrówka planet tylko z pozoru jest błądzeniem.
+
+<sup>9</sup> **jęczą przy pługu wciśniętym w bruzdy** – to zdanie, podobnie jak dalszy obraz konia dumnie przebierającego nogami, nawiązuje do *Georgik* Wergiliusza, poematu o pracy na roli.
+
+<sup>10</sup> **wozy zaprzężone w słonie** – takie zaprzęgi znano w Rzymie z uroczystych pochodów i z wizerunków cesarzy na monetach.
+
+<sup>11</sup> **Habakuk latał bez skrzydeł** – według Księgi Daniela anioł uniósł proroka Habakuka za włosy i przeniósł go z Judei do Babilonu, żeby zaniósł posiłek Danielowi w lwiej jamie.
+
+## List 44
+
+*Mojżesz trafnie wskazał różnicę między Bogiem a światem, gdy przedstawił Boga jako niepodlegającego doznaniom i niewidzialnego, świat zaś jako zniszczalny i cielesny. Sześć dni przypisano stworzeniu świata nie dlatego, że Bóg potrzebuje czasu, lecz by ukazać porządek dzieła. Autor wykłada godność siódemki, nad którą jednak stawia ósemkę, bo jest ona liczbą Nowego Testamentu, tak jak tamta Starego. Objaśnia w związku z tym miejsce z Ozeasza, dalej zaleca ósemkę i kończy list pochwałą Nowego Przymierza.*
+
+*Ambroży Horoncjanowi*
+
+1\. Znakomicie dostrzegłeś podział dokonany przez proroka, a raczej przez Boga. Mojżesz nie pisał przecież od siebie, lecz to, co zostało mu wlane i objawione, zwłaszcza o stworzeniu świata. Podział ten oddzielił Twórcę od dzieł (por. Rdz 1, 1 nn.). Jedno bowiem nie podlega doznaniom, drugie może ich doznawać. To, co im nie podlega, Mojżesz odniósł do Boga Twórcy. To zaś, co im podlega, co samo nie ma duszy ani własnego ruchu, a ruch, duszę i kształt otrzymuje od swego Stwórcy, przypisał temu światu. Świata zaś, skoro powstał, nie należało zostawić bez rządcy, bez obrony kogoś, kto byłby mu jakby ojcem. Dlatego Mojżesz zupełnie jasno przedstawia niewidzialnego Boga jako władcę i jakby opiekuna tego widzialnego świata. Co więc niewidzialne, jest wieczne, a co widzialne, jest doczesne (por. 2 Kor 4, 18).
+
+2\. Mówi zatem, że świat powstał w sześć dni. Nie znaczy to, że Bóg potrzebował czasu, aby go stworzyć: On w jednej chwili może uczynić, co zechce, bo „powiedział i stało się” (por. Ps 148, 5). Lecz to, co powstaje, domaga się porządku, a porządek wymaga zwykle i czasu, i liczby. Przede wszystkim jednak Bóg zachował liczbę dni i pory dlatego, że chciał dać nam wzór działania. To my bowiem potrzebujemy czasu, aby działać rozważniej, nie podejmować pochopnie zamiarów i czynów i nie zaniedbać porządku. Skoro czytamy, że Bóg, jak ukazuje Pismo, uczynił wszystko z mądrością, z pewnym zamysłem, planem i porządkiem (por. Ps 104, 24), to zgodne jest z rozumem, że najpierw uczynił niebo, które jest najpiękniejsze. Trzeba bowiem, abyśmy ku niemu najpierw podnosili oczy, uznali, że tam mamy zdążać, i tę siedzibę cenili wyżej niż wszystko, co ziemskie.
+
+3\. W sześć więc dni stworzył świat, a siódmego dnia odpoczął po swoich dziełach (por. Rdz 2, 2). Dobra jest liczba siedem. Nie mówimy o niej na sposób Pitagorasa i innych filozofów, lecz zgodnie z naturą i podziałami łaski duchowej, prorok Izajasz objął bowiem słowem siedem głównych mocy Ducha Świętego (por. Iz 11, 2–3). Ta siódemka, podobnie jak sama czcigodna Trójca Ojca i Syna, i Ducha Świętego, jest poza czasem i poza kolejnością; daje początek liczbie, a prawu liczby nie podlega. Jak więc dla łaski wiecznej Trójcy zostały ukształtowane niebo, ziemia i morza, jak słońce, księżyc i gwiazdy, tak też na wzór owego siedmiorakiego obiegu duchowych mocy, kręgu wyróżniającego się siłą Bożego działania, została stworzona, jak widzimy, siedmioraka służba planet, które oświetlają ten świat. Mówią, że ich wojsko współdziała z zastępem gwiazd, które nazywają – jak to mówią Grecy – niebłądzącymi<sup>1</sup>. Także Wielki Wóz<sup>2</sup> wziął swoją łacińską nazwę stąd, że jaśnieje w nim blask siedmiu gwiazd. W niego to, jak mówią, najbardziej wpatrują się sternicy jak w przewodnika.
+
+4\. Ten przywilej zstąpił z nieba na ziemię. Pominę już siedmioraki wdzięk naszej głowy: dwoje oczu, dwoje uszu, dwa nozdrza i usta, przez które doznajemy wielkiej słodyczy. Lecz jakim cudem jest to, że u wielu już w siódmym miesiącu dopełnia się prawidłowe kształtowanie nowego życia, a kto się wtedy urodzi, otrzymuje w udziale bieg żywota! W ósmym natomiast miesiącu prawo natury, jak widzimy, nie pozwala rodzić, a jeśli zgubna konieczność otworzy zamknięte łono, niebezpieczeństwo zagraża zarówno matce, jak i dziecku.
+
+5\. A jednak ów urodzony w siódmym miesiącu, choćby urodził się szczęśliwie, rodzi się do trudów. Kto zaś ósmego dnia<sup>3</sup> dostępuje tajemnic odrodzenia, zostaje uświęcony przez łaskę i powołany do dziedzictwa królestwa niebieskiego. Wielka jest w mocach Ducha Świętego łaska siódemki, lecz ta sama łaska siódemkę ogłasza, a ósemkę uświęca. W tamtej jest dźwięk, w tej owoc. Dlatego ósmego dnia łaska Ducha uwolniła i przywróciła rajowi tych, których własna wina uczyniła wygnańcami.
+
+4\. Tę ogdoadę, którą po łacinie nazywamy ósemką, zna Stary Testament. Mówi przecież Eklezjastes: „Daj część tym siedmiu i tamtym ośmiu” (Koh 11, 2). Siódemka należy do Starego Testamentu, ósemka do Nowego, odkąd Chrystus zmartwychwstał i dla wszystkich zajaśniał dzień nowego zbawienia. To dzień, o którym mówi prorok: „Oto dzień, który uczynił Pan: weselmy się w nim i radujmy” (Ps 118, 24). W tym dniu blask pełnego i doskonałego obrzezania wlał się w ludzkie serca. Dlatego i Stary Testament dał część ósemce: w uroczystości obrzezania. Lecz ona była jeszcze ukryta w cieniu. Przyszło Słońce sprawiedliwości (por. Ml 3, 20) i dopełniając swojej męki, objawiło promienie swego światła. Odsłoniło je wszystkim i ukazało jasność życia wiecznego.
+
+5\. To są więc siódemka i ósemka, o których mówi również Ozeasz, że za tę liczbę najął sobie i nabył pełnię wiary. Czytasz bowiem: „I poszedłem, i nająłem ją sobie za piętnaście srebrników, za kor jęczmienia i pół kora jęczmienia, i za bukłak wina” (Oz 3, 2). Wcześniej Pan nakazał mu nająć nierządnicę; jest więc jasne, że ją najął, skoro podał nawet wysokość zapłaty. Piętnaście srebrników zaś to siedem i osiem, oznaczają zatem siódemkę i ósemkę. Za cenę więc obu Testamentów, to znaczy za cenę pełnej wiary, proroctwo otrzymało dopełnienie wiary, a Kościół jej pełnię. Pierwszym bowiem Testamentem nabyty został lud Izraela, drugim lud z narodów i pogan. Za pełną wiarę najmuje się więc nierządnicę: czy to z pogan, szukającą dla siebie związku, czy to z cudzołożnego ludu Żydów, który opuścił swego Pana i Sprawcę dziewiczej wiary, a swoje zgromadzenia rozproszył po całym świecie.
+
+6\. Powiedział zaś: „za kor i pół kora jęczmienia”. W korze jest pełna miara, w połowie kora – miara na wpół pełna. Pełnia jest w Ewangelii, połowiczna doskonałość w Prawie, jak czytamy w słowach Pana: „Nie przyszedłem Prawa znieść, ale wypełnić” (Mt 5, 17). Także gdzie indziej Pan mówi przez proroka Micheasza, że wtedy nastanie pokój w ziemi Izraela, gdy Asyryjczyk wejdzie do jego ziemi i powstanie przeciw niemu siedmiu pasterzy i osiem ukąszeń ludzkich<sup>4</sup> (por. Mi 5, 4). Wtedy bowiem lud wierny, uwolniony od wszystkich pokus i marności, ma pełny pokój, gdy marność tego świata wyrzucą z naszych serc pokój i łaska: pokój Starego Testamentu, łaska Nowego.
+
+7\. Siedmiu pasterzy to przykazania Prawa: nimi, pod laską Mojżesza, prowadzona była przez pustynię i kierowana trzoda jeszcze jakby nierozumna (por. Wj 4, 20). Osiem ukąszeń ludzkich to nakazy Ewangelii i słowa z ust Pana, bo „sercem wierzy się ku sprawiedliwości, a ustami składa się wyznanie ku zbawieniu” (Rz 10, 10). Dobre to ukąszenia, przez które skosztowaliśmy daru życia wiecznego, spożywając w ciele Chrystusa odpuszczenie grzechów. W Starym Testamencie gorzkie jest ukąszenie śmierci, dlatego powiedziano: „Pożarła śmierć w swej przemocy” (Iz 25, 8). W Nowym Testamencie słodkie jest ukąszenie życia, które pochłonęło śmierć, dlatego Apostoł mówi: „Pochłonięta została śmierć w swoim zwycięstwie. Gdzie jest, śmierci, twoje zwycięstwo? Gdzie jest, śmierci, twój oścień?” (1 Kor 15, 54–55).
+
+8\. Posłużmy się też świadectwami apostolskimi. Gdy Bóg uczynił człowieka, siódmego dnia odpoczął po wszystkich swoich dziełach (por. Rdz 2, 2; Hbr 4, 4). Ponieważ jednak lud żydowski w swym uporze wzgardził przykazaniami swego Boga, Pan mówi: „Nie wejdą do mojego odpoczynku” (Hbr 4, 3; por. Ps 95, 11). Dlatego Bóg wyznaczył inny dzień, o którym mówi: „Dziś, jeśli usłyszycie głos mój” (por. Ps 95, 7; Hbr 4, 7). Pismo zna bowiem dwa dni, które obejmują wszystko: wczoraj i dziś. Mówi o nich: „Naśladujcie wiarę Jezusa Chrystusa. On jest wczoraj i dziś, i na wieki” (por. Hbr 13, 7–8). W pierwszym dniu jest obietnica, w następnym jej spełnienie. Skoro zaś dnia wczorajszego ani Mojżesz, ani Jozue, syn Nuna<sup>5</sup>, nie wprowadził ludu do odpoczynku, wprowadził go dnia dzisiejszego Chrystus, do którego Ojciec powiedział: „Ja dziś Ciebie zrodziłem” (Ps 2, 7). Przez swoje bowiem zmartwychwstanie Jezus zdobył dla ludu odpoczynek. Naszym odpoczynkiem jest Pan Jezus, który mówi: „Dziś ze Mną będziesz w raju” (Łk 23, 43). Odpoczynek bowiem jest w niebie, nie na ziemi.
+
+9\. Po cóż więc mam badać wschody i zachody gwiazdozbiorów: przy których wschodzie twarde lemiesze mają pruć nieorane ugory, a przy których zachodzie ma się kłaść bujne żniwo? Jedna gwiazda wystarcza mi za wszystkie: „Gwiazda świetlista i poranna” (por. Ap 22, 16). Gdy wschodziła, zasiano łan nie zbóż, lecz męczenników. Wtedy to Rachel opłakiwała swoje dzieci (por. Jr 31, 15; Mt 2, 18), by obmyte jej łzami niemowlęta złożyć w ofierze za Chrystusa. A zachód tej gwiazdy wzbudził z grobów nie wiązki nieczułego chrustu, lecz triumfalne snopy zmarłych, którzy odzyskali oddech.
+
+10\. Niech więc siódemka odbiera pochwały za to, że życie ludzkie aż do starości przebiega przez siedem kolejnych okresów, jak wyłożył w swoich pismach Hipokrates, mistrz sztuki lekarskiej. Pierwszy okres to wczesne dzieciństwo, drugi – wiek chłopięcy, trzeci – dorastanie, czwarty – młodość, piąty – wiek męski, szósty – dojrzałość, siódmy – starość. Jest więc małe dziecko, chłopiec, dorastający, młodzieniec, mężczyzna, człowiek w latach i starzec.
+
+11\. Solon<sup>6</sup> natomiast ustalił kolejność dziesięciu okresów, po siedem lat każdy. Pierwszy, wczesne dzieciństwo, trwa do wyrośnięcia zębów, którymi dziecko rozdrabnia pokarm i dzięki którym wyraźnie wymawia słowa, tak że można z nim rozmawiać. Wiek chłopięcy sięga lat pokwitania i pierwszych oznak płodności, dorastanie – pierwszego zarostu, młodość – osiągnięcia pełni sił. Piąty okres to wiek męski, przez całe siedem lat odpowiedni do zawarcia małżeństwa. Również szóste siedmiolecie przypisuje się wiekowi męskiemu, zdolnemu do postępu w roztropności i dzielnemu w działaniu. Siódme i ósme ukazują człowieka dojrzałego wiekiem, o żywym umyśle, obdarzonego też wdziękiem miłej wymowy. Dziewiąte siedmiolecie zachowuje jeszcze jakąś resztę sił, lecz mowa i mądrość są już słabsze. Dziesiąte wreszcie dopełnia miary: kto zdoła do niego dojść, ten nie przedwcześnie, lecz po pełnym biegu lat zapuka do późnych bram śmierci.
+
+12\. Hipokrates i Solon znają więc albo siedem okresów życia, albo okresy siedmioletnie. Niech w nich siódemka ma pierwszeństwo. Ósemka jednak wprowadza jeden wiek, i to wieczny, w którym wzrastamy ku człowiekowi doskonałemu, w poznaniu Boga i w pełni wiary, gdzie dopełnia się miara prawdziwej dojrzałości (por. Ef 4, 13).
+
+13\. Także w naszych wnętrznościach odkryto przywilej siódemki. Mówią bowiem, że mamy siedem narządów wewnętrznych: żołądek, serce, płuca, śledzionę, wątrobę i dwie nerki. Siedem jest też części zewnętrznych: głowa, plecy, brzuch, dwie ręce i dwie nogi.
+
+14\. Wszystko to jest wspaniałe, ale podległe bólowi. Któż natomiast mógłby wątpić, że większy jest dar ósemki, która odnowiła całego człowieka, tak że już nic nie może go boleć? Zamknął się więc siódmy wiek świata, zajaśniała łaska ósemki, która sprawiła, że człowiek nie jest już z tego świata, lecz ponad światem. Żyjemy już bowiem nie własnym życiem, lecz Chrystusem. „Dla nas bowiem żyć – to Chrystus, a umrzeć – to zysk” (por. Flp 1, 21), mówi Apostoł. Żyjemy więc już nie w ciele, lecz w wierze Chrystusa (por. Ga 2, 20). Wnosimy stąd, że zamknął się dzień świata. W ostatniej przecież godzinie przyszedł Pan Jezus (por. 1 J 2, 18) i umarł za nas, i wszyscy w Nim umarliśmy, abyśmy żyli dla Boga (por. 2 Kor 5, 14–15). Nie żyjemy więc już my, ci, którymi byliśmy, lecz żyje w nas Chrystus (por. Ga 2, 20).
+
+15\. Odeszła więc siódemka, nadeszła ósemka. Odeszło „wczoraj”, nadeszło „dziś”: to „dziś”, które zostało obiecane i w którym wezwano nas, byśmy słuchali głosu Boga i szli za nim. Odszedł więc tamten dzień Starego Przymierza, nadszedł dzień nowy, w którym dopełniło się Nowe Przymierze. O nim powiedziano: „Oto nadchodzą dni, mówi Pan, i utwierdzę z domem Izraela i z domem Judy nowe przymierze, nie takie jak przymierze, które zawarłem z ich ojcami w dniu, gdy ująłem ich za rękę, by ich wyprowadzić z ziemi egipskiej” (Hbr 8, 8–9). Dodaje też, dlaczego przymierze zostało zmienione: „Ponieważ oni – mówi – nie wytrwali w moim przymierzu, i Ja o nich nie dbałem, mówi Pan” (Hbr 8, 9).
+
+16\. Odeszli kapłani Prawa, odeszły trybunały Prawa. Przystąpmy do nowego Kapłana, do tronu łaski (por. Hbr 4, 14. 16), do Tego, który nawiedza nasze dusze (por. 1 P 2, 25), do Kapłana ustanowionego nie według prawa cielesnego przykazania, lecz wybranego według mocy niestrudzonego życia (por. Hbr 7, 16). Nie przywłaszczył On sobie bowiem tej godności, lecz został wybrany przez Ojca (por. Hbr 5, 4–5), jak sam Ojciec mówi: „Ty jesteś kapłanem na wieki na wzór Melchizedeka” (Ps 110, 4). Widzimy, co złożył w ofierze ten nowy Kapłan. Inni kapłani składali ofiary za siebie i za swój lud. On nie miał grzechu, za który musiałby składać ofiarę, złożył więc siebie samego za cały świat i przez swoją krew wszedł do Miejsca Świętego (por. Hbr 7, 27; 9, 12).
+
+17\. On więc jest nowym Kapłanem i nową ofiarą, nie z Prawa, lecz ponad Prawem. On jest obrońcą świata (por. 1 J 2, 1–2), światłością świata (por. J 8, 12), Tym, który powiedział: „Oto przychodzę” (Hbr 10, 7; por. Ps 40, 8), i przyszedł. Przystąpmy do Niego w pełni wiary (por. Hbr 10, 22), oddając Mu cześć, błagając Go i pokładając nadzieję w Tym, którego nie widzimy oczami, lecz ogarniamy miłością (por. 1 P 1, 8). Jemu zawsze wszelka cześć i chwała. Bądź zdrów, synu, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **niebłądzącymi** – po grecku ἀπλανεῖς (*aplaneis*), czyli gwiazdy stałe; zob. wyżej, przypis do listu 43 o gwiazdach błędnych. Do planet starożytni zaliczali siedem ciał niebieskich, w tym Słońce i Księżyc.
+
+<sup>2</sup> **Wielki Wóz** – łacińska nazwa tego gwiazdozbioru i zarazem północy, *Septentrio*, zawiera słowo „siedem” (*septem*).
+
+<sup>3</sup> **ósmego dnia** – chodzi o niedzielę, dzień zmartwychwstania Chrystusa, następujący po siódmym dniu, szabacie. Ósmego dnia po narodzeniu obrzezywano też chłopców w Izraelu (Rdz 17, 12).
+
+<sup>4</sup> **osiem ukąszeń ludzkich** – tak brzmi to miejsce w greckim przekładzie Septuaginty, za którym szła łacińska Biblia Ambrożego; tekst hebrajski mówi o ośmiu książętach.
+
+<sup>5</sup> **Jozue, syn Nuna** – w greckiej i dawnej łacińskiej Biblii Jozue nosi to samo imię co Jezus. Stąd wyrazistsze niż po polsku przeciwstawienie: tamten Jezus nie wprowadził ludu do odpoczynku, wprowadził go Jezus Chrystus.
+
+<sup>6</sup> **Solon** – ateński prawodawca i poeta z przełomu VII i VI wieku przed Chrystusem. Zachowała się jego elegia o dziesięciu siedmioletnich okresach ludzkiego życia.
+
+## List 45
+
+*Odpowiada Sabinowi*<sup>1</sup> *na pytanie, czy pisał o raju i co o nim sądzi. Krótko opisuje to miejsce w sensie historycznym i przechodzi do wykładu mistycznego: uczy, że raj jest w przewodniej części duszy, wyjaśnia, co oznaczają rzeczy, które się w nim znajdowały, i w czym ludzie mają naśladować węża. Ukazuje, jak wielka jest ludzka słabość i jak wielka była zawsze miłość Boga do człowieka, po czym zachęca do ucieczki przed rozkoszą zmysłów.*
+
+*Ambroży Sabinowi*
+
+1\. Po przeczytaniu *Heksaemeronu*<sup>2</sup> uznałeś, że trzeba zapytać, czy dołączyłem do niego coś o raju, i poprosić, abym ci wyjawił, co o nim sądzę; piszesz, że bardzo pragniesz to wiedzieć. Otóż pisałem o nim już dawno, kiedy nie byłem jeszcze biskupem z długą służbą za sobą.
+
+2\. Przekonałem się, że zdania bardzo wielu autorów na ten temat są różne. Józef, jako historyk<sup>3</sup>, mówi, że jest to miejsce pełne drzew i wszelkich krzewów, nawadniane przez rzekę, która dzieli się na cztery strumienie (por. Rdz 2, 8–10). Kiedy bowiem wody zebrały się w jedno miejsce, ziemia nie wyzbyła się ich całkowicie i nie pozbawiła się wilgoci. Do dziś wytryska źródłami i prowadzi koryta rzek, którymi jak czuła matka karmi swoje dzieci z pełnych piersi.
+
+3\. Inni mówią co innego, wszyscy jednak zgadzają się, że w raju zakorzenione jest i drzewo życia, i drzewo poznania, które odróżnia dobro od zła (por. Rdz 2, 9), a także inne drzewa, pełne siły, pełne ożywczej mocy, obdarzone tchnieniem i rozumem. Wynika z tego, że sam raj można pojmować nie jako ziemski i leżący na jakimś gruncie, lecz jako istniejący w przewodniej części naszej duszy<sup>4</sup>, którą ożywiają i napełniają życiem jej cnoty oraz wlanie Ducha Bożego.
+
+4\. Także Salomon w duchu jasno ukazał, że raj jest w człowieku. A ponieważ wypowiada tajemnice duszy i Słowa albo Chrystusa i Kościoła, mówi o duszy dziewiczej albo o Kościele, który chciał oddać Chrystusowi jako czystą dziewicę (por. 2 Kor 11, 2): „Raj zamknięty, siostro moja, oblubienico, raj zamknięty, źródło opieczętowane” (Pnp 4, 12).
+
+5\. Grecki wyraz „raj” znaczy po łacinie „ogród”<sup>5</sup>. Przecież i Zuzanna była w „raju”, i tak czyta się po łacinie (por. Dn 13, 7). Także Adam był w „raju”, i tak czytamy (por. Rdz 2, 8). Niech cię więc nie dziwi, że jedne łacińskie rękopisy mają „ogród”, a inne „raj”.
+
+6\. Czysta żona jest zatem tam, gdzie dziewica. Dziewica ma wprawdzie osobne, sobie właściwe zamknięcia i pieczęcie, obie jednak są w raju, aby w cieniu cnót znaleźć ochłodę od żaru ciała i płomieni zmysłów.
+
+7\. Raj jest więc w przewodniej części naszej duszy i gęsto w nim od sadzonek najróżniejszych myśli. Na pierwszym miejscu Bóg umieścił w nim drzewo życia, to znaczy korzeń pobożności, bo istotą naszego życia jest to, byśmy Panu i Bogu naszemu oddawali należną cześć.
+
+8\. Założył tam też szkółkę poznania dobra i zła, bo spośród wszystkich istot żyjących na ziemi tylko człowiek ma poznanie dobra i zła. Są tam również inne, rozmaite sadzonki, a ich owocami są cnoty.
+
+9\. Bóg wiedział jednak, że uczucia człowieka, zdolnego do poznania, prędzej skłonią się ku przebiegłości niż ku szczytom roztropności. Właściwości własnego dzieła nie mogły bowiem ujść uwagi Sędziego, który wytyczył w naszej duszy pewne granice. Dlatego jako przewidujący sprawca naszego zbawienia chciał usunąć z raju przebiegłość, a wlać w nas umiłowanie życia i karność pobożności. Nakazał więc człowiekowi jeść z każdego drzewa, które jest w raju, z drzewa zaś poznania dobra i zła nie jeść (por. Rdz 2, 16–17; 3, 2–3).
+
+10\. Ponieważ jednak każde stworzenie podlega namiętności, rozkosz wpełzła w ludzkie uczucia jak wąż. Nie bez racji zatem święty Mojżesz przedstawił rozkosz pod obrazem węża (por. Rdz 3, 1). Jak wąż leży ona na brzuchu, nie kroczy na stopach ani nie wznosi się na nogach, lecz prześlizguje się, wijąc się jakby całym swoim ciałem. Jak dla węża, tak i dla niej pokarmem jest ziemia (por. Rdz 3, 14), bo nie zna pokarmu niebieskiego. Karmi się tym, co cielesne, przybiera różne postacie żądz i wije się w krętych splotach. Ma w zębach jad: to nimi każdy rozpustnik rozrywa sobie wnętrzności, żarłok się zabija, a smakosz trwoniący majątek przywodzi się do zguby. Iluż ludzi rozsadziło wino, zniszczyło pijaństwo, rozdęło przejedzenie!
+
+11\. Teraz rozumiem, dlaczego Pan Bóg tchnął w twarz człowieka (por. Rdz 2, 7). Tam bowiem są wszystkie zmysły, tam siedziba i powab rozkoszy: w oczach, uszach, nozdrzach i ustach. Uczynił to, aby umocnić nasze zmysły przeciw rozkoszy. To ona zatem, jak wąż, wlała w nas przebiegłość; doskonałą roztropność daje bowiem nie rozkosz, lecz trud i długie rozmyślanie wraz z łaską Bożą.
+
+12\. Skoro jednak dziedzictwo rodzaju ludzkiego zostało oplątane podstępami węża, naśladujmy przebiegłość węża w tym (por. Mt 10, 16), by nie wystawiać swojej głowy na niebezpieczeństwo, lecz strzec jej całości przed wszystkim innym. A „głową naszą jest Chrystus” (por. 1 Kor 11, 3). Niech ona pozostanie nietknięta, aby jad węża nie mógł nam zaszkodzić. „Dobra jest bowiem mądrość z dziedzictwem” (Koh 7, 11), to znaczy z wiarą, bo wierzący mają dziedzictwo w Panu.
+
+13\. Ów pierwszy człowiek, umieszczony w raju, rozmawiał z Bogiem (por. Rdz 2, 15–17). Został stworzony z dziewiczej ziemi, którą niedawno ukształtowało i powołało do istnienia słowo Boże; nie była jeszcze zlepiona krwią bratobójczych mordów (por. Rdz 4, 10–11) ani splamiona występkiem i hańbą, nie została jeszcze w naszym ciele skazana na przekleństwo obciążonego winą dziedzictwa. Jeśli nawet on mógł tak łatwo upaść, o ileż łatwiej śliska droga do grzechu przywiodła potem rodzaj ludzki do większej przepaści, gdy z biegiem pokoleń po znośniejszych następowali gorsi!
+
+14\. Magnes ma z natury tak wielką moc, że przyciąga do siebie żelazo i przelewa się w jego postać. Wielu robiło taką próbę: kiedy do tego kamienia zbliżyli kilka żelaznych pierścieni, trzymał wszystkie jednakowo. Jeśli jednak do pierścienia, który przylgnął do kamienia, zbliżysz drugi, a potem po kolei dołączysz następne, to choć naturalna moc kamienia przenika kolejno je wszystkie, pierwsze wiąże mocniej, a dalsze słabiej. O ileż bardziej stan i natura rodzaju ludzkiego musiały stoczyć się z czystszego położenia w gorsze, skoro przechodziły na coraz niegodziwszych!
+
+15\. Jeśli bowiem natura słabnie w takich rzeczach, które nie są zdolne do winy, o ileż bardziej jej moc tępieje w duszach i ciałach skażonych brudem zbrodni! Rozrosła się więc złość, zniknęła niewinność i nie było, kto by czynił dobro, „nie było ani jednego” (por. Ps 14, 3). Dlatego przyszedł Pan, aby odnowić łaskę natury, a nawet ją pomnożyć, by tam, gdzie obfitował grzech, jeszcze obficiej rozlała się łaska (por. Rz 5, 20). Jest zatem jasne, że stwórcą człowieka jest Bóg i że Bóg jest jeden, a nie wielu bogów; że jeden jest Ten, który uczynił świat, i że jeden jest świat, a nie wiele światów, jak mówią filozofowie.
+
+16\. Najpierw więc stworzył świat, a potem mieszkańca świata, dla którego cały świat miał być ojczyzną. Przecież i dziś mędrzec, dokądkolwiek przybędzie, wszędzie jest obywatelem, wszędzie czuje się u siebie, nigdzie nie uważa się za obcego ani za gościa. O ileż bardziej ów pierwszy człowiek był mieszkańcem całego świata i, jak mówią Grecy, obywatelem świata<sup>6</sup>! Świeże dzieło Boga, stały Jego rozmówca, współobywatel świętych (por. Ef 2, 19), zasadzony razem z cnotami, postawiony nad wszystkimi istotami żyjącymi na ziemi, w morzu i w powietrzu (por. Rdz 1, 28), cały świat uważał za swoją posiadłość. Pan strzegł go jako swego dzieła i jako dobry Ojciec i Stwórca go nie opuszczał. Tak bardzo zatroszczył się o swoje stworzenie, że wydziedziczonego odkupił, wygnanego przyjął z powrotem, a umarłego wskrzesił przez mękę swojego jednorodzonego Syna. Bóg jest więc stwórcą człowieka: jako dobry Twórca kocha swoje dzieło i jako dobry Ojciec nie porzuca tego, którego też, niczym bogaty gospodarz, wykupił majątkiem własnego dziedzictwa.
+
+17\. Strzeżmy się więc, aby owa kobieta, to znaczy namiętność naszych zmysłów, sama też zwiedziona i oszukana przez rozkosz, nie odebrała męstwa temu mężczyźnie, to znaczy umysłowi, i podstępem nie poddała go swoim prawom i swojej woli. Uciekajmy przed rozkoszą jak przed wężem (por. Syr 21, 2). Zna ona wiele sztuczek, zwłaszcza wobec człowieka. Inne istoty żyjące chwytają się na łakomstwo; człowiekowi zaś grożą niebezpieczeństwa tym większe, im więcej ma doznań wzroku i słuchu. Bądź zdrów i kochaj nas, tak jak to czynisz, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Sabinowi** – Sabin był biskupem Piacenzy i brał udział w synodzie w Akwilei w 381 roku. Ambroży napisał do niego kilka listów zachowanych w tym zbiorze.
+
+<sup>2</sup> **Heksaemeronu** – zob. wyżej, pierwszy przypis do listu 43. Rajowi Ambroży poświęcił osobną, wcześniejszą księgę *O raju*.
+
+<sup>3</sup> **Józef, jako historyk** – Józef Flawiusz, żydowski historyk z I wieku, opisuje raj na początku *Dawnych dziejów Izraela*.
+
+<sup>4</sup> **w przewodniej części naszej duszy** – łacińskie *principale* odpowiada pojęciu filozofii greckiej, zwłaszcza stoickiej: jest to ta część duszy, która myśli i kieruje pozostałymi.
+
+<sup>5</sup> **Grecki wyraz „raj” znaczy po łacinie „ogród”** – łacińskie *paradisus* przejęto z greki, gdzie oznacza ogród lub park. Dlatego to samo słowo może nazywać ogród Adama, ogród Zuzanny i zamknięty ogród z Pieśni nad Pieśniami.
+
+<sup>6</sup> **obywatelem świata** – Ambroży podaje tu greckie słowo κοσμοπολίτης (*kosmopolitēs*). Myśl, że ojczyzną mędrca jest cały świat, głosili zwłaszcza stoicy.
+
+## List 46
+
+*Pisze Sabinowi, że oszczerczy apolinarysta został publicznie pokonany w sporze. On sam obszedł się z nim łagodnie, choć tamten nie uznawał w Chrystusie postaci sługi; słowa zaś, które najbardziej mu się nie podobały, że Bóg jest Ojcem Syna i Panem stworzenia, zgadzają się ze słowami Dawida. Następnie licznymi świadectwami Pisma dowodzi, że Syn bez ujmy dla bóstwa stał się nie tylko sługą, lecz także przekleństwem, zniewagą i grzechem.*
+
+*Ambroży Sabinowi*
+
+1\. Siewca oszczerczej mowy, o którym mi napisałeś, to człowiek zupełnie niepoważny i odebrał już zapłatę za swój jad. Odpowiedziano mu bowiem publicznie: co posiał w ukryciu, zebrał na oczach wszystkich. Ja przedtem miałem go tylko za człowieka próżnego i zawistnego. Gdy jednak ta mowa doszła do moich uszu, od razu odpowiedziałem, że zatruł go jad Apolinarego<sup>1</sup>. Nie może on słuchać o tym, że nasz Pan Jezus, przyjmując to ciało, przyjął dla nas stan sługi, choć Apostoł woła, że przyjął On postać sługi (por. Flp 2, 7). To jest obwarowanie, to jest ogrodzenie naszej wiary. Kto je burzy, sam zostanie zburzony, jak jest napisane: „Kto burzy ogrodzenie, tego ukąsi wąż” (Koh 10, 8).
+
+2\. Z początku zwróciłem się do niego łagodnie: „Dlaczego dobrą rzecz robisz w złym duchu?” Uważam to bowiem za przysługę, jeśli ktoś, czytając moje pisma, mówi mi, co budzi jego wątpliwości. Po pierwsze dlatego, że mogę się mylić nawet w tym, co wiem. Wiele rzeczy uchodzi uwagi słuchającego, wiele dla niektórych brzmi inaczej, a dobrze jest, jeśli to możliwe, ustrzec się wszystkiego. Po drugie, skoro tak wielu stawia liczne pytania o słowa Apostołów, a nawet o słowa Ewangelii i samego Pana, nie powinienem się obrażać, jeśli i w moich pismach znajdą coś, o czym ich zdaniem trzeba dyskutować. Wielu bowiem folguje swoim upodobaniom, jak ten człowiek, który po to obszedł świat, by szukać kogoś, kogo mógłby zganić, a nie kogoś, kogo uznałby za godnego naśladowania.
+
+3\. Chcąc więc uszczknąć coś z moich pism, otworzył sobie do tego szeroką drogę tam, gdzie Pan Jezus powiedział: „Wysławiam Cię, Ojcze, Panie nieba i ziemi” (Mt 11, 25). Powiedzieliśmy, że słowa te padły po to, byśmy zrozumieli, że Bóg jest Ojcem Syna, a Panem stworzenia. Zresztą w psalmie Syn wyraźnie nazwał Ojca Panem: „Widzieli Mnie i potrząsali głowami; wspomóż Mnie, Panie, Boże mój” (Ps 109, 25–26). Mówiąc bowiem według postaci sługi, nazwał Panem Tego, którego znał jako Ojca. W postaci Bożej jest Mu równy, a według natury ciała głosi, że jest sługą; służenie bowiem należy do ciała, panowanie zaś do bóstwa.
+
+4\. Dzięki swojej godnej podziwu roztropności dostrzegasz więc przede wszystkim, że to, co powiedziano w Ewangelii, odnosi się do czasu Ewangelii, kiedy Pan Jezus przebywał wśród ludzi w ludzkiej postaci. Teraz bowiem nie znamy już Chrystusa po ludzku (por. 2 Kor 5, 16). Choćby takim Go widzieli i znali dawni ludzie, „dawne już minęło i wszystko stało się nowe” (por. 2 Kor 5, 17). Wszystko jednak pochodzi od Boga, który pojednał nas ze sobą przez Chrystusa (por. 2 Kor 5, 18). Byliśmy bowiem umarli i dlatego Jeden za wszystkich stał się sługą (por. 2 Kor 5, 14; Flp 2, 7). Cóż mówię: sługą? Stał się grzechem, zniewagą, przekleństwem. Apostoł powiedział przecież, że Pan Jezus „dla nas stał się grzechem” (por. 2 Kor 5, 21), że „stał się przekleństwem” (Ga 3, 13). Powiedział, że gdy podda sobie wszystko, wtedy i On sam będzie poddany (por. 1 Kor 15, 28). Także Piotr powiedział w Dziejach Apostolskich: „W imię Jezusa Nazarejczyka wstań i chodź” (Dz 3, 6). Powiedział tam też, że Bóg „otoczył chwałą swojego Sługę, Jezusa” (Dz 3, 13), i nikt nie czepia się tego, o jakim czasie mowa. W Apokalipsie zaś Jan nazwał Go Barankiem (por. Ap 5, 12), a w psalmie został nazwany robakiem, nie człowiekiem (por. Ps 22, 7). Wszystkim tym się stał, aby stępić oścień naszej śmierci (por. 1 Kor 15, 55), znieść naszą niewolę<sup>2</sup>, zgładzić przekleństwa, grzechy i zniewagi.
+
+5\. Wszystko to zawiera Pismo Boże, a także wiele innych rzeczy, które, jak piszesz, przytoczyłeś komuś, kto prosił cię o radę. Jak więc ktokolwiek może się wahać, czy mówić to, co zostało pobożnie napisane, skoro służy to chwale Chrystusa, a nie Jego umniejszeniu? O Jego darze, to jest o mannie, powiedziano przecież, że „kto zebrał mniej, nie doznał umniejszenia, a kto zebrał najwięcej, nie doznał pomnożenia” (por. Wj 16, 18). Czyż więc On sam mógł doznać umniejszenia albo pomnożenia? Co w Nim się umniejszyło przez to, że przyjął naszą niewolę i nasze słabości? Był uniżony, był w postaci sługi, a zarazem był w chwale Boga Ojca (por. Flp 2, 7–11). Był robakiem na krzyżu, a zarazem odpuszczał grzechy nawet swoim prześladowcom (por. Łk 23, 34). Był zniewagą, a zarazem majestatem Pana, jak jest napisane: „I ukaże się majestat Pana, i ujrzy wszelkie ciało zbawienie Boże” (Iz 40, 5). Cóż utracił Ten, któremu niczego nie ubyło? Nie miał wprawdzie wdzięku ani blasku (por. Iz 53, 2), ale miał pełnię bóstwa (por. Kol 2, 9). Uważano Go za słabego, ale nie przestał być mocą Bożą (por. 1 Kor 1, 24). Widziano Go jako człowieka, ale na ziemi jaśniał Boski majestat i chwała Ojca.
+
+6\. Pięknie więc Apostoł powtórzył to samo słowo, mówiąc o Panu Jezusie: „On, będąc w postaci Bożej, nie uznał za grabież tego, że jest równy Bogu, lecz ogołocił samego siebie, przyjmując postać sługi” (Flp 2, 6–7). Co znaczy „w postaci Bożej”, jeśli nie: w pełni bóstwa, w owym wyrazie Boskiej doskonałości? Będąc zatem w pełni bóstwa, ogołocił siebie i przyjął pełnię ludzkiej natury i doskonałości. Jak niczego nie brakowało Mu jako Bogu, tak niczego nie brakowało do pełni człowieczeństwa, aby był doskonały w jednej i drugiej postaci. Dlatego i Dawid mówi: „Piękny postacią ponad synów ludzkich” (Ps 45, 3).
+
+7\. Apolinarysta jest osaczony i nie ma dokąd się zwrócić: zamknęły go własne sieci. Sam przecież powiedział: „Przyjął postać sługi, ale nie czytamy, że był sługą”. Pytam więc znowu: co znaczy „w postaci Bożej”? Odpowiada: „W naturze Boga”. Są bowiem, jak mówi Apostoł, tacy, „którzy z natury nie są bogami” (Ga 4, 8). Pytam, co znaczy „przyjmując postać sługi” (Flp 2, 7). Bez wątpienia, jak powiedziałem, przyjął doskonałość ludzkiej natury i kondycji, aby być na podobieństwo ludzi. I pięknie powiedział Apostoł: na podobieństwo ludzi, a nie: na podobieństwo ciała, bo był w tym samym ciele. Ponieważ jednak On jeden był bez grzechu, a każdy człowiek jest w grzechu, widziano Go w wyglądzie człowieka. Dlatego i prorok mówi: „I jest człowiekiem, a któż Go pozna?” (por. Jr 17, 9). Jest człowiekiem według ciała, ale ponad człowieka według Boskiego działania. Gdy dotykał trędowatego, widziano w Nim człowieka, ale był ponad człowieka, gdy go oczyszczał (por. Mt 8, 3). Gdy opłakiwał zmarłego Łazarza, płakał jak człowiek, ale był ponad człowieka, gdy umarłemu ze związanymi nogami kazał wyjść (por. J 11, 35. 43–44). Widziano w Nim człowieka, gdy wisiał na krzyżu, ale był ponad człowieka, gdy otworzył grobowce i wskrzesił umarłych (por. Mt 27, 52).
+
+8\. Niech też jad Apolinarego nie pochlebia sobie tym, że czytamy: „I z wyglądu okazał się jak człowiek” (Flp 2, 7). Nie zaprzeczono tu bowiem, że Jezus jest człowiekiem, lecz to potwierdzono, skoro gdzie indziej sam Paweł mówi o Nim: „Pośrednik między Bogiem a ludźmi, człowiek Chrystus Jezus” (1 Tm 2, 5). Pismo ma bowiem zwyczaj tak się wyrażać. Podobnie czytamy w Ewangelii: „I ujrzeliśmy Jego chwałę, chwałę jak Jednorodzonego od Ojca” (J 1, 14). Jak więc mówi się o Nim „jak Jednorodzony”, a nie przeczy się, że jest jednorodzonym Synem Bożym, tak mówi się „jak człowiek”, a nie przeczy się, że była w Nim pełnia człowieczeństwa.
+
+9\. Choć więc był w postaci sługi i uniżał się aż do śmierci (por. Flp 2, 7–8), był jednak w chwale Boga. W czym zatem zaszkodził Mu stan sługi? Czytamy zaś, że „stał się” sługą, ponieważ czytamy, że „stał się” z Dziewicy (por. Ga 4, 4) i został stworzony w ciele. Wszelkie bowiem stworzenie służy, jak mówi prorok: „Bo wszystko służy Tobie” (Ps 119, 91). Dlatego i Bóg Ojciec mówi: „Znalazłem Dawida, sługę mego, namaściłem go świętym olejem. On będzie wołał do Mnie: «Ty jesteś Ojcem moim, Bogiem mojego zbawienia». A Ja ustanowię go pierworodnym” (Ps 89, 21. 27–28). W innym zaś psalmie: „Strzeż mojej duszy, bo jestem święty; zbaw sługę swego” (Ps 86, 2), i dalej w tym samym psalmie: „Daj moc słudze swemu i zbaw syna swojej służebnicy” (Ps 86, 16). Zebrałem tu słowa Ojca i Syna, aby odpowiedziały mu nie ludzkie dowody, lecz Boże wyrocznie.
+
+10\. Gdzie indziej mówi: „W Twoje ręce powierzam ducha mojego” (Ps 31, 6), i: „Postawiłeś moje stopy na miejscu przestronnym” (Ps 31, 9), i: „Bardziej niż wszyscy moi wrogowie stałem się zniewagą” (Ps 31, 12). A w tym samym psalmie: „Rozjaśnij swoje oblicze nad sługą swoim” (Ps 31, 17). Także przez Izajasza mówi sam Syn Boży: „Od łona mojej matki Pan wezwał moje imię i uczynił usta moje jak miecz ostry, i osłonił Mnie pod okryciem swojej ręki. Uczynił Mnie jak strzałę wybraną i w swoim kołczanie Mnie ukrył. I powiedział Mi: «Sługą moim jesteś, Izraelu»” (Iz 49, 1–3). Syn Boży nazywany jest bowiem także Izraelem<sup>3</sup>, jak w słowach: „Jakub, sługa mój, Izrael, umiłowany mój” (por. Iz 44, 1–2). On jeden przecież Boga Ojca prawdziwie nie tylko widział, lecz także o Nim opowiedział (por. J 1, 18).
+
+11\. I dalej czytamy: „«W Tobie doznam chwały». A Ja powiedziałem: «Na próżno się trudziłem i na nic oddałem swoje siły; dlatego sąd mój jest przed Panem i boleść moja przed moim Bogiem». A teraz tak mówi Pan, który od łona ukształtował Mnie na swego sługę, abym zgromadził Jakuba i Izraela” (Iz 49, 3–5). Kto zgromadził lud Boży, jeśli nie Chrystus? Kto doznał chwały przed Panem? Kto jest mocą Bożą? Komu powiedział Ojciec: „Wielka to dla Ciebie rzecz, że nazywasz się moim sługą”? I komu mówi: „Oto ustanowiłem Cię przymierzem mojego rodu, światłością narodów, abyś był zbawieniem aż po krańce ziemi” (Iz 49, 6)? O Nim powiedział także przez usta Ezechiela: „Wzbudzę nad nimi jednego pasterza i będzie nimi rządził sługa mój, Dawid, i on będzie ich pasterzem; a Ja, Pan, będę ich Bogiem, Dawid zaś będzie władcą pośród nich” (Ez 34, 23–24). Król Dawid już przecież wtedy nie żył; dlatego tym imieniem zapowiadany jest prawdziwy Dawid, prawdziwie pokorny, prawdziwie łagodny, prawdziwie mocny ręką<sup>4</sup> Syn Boży. Jego też oznaczają słowa Boga Ojca w księdze proroka Zachariasza: „Oto Ja poślę sługę mego, Wschód jest imię jego<sup>5</sup>” (Za 3, 8). Czy dlatego, że miał brudne szaty (por. Za 3, 3), Słońce sprawiedliwości (por. Ml 3, 20) nie miało blasku swego bóstwa?
+
+12\. Po cóż mówić więcej? Czy sądzimy, że bycie sługą jest czymś słabszym niż grzech, niż przekleństwo, niż zniewaga, niż słabości, które przyjął za nas, aby je od nas odwrócić? Stał się bowiem tym wszystkim, aby wszystko to zniweczyć. Oni jednak nie przyjmują tego, że stał się sługą, zniewagą, grzechem i przekleństwem, ponieważ twierdzą, że Słowo i ciało są jednej substancji, i mówią: „A więc dlatego, że nas odkupił, nazwano Go sługą i trzeba Go było nazwać grzechem!” Nie dostrzegają, że to właśnie jest chwałą Chrystusa: przyjął niewolę w swoim ciele, aby wszystkim przywrócić wolność; poniósł nasze grzechy, aby zgładzić grzech świata (por. Iz 53, 4; J 1, 29).
+
+13\. Stał się sługą, grzechem, przekleństwem, abyś ty przestał być sługą grzechu i aby uwolnić cię od przekleństwa Bożego wyroku. On więc przyjął twoje przekleństwo, bo „przeklęty każdy, kto wisi na drzewie” (Ga 3, 13). On stał się na krzyżu przekleństwem, abyś ty był błogosławiony w królestwie Bożym. On został znieważony i wzgardzony, i miano Go za nic (por. Iz 53, 3). On mówił: „Na próżno się trudziłem” (Iz 49, 4), a dzięki Niemu Paweł mógł powiedzieć: „Nie na próżno się trudziłem” (Flp 2, 16). W ten sposób obdarzył swoje sługi owocem dobrego dzieła i chwałą głoszenia Ewangelii, przez które wszyscy mieli zostać uwolnieni od brzemienia trudu.
+
+14\. Gdy więc to usłyszano, opuszczona została w połowie swoich dni kuropatwa<sup>6</sup>, która wołała, aby zgromadzić to, czego nie zrodziła (por. Jr 17, 11), i pokonał ją głos Pana Jezusa. Toteż szykuje się już do ucieczki. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **jad Apolinarego** – Apolinary, biskup Laodycei w Syrii (IV wiek), uczył, że w Chrystusie miejsce ludzkiego umysłu zajęło Boskie Słowo. Jego zwolenników nazywano apolinarystami.
+
+<sup>2</sup> **znieść naszą niewolę** – łacińskie *servus* znaczy zarówno „sługa”, jak i „niewolnik”, a *servitus* zarówno „służenie”, jak i „niewola”. Ambroży korzysta z tej dwuznaczności: Chrystus stał się sługą, aby wyzwolić niewolników.
+
+<sup>3</sup> **Syn Boży nazywany jest bowiem także Izraelem** – starożytni pisarze chrześcijańscy tłumaczyli imię Izrael jako „widzący Boga”. Dlatego Ambroży dodaje, że Syn jako jedyny prawdziwie widział Ojca.
+
+<sup>4</sup> **prawdziwie mocny ręką** – tak w starożytności objaśniano znaczenie hebrajskiego imienia Dawid.
+
+<sup>5</sup> **Wschód jest imię jego** – tak brzmi ten werset w przekładzie greckim i łacińskim; w tekście hebrajskim jest mowa o odrośli. Obraz wschodu prowadzi Ambrożego do „Słońca sprawiedliwości” z Księgi Malachiasza.
+
+<sup>6</sup> **kuropatwa** – obraz z Księgi Jeremiasza, który Ambroży objaśnia w liście 32. Tutaj odnosi go do człowieka, który chciał przyciągnąć do siebie cudzych uczniów.
+
+## List 47
+
+*Wyjaśnia Sabinowi*<sup>1</sup>*, dlaczego przesłał mu księgę przepisaną czytelniej i dlaczego woli pisać, niż dyktować. Zachęca go potem do wymiany listów i pokazuje, jak wielki płynie z niej pożytek.*
+
+*Ambroży Sabinowi*
+
+1\. Przesłałem ci księgę, o którą prosiłeś, napisaną wyraźniej i czytelniej niż ta, którą wysłałem niedawno, aby lektura była łatwa i nic nie przeszkadzało ci w wydaniu sądu. Rękopis, z którego sporządzono odpis, powstał bowiem nie dla ozdoby, lecz z potrzeby. Nie wszystko przecież dyktujemy, zwłaszcza nocą, kiedy nie chcemy być dla innych ciężarem i utrapieniem; a poza tym to, co się dyktuje, wyrywa się jakby z rozpędu i płynie wartkim strumieniem.
+
+2\. Nam zaś zależy na tym, by starczą mowę, wziętą z codziennego użycia, starannie wygładzić i stawiać ją jakby powolnym krokiem. Dlatego wydaje się nam stosowniejsze, by własną ręką ująć rylec<sup>2</sup>: wtedy nie tyle coś z siebie wydmuchujemy, ile raczej to ukrywamy, i nie musimy się wstydzić przed kimś, kto pisze, lecz sami, bez żadnego świadka, ważymy to, co piszemy, nie tylko uchem, ale i okiem. Język jest bowiem szybszy niż ręka, jak mówi Pismo: „Język mój jest piórem pisarza szybko piszącego” (Ps 45, 2).
+
+3\. Powiesz może, że szybkość odniósł psalmista do piszącego. Nie uchodzi jednak twojej uwagi, że znaczy to: tylko prędkość pisarza szybko piszącego zdoła pochwycić słowa proroczego języka. Także apostoł Paweł pisał własną ręką, jak sam mówi: „Moją ręką napisałem do was” (Ga 6, 11). On czynił to, by okazać szacunek, my – ze wstydliwości.
+
+4\. Zanim jednak wydasz sąd o księgach, zabawmy się tymczasem listami. Pożytek z nich taki, że choć dzieli nas odległość, sercem trwamy przy sobie. Jaśnieje w nich między nieobecnymi obraz obecności, a rozmowa na piśmie łączy rozdzielonych. W nich też jednoczymy się duchem z przyjacielem i przelewamy w niego naszą myśl.
+
+5\. A jeśli, do czego zachęcasz, listy mają w sobie także coś z woni dawnych Pism, to nie tylko duchy zdają się zespalać dzięki postępowi w prawdziwej nauce, lecz także powstaje obraz i kształt pełniejszej rozmowy. Podjęty spór, w którym na przemian jeden pyta, a drugi odpowiada, zdaje się sprowadzać w jedno miejsce i stawiać twarzą w twarz przyjaciół, którzy takim darem wyzywają się wzajemnie i obejmują.
+
+6\. Po cóż mam przytaczać przykłady naszych przodków, którzy swoimi listami wlali wiarę w umysły ludów, pisali do całych, licznie zgromadzonych społeczności i dawali znać, że są obecni, choć pisali jako nieobecni? Święty Apostoł mówi przecież, że był nieobecny ciałem, ale obecny duchem (por. 1 Kor 5, 3), i to nie tylko wtedy, gdy pisał, lecz także gdy sądził. Nieobecny, potępiał przez list i również przez list uwalniał od winy (por. 1 Kor 5, 3–5; 2 Kor 2, 6–10). List Pawła był bowiem jakby wizerunkiem jego obecności i odbiciem jego działania.
+
+7\. Listy Apostoła nie były bowiem takie jak listy innych: „surowe – jak mówi – i mocne, lecz obecność cielesna słaba, a mowa godna pogardy” (2 Kor 10, 10). Jego list był taki, że kształt nakazu odpowiadał rzeczywistości czynu. Mówi bowiem: „Jacy jesteśmy w słowie przez list, gdy jesteśmy nieobecni, tacy też jesteśmy w czynie, gdy jesteśmy obecni” (2 Kor 10, 11). W listach wyraził obraz swojej obecności, a jej owoc i świadectwo ukazał w czynie. Bądź zdrów i kochaj nas, jak to czynisz, bo i my ciebie kochamy.
+
+**Przypisy**
+
+<sup>1</sup> **Sabinowi** – zob. wyżej, pierwszy przypis do listu 45. Ambroży posyłał Sabinowi swoje pisma do oceny przed ich ogłoszeniem.
+
+<sup>2</sup> **własną ręką ująć rylec** – w starożytności autorzy zwykle dyktowali swoje dzieła pisarzom. Rylcem pisało się na tabliczkach pokrytych woskiem.
+
+## List 48
+
+*Prosi Sabina, by surowo zbadał jego księgi, i wykłada płynące stąd korzyści. Dodaje jednak, że szorstkość słów można znieść, byle wyznanie wiary było nienaruszone, i przeciwstawia różnym herezjom swoje wyznanie wiary. Na koniec obiecuje, że odtąd będzie się zajmował przede wszystkim pisaniem listów.*
+
+*Ambroży Sabinowi*
+
+1\. Odesłałeś mi książeczki, które dzięki twojemu sądowi będę cenił wyżej. Posłałem więc następne, nie dlatego, że cieszy mnie przychylny wyrok, lecz dlatego, że pociągnęła mnie prawda, którą ty obiecałeś, a o którą ja prosiłem. Wolę bowiem, żeby to, co budzi zastrzeżenia, poprawił twój sąd, zanim wyjdzie w świat, skąd nie można już niczego odwołać, niż żebyś ty chwalił to, co inni zganią. Dlatego prosiłem cię, byś był sędzią tego, czego się domagasz. Pragnąłem bowiem nie tyle, byś czytał moje pisma, które nieraz oddaję w ręce ogółu, ile by trafiły pod twój głos i wyrok. Nie będzie to, jak dawniej powiedziano, „sądzenie i zwłoka długiej ławy<sup>1</sup>”. Łatwo ci sądzić o tym, co nasze.
+
+2\. Ja w każdym razie uznałem, że na twoje zaproszenie trzeba mi tu wystąpić. Twoją rzeczą jest jasno rozstrzygnąć i wnikliwie rozważyć, co poprawić, aby tobie nie poczytano za winę tego, co mogło się wkraść przez moje niedopatrzenie. Nie wiem bowiem, jak to jest, ale poza mgłą nieroztropności, która mnie otacza, każdego zwodzą własne pisma i umykają jego uchu. Jak dzieci, nawet brzydkie, cieszą rodziców, tak i autorowi pochlebiają jego własne słowa, choćby niezgrabne. Często coś się powie zbyt nieostrożnie, coś zostanie przyjęte zbyt nieżyczliwie, coś wypadnie dwuznacznie. A skoro rzecz ma być zbadana cudzym sądem, powinniśmy ją ważyć nie tyle według własnego mniemania, ile według cudzego i roztrząsnąć wszystkie drobiazgi, których mogłaby się uczepić nieżyczliwość.
+
+3\. Z życzliwym sercem nadstaw więc ucha podejrzliwego, przejrzyj wszystko, przetrząśnij słowa i zobacz, czy zamiast sądowych pochlebstw i słów obliczonych na przekonanie są w nich szczerość wiary i trzeźwość wyznania. Połóż znak przy słowie o wątpliwym ciężarze i z fałszywej wagi, aby przeciwnik niczego nie tłumaczył na swoją korzyść. Przypuśćmy, że zostanie pokonany, jeśli zacznie walkę; źle jednak ma się księga, której nie da się obronić bez obrońcy. Ta, która wychodzi bez tłumacza, sama za siebie mówi. Nasza zaś nie wyjdzie od nas, jeśli nie otrzyma od ciebie upoważnienia. Kiedy więc każesz jej wystąpić pod twoją rękojmią, zostanie zdana na siebie.
+
+4\. Skoro jednak „królestwo Boże nie jest w słowie, lecz w mocy” (1 Kor 4, 20), to jeśli urazi cię słowo, pytaj o moc wyznania. Wyznaniem zaś jest to przekonanie wiary, które przekazane przez przodków zachowujemy przeciw sabelianom i arianom<sup>2</sup>: czcimy Boga Ojca i Jego jednorodzonego Syna, i Ducha Świętego; ta Trójca ma jedną istotę, jeden majestat, jedno bóstwo; w to imię Ojca i Syna, i Ducha Świętego chrzcimy, jak jest napisane (por. Mt 28, 19). Syn, współwieczny Ojcu, przyjął ciało, narodził się z Ducha Świętego i Maryi Dziewicy, jest równy Ojcu co do bóstwa, w postaci Bożej (por. Flp 2, 6), to jest w całej pełni bóstwa, która w Nim mieszka, jak powiedział Apostoł, „cieleśnie” (por. Kol 2, 9). On to jako człowiek przyjął postać sługi i uniżył się aż do śmierci (por. Flp 2, 7–8).
+
+5\. Takie jest więc nasze przekonanie również przeciw Fotynowi<sup>3</sup>. Wobec Apolinarego<sup>4</sup> zaś zachowujemy należną ostrożność i wyznajemy, że jak w postaci Bożej nie brakło Mu niczego z Bożej natury i pełni, tak i w owej postaci człowieka nie brakło Mu niczego, przez co można by Go uznać za człowieka niepełnego. Po to przecież przyszedł, aby zbawić całego człowieka (por. Łk 19, 10; J 7, 23). Nie godziło się bowiem, by Ten, który w innych dokonał dzieła doskonałego, znosił jego niedoskonałość w sobie. Jeśli bowiem czegoś Mu brakło, nie odkupił całego człowieka; jeśli nie odkupił całego, to zwiódł nas, gdy powiedział, że przyszedł po to, aby zbawić całego człowieka. Ponieważ jednak „jest niemożliwe, by Bóg kłamał” (Hbr 6, 18), nie zwiódł nas. Skoro więc przyszedł po to, by całego odkupić i zbawić, to z pewnością przyjął w całości to, co należy do ludzkiej doskonałości.
+
+6\. Takie jest, jak pamiętasz, nasze przekonanie. Jeśli gdzieś słowa budzą zastrzeżenia, nie przesądzają o wierze, bo niewątpliwa myśl osłania wątpliwe słowo i chroni je przed upadkiem.
+
+7\. Tyle na razie, dla wprawy, w rozmowie z tobą. Jeśli pozwolisz, włączę to do ksiąg naszych listów i umieszczę w ich szeregu, aby poleciło je twoje imię i aby przez twoje listy do nas, a nasze do was wzrastała w Panu wzajemna miłość. Czytaj więc tak, żeby osądzać, a o tym, co wzbudzi zastrzeżenia, pisz do mnie, bo prawdziwą miłość poznaje się po stałości. Postanowiłem już robić to, co starcom z nawyku przychodzi łatwiej: tkać listy z codziennej, poufałej mowy, a jeśli nawinie się coś z Boskich Pism, wplatać to w nie. Bądź zdrów, bracie, i kochaj tego, który kocha ciebie, bo ja kocham cię bardzo.
+
+**Przypisy**
+
+<sup>1</sup> **sądzenie i zwłoka długiej ławy** – powiedzenie o rozwlekłych obradach wielu sędziów zasiadających na jednej ławie; Cyceron przytacza je w liście jako słowa Pompejusza.
+
+<sup>2</sup> **sabelianom i arianom** – sabelianie uważali Ojca, Syna i Ducha Świętego za jedną osobę pod różnymi imionami; arianie odmawiali Synowi równości z Ojcem.
+
+<sup>3</sup> **Fotynowi** – Fotyn, biskup Sirmium w IV wieku, uczył, że Chrystus był tylko człowiekiem i nie istniał przed narodzeniem z Maryi.
+
+<sup>4</sup> **Apolinarego** – zob. wyżej, pierwszy przypis do listu 46.
+
+## List 49
+
+*Nigdy nie jest mniej sam niż wtedy, gdy w samotności pisze do przyjaciela. Na przykładach pokazuje dobra samotności, a zwłaszcza to, że możemy wtedy mieć przy sobie Boga obecnego w Piśmie i otworzyć przed Nim swój umysł.*
+
+*Ambroży Sabinowi*
+
+1\. Skoro i tobie spodobała się nasza wymiana listów, w których nieobecni rozmawiają ze sobą tak, jakby byli obecni, będę częściej zwracał się do ciebie w swoich pismach, także wtedy, gdy jestem sam. Nigdy bowiem nie jestem mniej sam<sup>1</sup> niż wtedy, gdy wydaję się sam, i nigdy mniej bezczynny niż wtedy, gdy mam czas wolny. Przywołuję przecież, kogo zechcę, i przyłączam do siebie tych, których bardziej kocham albo których uważam za bardziej odpowiednich; nikt nie przerywa, nikt nie przeszkadza. Wtedy mam cię bliżej siebie, rozważam z tobą Pisma i razem gawędzimy dłużej.
+
+2\. Sama była Maryja, a rozmawiała z aniołem (por. Łk 1, 28). Sama była, kiedy zstąpił na Nią Duch Święty i osłoniła Ją moc Najwyższego (por. Łk 1, 35). Sama była, a dokonała zbawienia świata i poczęła odkupienie wszystkich. Sam był Piotr, a poznał tajemnice uświęcenia narodów na całym świecie (por. Dz 10, 9–16). Sam był Adam i nie przekroczył przykazania, bo jego umysł trwał przy Bogu (por. Rdz 2, 15–17). Kiedy jednak dołączyła do niego kobieta, nie potrafił wytrwać przy niebieskich przykazaniach i dlatego ukrywał się, gdy Bóg przechadzał się po raju (por. Rdz 3, 8).
+
+3\. Także teraz Bóg przechadza się po raju, kiedy czytam Boże Pisma. Rajem jest Księga Rodzaju, w której wyrastają cnoty patriarchów. Rajem jest Księga Powtórzonego Prawa, w której kiełkują nakazy Prawa. Rajem jest Ewangelia, w której drzewo życia wydaje dobre owoce i rozsiewa przykazania wiecznej nadziei po wszystkich ludach.
+
+4\. Słyszę więc: „Miłujcie nieprzyjaciół” (Mt 5, 44). Słyszę: „Zostaw wszystko, co masz, i pójdź za Mną” (por. Mt 19, 21). Słyszę: „Temu, kto cię uderzy w policzek, nadstaw i drugi” (Łk 6, 29). A ja tego nie czynię. Ledwie kocham tego, kto mnie kocha, nie zostawiam tego, co mam, chcę pomścić doznaną krzywdę i wydrzeć z powrotem to, co mi zabrano, choć Pismo mówi co innego: że trzeba oddać więcej, niż od nas zażądano albo nam wydarto (por. Mt 5, 40–41). Widzę wtedy, że postępuję wbrew przykazaniom Bożym. Otwieram oczy sumienia i poznaję, że Bóg jest przy mnie i się przechadza. Pragnę się schować, pragnę się okryć, ale jestem nagi przed Bogiem, przed którym wszystko jest nagie i odsłonięte (por. Hbr 4, 13). Zawstydzony, chcę więc zakryć hańbę swoich występków, jak zakrywa się wstydliwe członki ciała. Bóg jednak widzi wszystko, toteż jestem dla Niego widoczny, choć osłaniają mnie liście i kryją zarośla; a sądzę, że się ukryłem, bo jestem odziany ciałem. To właśnie jest owa odzież ze skóry, w której Adam został wyrzucony z raju (por. Rdz 3, 21–24): nie chroniła go przed zimnem ani nie osłaniała przed hańbą, lecz był wystawiony i na krzywdę, i na winę.
+
+5\. Jasno z tego wynika, że kiedy jesteśmy sami, wtedy ofiarujemy siebie Bogu, wtedy otwieramy przed Nim swój umysł, wtedy zdejmujemy szatę obłudy. Sam był Adam, kiedy został umieszczony w raju; sam był i wtedy, gdy został uczyniony na obraz Boga; nie był jednak sam, kiedy wyrzucono go z raju. Sam był Pan Jezus, kiedy odkupił świat, bo nie wysłannik ani zwiastun, lecz sam Pan jeden zbawił swój lud (por. Iz 63, 9), choć nigdy nie jest sam Ten, w którym zawsze jest Ojciec (por. J 16, 32). Bądźmy więc i my sami, aby Pan był z nami. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Nigdy bowiem nie jestem mniej sam** – Ambroży nawiązuje do powiedzenia Scypiona Afrykańskiego, które przytacza Cyceron na początku trzeciej księgi dzieła *O powinnościach*.
+
+## List 50
+
+*To, że Bóg nie może kłamać, nie jest oznaką słabości; jest w Nim jednak coś słabego, co przewyższa mocą ludzi, mianowicie krzyż. Nic dziwnego, że Bóg natchnął Balaama proroctwem, skoro nie odmówił tego nawet kapłanowi prześladującemu Chrystusa, aby wydobyć świadectwo o sobie od nieprzyjaciół. Z jaką niewiarą i chciwością Balaam skaził swoje proroctwo, a przede wszystkim jak przewrotnie doradził zbrodnię. Wynika stąd, że Bóg nie był wobec niego zmienny, bo przejrzał jego niegodziwość.*
+
+*Ambroży Chromacjuszowi*<sup>1</sup>
+
+1\. Czy Bóg kłamie? Nie kłamie, bo „jest niemożliwe, aby Bóg kłamał” (por. Hbr 6, 18). Czy ta niemożliwość jest może oznaką słabości? Z pewnością nie. Bo jakże może wszystko, jeśli czegoś nie może uczynić? Co więc jest dla Niego niemożliwe? Nie to, co trudne dla Jego mocy, lecz to, co przeciwne Jego naturze. „Niemożliwe jest – powiada – aby kłamał”. Ta niemożliwość nie jest oznaką słabości, lecz mocy i majestatu, bo prawda nie przyjmuje kłamstwa ani moc Boża – błędu niestałości. Dlatego „niech Bóg będzie prawdomówny, a każdy człowiek kłamliwy” (Rz 3, 4).
+
+2\. Prawda jest więc w Nim zawsze; pozostaje On wierny, nie może się zmienić ani zaprzeć siebie (por. 2 Tm 2, 13). Gdyby bowiem zaprzeczył, że jest prawdziwy, skłamałby, a kłamać to rzecz nie mocy, lecz słabości. Nie może się też zmienić, bo Jego natura nie przyjmuje słabości. Ta niemożliwość jest więc znakiem Jego pełni, która nie może się zmniejszać ani powiększać, a nie znakiem słabości, bo ta już przez to, że się powiększa, okazuje się niemocą. Wynika stąd, że to, co dla Boga niemożliwe, świadczy o Jego najwyższej potędze. Cóż bowiem potężniejszego niż nie znać niczego, co jest słabością?
+
+3\. Jest jednak u Boga także inna słabość, mocniejsza od ludzi, i głupstwo Boże, mądrzejsze od ludzi (por. 1 Kor 1, 25). Ta jednak należy do krzyża, tamta niemożliwość – do bóstwa. Jeśli więc to, co w Nim słabe, jest potęgą, jakże może być słabe to, co należy do potęgi? Niech zatem będzie dla nas rzeczą ustaloną, że Bóg nie kłamie.
+
+4\. Ale według prawa Bożego nie ma w Izraelu wróżbity, który by wróżył (por. Pwt 18, 10). Jak więc Balaam<sup>2</sup> może mówić, że wyrocznia Boża zabroniła mu iść i przeklinać lud Izraela? A jednak poszedł, i wtedy zabiegł mu drogę anioł Pański, który zabraniał mu iść dalej, tak że stanął nawet przed niosącą go oślicą. Mimo to sam anioł powiedział mu, żeby szedł, ale mówił to, czym zostanie natchniony (por. Lb 22, 12–35). Jeśli nie ma w Izraelu wróżbity, skąd u niego, wróżbity, wyrocznia Boża, która objawiła przyszłość? A jeśli wypowiadał wyrocznię Bożą, czym zasłużył na Boże natchnienie?
+
+5\. Nie dziw się jednak, że Pan natchnął wróżbitę tym, co miał mówić, skoro czytasz w Ewangelii, że także przełożony Synagogi, jeden z prześladowców Chrystusa, został natchniony, by powiedzieć, że trzeba, aby jeden człowiek umarł za lud (por. J 11, 49–51). Nie ma w tym zasługi proroctwa, lecz jest potwierdzenie prawdy: miała się ona ujawnić przez świadectwo przeciwników, aby niewiarę niewierzących obaliły głosy ich własnych wróżbitów. Dlatego i ów Abraham, Chaldejczyk, zostaje powołany do wiary, aby zamilkł zabobon Chaldejczyków. Nie jest to więc zasługa tego, kto wyznaje, lecz wyrocznia Tego, kto wzywa, łaska Boga, który objawia.
+
+6\. Czym zatem Balaam zawinił, jeśli nie tym, że co innego mówił, a co innego knuł? Bóg bowiem szuka naczynia czystego, nieskalanego nieczystością i brudem (por. 2 Tm 2, 21). Balaam był więc wystawiany na próbę, a nie uznany za godnego, bo był pełen fałszu i podstępu. Kiedy za pierwszym razem zapytał, czy ma iść do owego ludu marności, i otrzymał zakaz, odmówił. Potem jednak przysłano dostojniejszych posłów, obiecano więcej, dołożono darów, a on dał się skusić i choć powinien był odprawić posłów, uznał, że trzeba zapytać jeszcze raz (por. Lb 22, 7–19), jak gdyby Boga można było nakłonić zapłatą albo darami.
+
+7\. Otrzymał odpowiedź jak człowiek chciwy, a nie jak ktoś, kto szuka prawdy: miała go raczej zwieść niż pouczyć. Wyruszył, a w ciasnym przejściu zabiegł mu drogę anioł. Ukazał się oślicy, nie ukazał się wróżbicie; jej się objawił, jego przygniótł. Aby jednak i on wreszcie poznał, anioł otworzył mu oczy. Zobaczył, a mimo to nadal nie uwierzył jawnej wyroczni; choć powinien był uwierzyć przynajmniej własnym oczom, odpowiedział zawile i dwuznacznie (por. Lb 22, 22–34).
+
+8\. Wtedy Pan, oburzony, powiedział przez anioła: „Idź, ale mów to, czym cię natchnę” (por. Lb 22, 35). To znaczy: nie to, co chcesz, lecz to, co będziesz musiał powiedzieć. Jak pusty instrument użyczysz dźwięku moim słowom. To Ja będę mówił, nie ty; ty tylko odbijesz echem to, co usłyszysz, a czego nie zrozumiesz. Nic nie zyskasz na tej drodze, bo wrócisz bez zapłaty w pieniądzach i bez pożytku łaski. Dlatego takie są jego pierwsze słowa: „Jakże mam przeklinać tego, kogo Pan nie przeklina?” (Lb 23, 8). Miał pokazać, że błogosławieństwo ludu hebrajskiego nie zależy od jego woli, lecz od łaski Boga.
+
+9\. „Ze szczytów gór – mówi – będę na niego patrzył” (Lb 23, 9), bo nie mogę ogarnąć oczami tego ludu, który będzie mieszkał osobno. Swoich granic nie wyznacza on posiadaniem ziemi, lecz jako mieszkaniec cnoty rozciąga je na wieki wieczne dzięki swoim niezwykłym obyczajom. Kto bowiem z innych narodów zostanie do niego zaliczony, skoro wzniosłością sprawiedliwości wyrasta on ponad wspólnotę z sąsiednimi ludami? Kto zgłębi początek jego rodu (por. Lb 23, 10)? Widzimy wprawdzie, że ich ciała powstały i ukształtowały się z ludzkiego nasienia, ale dusze ich wyrosły z wyższego i cudownego zasiewu.
+
+10\. „Niech umrze dusza moja wśród ich dusz” (por. Lb 23, 10): niech umrze dla tego życia cielesnego, aby wśród dusz sprawiedliwych otrzymać łaskę owego życia wiecznego. Już wtedy objawiła się w tym wspaniałość niebieskiego sakramentu i świętego chrztu. Jego działanie sprawia, że ludzie umierają dla dawnej winy i dla czynów niegodziwych, aby przemienieni nowością życia weszli do wspólnoty sprawiedliwych i zmartwychwstali do ich obyczajów. I cóż w tym dziwnego u ludzi, skoro umierają dla grzechu, aby żyć dla Boga (por. Rz 6, 4–11)?
+
+11\. Słysząc to, Balak oburzył się i powiedział: „Sprowadziłem cię, żebyś przeklinał, a ty błogosławisz” (por. Lb 23, 11). On odpowiedział: „Niesłusznie mnie oskarżasz o coś, o czym nie wiem. Nie mówię bowiem nic od siebie, lecz wydaję dźwięk jak cymbał brzmiący” (por. Lb 23, 12; 1 Kor 13, 1). Prowadzono go znowu na coraz to inne miejsce, a on, choć chciał przeklinać, błogosławił: „Nie ma w Jakubie trudu ani boleści” (por. Lb 23, 21). Pan go osłania. Dalej zaś każe przygotować siedem ołtarzy i ofiary (por. Lb 23, 29). Z pewnością powinien był odejść, ale w słabości umysłu i zmienności postanowień sądził, że zdoła odwrócić wolę Boga. Sam zaś w zachwyceniu umysłu czego innego pragnął, a co innego mówił.
+
+12\. „Jak piękne są – mówi – twoje mieszkania, wojsko Hebrajczyków! Twoje namioty są jak cieniste gaje, jak raj nad rzeką i jak cedr nad wodami. Wyjdzie człowiek z Jakuba i zawładnie wieloma narodami, a królestwo jego wzniesie się wysoko; także na ziemi rozciągnie on swoje panowanie aż na Egipt. Ci, którzy go błogosławią, będą błogosławieni, a ci, którzy go przeklinają, będą przeklęci” (por. Lb 24, 5–9). Kogo ma na myśli, jeśli nie lud Chrystusa? Bóg błogosławi temu, w którego szpik zstępuje Słowo Boże, aż do rozdzielenia duszy, stawów i szpiku (por. Hbr 4, 12). W nim i Balaam miałby łaskę Pana, gdyby uczynił to z przekonania i ze szczerego zamiaru serca. Złą myśl zdradzają jednak jej własne zamysły, a skrytości ducha wychodzą na jaw w tym, do czego prowadzą. Dlatego jego ducha odsłania podstęp, do którego uciekł się potem.
+
+13\. Znalazł też za swoją złą wolę godną zapłatę. Kiedy bowiem spostrzegł, że w zachwyceniu umysłu nie może przeklinać, dał królowi taką radę: „To są wyrocznie o tym, co Bóg nakazał. Posłuchaj teraz rady przeciw wyroczniom Bożym. Lud ten jest sprawiedliwy i ma opiekę Boga, bo nie oddał się wieszczbom i wróżbom, lecz jedynie wiecznemu Bogu, i dlatego przewyższa innych wiarą. Czasem jednak nawet wierne umysły upadają przez powab ciała i czar urody. Masz bardzo wiele kobiet, a niejednej z nich nie brak piękności. Mężczyzna zaś w niczym nie jest tak chwiejny i niczemu nie ulega tak szybko, jak kobiecej urodzie, zwłaszcza jeśli częste rozmowy rozpalają żar jego umysłu i podsycają go jak pochodnie, jeśli nabiera nadziei, że zdobędzie, a spełnienie pragnienia musi odkładać. Niech więc twoje kobiety zarzucają słowami haczyki. Niech nie bronią przystępu przy pierwszych spotkaniach, lecz niech krążą wokół, łatwo dostępne dla oczu i miłe w rozmowie, i niech otoczą całe wojsko. Niech też zręcznie postępują z mężczyznami: niech im się nie oddają, dopóki tamci nie potwierdzą wierności wzajemnej miłości udziałem w świętokradztwie. Tak bowiem mogą zostać pozbawieni opieki nieba, jeśli sami przez świętokradztwa odstąpią od Pana, Boga swego” (por. Lb 24, 14; 25, 1–3; 31, 16).
+
+14\. Nie jest więc sprawiedliwy Balaam, doradca rozpusty i świętokradztwa. Wyraźnie napisano o tym także w Apokalipsie Jana Ewangelisty, gdzie Pan Jezus mówi do anioła Kościoła w Pergamonie: „Masz tam takich, co trzymają się nauki Balaama, który uczył Balaka podsuwać synom Izraela zgorszenie, aby jedli to, co ofiarowano bożkom, i oddawali się rozpuście. Tak i ty masz takich, co trzymają się nauki nikolaitów” (Ap 2, 14–15). Widać z tego, że stąd wypłynęły świętokradztwa manichejczyków<sup>3</sup>, którzy mieszają i łączą świętokradztwo z bezwstydem.
+
+15\. Ani więc Bóg nie jest niesprawiedliwy, ani Jego wyrok nie jest zmienny. Przejrzał bowiem umysł Balaama i skrytości jego serca, i dlatego wystawił go na próbę jako wróżbitę, a nie wybrał jako proroka. A przecież już sama łaska tak wielkich wyroczni i wzniosłość objawień powinna go była nawrócić. Lecz duch pełen niegodziwości wypowiedział słowa, a wiary nie okazał, i swoimi radami chciał udaremnić to, co sam zapowiedział. A ponieważ nie mógł sfałszować wyroczni, podsuwał fałszywe rady. One wystawiły chwiejny lud żydowski na pokusę, ale go nie pokonały. Sprawiedliwość jednego męża, kapłana<sup>4</sup>, obróciła wniwecz cały zamysł zbrodniczego człowieka (por. Lb 25, 7–11). I o wiele bardziej zdumiewa to, że jeden człowiek mógł ocalić wojsko ojców, niż to, że jeden mógł je zwieść.
+
+16\. Ten drobny podarek posłałem twojemu świętemu umysłowi, bo chcesz, żebym napisał coś na podstawie objaśnień dawnych pisarzy. Ja zaś postanowiłem układać listy językiem poufnej rozmowy, trochę w duchu obyczajów naszych ojców. Jeśli ci zasmakują, nie będę się wstydził posyłać i dalszych w tym rodzaju. Wolę bowiem po starczemu gawędzić<sup>5</sup> z tobą o sprawach niebieskich. Grecy mają na to osobne słowo: „Wyszedł Izaak na pole gawędzić” (por. Rdz 24, 63), gdy nadchodziła Rebeka, a w duchu oglądał tajemnice przyszłego Kościoła. Wolę, powtarzam, po starczemu gawędzić z tobą, żeby się nie wydawało, że porzuciłem swoją sztukę, niż w gwałtowniejszych słowach wyrzucać z siebie coś, co nie pasuje już ani do moich zajęć, ani do moich sił. Bądź zdrów i kochaj nas, bo ja kocham ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Ambroży Chromacjuszowi** – Chromacjusz był duchownym, a później biskupem Akwilei; zachowały się jego kazania i komentarz do Ewangelii Mateusza.
+
+<sup>2</sup> **Balaam** – wróżbita, którego Balak, król Moabu, wezwał, aby przeklął Izraelitów wędrujących do Ziemi Obiecanej (Lb 22–24). Cały list objaśnia jego historię.
+
+<sup>3</sup> **manichejczyków** – wyznawcy religii założonej w III wieku w Persji przez Maniego; głosili istnienie dwóch wiecznych zasad, dobra i zła.
+
+<sup>4</sup> **jednego męża, kapłana** – Pinchas, wnuk Aarona, który zabił Izraelitę i Madianitkę i tak powstrzymał plagę zesłaną na lud za bałwochwalstwo i rozpustę.
+
+<sup>5</sup> **gawędzić** – Ambroży przytacza greckie słowo ἀδολεσχῆσαι (*adoleschesai*) z greckiego przekładu Księgi Rodzaju. Znaczy ono „gawędzić, gadać”, ale także „rozmyślać”, dlatego pasuje i do starczej pogawędki, i do modlitewnej zadumy Izaaka.
+
+## List 51
+
+*Wyjaśnia, że uchylił się od spotkania z cesarzem nie z niewdzięczności, lecz by nie musieć milczeć ani nie dać powodu do urazy. Teodozjusz jest skłonny do gniewu, ale sam z siebie daje się przebłagać; aby go więc nie drażnić, Ambroży wymówił się chorobą. Biskupi zapłakali nad rzezią w Tesalonice; aby zmyć tę winę, trzeba naśladować pokutę świętych, bez której grzech nie zostaje zgładzony. Trzeba zwyciężyć diabła, który pozazdrościł cesarzowi. Ambroży nie śmie składać ofiary w jego obecności, bo powstrzymał go od tego także znak od Boga; ale i sama pokuta jest ofiarą. Boleje, że nie zapobiegł temu czynowi, bo szczerze cesarza miłuje.*
+
+*Najdostojniejszemu cesarzowi Teodozjuszowi biskup Ambroży*
+
+1\. Słodkie jest mi wspomnienie dawnej przyjaźni i z wdzięcznością pamiętam o dobrodziejstwach, które na moje częste prośby z największą życzliwością wyświadczałeś innym. Można stąd wnosić, że nie z niewdzięczności uchyliłem się od spotkania z tobą, choć dotąd zawsze najgoręcej pragnąłem twojego przybycia. Wyjaśnię krótko, dlaczego tak postąpiłem.
+
+2\. Widziałem, że na twoim dworze mnie jednemu odebrano naturalne prawo słuchania, po to, by pozbawić mnie także możności mówienia. Nieraz bowiem gniewałeś się, że dotarły do mnie jakieś postanowienia twojego konsystorza<sup>2</sup>. Nie mam więc udziału w tym, co wspólne wszystkim, choć Pan Jezus mówi, że nie ma nic ukrytego, co by nie wyszło na jaw (por. Łk 8, 17). Z całym szacunkiem, na jaki mnie było stać, uczyniłem zadość woli cesarskiej. Zadbałem o to, żebyś ty nie miał powodu do gniewu, bo postarałem się, by nie donoszono mi o żadnych cesarskich postanowieniach. Zadbałem też o siebie: gdybym był obecny, albo nic bym nie usłyszał, bo wszyscy się boją, a ściągnąłbym na siebie opinię człowieka pobłażliwego, albo słyszałbym tak, że uszy miałbym otwarte, a głos odebrany. Nie mógłbym mówić o tym, co usłyszałem, żeby nie narazić na niebezpieczeństwo tych, na których padłoby podejrzenie o zdradę tajemnicy.
+
+3\. Cóż więc miałem robić? Nie słuchać? Przecież nie mogę zatkać uszu woskiem ze starych baśni<sup>3</sup>. Ujawnić? Ale wtedy musiałbym się obawiać po moich słowach tego, czego lękałem się po twoich rozkazach: żeby nie doszło do rozlewu krwi. Milczeć? To byłoby ze wszystkiego najnędzniejsze: sumienie związane, głos odebrany. A co wtedy z owymi słowami: jeśli kapłan nie upomni błądzącego, ten, kto zbłądził, umrze w swojej winie, a kapłan będzie podlegał karze, bo nie napomniał błądzącego (por. Ez 3, 18)?
+
+4\. Posłuchaj, cesarzu Auguście. Że masz gorliwość wiary, nie mogę zaprzeczyć; że masz bojaźń Bożą, przyznaję. Ale masz też porywczą naturę. Jeśli ktoś chce ją ułagodzić, szybko zwracasz się ku miłosierdziu; jeśli ktoś ją podsyca, rozpalasz ją tak bardzo, że ledwie możesz ją powściągnąć. Oby, jeśli już nikt jej nie łagodzi, nikt jej przynajmniej nie rozpalał! Chętnie powierzam ją tobie samemu: sam się powściągasz i gorliwością w pobożności zwyciężasz porywczość natury.
+
+5\. Wolałem tę porywczość w skrytości powierzyć twojemu namysłowi, niż może rozbudzić ją publicznie swoim postępowaniem. Wolałem więc, żeby czegoś zabrakło mojej służbie niż mojej pokorze; żeby inni szukali we mnie na próżno powagi biskupa, niż żebyś ty nie znalazł we mnie, tak bardzo ci oddanym, należnej czci. Chciałem, abyś powściągnął gniew i miał pełną swobodę w wyborze decyzji. Wymówiłem się chorobą ciała, rzeczywiście ciężką, której ulżyć mogliby chyba tylko ludzie łagodniejsi. A przecież wolałbym nawet umrzeć, niż nie zaczekać dwa czy trzy dni na twoje przybycie. Nie miałem jednak innego wyjścia.
+
+6\. W mieście Tesaloniczan<sup>1</sup> stało się coś, czego nie zna ludzka pamięć. Nie zdołałem temu zapobiec, a przecież wcześniej, gdy tyle razy cię prosiłem, mówiłem, że będzie to straszliwa zbrodnia. Ty sam, odwołując rozkaz zbyt późno, uznałeś, że stało się coś strasznego; ja więc nie mogłem tego czynu pomniejszać. Kiedy przyszła pierwsza wieść o nim, z powodu przyjazdu biskupów galijskich trwał właśnie synod. Nie było nikogo, kto by nie zapłakał, nikt nie przyjął tego obojętnie. Wspólnota z Ambrożym nie dawała ci rozgrzeszenia z tego czynu. Co więcej, i na mnie spadłoby jeszcze większe oburzenie za to, co się stało, gdyby nikt nie powiedział, że konieczne jest pojednanie z naszym Bogiem.
+
+7\. Czy wstydzisz się, cesarzu, zrobić to, co zrobił Dawid, król i prorok, od którego według ciała wywodzi się ród Chrystusa? Powiedziano mu, że bogacz, który miał mnóstwo stad, zabrał ubogiemu jedyną owcę i zabił ją, bo przybył do niego gość. Dawid pojął, że to jego oskarżają te słowa, bo sam to uczynił, i rzekł: „Zgrzeszyłem wobec Pana” (2 Sm 12, 13). Nie oburzaj się więc, cesarzu, jeśli powiedzą ci: to ty uczyniłeś to, co prorok wypomniał królowi Dawidowi. Jeśli bowiem uważnie tego wysłuchasz i powiesz: „Zgrzeszyłem wobec Pana”; jeśli powtórzysz owe słowa króla i proroka: „Przyjdźcie, uwielbijmy Go i padnijmy przed Nim, i płaczmy przed Panem naszym, który nas stworzył” (Ps 95, 6), to i tobie powiedzą: „Ponieważ żałujesz, Pan odpuszcza ci twój grzech i nie umrzesz” (por. 2 Sm 12, 13).
+
+8\. Innym znów razem, gdy Dawid kazał policzyć lud, zadrżało mu serce i powiedział do Pana: „Zgrzeszyłem bardzo, że to uczyniłem; a teraz, Panie, zabierz nieprawość swojego sługi, bo bardzo zawiniłem” (2 Sm 24, 10). I znowu został do niego posłany prorok Natan<sup>4</sup>, aby dać mu do wyboru jedną z trzech rzeczy, tę, którą zechce: trzy lata głodu w kraju, trzy miesiące ucieczki przed wrogami albo trzy dni śmierci w kraju (por. 2 Sm 24, 12–13). Dawid odpowiedział: „Te trzy rzeczy są dla mnie wielką udręką; niech jednak wpadnę w rękę Pana, bo bardzo liczne są Jego zmiłowania, a w ręce człowieka niech nie wpadnę” (2 Sm 24, 14). Wina jego polegała zaś na tym, że chciał poznać liczbę całego ludu, który był przy nim, a tę wiedzę powinien był zostawić samemu Bogu.
+
+9\. I gdy – mówi Pismo – lud umierał, już pierwszego dnia, w porze posiłku, Dawid zobaczył anioła, który zadawał ludowi ciosy, i rzekł: „Ja zgrzeszyłem i ja, pasterz, uczyniłem zło, a ta trzoda cóż uczyniła? Niech Twoja ręka zwróci się przeciwko mnie i przeciwko domowi mojego ojca” (2 Sm 24, 17). Wtedy Pan się użalił i rozkazał aniołowi, aby oszczędził lud, a Dawidowi, aby złożył ofiarę (por. 2 Sm 24, 16. 18). Były bowiem wówczas ofiary za przewinienia; dziś ich miejsce zajmują ofiary pokuty. Przez tę pokorę Dawid stał się Bogu milszy. Nie to bowiem dziwne, że człowiek grzeszy; na naganę zasługuje to, że nie uznaje swojego błędu i nie upokarza się przed Bogiem.
+
+10\. Święty Hiob, także możny tego świata, mówi: „Grzechu mojego nie ukryłem, lecz wyznałem go wobec całego ludu” (por. Hi 31, 33–34). Nawet okrutnemu królowi Saulowi jego syn Jonatan powiedział: „Nie grzesz przeciwko swojemu słudze Dawidowi” (1 Sm 19, 4), i: „Dlaczego grzeszysz przeciwko niewinnej krwi, chcąc bez powodu zabić Dawida?” (1 Sm 19, 5). Bo choć był królem, grzeszyłby przecież, gdyby zabił niewinnego. Wreszcie i Dawid, kiedy już władał królestwem i usłyszał, że niewinny Abner został zabity przez Joaba, dowódcę jego wojska, powiedział: „Niewinny jestem ja i królestwo moje, odtąd i na wieki, krwi Abnera, syna Nera” (2 Sm 3, 28); i pościł w bólu (por. 2 Sm 3, 35).
+
+11\. Napisałem to nie po to, żeby cię zawstydzić, lecz po to, by przykłady królów pobudziły cię do usunięcia tego grzechu z twojego królestwa. Usuniesz go zaś, gdy upokorzysz swoją duszę przed Bogiem. Jesteś człowiekiem i przyszła na ciebie pokusa: zwycięż ją. Grzech zostaje zgładzony tylko przez łzy i pokutę. Nie może go zgładzić ani anioł, ani archanioł; sam Pan, który jedyny może powiedzieć: „Ja jestem z wami” (Mt 28, 20), jeśli zgrzeszymy, odpuszcza tylko tym, którzy przynoszą pokutę.
+
+12\. Radzę, proszę, zachęcam, napominam. Boli mnie bowiem, że ty, który byłeś wzorem niesłychanej pobożności, który stałeś na szczycie łaskawości, który nie pozwalałeś, by zagrożone było życie choćby jednego winnego, nie bolejesz nad śmiercią tylu niewinnych. Choć w bitwach wiodło ci się jak najszczęśliwiej, choć i w innych sprawach zasługujesz na pochwałę, to jednak szczytem twoich dzieł zawsze była pobożność<sup>5</sup>. Tego, co miałeś najcenniejszego, pozazdrościł ci diabeł. Zwycięż go, dopóki masz jeszcze czym zwyciężyć. Nie dodawaj do swojego grzechu drugiego grzechu, przywłaszczając sobie to, czego przywłaszczenie wielu przyniosło szkodę.
+
+13\. Ja sam we wszystkim innym jestem dłużnikiem twojej pobożności i nie mogę być wobec niej niewdzięczny. Przedkładałem ją nad pobożność wielu cesarzy, a z jednym tylko cesarzem cię równałem. Ja, powtarzam, nie mam żadnego powodu, by się tobie zuchwale opierać, mam jednak powód do lęku: nie śmiem złożyć ofiary, jeśli zechcesz być przy niej obecny. Czy to, co nie jest dozwolone po przelaniu krwi jednego niewinnego, jest dozwolone po przelaniu krwi wielu? Nie sądzę.
+
+14\. Na koniec piszę własną ręką coś, co masz przeczytać tylko ty. Niech Pan tak mnie wybawi od wszystkich utrapień, jak prawdą jest, że nie od człowieka ani przez człowieka (por. Ga 1, 1), lecz w sposób jawny otrzymałem ten zakaz. Gdy bowiem trwałem w niepokoju, tej właśnie nocy, w której szykowałem się do drogi, zobaczyłem, jak przychodzisz do kościoła, ale mnie nie było wolno złożyć ofiary. Inne rzeczy pomijam: mogłem ich uniknąć, ale zniosłem je, jak sądzę, z miłości do ciebie. Niech Pan sprawi, by wszystko potoczyło się spokojnie. Nasz Bóg upomina na wiele sposobów: znakami z nieba, nakazami proroków; chce, abyśmy pojmowali Jego wolę nawet przez widzenia grzeszników. A to po to, byśmy Go prosili, aby oddalił zamęt i zachował pokój wam, którzy panujecie, i aby trwała wiara i spokój Kościoła, któremu służy to, że cesarze są chrześcijanami i ludźmi pobożnymi.
+
+15\. Z pewnością chcesz podobać się Bogu. Każda rzecz ma swój czas, jak napisano (por. Koh 3, 1): „Czas działać, Panie” (Ps 119, 126), i: „Czas upodobania, Boże” (Ps 69, 14). Złożysz dar ofiarny wtedy, gdy otrzymasz możność udziału w ofierze, gdy twoja ofiara będzie Bogu miła. Czyż nie byłoby mi przyjemnie cieszyć się przychylnością cesarza i postępować zgodnie z twoją wolą, gdyby sprawa na to pozwalała? Także sama modlitwa jest ofiarą: ona przynosi przebaczenie, a tamten dar – obrazę Boga, bo w niej jest pokora, a w nim wzgarda. Sam Bóg bowiem mówi, że woli, by wypełniano Jego przykazanie, niż by składano Mu ofiarę (por. 1 Sm 15, 22). Woła o tym Bóg, ogłasza to ludowi Mojżesz, głosi to ludom Paweł. Czyń to, na co – jak sam rozumiesz – obecny czas bardziej ci pozwala. „Wolę miłosierdzie – mówi – niż ofiarę” (Mt 9, 13). Czemu nie mieliby być bardziej chrześcijanami ci, którzy swój grzech potępiają, niż ci, którzy myślą, że trzeba go bronić? „Sprawiedliwy bowiem na początku mowy oskarża samego siebie” (Prz 18, 17). Kto zgrzeszył i sam siebie oskarża, ten jest sprawiedliwy, a nie ten, kto siebie chwali.
+
+16\. Szkoda, cesarzu, że już wcześniej nie zaufałem bardziej sobie niż twoim zwyczajom! Myślałem, że szybko przebaczasz i szybko odwołujesz rozkaz, jak to nieraz robiłeś. Tymczasem ty nie zdążyłeś tego zrobić, a ja nie odwróciłem tego, czego, jak sądziłem, nie musiałem się obawiać. Dzięki jednak niech będą Panu, który chce karcić swoje sługi, aby ich nie zgubić (por. 1 Kor 11, 32). Mnie łączy to z prorokami, a ciebie będzie łączyć ze świętymi.
+
+17\. Czyż ojca Gracjana<sup>6</sup> nie miałbym cenić bardziej niż własne oczy? Niech mi wybaczą inne twoje święte dzieci: imię dla mnie słodkie wymieniłem przed imionami tych, których wszystkich darzę jednakową miłością. Kocham cię, miłuję, towarzyszę ci modlitwą. Jeśli mi wierzysz, idź za moją radą; jeśli, powtarzam, wierzysz, przyznaj słuszność temu, co mówię. Jeśli nie wierzysz, przebacz mi to, co czynię, stawiając Boga na pierwszym miejscu. Obyś w pełni szczęścia i pomyślności cieszył się wraz ze świętymi dziećmi nieustannym pokojem, cesarzu Auguście.
+
+**Przypisy**
+
+<sup>1</sup> **W mieście Tesaloniczan** – w 390 roku tłum w Tesalonice zabił dowódcę tamtejszego garnizonu, a cesarz Teodozjusz w gniewie kazał wojsku ukarać miasto; zginęły tysiące mieszkańców. W tym liście Ambroży wzywa cesarza do pokuty, którą Teodozjusz później podjął.
+
+<sup>2</sup> **konsystorza** – konsystorz to rada, z którą cesarz naradzał się nad sprawami państwa; jej obrady były poufne.
+
+<sup>3</sup> **woskiem ze starych baśni** – w *Odysei* Homera Odyseusz zatkał woskiem uszy swoich towarzyszy, aby nie słyszeli śpiewu syren.
+
+<sup>4</sup> **prorok Natan** – w Drugiej Księdze Samuela Natan upomina Dawida po zabójstwie Uriasza, a po spisie ludu przychodzi do króla prorok Gad (2 Sm 24, 11–13).
+
+<sup>5</sup> **szczytem twoich dzieł zawsze była pobożność** – łacińskie *pietas* oznacza nie tylko cześć dla Boga, lecz także dobroć i miłosierdzie wobec ludzi; była to jedna z cnót, które sławiono u cesarzy.
+
+<sup>6</sup> **ojca Gracjana** – chodzi o Teodozjusza, który miał małego syna imieniem Gracjan. Imię to było Ambrożemu drogie, bo nosił je także zmarły w 383 roku cesarz Gracjan, z którym biskup był blisko związany.
+
+## List 52
+
+*Gratuluje Tycjanowi, że zniknął powód, dla którego miał się obawiać procesu z wnuczką, i radzi mu, by okazał się skłonny do ugody.*
+
+*Ambroży Tycjanowi*
+
+1\. Przyszło do ciebie zwycięstwo, które nikogo nie krzywdzi: możesz się cieszyć pewnością wygranej bez goryczy złych życzeń. Rufin<sup>1</sup> bowiem, dotąd zwierzchnik urzędów dworskich, w czasie swego konsulatu został prefektem pretorium. Przez to może teraz więcej, ale tobie już w niczym nie zaszkodzi, bo jest prefektem innej części państwa. Jakże się cieszę i ze względu na niego, jako przyjaciela, bo zyskał godność, a pozbył się niechęci, i ze względu na ciebie, jako syna, bo uwolniłeś się od człowieka, którego uważałeś za zbyt surowego dla siebie sędziego. Jeśli więc zakończysz sprawę ze swoją wnuczką, będzie to dowodem rodzinnej miłości, a nie strachu.
+
+2\. Bądź zatem tym chętniejszy do ugody, bo i nadzieja na nią jest większa, i pożytek z niej. Nadzieja, gdyż ojciec twojej wnuczki, który bardzo wiele sobie obiecywał po wyroku tamtego, nie ma już czego się po nim spodziewać. Tamten zajmuje się czym innym, a dawnych spraw nie pilnuje albo złożył je razem z urzędem, który wtedy sprawował; ojciec wnuczki patrzy więc teraz na to, ile warta jest jego sprawa, a nie na to, kto poprze go wyrokiem. Także pożytek jest milszy, bo wdzięczność za ugodę przypadnie tobie: mogłeś już nią wzgardzić, a nie wzgardziłeś, mając na uwadze miłość należną krewnym, a nie bodziec urazy. Bądź zdrów i kochaj nas jak syn, bo my kochamy ciebie jak rodzice.
+
+**Przypisy**
+
+<sup>1</sup> **Rufin** – Flawiusz Rufin, wpływowy dostojnik cesarza Teodozjusza, w 392 roku konsul i prefekt pretorium Wschodu; nie miał więc już władzy nad sprawami sądowymi w Italii.
+
+## List 53
+
+*Wyjawia przyczynę swego milczenia i opłakuje śmierć Walentyniana, zwłaszcza ze względu na jego wielką pobożność wobec Boga i życzliwość dla siebie. Potem donosi, że ma już marmur na jego grób, i radzi przyspieszyć pogrzeb ze względu na siostry zmarłego.*
+
+*Ambroży cesarzowi Teodozjuszowi*
+
+1\. Moje milczenie przerwały słowa twojej łaskawości. Uznałem bowiem, że w tak smutnych okolicznościach nie mogę zrobić nic lepszego, niż ukryć się, gdyby to było możliwe. Ponieważ jednak nie mogłem zaszyć się w jakimś ustroniu i porzucić urzędu biskupiego, kryłem się przynajmniej w sobie samym, milcząc.
+
+2\. Boleję bowiem, wyznaję, boleję gorzko nie tylko nad tym, że August Walentynian<sup>1</sup> odszedł przedwcześnie, lecz także nad tym, że ukształtowany przez wiarę i twoje pouczenia nabrał tak wielkiego oddania dla naszego Boga i przylgnął do mnie z takim uczuciem, że kochał teraz tego, kogo przedtem prześladował, i miał za ojca tego, kogo przedtem odpychał jak przeciwnika. Mówię o tym nie po to, by przypominać dawną krzywdę, lecz by dać świadectwo jego przemianie. Tamto bowiem było cudze, to było jego własne. Co wpoiłeś mu ty, zachował tak mocno, że oparł się namowom matki<sup>2</sup>. Chlubił się, że to ja go wychowałem, tęsknił za mną jak za troskliwym ojcem, a gdy niektórzy zmyślili wiadomość o moim przyjeździe, wyczekiwał mnie niecierpliwie. Co więcej, nawet w owych dniach publicznej żałoby, choć miał w Galii świętych i najwyższych kapłanów Pańskich, uznał, że trzeba do mnie napisać, abym to ja wprowadził go w sakrament chrztu. Może nie było to rozsądne, ale z miłością zaświadczył w ten sposób o swoim przywiązaniu do mnie.
+
+3\. Czy zatem nie mam wzdychać za nim z głębi ducha, czy nie mam go obejmować w najskrytszych zakątkach umysłu i serca? Czy mam myśleć, że dla mnie umarł? Owszem, dla mnie umarł bardziej niż dla innych. Jakże dziękowałem Panu, że tak się ku mnie zwrócił, że tak się poprawił i jakby przyswoił sobie obyczaje dojrzalszego wieku! Jakże dziękowałem twojej łaskawości, że nie tylko przywróciłeś mu władzę, lecz także, co znaczy więcej, wychowałeś go w zasadach swojej wiary i pobożności! Czy więc mam nie boleć nad tym, że w kwiecie wieku, zanim dostąpił upragnionej łaski sakramentów, zmarł nagłą śmiercią? Przyniosłeś mi ulgę, bo i ty raczyłeś dać świadectwo mojemu bólowi. Ciebie, cesarzu, mam za sędziego moich uczuć, ciebie za tłumacza moich myśli.
+
+4\. Na płacz nie zabraknie jednak czasu kiedy indziej. Teraz mówmy o pogrzebie, skoro twoja łaskawość napisała, że ma się on odbyć tutaj. Czy Walentynian odszedł bez chrztu i czego się o tym dowiedziałem, na razie przemilczam. Jest tu przepiękna wanna z porfiru, doskonale nadająca się do takiego celu; tak przecież pochowano także Maksymiana, współrządcę Dioklecjana. Są też bardzo cenne płyty porfirowe, którymi można obłożyć wieko, aby zamknąć pod nim cesarskie szczątki.
+
+5\. Wszystko to było przygotowane, lecz czekano na reskrypt twojej łaskawości. Gdy nadszedł, odetchnęły twoje święte córki, siostry twojego syna Walentyniana, które ciężko się zadręczają, a tym bardziej się trapiły, że długo nic do nich nie pisano. Doznały więc niemałej pociechy, ale dopóki szczątki nie są pogrzebane, wcale się nie oszczędzają: wydaje im się, że co dnia odprawiają pogrzeb swego brata. I rzeczywiście, choć nigdy nie są wolne od wielkiego płaczu i ciężkiego bólu, to ilekroć tam pójdą, wracają bez kropli krwi w twarzy. Przyspieszenie pogrzebu będzie zatem dobre i dla nich, i dla najdroższych szczątków, aby nie rozpadły się całkiem od letniego upału; już pierwszą część lata ledwie przetrwaliśmy.
+
+6\. Wypełniam twoje zlecenie i zawierzam je Panu. Niech Pan cię miłuje, bo ty miłujesz sługi Pańskie.
+
+**Przypisy**
+
+<sup>1</sup> **August Walentynian** – cesarz Walentynian II zmarł w Galii, w Vienne, w maju 392 roku, mając około dwudziestu lat; Ambroży wygłosił mowę na jego pogrzebie.
+
+<sup>2</sup> **namowom matki** – cesarzowa Justyna popierała arian i w imieniu młodego syna żądała dla nich bazyliki w Mediolanie; o tym sporze Ambroży pisze w listach 20 i 21.
+
+## List 54
+
+*Donosi Euzebiuszowi, że urzędnikowi darowano winę, a Faustynowi wrócił kaszel.*
+
+*Ambroży Euzebiuszowi*
+
+1\. Urzędnik prefektury, który popadł w niełaskę z powodu robót portowych, żegluje już w porcie<sup>1</sup>. Zjawił się zaś w samą porę. Ledwie bowiem otrzymałem twój list, zobaczyłem się z prefektem i wstawiłem się za nim. Ten od razu przebaczył i kazał wycofać pismo o konfiskacie jego majątku, które już podyktował. Gdyby przybył później, nikt lepiej od niego nie dowiódłby, że odbudowa portu to dzieło nie do wykonania: on przecież rozbiłby się tam jak okręt, gdyby ciebie nie miał za sternika, i nie mógłby stamtąd wyjść inaczej niż nagi.
+
+2\. Mały Faustyn cierpi na kaszel. Przyjechał na kurację do mojej świętej siostry, i to przyjechał z własnej woli, bo przekonał się, że tu lepiej leczą mu żołądek. Mnie także uważa za lekarza: czeka na obiad. Leczy się go więc tutaj dwa razy dziennie i już zaczął się miewać znakomicie; ale odkąd z nadmiaru miłości koniecznie chcą, żeby pościł, zaczął bardziej kaszleć od żołądka. I będzie cierpiał nadal, jeśli nie wróci do swoich lekarstw. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **żegluje już w porcie** – być w porcie znaczyło tyle, co być bezpiecznym; Ambroży żartuje z urzędnika, któremu zaszkodziły roboty portowe, i dalej prowadzi ten obraz: rozbicie okrętu, sternik, nagi rozbitek.
+
+## List 55
+
+*Wspomina, że część potomstwa Euzebiusza została u niego, a część wyjechała do Euzebiusza; obu Faustynów ozdabia błogosławieństwami dobranymi z dziejów rodziny Noego, a przesyłającemu pozdrowienia Walentynianowi przydziela role Kanaana i Nimroda.*
+
+*Ambroży Euzebiuszowi*
+
+1\. Obaj Faustynowie wrócili do ciebie, u nas w zastaw zostali obaj Ambrożowie. Ty masz to, co pierwsze, w ojcu, i to, co najmilsze, w młodszym synu, bo i dzierżysz szczyt cnoty, i okazujesz wdzięk pokory; my mamy to, co pośrodku między ojcem a młodszym synem. U ciebie jest głowa całego domu i nieprzerwane następstwo utrwalonego imienia; u nas skromny środek, który zależy od tego, co najwyższe, a opiera się na tym, co dalsze. U ciebie więc jest odpoczynek nas obu<sup>1</sup>, a gdy spływa on na nas nawzajem, usuwa wszelką troskę ducha. U ciebie jest ten, który obyczajami, czynami i takim potomstwem znalazł łaskę u naszego Pana (por. Rdz 6, 8). U ciebie jest ten, który wśród burz tego świata wykarmił duchową gołębicę, aby namaszczona oliwą nieskazitelności przynosiła mu owoce pokoju (por. Rdz 8, 8–11). U ciebie jest ten, który zbudował Bogu ołtarz (por. Rdz 8, 20) i którego Bóg pobłogosławił wraz z synami, mówiąc: „Rośnijcie i rozmnażajcie się” (Rdz 9, 1); z nim zawarł przymierze swego pokoju, aby trwało dla niego i dla jego synów na wieczne pokolenia (por. Rdz 9, 9–12).
+
+2\. Masz więc dziedzica Bożego błogosławieństwa, współuczestnika łaski, mającego udział w sprawiedliwości. Ale uważaj, proszę, żeby ten nasz Noe, rolnik, który dobrze zasadził urodzajną winnicę (por. Rdz 9, 20–21), upojony kielichem twojej miłości i życzliwości, nie odpoczywał zbyt długo jak ktoś odurzony winem. A jeśli przypadkiem zaśnie, niech go obudzi tęsknota za naszym Semem.
+
+3\. Jest tam i Jafet, młodszy z braci, który z synowską czcią okrywa ojca (por. Rdz 9, 23). Ojciec widzi go nawet we śnie i nigdy nie wypuszcza z serca, lecz zawsze ma go przed oczami i w objęciach, a budząc się, rozumie, co uczynił mu jego młodszy syn (por. Rdz 9, 24). Jego imię znaczy po łacinie „szerokość”, dlatego że łaska szeroko się rozlewa na jego wargach (por. Ps 45, 3) i w jego obyczajach. Dlatego też Pan mu pobłogosławił, że wracając niejako tyłem do Bolonii<sup>2</sup>, okrył ojca pobożną zasłoną miłości i oddał cześć więzi synowskiej. O nim to mówi ojciec: „Niech Bóg da szeroką przestrzeń Jafetowi w domach Sema” (Rdz 9, 27). Dlatego w wyliczeniu pokoleń stawia się go przed starszym bratem (por. Rdz 10, 1–2), a w błogosławieństwie po nim: przed nim ze względu na zaszczytne imię, po nim ze względu na pierwszeństwo starszego wieku i szacunek należny porządkowi natury.
+
+4\. Sem zaś znaczy po łacinie „imię”. I słusznie ten nasz Ambroży jest dobrym imieniem, w którego domach Jafet może się szeroko rozprzestrzeniać, bo „lepsze jest dobre imię niż wielkie bogactwa” (Prz 22, 1). Niech więc i on będzie błogosławiony, a jego wdzięk niech będzie cenniejszy niż złoto i srebro. Niech potomstwo Abrahama będzie w jego dziale, niech wszelkie błogosławieństwo spocznie na potomnych i na całej rodzinie sprawiedliwego męża. Przeklętego zaś niech nie będzie nikogo, wszyscy niech będą błogosławieni, bo błogosławiony jest owoc Sary.
+
+5\. Pozdrawiają cię Ambrożowie, pozdrawia najmilszy Parteniusz, pozdrawia Walentynian, gotowy do pokory, co po hebrajsku nazywa się „Kanaan”: jest jakby sługą swego brata (por. Rdz 9, 25), któremu ustąpił nawet swojego imienia. Dlatego jest jak Nimrod, olbrzym o podwójnym imieniu, znakomity myśliwy na ziemi, o którym powiedziano: „Jak Nimrod, olbrzym, myśliwy przed Panem” (Rdz 10, 9). Umysł ma bowiem trochę nieokrzesany, ale siłę potężną, więc tych, którym nie może dorównać rozumem, przewyższa siłą. Zdaje się dźwigać ze sobą skały znad Como i, podobniejszy do byka, na własnej twarzy odtwarzać ich oblicze. Oburza się, że postawiono go na drugim miejscu i odarto z ojcowskiego imienia, że jego, człowieka ze stolicy, podporządkowano Bolończykowi. Nie zna bowiem dziecięcych pieszczot i z łona piastunki wyrwał się bez szwanku. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **odpoczynek nas obu** – imię Noego tłumaczono jako „odpoczynek”; stąd cały list porównuje rodzinę Euzebiusza do rodziny Noego: starszy Faustyn to Noe, młodszy to Jafet, a Sem to młody Ambroży, imiennik biskupa, który został w Mediolanie.
+
+<sup>2</sup> **tyłem do Bolonii** – w Księdze Rodzaju Sem i Jafet podeszli do śpiącego ojca tyłem, żeby okryć go płaszczem i nie widzieć jego nagości; Ambroży żartobliwie odnosi to do powrotu młodszego Faustyna do Bolonii.
+
+## List 56
+
+*Ubolewa, że synod w Kapui nie zdołał położyć kresu sporom Ewagriusza*<sup>1</sup> *i Flawiana. Gani Flawiana za to, że zwrócił się z prośbami do cesarza, nie chce jednak przez to uszczuplić jego praw. Na koniec poucza Teofila, jak ma przeprowadzić sąd powierzony mu przez synod kapuański, i radzi, by przede wszystkim przedstawił tę sprawę biskupowi Rzymu.*
+
+*Ambroży Teofilowi*
+
+1\. Ewagriusz nie ma podstaw, by nalegać, a Flawian ma powody, by się bać, i dlatego unika badania sprawy. Niech bracia wybaczą słusznemu bólowi: z ich powodu wstrząsany jest cały świat, a oni naszemu bólowi nie współczują. Niech przynajmniej spokojnie znoszą nagany tych, których, jak sami widzą, od tak wielu lat dręczą swoim uporem. Ci dwaj nie wybierali bowiem niczego, co służyłoby pokojowi Chrystusa, i dlatego na całym świecie trwała ciężka niezgoda.
+
+2\. Gdy dobry pokój rozbił się jak okręt, święty synod w Kapui otworzył mu wreszcie spokojny port: wszystkim na całym Wschodzie, którzy wyznają wiarę katolicką, miano udzielić komunii, a sprawę tych dwóch miała zbadać twoja świątobliwość, przy współudziale naszych braci i współbiskupów z Egiptu. Uznaliśmy bowiem, że prawdziwy będzie taki sąd, który nie wszedł w komunię z żadną ze stron i dlatego ku żadnej nie skłoni się z przychylności.
+
+3\. Mieliśmy więc nadzieję, że te tak sprawiedliwe postanowienia synodu przyniosły już lekarstwo i położyły kres niezgodzie. Tymczasem twoja świątobliwość pisze, że nasz brat Flawian znów uciekł się do pomocy próśb i do poparcia cesarskich reskryptów. Na próżno zatem tylu biskupów podjęło taki trud. Znowu trzeba wracać do sądów tego świata, znowu do reskryptów, znowu będzie się nękać starych biskupów. Będą płynąć za morze, znowu, słabi na ciele, zamienią ojczyznę na obcą ziemię; znowu ruszymy w dalekie strony, opuszczając najświętsze ołtarze. Znowu rzesze ubogich biskupów, którym przedtem ubóstwo nie ciążyło, będą potrzebować cudzej pomocy i będą musiały jęczeć w niedostatku albo przynajmniej zużyć na drogę to, z czego żyją ubodzy.
+
+4\. A tymczasem jeden Flawian stoi, jak mu się zdaje, ponad prawem: nie przychodzi, gdy wszyscy się schodzimy. Lichwiarz i dłużnik wychodzą sobie naprzeciw, a ci dwaj spotkać się nie mogą. Jeden Flawian z własnej woli nie ma udziału we wspólnocie biskupów, skoro nie stawia się ani na cesarskie dekrety, ani na zgromadzenie biskupów.
+
+5\. Mimo to, choć i to nas boli, nie przyznajemy bratu Ewagriuszowi pozorów słusznej sprawy. Uważa on, że łatwiej mu się bronić dlatego, że Flawian go unika, albo dlatego, że w swoim mniemaniu ma w nim kogoś równego sobie. Każdy z nich polega bardziej na wadach cudzych święceń<sup>2</sup> niż na własnych racjach. My jednak wzywamy ich na lepszą drogę: wolimy, żeby broniły ich raczej własne zalety niż cudza wada.
+
+6\. Napisałeś w swoim liście, że da się znaleźć jakiś sposób, by usunąć niezgodę między braćmi. Skoro zaś święty synod powierzył prawo rozpoznania sprawy tobie, złączonemu z nami jednomyślnością, i pozostałym naszym współbiskupom z Egiptu, powinieneś ponownie wezwać naszego brata Flawiana. Jeżeli nadal będzie uważał, że nie musi się stawić, to z poszanowaniem postanowień soboru nicejskiego, a także synodu kapuańskiego, i bez naruszania powszechnego pokoju tak pokieruj sprawą, żeby nie wyglądało na to, że burzymy, co zostało zbudowane. „Jeśli bowiem burzę to, co zbudowałem, sam siebie czynię przestępcą, tak samo jak gdybym na nowo budował to, co zburzyłem” (por. Ga 2, 18). Niech więc wszyscy zachowają łaskę udzielonego pokoju, a mimo to niech uchylanie się jednej ze stron nie zdoła niczego udaremnić.
+
+7\. Uważamy oczywiście, że sprawę należy przedstawić naszemu świętemu bratu, biskupowi Kościoła rzymskiego<sup>3</sup>; ufamy bowiem, że wydasz taki wyrok, z którego i on nie będzie mógł być niezadowolony. W ten sposób zasięgnięcie jego zdania przyniesie pożytek, w ten sposób pokój i spokój będą bezpieczne, jeżeli wasza rada postanowi coś, co nie wniesie rozdźwięku do naszej komunii. Wtedy i my, gdy otrzymamy tekst waszych postanowień i dowiemy się, że dokonano tego, co Kościół rzymski bez wątpienia zatwierdzi, z radością zbierzemy owoc takiego badania.
+
+**Przypisy**
+
+<sup>1</sup> **Ewagriusz** – Ewagriusz i Flawian byli rywalizującymi biskupami Antiochii, a ich spór dzielił Kościoły Wschodu i Zachodu. Synod w Kapui (na przełomie 391 i 392 roku) powierzył rozstrzygnięcie Teofilowi, biskupowi Aleksandrii.
+
+<sup>2</sup> **na wadach cudzych święceń** – Flawiana wybrano, gdy żył jeszcze Paulin, uznawany przez Zachód za biskupa Antiochii. Ewagriusza zaś wyświęcił przed śmiercią sam Paulin, choć przepisy kościelne wymagały udziału innych biskupów.
+
+<sup>3</sup> **biskupowi Kościoła rzymskiego** – był nim wtedy papież Syrycjusz (384–399).
+
+## List w sprawie Bonozusa
+
+*List w sprawie Bonozusa*<sup>1</sup>*,*
+
+*który ma być sądzony na mocy dekretu synodu w Kapui*
+
+*Pytającym, co należy postanowić w sprawie Bonozusa, autor odpowiada, że sąd nad nią nie należy już do niego, lecz do nich samych, bo to im powierzyło go zgromadzenie w Kapui. Dodaje jednak, że Bonozusa słusznie zganiono za naukę o synach Maryi, i krótko dowodzi, że miała tylko jednego Syna.*
+
+1\. Przysłaliście pismo w sprawie Bonozusa, w którym czy to z troski o prawdę, czy ze skromności zechcieliście zapytać nas o zdanie. Skoro jednak synod w Kapui rozstrzygnął, że Bonozusowi i jego oskarżycielom należy wyznaczyć sędziów z sąsiedztwa, a zwłaszcza Macedończyków, którzy wraz z biskupem Tesaloniki mieli rozpoznać jego czyny i pisma, to widzimy, że nam rola sędziego przysługiwać nie może. Gdyby synod obradował dziś w pełnym składzie, słusznie wydalibyśmy wyrok o tym, co zawiera wasze pismo. Do was więc, którzy przyjęliście ten sąd, należy wydać wyrok o wszystkim i nie dać ani oskarżycielom, ani oskarżonemu sposobności, by uciekli lub się wymknęli. Zastępujecie bowiem synod, skoro to was synod wybrał do zbadania sprawy.
+
+2\. Gdy zresztą biskup Bonozus po waszym wyroku posłał do naszego brata Ambrożego z zapytaniem, czy ma siłą wejść do zakazanego mu kościoła, otrzymał odpowiedź, że nie wolno robić niczego pochopnie, lecz wszystko należy czynić z umiarem, cierpliwie i w należytym porządku, i że niczego nie należy próbować wbrew waszemu wyrokowi. To wy mieliście postanowić, co uznacie za zgodne ze sprawiedliwością, bo wam synod dał tę władzę. Najważniejsze jest więc to, by sądzili ci, którym dano prawo sądzenia. Wy bowiem, jak napisaliśmy, rozstrzygacie w zastępstwie całego synodu; nam nie wypada sądzić tak, jakbyśmy mieli od synodu upoważnienie.
+
+3\. Nie możemy oczywiście zaprzeczyć, że słusznie zganiono go w sprawie synów Maryi i że wasza świątobliwość miała powód wzdrygnąć się na myśl, że z tego samego dziewiczego łona, z którego według ciała narodził się Chrystus, wyszło jeszcze inne potomstwo. Pan Jezus nie wybrałby przecież narodzenia z dziewicy, gdyby sądził, że będzie ona tak niepowściągliwa, iż miejsce, w którym zrodziło się ciało Pana, ów pałac wiecznego Króla, splami nasieniem ludzkiego współżycia. Kto bowiem tak twierdzi, ten potwierdza jedynie niewiarę Żydów, którzy mówią, że nie mógł On narodzić się z Dziewicy. A jeśli jeszcze biskupi dadzą im swoją powagą podstawę do mniemania, że Maryja wydała na świat wiele dzieci, z tym większym zapałem będą usiłowali zwalczać prawdę wiary.
+
+A gdzie są owe słowa Pisma, które Pan mówi do matki o Janie Ewangeliście: „Niewiasto, oto syn twój”, i znów do Jana o Maryi: „Oto matka twoja” (J 19, 26–27)? Co to znaczy, że Pan, gdy przybity do krzyża gładził grzech świata (por. J 1, 29), wypowiedział się także o nienaruszonym dziewictwie matki? Po cóż innego to mówi, jeśli nie po to, by niewiara zamknęła usta i zamilkła, by nie śmiała znieważać matki Pana żadną obelgą? On więc, sędzia i zarazem obrońca czystości matki, świadczy, że była ona tylko poślubiona mężowi, Józefowi, ale praw małżeńskiego łoża przez współżycie nie zaznała (por. Mt 1, 18). Gdyby bowiem miała rodzić Józefowi dzieci, nie chciałby jej rozłączać z mężem<sup>2</sup>.
+
+5\. A jeśli tego mało, Ewangelista dodał świadectwo, mówiąc, że uczeń „wziął ją do siebie” (J 19, 27). Czy więc doprowadził do rozwodu? Czy zabrał ją i odebrał mężowi? Jakże zatem ten, kto czyta to w Ewangelii, może jeszcze chwiać się i miotać jak rozbitek na falach?
+
+6\. Taki jest więc testament Syna o dziewictwie matki, takie bogate dziedzictwo nienaruszonej czystości Maryi, taki kres dopełnienia wszystkiego. Powiedział to przecież i oddał ducha (por. J 19, 30), dopełniając całej tajemnicy pięknym kresem synowskiej miłości.
+
+7\. Przeczytaliśmy też i przejrzeliśmy wszystko, zarówno o tym, że naszemu bratu i współbiskupowi Bassusowi dodano Senecjona, by razem z nim kierował Kościołem, jak i o innych sprawach. Czekamy, jaką miarę wyznaczy w nich wasz wyrok. \[…\]
+
+**Przypisy**
+
+<sup>1</sup> **w sprawie Bonozusa** – Bonozus, biskup w Ilirii, twierdził, że Maryja po narodzeniu Jezusa miała inne dzieci. Autor listu jest nieznany; o Ambrożym mówi w trzeciej osobie.
+
+<sup>2</sup> **z mężem** – autor rozumuje tak: gdyby Maryja żyła z Józefem jak żona i miała z nim dzieci, Jezus nie powierzyłby jej opiece ucznia, bo oznaczałoby to rozdzielenie małżonków.
+
+## List 57
+
+*Wyjaśnia Eugeniuszowi, dlaczego nie czekał na niego w Mediolanie. Przypomina następnie, co za Walentyniana i Teodozjusza działo się w związku z relacją Symmacha, i śmiało gani uzurpatora, że przyznając świątyniom bożków pieniądze na wydatki, nie miał przed oczami ani bojaźni Bożej, ani tego, co pomyślą o nim inni. Jego przeniewierstwu przeciwstawia przykład Hebrajczyków i mówi, że to właśnie było powodem, dla którego mu nie odpisał; na przyszłość jednak będzie wobec niego równie szczery, jak był wobec innych władców.*
+
+*Najłaskawszemu cesarzowi Eugeniuszowi biskup Ambroży*
+
+1\. Powodem mojego wyjazdu<sup>1</sup> była bojaźń Pańska. Do niej staram się, jak tylko mogę, kierować wszystkie swoje czyny, nigdy nie odwracać od niej myśli i niczyjej przychylności nie cenić wyżej niż łaski Chrystusa. Nikomu przecież nie wyrządzam krzywdy, jeśli ponad wszystkich stawiam Boga, a ufając Jemu, nie boję się mówić wam, cesarzom, tego, co na swoją miarę myślę. Dlatego czego nie przemilczałem wobec innych cesarzy, tego nie przemilczę i wobec ciebie, najłaskawszy cesarzu. A żeby zachować porządek wydarzeń, przypomnę zwięźle to, co dotyczy tej sprawy.
+
+2\. Najdostojniejszy Symmach, gdy był prefektem Miasta, zwrócił się w relacji do czcigodnej pamięci cesarza Walentyniana Młodszego, aby kazał oddać świątyniom to, co im odebrano. Wypełnił on swoją rolę zgodnie ze swoim przekonaniem i swoim kultem. Oczywiście także ja, biskup, musiałem pamiętać o swojej roli. Złożyłem cesarzom dwa pisma<sup>2</sup>, w których wskazywałem, że chrześcijanin nie może zwracać pieniędzy na ofiary; że wprawdzie nie ja doradzałem, gdy je odbierano, ale teraz doradzam, by ich nie przyznawano; że wreszcie wyglądałoby to tak, jakby cesarz sam dawał je posągom, a nie zwracał. Skoro bowiem sam ich nie odebrał, to nie zwracałby ich, lecz z własnej woli hojnie łożyłby na potrzeby zabobonu. Na koniec pisałem, że jeśli to zrobi, albo nie przyjdzie do kościoła, albo, jeśli przyjdzie, nie zastanie tam biskupa lub zastanie takiego, który mu się w kościele sprzeciwi. I nie będzie mógł tłumaczyć się tym, że jest katechumenem, bo także katechumenom nie wolno dostarczać bożkom pieniędzy na wydatki.
+
+3\. Pisma moje odczytano na konsystorzu<sup>3</sup>. Był tam komes Bauto, najdostojniejszy godnością naczelnego wodza, i Rumoryd, który miał tę samą godność, a od najwcześniejszych lat chłopięcych oddany był kultowi pogańskich ludów. Walentynian wysłuchał wtedy mojej rady i zrobił tylko to, czego wymagała nasza wiara. Przystali na to także inni, zgadzając się ze swoim komesem.
+
+4\. Później przedstawiłem tę sprawę osobiście także najłaskawszemu cesarzowi Teodozjuszowi i nie wahałem się powiedzieć mu tego prosto w twarz. Powiadomiono go o podobnym poselstwie senatu, choć nie cały senat się tego domagał. W końcu przychylił się do tego, co mu przedłożyłem. Przez kilka dni nie przychodziłem więc do niego, a on nie miał mi tego za złe, bo nie robiłem tego dla własnej korzyści, lecz „nie wstydziłem się mówić w obecności króla” (por. Ps 119, 46) o tym, co było pożyteczne i dla niego, i dla mojej duszy.
+
+5\. Kiedy senat ponownie wysłał poselstwo, tym razem do Galii, do władcy czcigodnej pamięci Walentyniana, niczego nie zdołało ono wymusić. A przecież byłem daleko i nic wtedy do niego nie napisałem.
+
+6\. Gdy jednak ster cesarstwa objęła twoja łaskawość, okazało się później, że dobra te darowano ludziom wybitnym w państwie, ale wyznającym pogaństwo. Może ktoś powie, cesarzu Auguście, że nie oddałeś ich świątyniom, lecz podarowałeś ludziom, którzy dobrze ci się zasłużyli. Wiesz jednak, że z bojaźni Bożej trzeba postępować niezłomnie, skoro często postępują tak w obronie wolności nie tylko biskupi, ale i ci, którzy wam służą albo zaliczają się do mieszkańców prowincji. Gdy zostałeś cesarzem, posłowie prosili, byś oddał te dobra świątyniom: nie zrobiłeś tego. Ponownie zażądali tego inni: oparłeś się. A potem uznałeś, że trzeba je podarować tym samym, którzy o nie prosili.
+
+7\. Choć władza cesarska jest wielka, zważ jednak, cesarzu, jak wielki jest Bóg. Widzi On serca wszystkich, bada głębię sumienia, zna wszystko, zanim się stanie, zna tajniki twojego serca (por. Dz 1, 24; Dn 13, 42). Sami nie pozwalacie się oszukiwać, a chcecie coś ukryć przed Bogiem? Czy nie przyszło ci to na myśl? Choćby tamci zabiegali o swoje tak wytrwale, czy nie było twoją powinnością, cesarzu, przez cześć dla Boga najwyższego, prawdziwego i żywego opierać się jeszcze wytrwalej i odmówić tego, co było zniewagą dla świętego Prawa?
+
+8\. Kto ci zazdrości, że podarowałeś innym, co chciałeś? Nie śledzimy waszej hojności i nie zazdrościmy innym korzyści, ale jesteśmy tłumaczami wiary. Jak będziesz składał swoje dary Chrystusowi? Niewielu będzie zważać na to, co zrobiłeś, a wszyscy na to, czego chciałeś. Cokolwiek tamci zrobią, będzie twoje; czego nie zrobią, będzie ich. Choć jesteś cesarzem, tym bardziej powinieneś być poddany Bogu. Jak kapłani Chrystusa będą rozdzielać twoje dary?
+
+9\. Podobny spór toczył się w dawnych czasach, a jednak wierze ojców ustąpiło samo prześladowanie i ulegli jej poganie. Gdy bowiem w mieście Tyrze odbywały się igrzyska urządzane co pięć lat i przybył je oglądać zbrodniczy król Antiochii, Jazon wyznaczył opiekunów obrzędów, aby jako Antiocheńczycy z Jerozolimy<sup>4</sup> zawieźli trzysta srebrnych didrachm i dali je na ofiarę dla Herkulesa<sup>5</sup> (por. 2 Mch 4, 18–20). Ojcowie jednak nie dali pieniędzy poganom, lecz wysłali ludzi wiernych i oświadczyli przez nich, że nie wydaje się tych pieniędzy na ofiarę dla bogów, bo to się nie godzi, ale daje się je na inne wydatki. I orzeczono, że skoro Jazon powiedział, iż srebro posłano na ofiarę dla Herkulesa, należałoby je wprawdzie przyjąć na ten cel, na który je posłano; ponieważ jednak ci, którzy je przywieźli, sprzeciwiali się temu zgodnie ze swoim przekonaniem i swoim kultem i chcieli, by służyło nie ofierze, lecz innym potrzebom, przekazano pieniądze na budowę okrętów. Posłali je wprawdzie pod przymusem, ale nie na ofiarę, tylko na inne wydatki państwa.
+
+10\. Ci, którzy je przywieźli, mogli przecież milczeć. Naruszyliby jednak wiarę, bo wiedzieli, dokąd te pieniądze mają trafić. Dlatego posłano ludzi bojących się Boga, aby zabiegali o to, by to, co wysłano, przeznaczono nie dla świątyni, lecz na koszty okrętów. Powierzono bowiem pieniądze tym, którzy mieli bronić sprawy świętego Prawa. Sędzią w tej sprawie stał się jej wynik, i on uwolnił sumienie od winy. Jeśli ludzie zależni od cudzej władzy byli tak ostrożni, to nie może być wątpliwości, cesarzu, co ty powinieneś był zrobić. Ciebie nikt nie zmuszał, nikt nie miał cię w swojej władzy: powinieneś był zasięgnąć rady biskupa.
+
+11\. Ja w każdym razie, gdy się wtedy sprzeciwiałem, choć sprzeciwiałem się sam, nie sam tego chciałem i nie sam to doradzałem. Skoro więc wiążą mnie moje własne słowa i przed Bogiem, i przed wszystkimi ludźmi, zrozumiałem, że nie wolno mi i nie powinienem zrobić nic innego, jak tylko zadbać o siebie, bo nie mogłem ci rozsądnie zaufać. Długo tłumiłem ból, długo go skrywałem i uważałem, że nikomu nie trzeba nic mówić. Teraz nie wolno mi udawać, że nic się nie stało, i nie mogłem dłużej milczeć. Dlatego też, gdy pisałeś do mnie na początku swojego panowania, nie odpisałem, bo przewidywałem, że do tego dojdzie. A gdy upominano się o list, ponieważ nie odpisywałem, powiedziałem: „Powód jest taki, że moim zdaniem zostanie to na nim wymuszone”.
+
+12\. Kiedy jednak pojawiła się sprawa należąca do mojego urzędu, pisałem i wstawiałem się za tymi, którzy lękali się o siebie. Chciałem pokazać, że w sprawach Bożych jest we mnie słuszna bojaźń i że pochlebstwa nie cenię wyżej niż własnej duszy, w tych zaś sprawach, w których wypada się do was zwracać z prośbą, także ja okazuję gorliwość należną władzy, jak napisano: „Komu cześć, temu cześć; komu podatek, temu podatek” (Rz 13, 7). Skoro bowiem z głębi serca szanowałem cię jako osobę prywatną, jakże miałbym nie szanować cię jako cesarza? Ale wy, którzy chcecie, by was szanowano, pozwólcie, że będziemy szanować Tego, którego chcecie uznawać za sprawcę waszej władzy.
+
+**Przypisy**
+
+<sup>1</sup> **mojego wyjazdu** – Eugeniusz, dawny nauczyciel retoryki, został obwołany cesarzem w 392 roku, po śmierci Walentyniana II, dzięki poparciu wodza Arbogasta. Gdy w 393 roku zbliżał się do Mediolanu, Ambroży opuścił miasto, by się z nim nie spotkać.
+
+<sup>2</sup> **dwa pisma** – to listy 17 i 18 z 384 roku, skierowane do Walentyniana II przeciw przywróceniu ołtarza Zwycięstwa i dochodów pogańskich kultów.
+
+<sup>3</sup> **na konsystorzu** – w radzie cesarskiej; zob. wyżej, przypis do listu 51.
+
+<sup>4</sup> **Antiocheńczycy z Jerozolimy** – arcykapłan Jazon wyjednał u króla Antiocha IV zgodę na wpisywanie mieszkańców Jerozolimy na listę obywateli Antiochii (2 Mch 4, 9).
+
+<sup>5</sup> **ofiarę dla Herkulesa** – pod imieniem Herkulesa czczono Melkarta, głównego boga Tyru.
+
+## List 58
+
+*Opowiada o odejściu Paulina*<sup>1</sup> *i Terazji na ustronie po rozdaniu majątku ubogim i o zarzutach, jakie z tego powodu podniosą poganie, nad których zabobonem i zaślepieniem ubolewa. Następnie dowodzi przykładami, że niczego, co się czyni dla religii, nie należy uważać za hańbiące; wyjaśnia w sensie duchowym taniec Dawida i nagość Izajasza oraz ich broni.*
+
+*Ambroży biskupowi Sabinowi*
+
+1\. Dowiedziałem się, że Paulin, który świetnością rodu nie ustępuje nikomu w Akwitanii, sprzedał majątek, zarówno swój, jak i żony, i podjął taki sposób życia zgodny z wiarą: to, co zamienił na pieniądze, oddaje ubogim, a sam, z bogatego stawszy się ubogim, jakby uwolniony od wielkiego ciężaru żegna się z domem, z ojczyzną, a także z krewnymi, by tym gorliwiej służyć Bogu. Zapewniają też, że wybrał ustronie w mieście Noli, aby tam, z dala od zgiełku, spędzić życie.
+
+2\. Również jego małżonka dorównuje mu niemal cnotą i gorliwością i nie odstępuje od postanowienia męża. Przepisała swoje posiadłości na własność innym i idzie za mężem, a poprzestając tam na jego skrawku ziemi, będzie znajdować pociechę w bogactwach religii i miłości. Potomstwa nie mają, dlatego pragną potomstwa zasług.
+
+3\. Cóż powiedzą dostojni mężowie, kiedy o tym usłyszą? Człowiek z takiej rodziny, z takiego rodu, o takich zdolnościach, obdarzony taką wymową odszedł z senatu, przerwał ciągłość znakomitego rodu: tego nie da się znieść! Sami golą głowy i brwi, gdy podejmują obrzędy Izydy<sup>2</sup>, ale jeśli chrześcijanin, gorliwszy w najświętszej religii, zmieni szatę, nazywają to czynem niegodnym.
+
+4\. Doprawdy, boleję nad tym, że tyle jest czci dla kłamstwa, a tyle niedbałości wobec prawdy. Bardzo wielu wstydzi się uchodzić za zbyt gorliwych w najświętszej religii i nie zważa na głos Tego, który mówi: „Kto by się Mnie zawstydził przed ludźmi, tego i Ja zawstydzę się przed moim Ojcem, który jest w niebie” (por. Mk 8, 38; Mt 10, 33). Nie zawstydził się jednak Mojżesz: choć przyjęto go do domu królewskiego, uznał, że nad skarby Egiptu trzeba przedłożyć zniewagę Chrystusa (por. Hbr 11, 26). Nie zawstydził się Dawid, który na oczach całego ludu tańczył przed Arką Świadectwa (por. 2 Sm 6, 14). Nie zawstydził się Izajasz, który nagi i bosy chodził wśród ludu, głosząc niebiańskie wyrocznie (por. Iz 20, 2–3).
+
+5\. A jednak cóż dla patrzących oczu równie szpetnego jak wyginać się na wzór aktorów i po kobiecemu rozluźniać członki? Rozwiązły taniec towarzyszy uciechom i jest igraszką zbytku. A co znaczą słowa, które sam Dawid zaśpiewał: „Wszystkie narody, klaskajcie w dłonie” (Ps 47, 2)? Jeśli patrzymy na to, co cielesne, wyobrażamy sobie oczywiście, że wmieszany w korowody kobiet uderza w dłonie i klaszcze z nieprzystojnym hałasem. Także do Ezechiela powiedziano: „Klaśnij w dłoń i uderz nogą” (Ez 6, 11).
+
+6\. Lecz to, co szpetne dla cielesnego wzroku, staje się czcigodne, gdy ma się na uwadze najświętszą religię, tak że ci, którzy to ganią, sami wciągają swoje dusze w sidła nagany. Tak Mikal gani tańczącego Dawida i mówi do niego: „Jakąż to chwałę zyskał dziś król Izraela, że obnażył się dzisiaj na oczach swoich służących?” A Dawid jej odpowiedział: „Przed Panem będę tańczył, który wybrał mnie zamiast twojego ojca i zamiast całego jego domu, aby ustanowić mnie królem nad swoim ludem, Izraelem. I będę tańczył przed Panem, i jeszcze bardziej się tak obnażę, i będę błaznem w twoich oczach, a u służących, o których mówiłaś, że się przed nimi obnażyłem, będę miał chwałę” (2 Sm 6, 20–22).
+
+7\. Dawid nie zawstydził się więc tego, co myślą kobiety, i nie wzdragał się dla służby religii znosić przed nimi zniewag. Tańczył bowiem dla Pana jako Jego sługa, a tym bardziej się spodobał, że tak się uniżył przed Bogiem: królewski majestat postawił na drugim miejscu i niczym najmniejszy sługa oddał Bogu najniższą posługę. Ta zaś, która zganiła taki taniec, skazana na niepłodność, nie dała królewskiego potomstwa, aby nie rodzić pysznych. I rzeczywiście nie doczekała się nikogo, kto byłby jej potomkiem i dziedzicem zasług (por. 2 Sm 6, 23).
+
+8\. Jeśli ktoś jeszcze wątpi, niech przyjmie świadectwo Ewangelii. Syn Boży powiedział bowiem: „Śpiewaliśmy wam, a nie tańczyliście” (por. Mt 11, 17). Opuszczeni zostali zatem Żydzi, którzy nie tańczyli i nie umieli klaskać w dłonie, a przyjęte zostały narody, które klaskały Bogu duchowo<sup>3</sup>. „Głupiec założył ręce i pożarł własne ciało” (Koh 4, 5), to znaczy uwikłał się w sprawy cielesne i pożarł własne ciało jak śmierć, która bierze górę (por. Iz 25, 8), i dlatego nie znajdzie życia wiecznego. Mądry zaś podnosi swoje czyny, aby jaśniały przed jego Ojcem, który jest w niebie (por. Mt 5, 16): nie strawił swego ciała, lecz wzniósł je aż do łaski zmartwychwstania. Oto chwalebny taniec mędrca, który zatańczył Dawid. Dlatego na wyżynach duchowego tańca wstąpił aż do tronu Chrystusa, by widzieć i słyszeć, jak Pan mówi do jego Pana: „Siądź po mojej prawicy” (Ps 110, 1).
+
+9\. Jeśli więc uważasz, że to wyjaśnienie tańca wypadło nam nie od rzeczy, nie wymawiaj się jeszcze od trudu czytania i rozważ ze mną także sprawę Izajasza. Dobrze przecież wiesz, że nie na pośmiewisko, lecz z największą chwałą obnażył się on na oczach ludzi, którzy go spotykali, bo jego usta rozbrzmiewały wyroczniami Pana.
+
+10\. Może jednak ktoś powie: „Czyż nie było to szpetne, że mężczyzna całkiem nagi chodził wśród ludu, skoro spotykali go i mężczyźni, i kobiety? Czy sam ten widok nie raził oczu wszystkich, a najbardziej kobiet? Czyż sami nie wstydzimy się zwykle patrzeć na siebie nagich? Przecież ludzie po to okrywają odzieniem części wstydliwe, aby szpetnym widokiem nie razić wzroku patrzących”.
+
+11\. Zgadzam się i ja, ale zważ, co ten czyn zapowiada i co taki widok przedstawia. Tak właśnie, nadzy, mieli iść młodzieńcy i dziewczęta żydowskie uprowadzeni w niewolę: „Jak mój sługa Izajasz – mówi Bóg – chodzi nagi i bosy” (por. Iz 20, 3–4). Mógł to wprawdzie wyrazić także słowem, ale wolał zaostrzyć przestrogę przykładem, aby sam widok budził większą grozę i aby ulękli się o siebie, widząc to, od czego odwracali oczy, gdy patrzyli na ciało proroka. W czym zatem więcej było odrażającej szpetoty: w ciele proroka czy w grzechu wiarołomnych, który zasłużenie ściągnął na nich tak wielką nędzę niewoli?
+
+12\. A jeśli w ciele proroka nie było nic hańbiącego? On przecież nie zważał na to, co cielesne, lecz na to, co duchowe. W zachwyceniu ducha nie mówi bowiem: „Będę słuchał, co powiem”, lecz: „co mówi we mnie Bóg” (por. Ps 85, 9). Nie zwraca też uwagi, czy jest nagi, czy ubrany. Adam przed grzechem był nagi (por. Rdz 2, 25), ale nie wiedział, że jest nagi, bo był odziany w cnoty; gdy zaś popełnił grzech, zobaczył, że jest nagi, i okrył się (por. Rdz 3, 7). Noe był obnażony (por. Rdz 9, 21), lecz się nie wstydził, bo był pełen wesela i duchowej radości. To ten, który śmiał się z jego nagości, sam pozostał na zawsze okryty hańbą i sromotą (por. Rdz 9, 22–25). Józef natomiast, aby nie dać się haniebnie obnażyć, zostawił szatę i uciekł nagi (por. Rdz 39, 12). Kto więc okrył się hańbą: ta, która zatrzymała cudzą szatę, czy ten, który zrzucił własną?
+
+13\. Niech się jednak jeszcze pełniej okaże, że prorocy nie patrzą na siebie ani na to, co mają pod stopami, lecz na to, co niebieskie. Kamienowano Szczepana, a on widział niebiosa otwarte i Jezusa stojącego po prawicy Boga (por. Dz 7, 55–59). Dlatego nie czuł uderzeń kamieni, nie zważał na rany ciała, lecz oczy miał utkwione w Chrystusie i do Niego przylgnął. Tak samo Izajasz nie widział swojej nagości, lecz oddawał siebie jako narzędzie Bożego głosu, aby wypowiedzieć to, co mówił w nim Bóg.
+
+14\. Przypuśćmy jednak, że siebie widział. Czy mógł nie uczynić tego, co mu nakazano? Czy mógł uważać za hańbiące to, co polecał Bóg? Sarze, ponieważ się roześmiała, dowiedziono niewiary (por. Rdz 18, 12–15). Abraham został pochwalony, bo nie zawahał się wobec słowa Bożego, i otrzymał największą nagrodę, bo uwierzył, że na rozkaz Boga nawet zabicie syna może być czynem pobożnym (por. Rdz 22, 1–18).
+
+15\. Czego więc miałby się tu wstydzić prorok, skoro czym innym było to, co się działo, a czym innym to, co się przez to zapowiadało? Żydzi, za swoje występki opuszczeni przez Pana Boga, zaczęli ponosić klęski od swoich przeciwników i chcieli zwrócić się do Egipcjan, aby ci bronili ich przed Asyryjczykami, a powinni byli raczej, gdyby mieli dobre rozeznanie, powrócić do wiary. Rozgniewany Pan daje znać, że próżną żywią nadzieję ci, którzy sądzili, że obrazę Pana można złagodzić większym grzechem, skoro mieli zostać pokonani właśnie ci, na których pomoc liczył lud żydowski. Tyle według historii.
+
+16\. Zapowiedź zaś jest taka: Egipcjanom ufa ten, kto oddał się rozpuście i jest niewolnikiem swawoli. Nikt bowiem nie oddaje się rozpuście, jeśli nie odstępuje od przykazań prawdziwego Boga. A gdy ktoś zacznie żyć rozpustnie, zaczyna odchodzić od prawdziwej wiary. W ten sposób popełnia dwie największe zbrodnie: hańbi ciało i dopuszcza się świętokradztwa umysłu. Kto więc nie idzie za Panem, swoim Bogiem, ten pogrąża się w rozpuście i żądzy, w zgubnych namiętnościach ciała. Kto zaś pogrąży się i zanurzy w takim błocie, wpada w sidła niewiary. „Zasiadł” bowiem „lud, aby jeść i pić” (Wj 32, 6), i zażądał, by mu uczyniono bogów (por. Wj 32, 1). Pan poucza przez to, że kto odda swoją duszę tym dwóm rodzajom występków, zostaje odarty z szaty: nie z wełnianego odzienia, lecz z szaty żywej cnoty, której okrycie nie jest doczesne, ale wieczne. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Paulin** – późniejszy biskup Noli w Kampanii, święty i poeta (zm. 431), wcześniej senator i namiestnik Kampanii. Z żoną Terazją osiadł przy grobie męczennika Feliksa; ich jedyny syn zmarł kilka dni po urodzeniu.
+
+<sup>2</sup> **golą głowy i brwi, gdy podejmują obrzędy Izydy** – kapłani egipskiej bogini Izydy, czczonej także w Rzymie, golili włosy na znak czystości obrzędowej. Ambroży wytyka senatorom, że u siebie takiej zmiany wyglądu nie uważają za ujmę.
+
+<sup>3</sup> **klaskały Bogu duchowo** – klaskanie i taniec oznaczają tu dobre czyny. Dlatego Ambroży przeciwstawia zaraz głupca, który założył ręce, mędrcowi, który podnosi swoje czyny ku Bogu.
+
+## List 59
+
+*Donosi, że prezbiter Jakub przybył z Persji do Kampanii, aby żyć tam na ustroniu; chwali spokój tej krainy i przeciwstawia mu niepokoje, które wstrząsały Mediolanem.*
+
+*Ambroży biskupowi Sewerowi*
+
+1\. Jakub, nasz brat i współprezbiter, przybył z najdalszego zakątka Persji i na miejsce odpoczynku wybrał sobie wybrzeże Kampanii i wasze urocze strony. Widzisz, w jakich miejscach spodziewał się znaleźć bezpieczeństwo jakby wolne od burz tego świata, by po długich trudach spędzić tam resztę życia.
+
+2\. Wasze wybrzeże, oddalone nie tylko od niebezpieczeństw, lecz także od wszelkiego zgiełku, napełnia bowiem zmysły spokojem i przenosi ducha ze strasznych i srogich odmętów trosk do szlachetnego wytchnienia. Toteż słowa Dawida o świętym Kościele<sup>1</sup>, wspólne wszystkim, zdają się szczególnie stosowne i odpowiednie dla was: „On założył go na morzach i umocnił go na rzekach” (Ps 24, 2). Duch wolny od najazdów barbarzyńców i okrucieństwa bitew ma przecież czas na modlitwę, służy Bogu, troszczy się o sprawy Pana (por. 1 Kor 7, 32), pielęgnuje to, co należy do pokoju i ciszy.
+
+3\. My zaś, wystawieni na zamęt wzniecany przez barbarzyńców i na nawałnice wojen, miotamy się pośrodku morza wszelkich udręk, a za te trudy i niebezpieczeństwa zbieramy jeszcze cięższe niebezpieczeństwa życia przyszłego. Zdaje się więc, że o nas rozbrzmiewa owo słowo proroka: „Za trudy ujrzałem namioty Etiopczyków<sup>2</sup>” (por. Ha 3, 7).
+
+4\. Żyję już w tym ciele pięćdziesiąty trzeci rok<sup>3</sup> pośród ciemności tego świata, które przesłaniają prawdę przyszłej doskonałości, i od dawna tak ciężko w nim wzdychamy (por. 2 Kor 5, 2–4). Jakże więc nie mielibyśmy obozować w namiotach Etiopczyków i mieszkać z mieszkańcami Madianu? Oni, świadomi swoich ciemnych czynów, lękają się nawet sądu śmiertelnego człowieka, „człowiek duchowy bowiem rozsądza wszystko, a sam przez nikogo nie jest sądzony” (1 Kor 2, 15). Bądź zdrów, bracie, i kochaj nas, jak to czynisz, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **słowa Dawida o świętym Kościele** – w psalmie mowa o ziemi, którą Bóg osadził na morzach; Ambroży odnosi te słowa do Kościoła, a zarazem do nadmorskiej Kampanii.
+
+<sup>2</sup> **namioty Etiopczyków** – ze względu na ciemną barwę skóry Etiopczycy są tu obrazem ciemności tego świata; Madian to sąsiedni lud z tego samego wersetu Habakuka.
+
+<sup>3</sup> **pięćdziesiąty trzeci rok** – to jedno z nielicznych zdań, w których Ambroży podaje swój wiek; na nim opierają się obliczenia daty jego urodzenia.
+
+## List 60
+
+*Paterna, który zamierza dać synowi za żonę wnuczkę po córce, odwodzi od tego zamiaru, każąc mu rozważyć same nazwy pokrewieństwa. Wykazuje, że nie zgadza się to z prawem Bożym ani z miłością rodzinną, ani z ustawami cesarskimi; potem odpiera kilka drobnych zarzutów i potwierdza, że takie małżeństwo nie przynosi pożytku.*
+
+*Ambroży Paternowi*
+
+1\. Przeczytałem pozdrowienie od Paterna, bratniej mi duszy, ale zapytanie wcale nie ojcowskie<sup>1</sup>: chcesz połączyć z synem wnuczkę po córce. Nie jest to godne ciebie ani jako dziadka, ani jako ojca. Zastanów się więc, o co pytasz. Cokolwiek bowiem chcemy zrobić, zapytajmy najpierw o nazwę tego czynu, a wtedy ocenimy, czy zasługuje na pochwałę, czy na naganę. Na przykład obcowanie z kobietą jest dla niektórych przyjemnością, a lekarze mówią, że jest nawet pożyteczne dla ciała. Trzeba jednak rozważyć, czy to żona, czy obca, a dalej: czy zamężna, czy niezamężna. Kto współżyje z kobietą sobie poślubioną i oddaną, nazywa to małżeństwem; kto przełamuje wstydliwość cudzej żony, popełnia cudzołóstwo, a już sama ta nazwa zwykle powściąga zuchwałość kusiciela. Ugodzić wroga to zwycięstwo, winnego – sprawiedliwość, niewinnego – zabójstwo; kto to sobie uświadomi, cofa rękę. Proszę więc, i ty rozważ jeszcze raz, o co się radzisz.
+
+2\. Chcesz skojarzyć małżeństwo między naszymi dziećmi. Pytam: czy należy łączyć równych sobie, czy nierównych? Jeśli się nie mylę, małżonków nazywa się zwykle parą. Kto zaprzęga woły do pługa, a konie do wozu, dobiera takie, które są do pary, żeby zgadzały się wiekiem i wyglądem, żeby nie różniły się naturą i nie szpeciła ich odmienność. Ty zamierzasz połączyć swojego syna z wnuczką po córce, to znaczy chcesz, żeby wziął za żonę córkę swojej siostry, choć urodziła go inna matka niż jego przyszłą teściową. Zapytaj o święty sens nazw: przecież on nazywa się jej wujem, a ona jego siostrzenicą. Czy nie powstrzymuje cię samo brzmienie tych nazw, skoro w nazwie wuja pobrzmiewa dziadek<sup>2</sup>, a ona wobec wuja nosi to samo miano co wobec dziadka? A jakie będzie potem zamieszanie także w innych nazwach! Ty sam będziesz nazywany i dziadkiem, i teściem, ona zaś będzie dla ciebie pod dwoma różnymi imionami: wnuczką i synową. Także rodzeństwo zapożyczy od siebie różne nazwy: ona będzie teściową brata, on zięciem siostry. Niechże więc siostrzenica wyjdzie za swojego wuja, a miłość nieskalanych krewnych niech się zamieni w zmysłowe kochanie!
+
+3\. Piszesz, że wasz biskup, święty mąż, czeka w tej sprawie na moje zdanie. Nie sądzę i nie wierzę w to. Gdyby tak było, sam uznałby za stosowne napisać; nie pisząc, dał do zrozumienia, że jego zdaniem nie ma tu żadnej wątpliwości. O czym bowiem można by wątpić, skoro prawo Boże zabrania łączyć się węzłem małżeńskim nawet rodzeństwu stryjecznemu, które jest ze sobą spokrewnione w czwartym stopniu? Tu zaś jest stopień trzeci, który, jak się wydaje, także prawo cywilne wyłącza ze wspólnoty małżeńskiej.
+
+4\. Najpierw jednak zapytajmy o postanowienia świętego Prawa. W swoim liście powołujesz się bowiem na to, że prawo Boże uchodzi za zezwalające na małżeństwo między takimi krewnymi, ponieważ go nie zakazało. Ja natomiast twierdzę, że jest ono zakazane: skoro zabroniono rzeczy lżejszej, małżeństwa rodzeństwa stryjecznego, to tym bardziej, jak sądzę, zabroniona jest ta, w której więź pokrewieństwa jest ściślejsza. Kto bowiem krępuje w sprawach lżejszych, ten w cięższych nie rozwiązuje, ale wiąże.
+
+5\. Jeżeli zaś uważasz to za dozwolone dlatego, że nie jest wyraźnie zakazane, to nie znajdziesz w słowach Prawa także zakazu, by ojciec brał za żonę własną córkę. Czy wolno to czynić dlatego, że nie jest zakazane? Bynajmniej. Zakazuje tego bowiem prawo natury, zakazuje prawo, które jest w sercach wszystkich ludzi (por. Rz 2, 15), zakazuje nienaruszalny nakaz miłości rodzinnej i sam tytuł pokrewieństwa. Jak wiele znajdziesz takich rzeczy, których nie zakazuje prawo ogłoszone przez Mojżesza, a których zakazuje przecież jakiś głos natury!
+
+6\. Wiele jest też rzeczy, które wolno czynić, ale które nie przynoszą pożytku: „Wszystko bowiem wolno, ale nie wszystko przynosi pożytek” (por. 1 Kor 6, 12); „Wszystko wolno, ale nie wszystko buduje” (por. 1 Kor 10, 23). Jeśli więc Apostoł odwodzi nas nawet od tego, co nie buduje, to jak możemy sądzić, że należy czynić coś, na co nie zezwala wyrok Prawa i co zarazem nie buduje, bo kłóci się z porządkiem miłości rodzinnej? A przecież nawet to, co dawne i co było surowsze, zostało złagodzone przez Ewangelię Pana Jezusa: „To, co dawne, minęło, oto stało się nowe” (2 Kor 5, 17).
+
+7\. Cóż jest tak uświęcone zwyczajem jak pocałunek między wujem a siostrzenicą, który on jest jej winien jak córce, a ona jemu jak ojcu? Ten więc pocałunek niewinnej miłości rodzinnej uczynisz podejrzanym, myśląc o takim małżeństwie, i odbierzesz drogim ci dzieciom najświętszy znak ich więzi.
+
+8\. Ale jeśli umykają ci prawa Boże, to przynajmniej nie powinieneś był przeoczyć nakazów cesarzy, od których otrzymałeś najwyższy zaszczyt. Cesarz Teodozjusz zabronił<sup>3</sup> bowiem nawet rodzeństwu stryjecznemu i ciotecznemu łączyć się ze sobą pod imieniem małżeństwa i ustanowił najsurowszą karę dla każdego, kto ośmieliłby się zbezcześcić świętą więź rodzeństwa. A przecież oni są sobie równi stopniem. Tylko dlatego, że łączy ich bliskie pokrewieństwo i węzeł braterskiej wspólnoty, chciał, by dochowali miłości rodzinnej tego, do czego zobowiązuje ich urodzenie.
+
+9\. Mówisz jednak, że komuś udzielono zwolnienia. Ale to nie podważa prawa: co nie jest postanowione dla ogółu, służy tylko temu, komu, jak się zdaje, udzielono zwolnienia, a niechęć, jaką to budzi, to już zupełnie inna sprawa. Czytamy wprawdzie w Starym Testamencie, że ktoś nazywał swoją żonę siostrą (por. Rdz 20, 2. 12), ale to rzecz niesłychana, żeby ktoś brał swoją siostrzenicę za żonę i nazywał ją małżonką.
+
+10\. A już najpiękniejsze jest to, że według ciebie twoja wnuczka nie jest bliską krewną swojego wuja, a twojego syna, bo nie łączy jej z nim więź agnacji<sup>4</sup>. Jak gdyby przyrodnie rodzeństwo z jednej matki, to znaczy dzieci różnych ojców, ale tej samej matki, mogło, będąc różnej płci, zawierać ze sobą małżeństwo! Przecież i oni nie mogą mieć praw agnacji, a łączy ich tylko tytuł kognacji.
+
+11\. Powinieneś więc odstąpić od tego zamiaru, który, nawet gdyby był dozwolony, nie rozmnożyłby twojej rodziny. Nasz syn jest ci bowiem winien wnuki, a najdroższa wnuczka jest ci winna prawnuki. Bądź zdrów ze wszystkimi swoimi.
+
+**Przypisy**
+
+<sup>1</sup> **wcale nie ojcowskie** – gra słów: imię adresata, *Paternus*, znaczy po łacinie „ojcowski”.
+
+<sup>2</sup> **w nazwie wuja pobrzmiewa dziadek** – łacińskie *avunculus* („wuj”, brat matki) jest zdrobnieniem od *avus* („dziadek”), a jedno słowo *neptis* oznacza i wnuczkę, i siostrzenicę.
+
+<sup>3</sup> **Cesarz Teodozjusz zabronił** – tekst tej ustawy Teodozjusza I się nie zachował.
+
+<sup>4</sup> **więź agnacji** – w prawie rzymskim agnacja to pokrewieństwo liczone wyłącznie przez mężczyzn, a kognacja to pokrewieństwo krwi, także przez kobiety. Wnuczka po córce należała do rodziny swojego ojca, nie dziadka.
+
+## List 61
+
+*Wyjaśnia, dlaczego opuścił Mediolan i szybko do niego wrócił, dziękuje Bogu za pomoc udzieloną Teodozjuszowi i obiecuje spełnić wolę tego władcy. Wysławia jego pobożność i prosi, aby okazał łaskawość.*
+
+*Ambroży cesarzowi Teodozjuszowi*
+
+1\. Jak dowiedziałem się z twojego dostojnego listu, najszczęśliwszy cesarzu, sądziłeś, że przebywam daleko od Mediolanu, bo uwierzyłem, iż Bóg opuszcza twoją sprawę. Ale wyjeżdżając, nie byłem tak nierozumny ani tak niepomny twojego męstwa i twoich zasług, żeby nie ufać, iż twoją pobożność wesprze pomoc z nieba, dzięki której uwolnisz cesarstwo rzymskie od okrucieństwa barbarzyńskiego zbójcy i od panowania niegodnego uzurpatora<sup>1</sup>.
+
+2\. Pospieszyłem się więc z powrotem, gdy tylko się dowiedziałem, że nie ma już tego, którego słusznie, jak sądziłem, należało unikać. Nie porzuciłem bowiem Kościoła mediolańskiego, powierzonego mi wyrokiem Pana, ale unikałem obecności człowieka, który splamił się świętokradztwem<sup>2</sup>. Wróciłem zatem około pierwszego sierpnia i od tego dnia tu przebywam. Tu zastało mnie, Auguście, pismo twojej łaskawości.
+
+3\. Dzięki niech będą Panu, Bogu naszemu, który odpowiedział na twoją wiarę i pobożność i przywrócił wzór dawnej świętości. Ujrzeliśmy w naszych czasach to, co podziwiamy, czytając Pisma: Bóg tak wyraźnie wspierał cię w bitwach, że żadne szczyty gór nie opóźniły twojego przybycia i nie przeszkodził ci w niczym oręż wrogów.
+
+4\. Uważasz, że powinienem za to złożyć dzięki Panu, Bogu naszemu. Uczynię to chętnie, świadomy twojej zasługi. To pewne, że miła jest Bogu ofiara, którą składa się w waszym imieniu, a jakiej pobożności i wiary to dowodzi! Inni cesarze zaraz po zwycięstwie każą przygotowywać łuki triumfalne albo inne oznaki triumfu; twoja łaskawość przygotowuje Bogu ofiarę i pragnie, by kapłani złożyli Panu dar i dziękczynienie.
+
+5\. Chociaż jestem niegodny i nie dorastam do tak wielkiego zadania ani do tak uroczystych modłów, piszę ci jednak, co uczyniłem. List twojej pobożności zaniosłem ze sobą do ołtarza, położyłem go na ołtarzu i trzymałem w ręku, gdy składałem ofiarę, aby w moim głosie przemawiała twoja wiara, a pismo Augusta pełniło posługę kapłańskiej ofiary.
+
+6\. Prawdziwie Pan jest łaskaw dla cesarstwa rzymskiego, skoro wybrał takiego władcę i ojca władców, którego męstwo i władza, wyniesione na tak wysoki, triumfalny szczyt cesarstwa, wspierają się na tak wielkiej pokorze, że męstwem przewyższył cesarzy, a pokorą kapłanów. Czego mam ci życzyć? Czego pragnąć? Masz wszystko. Z tego więc, co już jest twoje, zaczerpnę pełnię moich życzeń: jesteś, cesarzu, pobożny i masz największą łaskawość.
+
+7\. Życzę ci jednak wciąż na nowo wzrostu pobożności, od której Pan nie dał nic wspanialszego, aby dzięki twojej łaskawości Kościół Boży, tak jak cieszy się pokojem i spokojem niewinnych, radował się także uwolnieniem winnych. Przebacz zwłaszcza tym, którzy przedtem nie zawinili. Niech Pan zachowa twoją łaskawość. Amen.
+
+**Przypisy**
+
+<sup>1</sup> **barbarzyńskiego zbójcy i od panowania niegodnego uzurpatora** – chodzi o Arbogasta, wodza frankijskiego pochodzenia, i Eugeniusza, którego obwołał on cesarzem na Zachodzie. Teodozjusz pokonał ich we wrześniu 394 roku nad rzeką Frigidus, u podnóża Alp, i wkrótce potem powstał ten list.
+
+<sup>2</sup> **splamił się świętokradztwem** – Eugeniusz przekazał pogańskim senatorom dobra odebrane wcześniej świątyniom. Ambroży pisze o tym w liście 57, skierowanym do niego samego.
+
+## List 62
+
+*Usprawiedliwia się, że wcześniej nie pisał do Teodozjusza. Zawiadamia, że teraz także wysyła do niego diakona, i prosi, aby cesarz przychylił się do jego próśb za tymi, którzy znaleźli schronienie w Kościele.*
+
+*Ambroży cesarzowi Teodozjuszowi*
+
+1\. Niedawno pisałem do twojej łaskawości, dostojny cesarzu, i to już po raz drugi<sup>1</sup>, a jednak nie wydało mi się dosyć, że w ten sposób niejako odwzajemniłem ci słowo za słowo. Twoja łaskawość tak często zobowiązuje mnie dobrodziejstwami, że żadną posługą nie zdołam spłacić tego, co jestem ci winien, najszczęśliwszy i najdostojniejszy cesarzu.
+
+2\. Nie mogłem więc pominąć pierwszej sposobności, by przez twojego szambelana podziękować twojej łaskawości i dopełnić obowiązku, zwracając się do ciebie listownie, zwłaszcza po to, by nikt nie sądził, że wcześniej nie pisałem z opieszałości, a nie z konieczności. Tak samo teraz musiałem poszukać powodu, by złożyć twojej pobożności należne pozdrowienie.
+
+3\. Słusznie zaś posłałem z listem mojego syna, diakona Feliksa: ma on zarazem zastąpić mnie w tej powinności i przypomnieć ci o tych, którzy uciekli się do Kościoła, matki twojej pobożności, prosząc o miłosierdzie. Ich łez nie mogłem znieść i musiałem swoimi błaganiami wyprzedzić przybycie twojej łaskawości.
+
+4\. Wielka to rzecz, o którą prosimy, ale prosimy tego, któremu Pan udzielił rzeczy niesłychanych i godnych podziwu, tego, którego łaskawość znamy i którego pobożność jest nam rękojmią. Dlatego wyznajemy, że oczekujemy jeszcze więcej: jak bowiem męstwem zwyciężyłeś samego siebie, tak powinieneś samego siebie zwyciężyć także pobożnością. Twoje zwycięstwo uważa się przecież za dane na dawny sposób, wśród cudów takich jak przed wiekami, jakie otrzymali święty Mojżesz, święty Jozue, syn Nuna, Samuel i Dawid: nie według ludzkiej miary, lecz z wylania niebiańskiej łaski. Prosimy więc o pobożność równą temu zwycięstwu, bo to dzięki jej zasłudze odniesiono zwycięstwo tak wielkie.
+
+**Przypisy**
+
+<sup>1</sup> **po raz drugi** – list powstał jesienią 394 roku, wkrótce po liście 61 i zwycięstwie nad Eugeniuszem. Ambroży wstawia się za stronnikami pokonanego, którzy szukali azylu w kościele.
 
 ## List 63
 
@@ -608,6 +4238,644 @@ To nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty.
 
 <sup>36</sup> **królewski przybytek** – Ambroży nazywa Maryję *aula regalis*, czyli królewskim pałacem, bo zamieszkał w niej Król.
 
+## List 64
+
+*Ireneuszowi, który pyta, dlaczego manna, spadająca niegdyś jak deszcz Izraelitom, nie spada chrześcijanom, odpowiada, że manna była figurą Ciała Pańskiego i dlatego znikła, gdy zostało ono dane i jest obecne. Dodaje, że była także figurą mądrości, która jest prawdziwym pokarmem dusz, a której subtelność ukazuje na podstawie różnych miejsc Pisma.*
+
+*Ambroży Ireneuszowi pozdrowienie*
+
+1\. Pytasz mnie, dlaczego Pan Bóg spuścił mannę jak deszcz ludowi naszych ojców, a teraz jej nie spuszcza. Jeśli umiesz to poznać, spuszcza ją, i to codziennie: zsyła z nieba mannę tym, którzy Mu służą. Tamtą mannę cielesną można i dziś znaleźć w wielu miejscach, ale nie jest to już rzecz tak cudowna, ponieważ przyszło to, co doskonałe (por. 1 Kor 13, 10). Doskonały zaś jest chleb z nieba, ciało z Dziewicy, o którym dostatecznie poucza cię Ewangelia. O ileż to wspanialsze od tego, co było dawniej! Ci bowiem, którzy jedli tamtą mannę, to jest tamten chleb, pomarli; „kto zaś będzie jadł ten chleb, będzie żył na wieki” (J 6, 58; por. J 6, 49–51).
+
+2\. Jest jednak także manna duchowa, to znaczy deszcz duchowej mądrości, który z nieba zlewa się na ludzi zdolnych i szukających, zrasza umysły pobożnych i napełnia słodyczą ich usta. Kto więc pojął, czym jest to wylanie Bożej mądrości, znajduje w nim rozkosz i nie szuka innego pokarmu; żyje nie samym chlebem, ale każdym słowem Bożym (por. Mt 4, 4). Kto jest bardziej dociekliwy, pyta, co to takiego, że słodsze jest od miodu. Sługa Boży odpowiada mu: „To jest chleb, który dał ci Bóg do jedzenia” (Wj 16, 15). A co to za chleb, posłuchaj: „Słowo – mówi – które ustanowił Bóg” (por. Wj 16, 16). To Boże ustanowienie jest pokarmem, który żywi duszę mędrca, oświeca ją i napełnia słodyczą. Jaśnieje blaskiem prawdy i jak plastrem miodu koi słodyczą rozmaitych cnót i mową mądrości: „Plastrami miodu są bowiem dobre słowa”, jak napisano w Księdze Przysłów (Prz 16, 24).
+
+3\. A dlaczego manna jest drobna<sup>1</sup> (por. Wj 16, 14)? Posłuchaj przyczyny. Drobne jest także ziarnko gorczycy, które porównano do królestwa niebieskiego (por. Łk 13, 19), a wiara, która jest jak ziarnko gorczycy, może góry przenosić i rzucać w morze (por. Mt 17, 20; 21, 21; Łk 17, 6). Królestwo niebieskie podobne jest też do zaczynu, który kobieta ukryła w trzech miarach mąki, aż wszystko się zakwasi (por. Łk 13, 21). Również Mojżesz starł na proch głowę złotego cielca, wrzucił ją do wody i dał ludowi do picia (por. Wj 32, 20). Ich serce stwardniało bowiem od potwornej niewiary i trzeba było, by zmiękło i nabrało subtelności wiary. Wreszcie ta kobieta, która dobrze zmiele, będzie wzięta, ta zaś, która zmiele źle, będzie zostawiona (por. Mt 24, 41; Łk 17, 35).
+
+4\. Zmiel więc i ty swoją wiarę, abyś był jak owa dusza, która budzi w sobie miłość Chrystusa. Podziwiają ją, gdy wstępuje, moce niebios: że wstępuje bez potknięcia, że wznosi się z tego świata z weselem i radością, że jak pęd winorośli i jak dym pnie się ku górze, wydając woń świętego zmartwychwstania i słodycz wiary. Tak masz napisane: „Kim jest ta, która wstępuje z pustyni jak pęd winorośli, dymem okadzona, pachnąca mirrą i kadzidłem, wszystkimi proszkami wonności?” (Pnp 3, 6).
+
+5\. Pięknie wyrażono tu jej subtelność: porównano ją do proszku i wspomniano o wonnościach. W Księdze Wyjścia czytamy bowiem o drobno utartym wonnym kadzidle, złożonym z wielu składników (por. Wj 30, 7. 34–36): jest to owo kadzidło prorocze, czyli modlitwa świętych. Ma się ona wznosić przed oblicze Pana, jak mówi także Dawid: „Niech moja modlitwa wznosi się jak kadzidło przed Twoim obliczem” (Ps 141, 2). Tekst grecki<sup>2</sup> mówi tu właśnie: „Niech się wznosi moja modlitwa jak wonne kadzidło przed Tobą”. Również w Apokalipsie Jana czytamy, że anioł stanął przed ołtarzem, mając złotą kadzielnicę, i dano mu wiele wonnych kadzideł z modlitw wszystkich świętych. „I wzniósł się – mówi – dym wonnych kadzideł, modlitw świętych, z ręki anioła przed oblicze Boga” (Ap 8, 3–4).
+
+6\. Subtelny jest również pępek i brzuch tej duszy, która wstępuje do Chrystusa. Dlatego chwali ją głos Oblubieńca: „Twój pępek to toczona czara, której nie brak zmieszanego wina, twój brzuch to stos drobnej pszenicy pośród lilii” (Pnp 7, 3). Jest on bowiem wytoczony we wszelkiej nauce i jest napojem duchowym, któremu nie brak pełni ani poznania tajemnic nieba. Także brzuch duszy ma znaczenie mistyczne, podobnie jak pępek: przyjmuje ona nim nie tylko pokarm mocny, który krzepi serca, lecz także słodki i pełen kwiatów, który je zachwyca. I może tego właśnie uczył Mojżesz: że tamto świętokradztwo trzeba przebłagać wieloma pobożnymi modlitwami.
+
+7\. Także w Księdze Królewskiej, gdy Pan objawiał się świętemu Eliaszowi, najpierw dał się słyszeć głos lekkiego powiewu i zaraz potem Pan mu się objawił (por. 1 Krl 19, 12). Mamy stąd poznać, że to, co cielesne, jest grube i ciężkie, a to, co duchowe, delikatne i subtelne, tak że nie da się tego uchwycić oczami. Dlatego i w Księdze Mądrości czytamy, że duch mądrości jest subtelny i ruchliwy, bo jest w niej „duch rozumny, święty, jedyny, wieloraki, subtelny i ruchliwy” (Mdr 7, 22): miele on najpierw swoje słowa, by niczym nie urazić ani w myśli, ani w mowie. Wreszcie owemu Babilonowi, gdy będzie burzony, zostanie powiedziane: „I głosu żaren już w tobie nie będzie słychać” (Ap 18, 22).
+
+8\. Ta manna była więc drobna i zbierano ją na jeden dzień, a nie przechowywano na następny (por. Wj 16, 19–21). Milsze są bowiem te odkrycia mądrości, które przychodzą w danej chwili, i nie tak podziwiamy to, co znajduje się z upływem czasu, jak to, co wypływa z żywości obecnego natchnienia. A może objawiają się tu przyszłe tajemnice: manny przechowanej do wschodu słońca nie można już było jeść, to znaczy miała ona swoją łaskę aż do przyjścia Chrystusa. Gdy zaś wzeszło Słońce sprawiedliwości (por. Ml 3, 20) i zajaśniały wspanialsze sakramenty Ciała i Krwi Chrystusa, to, co niższe, miało ustać, a lud miał przyjmować tamto, co doskonałe. Bądź zdrów i kochaj nas, bo i my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **drobna** – łacińskie *subtilis* znaczy zarazem „drobny, miałki” i „subtelny”. Dlatego Ambroży może łączyć drobną mannę, utarte kadzidło i mąkę z subtelnością wiary, ducha i mądrości.
+
+<sup>2</sup> **Tekst grecki** – Ambroży przytacza psalm po grecku, ponieważ występuje w nim słowo θυμίαμα (*thymiama*), „wonne kadzidło”, to samo co w Księdze Wyjścia i w Apokalipsie.
+
+## List 65
+
+*Symplicjanowi*<sup>1</sup>*, który chce wiedzieć, dlaczego krew ofiar wylewano częściowo na ołtarz, a częściowo do czar, Ambroży odpowiada z szacunkiem, że część krwi, którą skrapiano ołtarz, oznacza poznanie tajemnic, ta zaś, którą wlewano do czar, wiedzę o obyczajach. Dodaje, że w tej samej ofierze zapowiedziane było przyjście Chrystusa, który pouczył nas w obu tych naukach i własną krwią wszystkich odkupił.*
+
+*Ambroży Symplicjanowi pozdrowienie*
+
+1\. Dałeś mi znać, że podczas czytania zastanowiło cię, co to znaczy, że Mojżesz po złożeniu ofiary i zabiciu dla Pana zwierząt na ofiarę zbawienną<sup>2</sup> połowę krwi wlał do czar, a połowę wylał na ołtarz (por. Wj 24, 5–6). Ale dlaczego ty sam masz wątpliwości i nas o to pytasz? Przecież dla wiary i dla zdobycia poznania Boga przemierzyłeś cały świat, a cały czas swojego życia, na przemian nocą i dniem, przeznaczyłeś na codzienne czytanie. Masz przy tym umysł bystry, który ogarnia także to, co dostępne tylko myśli: zwykłeś przecież wykazywać nawet o księgach filozofii, jak dalece zboczyły z drogi prawdy, a większość z nich jest tak pusta, że słowo autorów zamarło w ich pismach wcześniej, niż ustało ich życie.
+
+2\. Ponieważ jednak wymiana słów, tak jak wymiana pieniędzy, przynosi wielką korzyść i pomnaża zysk z obrotu dla wspólnego pożytku, nie mogę przemilczeć, jak przedziwny jest ten podział krwi. Jedna jej część zdaje się oznaczać moralną naukę mądrości, druga mistyczną. Ta, którą wlewa się do czar, jest moralna, ta, którą wylewa się na ołtarz, mistyczna, bo z Bożego daru i jakby z Bożego tchnienia wlewa się ona w ludzkie umysły, aby myślały o Bogu to, co Go godne i pełne wiary.
+
+3\. Ci zresztą, którzy mówili o Jego majestacie i o sprawach niebieskich, czy to apostołowie, czy święci prorocy, ośmielali się mówić tylko o tym, co ukazano im w objawieniu. Dlatego i Paweł zaświadczył w swoim liście, że został porwany do raju i usłyszał słowa, których człowiekowi nie wolno wypowiadać (por. 2 Kor 12, 4). Także Szczepan ujrzał niebiosa otwarte i Jezusa stojącego po prawicy Boga (por. Dz 7, 55–56), a prorok Dawid zobaczył Go siedzącego (por. Ps 110, 1). A cóż mam powiedzieć o Mojżeszu? Pismo mówi o nim, że nie powstał już więcej w Izraelu prorok taki jak Mojżesz, który poznał Pana twarzą w twarz, we wszystkich znakach i cudach, jakie uczynił w ziemi egipskiej (por. Pwt 34, 10–11).
+
+4\. Część mistyczną składa się więc w ofierze Bogu, który blaskiem Bożej mądrości, której jest Ojcem i Rodzicielem, rozpala siłę duszy i oświeca umysł. Mądrością zaś Bożą jest Chrystus (por. 1 Kor 1, 24). Na Jego piersi spoczywał Jan (por. J 13, 23. 25), aby było jawne, że zaczerpnął Boże tajemnice z tej najgłębszej, ukrytej siedziby mądrości. Sam zresztą, świadomy tego daru, napisał o tym, bo lękał się przywłaszczyć sobie i przypisać własnemu talentowi to, co otrzymał. Ale i sam Pan, otwierając usta, mówił apostołom: „Weźmijcie Ducha Świętego” (J 20, 22). Oznajmił przez to, że to On powiedział Mojżeszowi: „Ja otworzę twoje usta i pouczę cię, co masz mówić” (Wj 4, 12). Ta więc mądrość Boża, niewysłowiona, niezmieszana i nieskażona, wlewa w dusze świętych swoją łaskę i odsłania im poznanie, aby oglądali Jego chwałę.
+
+5\. Moralna zaś nauka mądrości to ta, którą wlewa się do czar, a potem z nich bierze i czerpie. Czary to naczynia zmysłów. Czarami jest dwoje oczu, są nimi uszy i nozdrza, a także usta i inne części ciała stosowne do swego zadania. Oczy bowiem przyjmują i przekazują widzenie, uszy słuch, nozdrza woń, usta smak i tak dalej. Do tych czar owo Słowo, w którym jest pierwszeństwo kapłaństwa i proroctwa, wlewa część swojej krwi, aby ożywić i natchnąć nierozumne części naszej natury i uczynić je rozumnymi.
+
+6\. Wreszcie gdy Mojżesz wyliczył i ogłosił ludowi przykazania Prawa, a miał potem mówić o duchowym sensie Arki Świadectwa, świecznika i ołtarza kadzenia, zabił ofiary i złożył je Bogu, część krwi wylewając na święty ołtarz, a część wlewając do czar (por. Wj 24, 3–8; 25, 10 nn.).
+
+7\. Dokonuje się więc podział na mądrość mistyczną, czyli Bożą, i mądrość moralną. Logos<sup>3</sup> jest bowiem tym, który rozdziela dusze i cnoty. Logos to słowo Boże, mocne i ostre, które przenika i dociera aż do rozdzielenia duszy, a także rozróżnia i dzieli cnoty (por. Hbr 4, 12). Jego sługa, Mojżesz, przez podział krwi rozróżnił rodzaje cnót.
+
+8\. A ponieważ Prawo nade wszystko zwiastuje przyjście Chrystusa i zapowiada w figurze Jego mękę, zastanów się, czy nie jest to ta ofiara zbawienna, którą Słowo Boże złożyło z samego siebie i dokonało jej w swoim ciele. Najpierw bowiem uczyło nauki moralnej w Ewangelii, a także już w Prawie, i ukazało ją w swojej cierpliwości oraz w samym działaniu i czynie. Jak do czar, tak w nasze obyczaje i zmysły przelewało jakby samą istotę i życiodajną treść mądrości, a nimi ożywiło ludzkie umysły, by stały się rozsadnikiem cnoty i szkołą pobożności. Potem, przystępując do ołtarza, wylało krew swojej ofiary.
+
+9\. Jeśli więc tak to przyjmiesz, będzie to, jak sądzę, rozumienie pobożne. A jeśli wolisz iść za Salomonem, zgadza się to równie dobrze: skoro prorok Mojżesz wlał krew do czar, wiedz, że to ta sama krew, o której napisano, że mądrość zmieszała w czarze swoje wino (por. Prz 9, 2), wzywając, by ludzie porzucili głupotę i szukali mądrości (por. Prz 9, 6). Z czary czerpie się więc mądrość, czerpie się naukę, czerpie się zrozumienie, czerpie się napomnienie, czerpie się poprawę życia, czerpie się umiar w obyczajach i zamiarach, łaskę pobożności, wzrost cnoty, źródło obfitości.
+
+10\. W tym zaś, że Mojżesz wylewa krew na ołtarz, możesz widzieć obmycie świata i odpuszczenie wszystkich grzechów. Wylewa bowiem tę krew na ołtarz jako ofiarę, aby zgładzić grzechy wielu. Ofiarą jest przecież Baranek, ale Baranek nie o naturze nierozumnej, lecz o Bożej mocy, o którym powiedziano: „Oto Baranek Boży, oto Ten, który gładzi grzech świata” (J 1, 29). Nie tylko bowiem obmył krwią winy wszystkich, lecz także darował je Bożą władzą. A czy nie uważasz, że wylał swoją krew Ten, z którego boku na sam ołtarz męki spłynęły woda i krew (por. J 19, 34)? Bądź zdrów i kochaj nas, tak jak to czynisz, uczuciem ojca.
+
+**Przypisy**
+
+<sup>1</sup> **Symplicjanowi** – prezbiter mediolański, starszy od Ambrożego i jego nauczyciel w wierze, a w 397 roku następca na stolicy biskupiej. Dlatego Ambroży prosi go na końcu listu o miłość ojcowską.
+
+<sup>2</sup> **ofiarę zbawienną** – tak grecka i dawna łacińska Biblia nazywa ofiarę, której część spalano na ołtarzu, a część spożywano. Ambroży odnosi dalej tę nazwę do ofiary Chrystusa.
+
+<sup>3</sup> **Logos** – greckie λόγος (*logos*) znaczy zarazem „słowo” i „rozum”. Ambroży łączy tu Chrystusa, Słowo Boże, z rozumem, który rozróżnia i dzieli.
+
+## List 66
+
+*Pochwaliwszy listy, zwłaszcza te, które dotyczą spraw pożytecznych, poucza, że odlanie przez Aarona głowy cielca z kolczyków kobiet oznacza pieczęć wiary wydartą tchnieniem węża i zapowiada bałwochwalstwo Żydów; że rozbicie tablic i skruszenie cielca przez Mojżesza wskazuje, iż trzeba zniszczyć pychę i niewiarę; że wreszcie nakaz, by srożyć się wobec bliskich, upomina nas, abyśmy krewnych stawiali niżej niż religię i odcinali wszystko, co w nas opiera się Bogu.*
+
+*Ambroży Romulusowi*
+
+1\. Nikt nie wątpi, że listy wynaleziono po to, abyśmy mogli w jakiś sposób rozmawiać z nieobecnymi. Zwyczaj ten staje się jeszcze piękniejszy i bardziej godny naśladowania, gdy ojciec i synowie często prowadzą ze sobą miłe rozmowy, tak że między rozdzielonymi ciałem naprawdę powstaje jakiś obraz obecności. Dzięki takim dowodom pamięci wzrasta miłość, tak jak rośnie ona przez twoje listy do mnie i moje do ciebie. O wiele obficiej zacząłem jednak tego doświadczać dzięki twoim ostatnim, pełnym miłości słowom. Uznałeś w nich, że warto mnie zapytać, co to znaczy, że Aaron odebrał złoto ludowi, który żądał, aby mu uczyniono bogów, i że z tego złota ukształtowano głowę cielca; a także dlaczego Mojżesz uniósł się tak srogim gniewem, że każdemu kazał powstać z mieczem i zabić swego bliskiego (por. Wj 32, 1–4. 19. 27). To wielka rzecz nie dopuścić, by rozłąka przyniosła nieobecnym jakąkolwiek stratę, nie tylko w tym, co miłe, lecz także w wymianie myśli i szlachetnej wiedzy. Skoro więc pytasz, co o tym sądzę, powiem to, pragnąc raczej wspólnie się zastanowić niż wykładać.
+
+2\. Gdy Mojżesz otrzymywał Prawo na górze Synaj, lud był z kapłanem Aaronem. Choć często skłaniał się do winy, to jednak nie podano, żeby dopuścił się świętokradztwa, dopóki Prawo było nadawane. Kiedy jednak głos Boży umilkł, wkradł się grzech i zażądali, aby im uczyniono bogów. Aaron, przymuszony, poprosił o ich pierścienie i o kolczyki kobiet. Gdy mu je oddano, wrzucił je w ogień i odlano głowę cielca (por. Wj 32, 1–4. 24).
+
+3\. Tak wielkiego kapłana nie możemy usprawiedliwić, a nie śmiemy potępić. Nie działał jednak nierozważnie, kiedy zabrał Żydom pierścienie i kolczyki. Ci bowiem, którzy zamyślali świętokradztwo, nie mogli mieć ani pieczęci wiary<sup>1</sup>, ani ozdoby uszu. Także patriarcha Jakub ukrył kolczyki wraz z wizerunkami bóstw pogańskich, gdy zakopał je w Sychem (por. Rdz 35, 4), aby nikt nie słuchał zabobonów pogan. Pięknie zaś powiedział Aaron: „Zdejmijcie pierścienie i złote kolczyki, które są kolczykami waszych kobiet” (por. Wj 32, 2). Nie chciał przez to zostawić kolczyków mężczyznom, lecz pokazać, że mężczyźni ich nie mają. Słusznie też odbiera się kolczyki kobietom, aby Ewa nie usłyszała znowu głosu węża.
+
+4\. Ponieważ więc dali posłuch świętokradztwu, z ich stopionych kolczyków odlano obraz świętokradztwa. Kto bowiem źle słucha, ten zwykle sam odlewa świętokradztwo<sup>2</sup>. Dlaczego zaś wyszła z tego głowa cielca, pokazują dalsze dzieje. Zapowiadało to bowiem, że w późniejszym czasie Jeroboam wprowadzi ten rodzaj świętokradztwa i lud Hebrajczyków będzie oddawał cześć złotym jałówkom<sup>3</sup> (por. 1 Krl 12, 28–30). Albo też oznaczało, że wszelka niewiara podobna jest do zwierzęcej dzikości i głupoty.
+
+5\. Wzburzony tą niegodziwością Mojżesz rozbił tablice, a głowę cielca skruszył i starł na proch, aby zatrzeć wszelkie ślady bezbożności (por. Wj 32, 19–20). Pierwsze tablice zostały bowiem rozbite po to, aby przygotowano drugie, dzięki którym niewiara, skruszona głoszeniem Ewangelii, zniknęła. Tak Mojżesz rozproszył ową egipską nadętość i powagą wiecznego Prawa poskromił wyniosłość, która się podnosi (por. 2 Kor 10, 5). Dlatego i Dawid mówi: „I połamie Pan cedry Libanu, i skruszy je jak cielca Libanu” (Ps 29, 5–6).
+
+6\. Lud pochłonął więc całą niewiarę<sup>4</sup> i pychę, aby jego samego nie pochłonęła bezbożność i zuchwałość. Lepiej bowiem, żeby każdy wziął górę nad ciałem i jego wadami, aby nie mówiono o nim, że „pochłonęła go śmierć, biorąc górę” (por. Iz 25, 8), lecz raczej: „Pochłonięta została śmierć w zwycięstwie. Gdzie jest, śmierci, twoje zwycięstwo? Gdzie jest, śmierci, twój oścień?” (1 Kor 15, 54–55). Także o Panu powiedziano: „Ze strumienia w drodze pić będzie” (Ps 110, 7), przyjął bowiem ocet (por. J 19, 30), aby pochłonąć pokusy wszystkich.
+
+7\. Jeśli zaś Mojżesz sprawił, że bliscy ginęli z rąk bliskich, synowie z rąk rodziców, bracia z rąk braci, to nakaz jest jasny: religię trzeba stawiać wyżej niż więzy rodzinne, a pobożność wyżej niż pokrewieństwo. Ta bowiem pobożność jest prawdziwa, która przedkłada sprawy Boże nad ludzkie, a wieczne nad doczesne. Dlatego i sam Mojżesz powiedział do synów Lewiego: „Kto gotów stanąć po stronie Pana, niech przyjdzie do mnie”. I rzekł im: „To mówi Pan, Bóg Izraela: Niech każdy przypasze swój miecz do biodra i przejdźcie” (por. Wj 32, 26–27). Wzgląd na cześć dla Boga i jej umiłowanie miały zgładzić wszelkie przywiązanie do krewnych. Napisano, że zabito trzy tysiące ludzi (por. Wj 32, 28), lecz ta liczba nie budzi w nas oburzenia. Lepiej bowiem, żeby kara nielicznych uwolniła wszystkich, niż żeby pomsta spadła na wszystkich. Nic zresztą nie wydaje się zbyt surowe, gdy chodzi o pomszczenie zniewagi wyrządzonej niebu.
+
+8\. Do tego zadania wybrano sługi świętsze od innych, lewitów, których działem jest Bóg (por. Lb 18, 20; Pwt 10, 9). Nie umieją bowiem oszczędzać swoich ci, którzy niczego nie znają jako swoje, gdyż dla świętych wszystkim jest Bóg. Prawdziwym lewitą, mścicielem i obrońcą, jest także ten, kto uśmierca ciało, aby ocalić ducha. Takim był ów, który mówi: „Karcę moje ciało i biorę je w niewolę” (1 Kor 9, 27). Cóż zaś jest tak bliskie jak ciało duszy? Cóż tak bliskie jak namiętności ciała? Dobry lewita uśmierca je w sobie duchowym mieczem, którym jest słowo Boże, obosieczne i potężne (por. Hbr 4, 12; Ef 6, 17).
+
+9\. Jest także miecz ducha, który przenika duszę, jak powiedziano Maryi: „Twoją własną duszę przeniknie miecz, aby wyszły na jaw zamysły wielu serc” (Łk 2, 35). Czyż ciało nie jest złączone z duszą jakby braterską wspólnotą? Czy także mowa nie jest krewną i bliską naszego umysłu? Gdy więc powściągamy mowę, aby przez wielomówstwo nie popaść w grzech (por. Prz 10, 19), zrywamy prawo braterstwa i rozwiązujemy węzeł braterskiej bliskości. Dusza też siłą rozumu odłącza od siebie to, co w niej nierozumne, choć jest to jakby jej krewny.
+
+10\. Tak więc Mojżesz nauczył lud powstawać przeciw swoim bliskim, przez których wiara byłaby odciągana, a cnota napotykałaby przeszkody. Miało w nas zostać odcięte wszystko, co zbacza z drogi cnoty, co pomieszane przez błędy i uwikłane w wady. Tym pouczeniem ludu Mojżesz zasłużył na to, że nie tylko złagodził Boże oburzenie i odwrócił gniew, lecz nawet zjednał ludowi łaskę.
+
+11\. Skoro więc zapytałeś, wyraziłem na miarę swoich zdolności, co o tym myślę. Jeśli sam masz coś lepszego, podziel się z nami, abyśmy i od ciebie, i od siebie samych nauczyli się, co raczej wybrać i za czym iść. Bądź zdrów i kochaj nas jak syn, bo i my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **pieczęci wiary** – pierścieniem odciskano w starożytności pieczęć na listach i dokumentach, dlatego oddane pierścienie oznaczają tu utratę znaku wiary, a oddane kolczyki utratę dobrego słuchu.
+
+<sup>2</sup> **sam odlewa świętokradztwo** – gra słów: łacińskie *conflare* znaczy zarówno „stopić, odlać z metalu”, jak i „knuć, wywoływać” coś złego.
+
+<sup>3</sup> **złotym jałówkom** – Jeroboam, pierwszy król oddzielonego państwa północnego, ustawił w Betel i Dan dwa złote cielce, aby lud nie chodził do świątyni w Jerozolimie.
+
+<sup>4</sup> **Lud pochłonął więc całą niewiarę** – według Księgi Wyjścia (Wj 32, 20) Mojżesz wsypał proch ze startego cielca do wody i kazał ją wypić Izraelitom.
+
+## List 67
+
+*Wykazuje, że gdy Mojżesz przystał na słowa Aarona, który usprawiedliwiał synów, dał przez to poznać, iż w sprawach własnego urzędu zdanie każdego ma pierwszeństwo; następnie rozważa sam ten ustęp. Wyprowadza stąd wniosek, że prawdziwa pokuta jest rzadka: przeszkadzają jej natura i wstyd, a także gwałtowność uczuć. Nie można jej zresztą podjąć, dopóki nie wygasną żądze i nie ożyje miłość sprawiedliwości. Dlatego daremna była skrucha Judasza, bo Bogu miła jest tylko pokuta szczera; oznaczała to figura trzech kozłów.*
+
+*Ambroży Symplicjanowi*<sup>1</sup> *pozdrowienie*
+
+1\. Przykładem tego, jak wiele znaczy każdy w swoim urzędzie, niech będzie czytanie, które słusznie cię poruszyło. Mojżesz, od którego nikt nie oglądał Boga bardziej z bliska (por. Lb 12, 8) i po którym nie powstał już w Izraelu prorok, który by jak on widział Boga twarzą w twarz (por. Pwt 34, 10); Mojżesz, który czterdzieści dni i nocy bez przerwy przebywał z Panem, gdy na górze otrzymywał Prawo (por. Wj 34, 28); ten, mówię, któremu Bóg dawał słowa, jakie miał wypowiadać (por. Wj 4, 12) – on właśnie, jak czytamy, uznał radę brata swego, Aarona, za lepszą od własnej. Czy był więc ktoś z ludzi roztropniejszy i bardziej uczony od Mojżesza? Przecież o samym Aaronie czytamy, że później wraz z Miriam zbłądził w sprawie Etiopki<sup>2</sup> (por. Lb 12, 1).
+
+2\. Ale właśnie to rozważ uważnie: gdzie Mojżesz góruje wiedzą, a gdzie Aaron radą. Mojżesz to wielki prorok, który powiedział o Chrystusie: „Będziecie Go słuchać jak mnie samego” (por. Pwt 18, 15). O nim też sam Pan mówi: „Jeśli Mojżesza i Proroków nie słuchają, to choćby kto z umarłych do nich poszedł, nie uwierzą” (Łk 16, 31). Gdy więc chodzi o proroctwo, pierwszeństwo ma Mojżesz jako prorok; gdy zaś chodzi o sprawę, urząd i obowiązek kapłaństwa, pierwszeństwo ma Aaron jako kapłan. Zajmijmy się zatem samym tym ustępem.
+
+3\. Zabito kozła za grzech i złożono go na całopalenie. Mojżesz szukał go potem, a on był już spalony. „I rozgniewał się Mojżesz na synów Aarona, Eleazara i Itamara, którzy pozostali, i powiedział: «Dlaczego nie spożyliście w miejscu świętym tego, co złożono w ofierze za grzech? Jest to przecież rzecz najświętsza i dałem ją wam do spożycia, abyście zgładzili grzech zgromadzenia». I dodał, że należało ją spożyć wewnątrz, tak jak mu nakazano. Aaron, widząc jego gniew, odpowiedział mu spokojnie: «Jeśli dzisiaj złożyli przed Panem swoje całopalenia za swój grzech, a mnie spotkało coś takiego, to czy mam spożywać to, co dzisiaj ofiarowali za grzech? Czy spodoba się to Panu?». I usłyszał to Mojżesz, i spodobało mu się to” (por. Kpł 10, 16–20). Zastanówmy się, co to oznacza.
+
+4\. Nie grzeszyć wcale – to właściwe jest samemu Bogu; rzeczą mędrca jest poprawić się, naprawić błąd i pokutować za grzech. W tym ludzkim życiu jest to jednak trudne. Cóż bowiem rzadszego niż znaleźć człowieka, który sam siebie oskarży i potępi własny czyn? Rzadkie jest więc wyznanie grzechu, rzadka pokuta, rzadko ktoś z ludzi otwarcie wypowiada to słowo. Sprzeciwia się temu natura, sprzeciwia się wstyd. Natura, bo wszyscy są pod władzą grzechu (por. Rz 3, 9), a kto nosi ciało, podlega winie. Natura ciała i powaby świata sprzeciwiają się więc niewinności i prawości. Sprzeciwia się także wstyd, bo każdy rumieni się na myśl o wyznaniu własnej winy, gdy więcej myśli o tym, co obecne, niż o tym, co przyszłe.
+
+5\. Mojżesz pragnął znaleźć duszę wolną od grzechu, która zrzuciłaby z siebie szatę błędu i odeszła obnażona z winy, bez żadnego wstydu za siebie. Nie znalazł jej jednak, bo szybko uprzedza ją nierozumny poryw, a jakiś płomień błyskawicznego poruszenia trawi duszę i wypala jej niewinność. To, co obecne, przeważa bowiem nad przyszłym, gwałtowne nad umiarkowanym, liczniejsze nad lepszym, przyjemne nad poważnym, miękkie nad szorstkim, wesołe nad smutnym, ponętne nad surowym, pospieszne nad powolnym. Szybka jest nieprawość, która podsuwa sposobności do szkodzenia, bo „szybkie są jej nogi do rozlewu krwi” (por. Rz 3, 15). Wszelka zaś cnota jest powolna i długo zwleka: najpierw osądza i ogląda to, do czego ma przystąpić. Tak umysł człowieka dobrego przypatruje się własnym zamiarom i wpierw bada, co jest godziwe i szlachetne; nieprawość natomiast czynem wyprzedza myśl. Pokuta jest więc opieszała i wstydliwa, bo przytłacza ją i powstrzymuje wstyd wobec tego, co obecne. Zwraca się przecież wyłącznie ku rzeczom przyszłym, na które nadzieja jest odległa, a owoc ich późniejszy, i dlatego samo dążenie do nich jest powolniejsze.
+
+6\. Pośród tych wysiłków nadziei i cnoty wybiega naprzód bezwstyd: pozór rzeczy obecnych odsuwa pokutę, jej uczucie niejako się spala, a takie spojrzenie w przyszłość zanika. Szuka jej Prawo i nie znajduje, bo spłonęła w żarze i dymie nieprawości; i budzi się jakby oburzenie Prawa. Mojżesz mówi, że pokutę należało spożyć w miejscu najświętszym, i gani kapłanów jako zbyt opieszałych. Aaron odpowiada, że sąd kapłański powinien być przezorny i że nie należy łatwo powierzać tego daru choremu sumieniu, aby ostatni błąd nie stał się gorszy od pierwszego (por. Mt 27, 64). W cuchnącym naczyniu łatwo przecież psuje się i traci smak czy to oliwa, czy wino.
+
+7\. Jakże zaś grzech mógł zostać wypalony tam, gdzie był obcy ogień<sup>3</sup>, i to przed obliczem Pana, któremu znane są także rzeczy ukryte (por. Dn 13, 42)? Czy może podobać się Panu, że ktoś, kto wciąż jeszcze trwa w nieprawościach i trzyma niesprawiedliwość zamkniętą w sercu, mówi, że pokutuje? To tak, jakby chory udawał zdrowego: będzie chorował jeszcze ciężej. Nic mu nie pomoże udawanie zdrowia, które jest tylko naszkicowane słowem, a nie wsparte żadną pomocą cnoty.
+
+8\. Obcym ogniem jest zatem pożądliwość, obcym ogniem jest wszelki pożar niesprawiedliwej żądzy, obcym ogniem jest wszelki żar chciwości. Ten ogień nikogo nie oczyszcza, lecz spala. Jeśli bowiem ktoś, w kim jest ten obcy ogień, staje przed obliczem Pana, pochłania go ogień niebieski, jak Nadaba i Abihu, których ogień niebieski spalił razem z tym, co złożono za grzech na świętych ołtarzach (por. Kpł 10, 1–2). Kto więc chce oczyścić się ze swego grzechu, niech oddali od siebie ogień obcy. Niech się odda tylko temu ogniowi, który wypala winę, a nie człowieka.
+
+9\. Jaki to ogień, posłuchaj tego, kto mówi, że Jezus chrzci „Duchem Świętym i ogniem” (Mt 3, 11). To jest ogień, który osuszył krew płynącą od dwunastu lat u kobiety cierpiącej na krwotok (por. Mt 9, 20–22). To jest ogień, który zgładził grzech Zacheusza, gdy ten mówił, że połowę swego majątku da ubogim, a jeśli komuś coś zabrał, zwróci poczwórnie (por. Łk 19, 8). To jest ogień, który starł winę łotra; ogniem trawiącym (por. Pwt 4, 24) jest bowiem Ten, który mu powiedział: „Dziś ze Mną będziesz w raju” (Łk 23, 43). Uzdrowił więc tych, w których znalazł wyznanie proste i czyste, nic złośliwego, nic podstępnego.
+
+10\. Judasz natomiast nie zdołał dojść do uleczenia, chociaż mówił: „Zgrzeszyłem, bo wydałem krew sprawiedliwą” (Mt 27, 4). Obracał bowiem w swej piersi obcy ogień, który rozpalił go i popchnął do stryczka (por. Mt 27, 5). Nie był godny uleczenia, bo nie nawrócił się i nie zapłakał w głębi umysłu ani nie podjął gorliwie pokuty. Pan Jezus jest przecież tak łaskawy, że i jemu darowałby winę, gdyby czekał on na miłosierdzie Chrystusa.
+
+11\. Takiej więc winy kapłani nie gładzą, tak jak nie gładzą grzechu tego, kto podchodzi podstępnie i wciąż jeszcze ma ochotę grzeszyć. Nie mogą bowiem ucztować tam, gdzie pełno jest obłudy i rany, która szerzy się wewnątrz. Pokarmem kapłana jest odpuszczenie grzechów. Dlatego Chrystus, najwyższy kapłan, mówi: „Moim pokarmem jest pełnić wolę Ojca mego, który jest w niebie” (por. J 4, 34). A jaka jest wola Boża, jeśli nie ta: „Gdy się nawrócisz i zapłaczesz, wtedy będziesz zbawiony” (por. Iz 30, 15)? W człowieku podstępnym nie ma więc żadnego pokarmu. Zresztą i on sam, skoro nie ma szczerego i czystego sumienia, nie może zaznać słodyczy uczty. Gorycz obłudy przesłania słodycz uczty, a złe sumienie nie pozwala, by pokuta krzepiła i karmiła winnego ducha.
+
+12\. Dlatego takie uczucie, taka prośba, taka pokuta nie przynosi kapłanom pożytku ani radości. I słusznie ów kozioł, którego za grzech złożono na całopalenie, został spalony, bo nie był ofiarą szczerą (por. Kpł 10, 16): w ofierze z niego znalazł się obcy ogień. Nie jest to więc ofiara upragniona i miła Bogu; miłe jest Mu tylko to, co zostało wypróbowane w bogactwie szczerości i prawdy (por. 1 Kor 5, 8).
+
+13\. Dlatego i gdzie indziej czytasz o dwóch kozłach<sup>4</sup>: na jednego pada los Pana, na drugiego los odesłania. Tego, na którego padł los Pana, składa się i zabija na ofiarę za grzech; tego zaś, na którego padł los odesłania, wypuszcza się na pustynię, aby przyjął na siebie nieprawości ludu lub jakiegoś grzesznika (por. Kpł 16, 8–10. 21–22). Jak bowiem „dwóch będzie na polu, jeden z nich będzie wzięty, a drugi zostawiony” (por. Mt 24, 40), tak są dwa kozły: jeden przydatny na ofiarę, drugi wypuszczany na pustynię. Ten drugi nie przydaje się na nic: synowie kapłanów nie mogą go jeść ani nim ucztować. Wśród pokarmów to, co dobre, zjada się, a to, co nieprzydatne albo złe, wyrzuca; podobnie i dobre uczynki nazywamy strawą na ucztę, bo nadają się do jedzenia.
+
+14\. Nie spodoba się więc Panu, jeśli kapłan będzie spożywał ofiarę, w której jest obłuda, a nie szczerość gorliwego wyznania. I dlatego tego kozła trzeba wypuścić na pustynię, gdzie błądzili nasi ojcowie (por. Ps 107, 4). Błądzili na niej i nie zdołali dojść do ziemi zmartwychwstania, lecz pamięć o nich zginęła z ziemi (por. Ps 34, 17). A jakie uczynki są strawą na ucztę, posłuchaj: „I szabaty ziemi będą dla was pokarmem” (por. Kpł 25, 6). Ucztą i pokrzepieniem jest bowiem odpoczynek w Bogu, który daje spokój ducha. Dlatego i my odpocznijmy już od mówienia. Bądź zdrów i kochaj nas, tak jak kochasz, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Symplicjanowi** – prezbiter mediolański, nauczyciel Ambrożego w wierze; zob. wyżej, przypis do listu 65.
+
+<sup>2</sup> **w sprawie Etiopki** – Miriam i Aaron zarzucali Mojżeszowi, że pojął za żonę cudzoziemkę, Kuszytkę; Miriam została za to ukarana trądem (Lb 12, 1–15).
+
+<sup>3</sup> **obcy ogień** – Nadab i Abihu, synowie Aarona, ofiarowali przed Panem ogień, którego im nie nakazał, i zginęli od ognia (Kpł 10, 1–2). Spór Mojżesza z Aaronem o spalonego kozła następuje w Księdze Kapłańskiej zaraz po ich śmierci.
+
+<sup>4</sup> **o dwóch kozłach** – mowa o obrzędzie Dnia Przebłagania: jednego kozła składano w ofierze, a na głowę drugiego arcykapłan przenosił grzechy ludu i wypędzano go na pustynię (Kpł 16).
+
+## List 68
+
+*Wyjaśnia, czym Bóg zagroził Żydom, mówiąc: „Uczynię niebo spiżowym, a ziemię żelazną”.*
+
+*Ambroży Romulusowi*
+
+1\. Skoro mieszkasz na wsi, dziwię się, że właśnie mnie postanowiłeś zapytać, dlaczego Bóg powiedział: „Uczynię niebo spiżowym, a ziemię żelazną” (Pwt 28, 23). Przecież sam widok pól i obecny urodzaj mogą nas pouczyć, jak łagodne jest powietrze i jak łaskawe niebo, gdy Bóg raczy dać obfitość. A gdy przychodzi nieurodzaj, jakże wszystko jest zamknięte! Powietrze jest tak gęste, że wydaje się stężałe i twarde jak spiż<sup>1</sup>. Dlatego gdzie indziej czytasz, że za dni Eliasza niebo było zamknięte przez trzy lata i sześć miesięcy (por. 1 Krl 17, 1; Łk 4, 25).
+
+2\. Niebo spiżowe oznacza więc niebo zamknięte, które odmawia ziemi swoich darów. Także ziemia jest żelazna, gdy nie chce wydać plonów i z wrogą niejako twardością nie wpuszcza w rodzajną glebę rzuconych w nią nasion, które zwykle ogrzewa w łonie jak czuła matka. Bo kiedyż żelazo rodzi owoce? Kiedyż spiż zsyła deszcze?
+
+3\. Tym właśnie, żałosnym głodem, grozi Bóg bezbożnym. Skoro nie umieją okazać synowskiej miłości wspólnemu Panu i Ojcu wszystkich, niech będą pozbawieni pokarmu ojcowskiej dobroci. Niech niebo będzie dla nich spiżowe, bo powietrze zgęstniało i stężało na twardy metal. Niech ziemia będzie dla nich żelazna, nieznająca własnego płodu i siejąca niezgodę, jak to zwykle bywa w niedostatku. Kto bowiem nie ma co jeść, żyje z grabieży, by cudzą stratą ulżyć własnemu głodowi.
+
+4\. A jeśli jeszcze wina mieszkańców jest tak wielka, że poruszony nią Bóg zsyła na nich wojny, wtedy ziemia jest naprawdę żelazna: najeżona łanami pocisków<sup>2</sup>, a ogołocona z własnych owoców, płodna, gdy chodzi o karę, a jałowa, gdy chodzi o pokarm. Gdzie zaś jest obfitość, tam Pan mówi: „Oto Ja ześlę wam chleb jak deszcz” (Wj 16, 4). Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **stężałe i twarde jak spiż** – gra słów: łacińskie *aer* („powietrze”) i *aes* („spiż”) mają w dopełniaczu tę samą pisownię: *aeris*.
+
+<sup>2</sup> **najeżona łanami pocisków** – obraz znany z poezji Wergiliusza, który w *Eneidzie* (III, 45–46) pisze o „żelaznym łanie pocisków”. Ambroży łączy go z „żelazną ziemią” z Księgi Powtórzonego Prawa.
+
+## List 69
+
+*Pytającemu, dlaczego Prawo zabrania mężczyznom nosić strój kobiecy, a kobietom męski, odpowiada, że wzdryga się przed tym natura, co widać nawet po nierozumnych zwierzętach; że jednak łatwiej znieść kobiety przejmujące strój mężczyzn niż mężczyzn przejmujących strój kobiet; że wreszcie Prawo mówi raczej o obyczajach niż o szatach. Potem występuje przeciw tym, którzy trefią sobie włosy.*
+
+*Ambroży Ireneuszowi pozdrowienie*
+
+1\. Zwróciłeś się do mnie jak syn i doniosłeś, że niektórzy pytali cię, co to znaczy, że Prawo tak surowo nazwało nieczystymi tych, którzy noszą szaty drugiej płci, czy to mężczyzn, czy kobiety. Napisano bowiem: „Kobieta nie będzie nosiła rzeczy męskich ani mężczyzna nie włoży szaty kobiecej, bo nieczysty jest dla Pana każdy, kto to czyni” (Pwt 22, 5).
+
+2\. Jeśli dobrze się zastanowić, niestosowne jest to, przed czym wzdryga się nawet sama natura. Dlaczego bowiem, człowieku, nie chcesz wyglądać na tego, kim się urodziłeś? Dlaczego przybierasz obcą postać? Dlaczego udajesz kobietę, a ty, kobieto, mężczyznę? Każdą płeć natura ubrała w jej własne szaty. Inne są przecież u mężczyzny i u kobiety zwyczaje, inna cera, ruchy, chód, inne siły, inny głos.
+
+3\. Ale także u pozostałych istot żywych inny wygląd ma lew, a inny lwica, inną siłę, inny głos; inny wygląd ma byk, a inny jałówka. Również u jeleni jak bardzo różni się płeć, tak bardzo odmienny jest wygląd, tak że można je rozróżnić nawet z daleka. U ptaków zaś porównanie z ludźmi jest jeszcze bliższe, gdy chodzi o strój, bo u nich płeć rozróżnia się po samym naturalnym okryciu. Pawie samce są piękne, a samic nie zdobią tak barwne pióra. Także bażanty mają różne ubarwienie, które pozwala odróżnić płeć. A drób? Jak dźwięczny jest głos koguta, który w nocy o stałych porach pełni swoją powinność: budzi i pieje! Czy te stworzenia zmieniają swój wygląd? Dlaczego my pragniemy go zmieniać?
+
+4\. Wprawdzie przyjął się u nas grecki zwyczaj, że kobiety noszą męskie tuniki, bo te są krótsze. Niech już będzie, że one, jak się wydaje, naśladują naturę lepszej płci; ale dlaczego mężczyźni chcą udawać płeć niższą? Kłamstwo jest haniebne nawet w słowie, a cóż dopiero w stroju. Toteż w świątyniach<sup>1</sup>, gdzie kłamie wiara, kłamie i natura. Tam uchodzi za rzecz świętą, że mężczyźni przywdziewają kobiecą szatę i przejmują kobiece ruchy. Dlatego Prawo mówi, że nieczysty jest dla Pana każdy mężczyzna, który włoży szatę kobiecą (por. Pwt 22, 5).
+
+5\. Sądzę jednak, że Prawo mówi nie tyle o szacie, ile o obyczajach albo o naszych zwyczajach i czynach, bo inne postępowanie przystoi mężczyźnie, a inne kobiecie. Dlatego i Apostoł, jakby tłumacząc Prawo, mówi: „Wasze kobiety niech w Kościele milczą. Nie pozwala się im bowiem mówić, lecz mają być poddane, jak mówi Prawo. A jeśli chcą się czegoś nauczyć, niech w domu pytają swoich mężów” (1 Kor 14, 34–35). I do Tymoteusza: „Kobieta niech się uczy w milczeniu, z całym poddaniem. Nauczać zaś kobiecie nie pozwalam ani panować nad mężczyzną” (1 Tm 2, 11–12).
+
+6\. A jak szpetne jest, gdy mężczyzna wykonuje kobiece zajęcia! Niech więc i rodzą, niech cierpią bóle porodowe ci, którzy trefią sobie włosy jak kobiety! A przecież one noszą zasłony, oni zaś chodzą na wojnę. Niech jednak mają usprawiedliwienie ci, którzy idą za zwyczajem ojczystym, choć barbarzyńskim, jak Persowie, jak Goci, jak Armeńczycy. Natura jest co prawda ważniejsza niż ojczyzna.
+
+7\. Co powiemy o innych, którzy uważają, że trzeba z tego uczynić sprawę zbytku, i trzymają do posługi młodzieńców z utrefionymi włosami i naszyjnikami<sup>2</sup>? Sami noszą długie brody, a tamtym każą nosić rozpuszczone włosy. Słusznie nie zachowuje się czystości tam, gdzie nie przestrzega się różnicy płci. A przecież natura poucza o niej jasno, jak mówi Apostoł: „Czy przystoi kobiecie modlić się do Boga bez zasłony? Czyż sama natura nie poucza was, że dla mężczyzny hańbą jest zapuszczać włosy, dla kobiety zaś chwałą jest mieć długie włosy? Włosy bowiem zostały jej dane jako zasłona” (1 Kor 11, 13–15). Tak odpowiedz tym, którzy pytają. Bądź zdrów i kochaj nas jak syn, bo my kochamy ciebie jak rodzice.
+
+**Przypisy**
+
+<sup>1</sup> **w świątyniach** – chodzi o świątynie pogańskie. Kobiece szaty nosili na przykład kapłani bogini Kybele.
+
+<sup>2</sup> **młodzieńców z utrefionymi włosami i naszyjnikami** – mowa o niewolnikach usługujących w bogatych domach. Ich wyszukany wygląd był oznaką zbytku pana.
+
+## List 70
+
+*Jak rzeczą duszy mocnej jest trwać w dobru, tak rzeczą słabej jest upadać i powstawać. Skoro więc Pieśń nad Pieśniami opisuje postępy duszy silniejszej, a proroctwo Micheasza nawrócenie upadłej, Ambroży zachęca do rozważenia tego nawrócenia. Najpierw wyjaśnia imię Micheasza, potem przedstawia nędzę duszy grzesznej, opowiada o jej wewnętrznych skarceniach, dodaje zachęty i mówi o gotowej pomocy Pana, ukazuje jej szczęśliwą przemianę oraz płodność i pokój, którymi obdarza ją Chrystus. Następnie powtarza niemało z tego, co powiedział wyżej, i dołącza dziękczynienie tej duszy za jej wyzwolenie. Na koniec zachęca Horoncjana do wytrwałości.*
+
+*Ambroży Horoncjanowi*
+
+1\. Prorocy zapowiedzieli wprawdzie zgromadzenie narodów i przyszłą budowę Kościoła. W Kościele jednak jest nie tylko nieustanny postęp dusz mocnych, lecz także upadek słabych i ich ponowne nawrócenie. Dlatego z ksiąg prorockich możemy się dowiedzieć, jak owa wspaniała i mocna dusza kroczy bez żadnego potknięcia, jak słabsza upada, a także jak upadła podnosi się i odzyskuje pewny krok.
+
+2\. Jak więc w Pieśni nad Pieśniami czytamy o nieprzerwanych postępach owej szczęśliwej duszy, tak u Micheasza, proroka, o którym zaczęliśmy rozmowę, rozważmy nawrócenie duszy upadłej. Nie bez powodu bowiem poruszyły cię słowa tego proroka: „A ty, Betlejem, domu Efrata” (Mi 5, 1). Jakże może być domem wściekłości<sup>1</sup> miejsce, w którym narodził się Chrystus? To właśnie wyrażają nazwy tych miejsc, lecz światło rzucają na nie tajemnice dokonanych tam dzieł.
+
+3\. Najpierw rozważmy, co po łacinie znaczy imię Micheasz. Znaczy ono: „Kto od Boga” albo, jak znajdujemy gdzie indziej: „Kto to jest”, syn Moratiego, to znaczy dziedzica (por. Mi 1, 1). A kto jest dziedzicem, jeśli nie Syn Boży, który mówi: „Wszystko przekazał Mi Ojciec mój” (Mt 11, 27), i który, sam będąc dziedzicem, chciał, abyśmy byli współdziedzicami (por. Rz 8, 17)? Słusznie pytamy: „Kto to jest?”, bo nie jest to jeden z ludu, lecz wybrany do łaski Bożej, ten, w którym mówi Duch Święty i który zaczął prorokować „za dni Jotama, Achaza i Ezechiasza, królów Judy” (Mi 1, 1). Ta kolejność oznacza postęp widzenia: od złych królów dochodzi ono do czasów króla dobrego.
+
+4\. Skoro więc dusza udręczona cierpiała najpierw pod złymi królami<sup>2</sup>, trzeba rozważyć, jak przebiega jej nawrócenie. Była zburzona, bo zbyt słaba, a wszystkie jej obwarowania stały się drogą dla przechodniów (por. Ps 80, 13; Iz 5, 5), to znaczy dla najazdu namiętności. Rozprzężona przez zbytek i rozkosze, była starta i odrzucona sprzed oblicza Pana. Posępna stała jej wieża (por. Mi 4, 8), ta, którą – jak czytamy w pieśni Izajasza – postawiono pośrodku kwitnącej winnicy (por. Iz 5, 2). Wieża bowiem jest posępna, gdy winorośl usycha i gdy błądzi jej owca; gdy zaś wraca zieleń winorośli albo wraca owca, wieża jaśnieje. Nic bowiem nie jest bardziej posępne niż nieprawość, nic bardziej jasne niż sprawiedliwość.
+
+5\. Do tej wieży zostaje przywołana owca, gdy dusza zostaje przywołana z upadku, i w tej owcy powraca królestwo Chrystusa, które jest początkiem (por. Mi 4, 8), bo On sam jest „początkiem i końcem” (Ap 22, 13) albo też początkiem zbawienia. Najpierw jednak spotyka ją skarcenie za to, że tak ciężko zbłądziła, i słyszy: „Dlaczego poznaliście zło? Czyż nie miałaś króla?” (Mi 4, 9). To znaczy: miałaś króla, który tobą rządził i cię strzegł; nie powinnaś była zbaczać ze ścieżki sprawiedliwości ani porzucać dróg Pana, który obdarzył cię rozumem. Gdzie były twoje myśli, gdzie zamysły, dzięki którym mogłaś przewidzieć niesprawiedliwość i wrodzoną ci siłą odeprzeć nieprawości? „Dlaczego chwyciły cię bóle jak rodzącą” (Mi 4, 9), tak że poczynałaś nieprawości i rodziłaś niesprawiedliwość (por. Ps 7, 15)? Nie ma bowiem większego bólu niż ten, który ostrzem grzechu rani sumienie, ani cięższego brzemienia niż tobół grzechów i ciężar występków. Przygniata duszę i zgina ją aż do ziemi, tak że nie może się wyprostować. Ciężkie, synu, nazbyt ciężkie są brzemiona win. Dlatego owa pochylona kobieta z Ewangelii, obraz duszy utrudzonej, mogła zostać podniesiona tylko przez Chrystusa (por. Łk 13, 11–13).
+
+6\. Do tej więc duszy skierowane są słowa: „Bądź mężna i zbliż się, córko Syjonu, abyś rodziła” (Mi 4, 10). Bóle rodzącej sprawiają bowiem ucisk, „ucisk cierpliwość, cierpliwość wypróbowanie, wypróbowanie nadzieję, a nadzieja nie zawiedzie” na wieki (por. Rz 5, 3–5). Zarazem zostaje wyrzucone i usunięte wszystko, co sprzeciwia się dobrym obyczajom, aby pozostałe nasiona nie rozkrzewiły się i nie wydały znów nowego potomstwa.
+
+7\. Nie bez powodu otrzymuje też rogi i kopyta, aby zmiażdżyła wszystkie snopy na klepisku (por. Mi 4, 12–13) jak cielca Libanu (por. Ps 29, 6). Jeśli bowiem snopy nie zostaną zmiażdżone, a plewy odwiane, ukryte wewnątrz ziarno nie może się ukazać ani uwolnić. Niech więc dusza, która czyni postępy, najpierw skruszy i otrząśnie to, co zbędne, czyli namiętności, aby w czasie żniwa mogła pokazać swoje owoce. Ileż jest przeszkód, które nie dają narodzić się dobru! Trzeba je najpierw wykorzenić, aby nie zagłuszyły na śmierć urodzajnych zasiewów duszy.
+
+8\. Przezorny opiekun duszy troszczy się wtedy także o to, by otoczyć ją zewsząd pośród jej rozkoszy i zagrodzić drogę jej żądzom, aby nie znajdowała w nich upodobania. Pożyteczne są bowiem skarcenia ojca, który nie szczędzi rózgi, aby uczynić duszę swego syna posłuszną zbawiennym nakazom (por. Prz 13, 24). Rózga bowiem nawiedza, jak czytamy: „Nawiedzę rózgą ich nieprawości” (Ps 89, 33). Ten więc, kto rózgą uderza w policzek duszę izraelską (por. Mi 4, 14), przez skarcenie Pańskie uczy ją cierpliwości. Nikt, kto doznaje skarcenia i nagany, nie powinien rozpaczać, bo kto miłuje syna, ten go karci (por. Syr 30, 1). Niech nikt nie wątpi w lekarstwo.
+
+9\. Oto tam, gdzie był dom widzącego wściekłość, tam jest dom chleba; gdzie okrucieństwo, tam miłosierdzie; gdzie kaźń niewinnych, tam odkupienie wszystkich, jak jest napisane: „A ty, Betlejem, domu Efrata, nie jesteś najmniejsze wśród książąt Judy, z ciebie bowiem wyjdzie Książę w Izraelu” (por. Mi 5, 1; Mt 2, 6). Betlejem to dom chleba, Efrata to dom widzącego wściekłość; tak się wykłada te nazwy. W Betlejem narodził się z Maryi Chrystus (por. Łk 2, 4–7), a Betlejem i Efrata to jedno. W domu wściekłości przyszedł więc na świat Chrystus i dlatego nie jest to już dom wściekłości, lecz dom chleba, bo przyjął ten Chleb, który zstąpił z nieba (por. J 6, 50). Efrata zaś jest domem widzącego wściekłość, bo tam Herod, szukając Chrystusa, postanowił wymordować niemowlęta, i dlatego „w Rama dał się słyszeć głos Racheli opłakującej swoje dzieci” (por. Mt 2, 18).
+
+10\. Ale niech już nikt się nie lęka, bo ów odpoczynek, którego szukał Dawid, „dał się słyszeć w Efrata, znalazł się na leśnych polach” (por. Ps 132, 6). Lasem było wtedy jeszcze zgromadzenie narodów, lecz odkąd uwierzyło w Chrystusa, stało się urodzajne, bo przyjęło owoc błogosławionego łona (por. Łk 1, 42). Rachela umarła więc przy porodzie (por. Rdz 35, 16–19), bo jako żona patriarchy już wtedy widziała wściekłość Heroda, który nie oszczędził nawet najmłodszych. Umarła także dlatego, że w Efrata urodziła Beniamina, w figurze wcześniejszego, w tajemnicy późniejszego, to znaczy Pawła<sup>3</sup>. On, zanim się narodził, zadał niemały ból matce, której synów prześladował. Tam też umarła i została pogrzebana, abyśmy i my, współumarli i współpogrzebani z Chrystusem (por. Rz 6, 4–8), zmartwychwstali w Kościele. Stąd według innego wykładu Efrata znaczy „użyźniona” albo „pełna owoców”.
+
+11\. \[…\] Tutaj jednak, to jest w księdze prorockiej, znajdujemy: „jesteś wśród nielicznych<sup>4</sup>” (por. Mi 5, 1), a u Mateusza: „A ty, Betlejem, domu Judy, nie jesteś wśród nielicznych” (por. Mt 2, 6). Tam jest „dom Judy”, tu „dom Efrata”, ale różnica leży w słowach, nie w sensie. Judea wewnętrzna bowiem wściekłość widziała, a zewnętrzna ją wycierpiała. Jest „wśród nielicznych”, bo nieliczni wchodzą wąską drogą do domu chleba (por. Mt 7, 14). „Nie jest” zaś „wśród nielicznych”, to znaczy wśród czyniących postępy, ta, która nie poznała Chrystusa. I nie jest najmniejsza ta, która jest domem błogosławieństwa i mieszkaniem łaski Bożej; a najmniejsza jest w tym, że kto coś jej daje, ten, jak się okazuje, składa to Chrystusowi. Kto też zwraca się do Kościoła, zwraca się do Chrystusa, bo w każdym najmniejszym Chrystus doznaje albo krzywdy, albo czci, jak sam mówi: „Co uczyniliście jednemu z tych najmniejszych, Mnie uczyniliście” (Mt 25, 40).
+
+12\. Że zaś Betlejem to właśnie Efrata, poucza czytanie z Księgi Rodzaju: „Umarła Rachela i została pogrzebana przy drodze do Efrata, to jest do Betlejem” (Rdz 35, 19). Przy drodze jest grób świętej Racheli, która była figurą Kościoła, aby przechodzący mówili: „Błogosławieństwo Pana nad wami” (Ps 129, 8), oraz: „Idąc, przyjdą z radością” (Ps 126, 6).
+
+13\. Każda więc dusza, która przyjmuje ów chleb zstępujący z nieba, jest domem chleba, to jest chleba Chrystusowego: karmi ją i umacnia jej serce moc mieszkającego w niej chleba niebieskiego (por. J 6, 50; Ps 104, 15). Dlatego i Paweł mówi: „Wszyscy bowiem jesteśmy jednym chlebem” (por. 1 Kor 10, 17). Każda dusza wierna jest Betlejem, tak jak nazywa się Jeruzalem ta, która ma pokój i ciszę górnego Jeruzalem, które jest w niebie (por. Ga 4, 26). Prawdziwy to chleb, który połamany i rozdrobniony nasycił wszystkich.
+
+14\. Także piąty przekład<sup>5</sup> ma: „Dom chleba”. *Beth* bowiem znaczy „dom”, a *leem* „chleb”. Co do innych przekładów, sądzimy, że z powodu wiarołomstwa Żydów, którzy nie chcieli dowodzić własnej winy, albo oni sami to pominęli, albo usunęli to inni.
+
+15\. Że Betlejem należy do pokolenia Judy, poucza także czytanie z Księgi Sędziów: pewien lewita wziął sobie nałożnicę z Betlejem judzkiego, a ona rozgniewała się na niego i wróciła do domu swego ojca, do Betlejem judzkiego (por. Sdz 19, 1–2).
+
+16\. Wyszedł więc Chrystus „od dni świata” (por. Mi 5, 1), bo świat zaczyna się dla nas wtedy, gdy nastaje dzień zbawienia. A wyszedłszy, aby przebiec drogę (por. Ps 19, 6), wydał Izraela „aż do czasu tej, która rodzi” (por. Mi 5, 2). Do kogo przyszedł Chrystus, do tego przyszła płodność, przyszły narodziny. Tak przyszedł do Kościoła, który urodził więcej dzieci niż ta, która je miała (por. Iz 54, 1; Ga 4, 27), i urodził siedmioro (por. 1 Sm 2, 5), to jest dzieci prawowite, spokojne, wprowadzające pokój. Dusza, która przyjęła Jego przyjście, zaczyna więc poczynać, Chrystus zaczyna się w niej kształtować (por. Ga 4, 19), i ona pasie się na Jego bogactwach, tak że niczego jej nie brak (por. Ps 23, 1), a patrząc na nią, także inne dusze wracają na drogę zbawienia.
+
+17\. „I będzie miała pokój” (por. Mi 5, 4), ale można go wypróbować tylko przez pokusy. Jej pokój i ciszę poznaje się wtedy, gdy odpędzi albo stłumi próżne myśli, gdy poskromi wszystkie poruszenia budzących się namiętności, gdy nasilą się „utrapienia, prześladowanie, głód, niebezpieczeństwo, miecz” (por. Rz 8, 35). Wtedy, mówi prorok, będzie pokój, bo „w tym wszystkim zwyciężamy dzięki Temu, który nas umiłował” (por. Rz 8, 37), gdyż ufamy Mu, że ani śmierć, ani siła pokus nie oderwie nas i nie odłączy od Jego miłości (por. Rz 8, 38–39). Wtedy więc ześle pokusy, aby sprawiedliwi zostali wypróbowani. Pan zsyła pokusy z taką wolą, że nie chce, by ktokolwiek dał się zwieść; ponieważ jednak wielu słabych ulega pokusom, ci, którzy są mocni, okazują się wypróbowani.
+
+18\. Wtedy zstąpi na nich rosa od Pana (por. Mi 5, 6), wtedy nastanie odpoczynek; wtedy dusza sprawiedliwego będzie „jak młody lew wśród stad owiec” (Mi 5, 7). Za przykładem Ewangelii bez wahania odniósłbym to do Chrystusa, bo On sam powiedział: „Wtedy sprawiedliwi zajaśnieją jak słońce w królestwie swego Ojca” (Mt 13, 43). Powstrzymane zostaną bowiem rydwany duszy (por. Mi 5, 9), to znaczy nierozumne porywy i poruszenia tego ciała. Ucichnie to, o czym powiedziano: „Na zewnątrz walki, wewnątrz obawy” (2 Kor 7, 5), i wszędzie, to jest wewnątrz i na zewnątrz, zapanuje spokój. Nie będzie nikogo, kto by się sprzeciwiał i stawiał opór dobrej woli, bo gdy runie dzielący mur i oboje staną się jednym, posłuszeństwo ciała usunie wszelką niezgodę (por. Ef 2, 14).
+
+19\. Jeśli zaś jakaś słaba dusza zachwieje się jak ów Izrael według ciała i, wstrząśnięta prześladowaniami, odłączy się nieco od miłości Chrystusa, spotyka ją nagana i zarzut, że jest niewierna, niewdzięczna, niewierząca: uwolniona od marności świata, obejrzała się na nie i na nowo w nie popadła. A przecież nie żądano od niej darów ani ofiar z cielców, lecz tylko tego, by poznała dobro i czyniła sprawiedliwość. „Oznajmiono ci, człowiecze – mówi prorok – co jest dobre i czego Pan żąda od ciebie: tylko tego, byś zachowywał prawo i sprawiedliwość, miłował miłosierdzie i był gotów iść z Panem, twoim Bogiem” (Mi 6, 8). Ponieważ jednak ta słabsza dusza tego nie zachowała, Pan mówi: „Biada Mi, bo stałem się jak ten, kto zbiera słomę w czasie żniw i resztki gron w czasie winobrania” (Mi 7, 1). Słysząc to, prorok, w którym mówił Bóg, zwraca się do tej duszy: „Biada mi, duszo, bo nie ma już na ziemi człowieka pełnego bojaźni” (por. Mi 7, 2). Albo też mówi to sam Pan, litując się z powodu kar, które mają przyjść za grzechy, i ubolewając nad naszymi błędami.
+
+20\. Dusza ta słyszy, że nie zbierze plonu ze swego zasiewu, że po utracie żniwa nie znajdzie niczego, co by ją pokrzepiło, że będzie tłoczyć oliwę, a nie dostanie olejku radości, i nie napije się wina wesela (por. Mi 6, 15). Poznaje też, że w uczynkach ciała wszystko jest pełne krwi, pełne oszustwa, podstępów i kłamstwa, że okazywana życzliwość jest zmyślona, a pozory starannie ułożone, że wrogami są jej wszyscy domownicy (por. Mi 7, 2–6). Dlatego powinna się strzec najbliższych sobie poruszeń ciała, bo są one groźnymi przeciwnikami naszej duszy. Nawraca się więc i zaczyna pokładać nadzieję w Bogu, a rozumiejąc, że ciało jest jej naprawdę nieprzyjazne, mówi do niego: „Nie ciesz się nade mną, nieprzyjaciółko moja, że upadłam; powstanę, bo choćbym siedziała w ciemnościach, Pan mnie oświeci” (Mi 7, 8).
+
+21\. Widzi także, że urąga jej jakaś moc, która się jej sprzeciwiała, by nie poszła lepszą drogą, i że ta moc ją tratuje, bo wydano ją na zatracenie ciała (por. 1 Kor 5, 5). Miały ją skruszyć rozmaite nieszczęścia, zrządzone albo przez Pana, dla uwolnienia od grzechów, albo przez złego, który zazdrości jej nawrócenia i chce ją udręczoną ściągnąć z powrotem do siebie. Mówi więc dalej: „Zniosę gniew Pana”, który albo karci mnie po upadku, albo tobie dał władzę, byś mnie dręczyła; „zgrzeszyłam, lecz będę go znosić, aż On sam usprawiedliwi moją sprawę” (por. Mi 7, 9). Jeśli bowiem nie wyznam nieprawości i nie spłacę za nie należności, nie będę mogła zostać usprawiedliwiona. A gdy zostanę usprawiedliwiona, oddawszy za grzechy w dwójnasób (por. Iz 40, 2), „On przeprowadzi mój sąd” i odłoży gniew, bo wyrokowi stało się zadość. „Wyprowadzi mnie na światło, abym zobaczyła Jego sprawiedliwość” (Mi 7, 9) i oglądała Jego słodycz. To światło mojego pojednania zobaczy nieprzyjaciółka moja, czyli niegodziwość diabła, i okryje się wstydem ta, która dziś mówi: „Gdzie jest Pan, twój Bóg?” (Mi 7, 10). Zobaczy nade mną Jego miłosierdzie, zobaczy Jego dobroć.
+
+22\. Dlatego nie słuchajmy diabła, gdy spotyka nas w tym świecie jakieś nieszczęście, czy to ból ciała, czy utrata dzieci lub innych bliskich. Nie słuchajmy go, powtarzam, gdy mówi: „Gdzie jest Pan, twój Bóg?” Wtedy trzeba się strzec jego pokus, gdy dotkliwy ból nie daje spokoju; wtedy próbuje on sprowadzić z drogi cierpiącą duszę.
+
+23\. Dusza zatem, która nie posłucha jego podstępnych słów, a potem ujrzy cudowne dzieła Boże, zobaczy siebie w niebie, a diabła pełzającego po ziemi jak wąż, będzie się radować i powie: „Któż jest Bogiem jak Ty, który gładzisz grzechy i przenosisz nieprawości?” (por. Mi 7, 18). Nie pamiętałeś o swoim gniewie, lecz wszystkie nasze nieprawości zatopiłeś jakby w morzu (por. Mi 7, 19), jak Egipcjan, niczym ołów (por. Wj 15, 10). Z własnej woli wróciłeś do miłosierdzia i okazałeś je w podwójnym darze: grzechy odpuszczasz i grzechy zakrywasz, jak napisano: „Szczęśliwi, którym odpuszczono nieprawości i których grzechy zostały zakryte” (Ps 32, 1). Jedne bowiem obmywasz krwią swego Syna, w innych dajesz nam to, byśmy dobrymi uczynkami i wyznaniem win zakrywali nasze błędy. Słowa „gładzisz grzechy” odnoszą się więc do odpuszczenia, bo Bóg usuwa je całkowicie, tak że to, czego nie będzie pamiętał, już nie istnieje. Słowa zaś „przenosisz nieprawości” znaczą, że gdy wyznajemy nasze upadki i przysłaniamy je owocem dobrych czynów, przechodzą one na sprawcę winy i podżegacza do grzechu. Cóż bowiem innego robi ten, kto wyznaje winę, jeśli nie dowodzi, że zwiodły go podstęp i złość wrogiego ducha niegodziwości?
+
+24\. Dusza ta dziękuje więc za to, że Pan i gładzi grzechy, i przenosi nieprawości, i zatapia je w głębinie morza. Można to odnieść także do chrztu, w którym Egipcjanin tonie, a Hebrajczyk powstaje, i w którym głębia mądrości i obfitość dobrych uczynków zakrywają dawne grzechy dzięki bogactwu miłosierdzia naszego Boga. On, pomny na swoją obietnicę daną Abrahamowi (por. Mi 7, 20), nie pozwolił zginąć duszy, która jest jego dziedziczką.
+
+25\. Tamta dusza wraca zatem w taki sposób. Ty zaś, synu, od pierwszego rozkwitu dzieciństwa jesteś dziedzicem Kościoła, który cię przyjął i zachowuje. Wytrwaj w postanowieniu, pamiętając o łasce Bożej i o darze, który otrzymałeś przez włożenie moich rąk<sup>6</sup>, abyś i na tym stopniu, tak jak w świętej posłudze, okazał swoją wiarę i gorliwość i oczekiwał nagrody od Pana Jezusa. Bądź zdrów i kochaj nas jak syn, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **domem wściekłości** – Ambroży objaśnia nazwy biblijne według ich domniemanego znaczenia hebrajskiego: Betlejem to „dom chleba”, a Efrata to „widzący wściekłość” albo „pełna owoców”. Na zestawieniu tych znaczeń opiera cały dalszy wywód.
+
+<sup>2</sup> **dusza udręczona cierpiała najpierw pod złymi królami** – kolejność królów z początku Księgi Micheasza, zakończoną imieniem pobożnego Ezechiasza, Ambroży odnosi do drogi duszy od grzechu do nawrócenia.
+
+<sup>3</sup> **to znaczy Pawła** – Paweł Apostoł pochodził z pokolenia Beniamina (Flp 3, 5). Zanim narodził się dla wiary, prześladował Kościół, którego figurą jest tu Rachela umierająca przy narodzinach Beniamina.
+
+<sup>4</sup> **jesteś wśród nielicznych** – Ambroży przytacza tu grecki tekst Micheasza: ὀλιγοστὸς εἶ (*oligostos ei*). Wyrażenie to może znaczyć „jesteś najmniejszy” i „jesteś jednym z nielicznych”, dlatego dalej mowa i o nielicznych, i o najmniejszych.
+
+<sup>5</sup> **piąty przekład** – tak nazywano jeden z greckich przekładów Starego Testamentu, które Orygenes zestawił w *Heksapli* obok Septuaginty oraz wersji Akwili, Symmacha i Teodocjona.
+
+<sup>6</sup> **przez włożenie moich rąk** – Horoncjan był duchownym, którego wyświęcił sam Ambroży.
+
+## List 71
+
+*Wyżej opisał kolejne stopnie, po których podnosi się dusza upadła; tutaj rozważa, jak Chrystus przyjmuje duszę wierną, poucza ją i prowadzi do doskonałości, i wykazuje, że drogi Chrystusa oznaczają kolejne postępy tej duszy.*
+
+*Ambroży Horoncjanowi*
+
+1\. W poprzednim liście rozmawialiśmy o tej duszy, której droga miała pewne kręte manowce i która chwiała się jak dawny Izrael według ciała. On także zostanie wyzwolony przez łaskę Pana naszego Jezusa Chrystusa, gdy wejdzie pełnia pogan (por. Rz 11, 25–26); ona jednak zbłądziła lżej i odnowiła się przez nawrócenie. W tym zaś liście pomówmy o córce Kościoła i rozważmy, jak Pan Jezus w swojej Ewangelii najpierw ją przyjął, potem pouczył i wreszcie doprowadził do doskonałości.
+
+2\. Przyjął ją więc najpierw pod swoją opiekę, gdy trwała w zamęcie. Gdzież bowiem, jeśli nie w zamęcie, mogła przebywać dusza każdego człowieka, wygnana z raju (por. Rdz 3, 23)? I zaprowadził ją do Betlejem (por. Mt 2, 1). Już to, że wstępuje ona do domu chleba, w którym nie zazna głodu wiary ani nieurodzaju, oznacza postęp przyjętej duszy. Mówię o rodzaju i porządku naszych dusz, dzięki którym żyjemy i poruszamy się, a nie o jakiejś jednej w szczególności; uważam bowiem, że trzeba tu rozprawiać nie o właściwościach i wyglądzie czyjejś duszy, lecz, jak powiedziałem, o duszach w ogólności.
+
+3\. Chrystus zstąpił do Egiptu (por. Mt 2, 14), niosąc naszej duszy opiekę i przewodnictwo, a stamtąd wrócił do Judei. Był na pustyni (por. Mt 4, 1), był w Kafarnaum, był koło granic Zabulona, w stronach nadmorskich (por. Mt 4, 13), przechodził wśród zbóż (por. Mt 12, 1), był w Betfage (por. Mt 21, 1), był w Efraim (por. J 11, 54), w Betanii (por. J 12, 1). Stamtąd przeszedł do raju, gdzie dał się pojmać<sup>1</sup> (por. J 18, 1–12), a mękę poniósł na Golgocie.
+
+4\. Wszystko to są etapy drogi naszej duszy: na nich się ćwiczy i znajduje łaskę pobożnego pouczenia. Kiedy bowiem w Adamie i Ewie ludzkość została wykluczona z raju i zesłana do osady<sup>2</sup>, zaczęła błąkać się tu i tam i bez żadnego wyboru stawiała tułacze kroki. Lecz w czasie, który sobie upodobał, Pan Jezus ogołocił samego siebie (por. Flp 2, 7), aby wygnaną przyjąć w sobie i przywrócić dawnej łasce. Odnalazł ją więc, przeszedłszy z powrotem kręte ścieżki jej błędu, i przywołał do raju, jak uczy czytanie z Ewangelii.
+
+5\. Prowadził ją wśród zbóż, aby nakarmić zgłodniałą, najpierw na pustyni, potem w Kafarnaum, gdzie mieszkała na polu, nie w mieście. Potem wiódł ją koło granic Zabulona, przy nocnych nurtach<sup>3</sup>, to znaczy przy ciemnych zagadkach proroków, aby nauczyła się sięgać ku granicom pogan, gdzie wszyscy mieli się zgromadzić, i aby nie bała się fal i burz tego życia. Chrystus ma bowiem okręty Tarszisz (por. 1 Krl 10, 22), oczywiście duchowe, które przemierzają morze i przywożą pobożny ładunek na budowę świątyni. Na takich okrętach żegluje Chrystus i jak dobry sternik odpoczywa na rufie, gdy morze jest spokojne, a gdy się wzburzy, budzi się i gromi wichry, aby swoim przywrócić ciszę (por. Mt 8, 24–26; Mk 4, 38–39). Przechodząc zaś do pogan, uwalnia tę duszę, którą więzy Prawa powstrzymywały od przejścia do wspólnoty z narodami.
+
+6\. Przybył do Betanii, do miejsca posłuszeństwa<sup>4</sup>, i dlatego tam zostaje wskrzeszony umarły (por. J 11, 17–44). Gdy bowiem ciało podda się duszy, wtedy ludzka natura nie leży już jak martwa w swoim grobie, lecz zmartwychwstaje dzięki łasce Chrystusa. Tam też dusza uczy się wydawać siebie na mękę dla imienia Bożego. Z miejsca posłuszeństwa, jak uczy Jan, zostaje zaprowadzona do Efraim (por. J 11, 54), to jest do obfitości dobrych owoców, a stamtąd z powrotem do Betanii (por. J 12, 1), to jest do posłuszeństwa. Kto bowiem raz zakosztuje owocu pobożnej uległości, nie wzbrania się jej zachowywać i wciąż na nowo poddawać się w niej próbie.
+
+7\. Stąd, już wypróbowana, przybywa do Jerozolimy, godna stać się świątynią Boga, w której mieszkałby Chrystus (por. 1 Kor 3, 16). Tam właśnie Pana Jezusa, siedzącego na oślęciu, przyjmuje z weselem i radością niewinny wiek dziecięcy (por. J 12, 14; Mt 21, 15).
+
+8\. Potem w raju rozbrzmiewa nauka słów życia wiecznego. Tam też, jak pisze ewangelista Jan (por. J 18, 1–12), Pan pozwolił się pojmać. Dał przez to znak, że nasza dusza, a raczej cała ludzkość, uwolniona z więzów błędu, wróciła przez Chrystusa tam, skąd została wyrzucona w Adamie. Dlatego i owemu łotrowi, który wyznał wiarę, powiedziano: „Zaprawdę, zaprawdę, powiadam ci: Dziś ze Mną będziesz w raju” (Łk 23, 43). On powiedział: „Wspomnij o mnie, gdy przyjdziesz do swego królestwa” (Łk 23, 42), a Chrystus nie odpowiedział o królestwie, lecz odniósł się do istoty sprawy: „Dziś ze Mną będziesz w raju”. To znaczy: najpierw trzeba przywrócić to, co utracono, a potem udzielić tego, co ma być dodane, tak by przez raj dochodzić do królestwa, a nie przez królestwo do raju.
+
+9\. Uczniom zachowano to, że za trudy otrzymają więcej; dlatego łotrowi Chrystus obiecał mieszkanie w raju, a królestwo odłożył na później. Kto więc nawraca się w obliczu śmiertelnego ciosu i wyznaje Pana Jezusa, niech dostąpi mieszkania w raju. Kto zaś długo przedtem się ćwiczył i walczył dla Chrystusa, pozyskał dusze ludów i oddał za Chrystusa samego siebie, niech w zapłacie za swoją służbę ma przygotowane królestwo Boże i cieszy się, że otrzymał je w nagrodę. Dlatego Piotrowi powiedziano: „Tobie dam klucze królestwa niebieskiego” (Mt 16, 19). Nawrócony łotr ma odpoczynek, wypróbowany apostoł otrzymał władzę.
+
+10\. Taka jest dusza ewangeliczna, dusza z pogan, córka Kościoła. Biegnie o wiele lepiej niż tamta, odrzucona z Judei, i dobrymi postanowieniami i czynami wznosi się do Pana Jezusa i ku temu, co wyższe. Przyjął ją Chrystus na Golgocie. Tam był grób Adama<sup>5</sup>, aby Chrystus wskrzesił go, umarłego, na swoim krzyżu. Gdzie więc w Adamie śmierć wszystkich, tam w Chrystusie zmartwychwstanie wszystkich (por. 1 Kor 15, 22). Bądź zdrów, synu, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **do raju, gdzie dał się pojmać** – łacińskie *paradisus*, słowo wzięte z greki, znaczy i „ogród”, i „raj”. Dzięki temu Ambroży łączy ogród, w którym pojmano Jezusa, z rajem utraconym przez Adama i obiecanym łotrowi.
+
+<sup>2</sup> **zesłana do osady** – aluzja do osady, w której uczniowie znaleźli uwiązaną oślicę z oślęciem (Mt 21, 2). Ambroży widzi w niej obraz miejsca wygnania ludzkości.
+
+<sup>3</sup> **przy nocnych nurtach** – nawiązanie do dawnego objaśnienia imienia Zabulon jako „nocny nurt”.
+
+<sup>4</sup> **do miejsca posłuszeństwa** – Ambroży opiera się na dawnych objaśnieniach nazw: Betania to „dom posłuszeństwa”, a Efraim, wspomniany dalej, to „urodzaj”, „owocowanie”.
+
+<sup>5</sup> **Tam był grób Adama** – według starożytnej tradycji Adam został pochowany na Golgocie, w miejscu, gdzie później stanął krzyż Chrystusa.
+
+## List 72
+
+*Niektórzy pytali, dlaczego Bóg, ustanowiwszy obrzezanie w Starym Testamencie, zniósł je w Nowym, dlaczego w ogóle wydał o nim prawo, skoro narażało ono dziecko na niebezpieczeństwo, i dlaczego chciał, by dokonywano go na tej właśnie części ciała. Ambroży najpierw odpowiada ludziom obcym wierze: obrzezanie stosowali mędrcy i bardzo wiele ludów, a dokonywanie go ósmego dnia ma swoje uzasadnienie. Następnie poucza chrześcijan, że było ono znakiem odkupienia, a zatem po zapłaceniu jego ceny należało je porzucić. Heretykom, którzy oczerniają prawo o przelewaniu krwi, wykazuje, że potępiają zarazem mękę Pana. Zbija zarzut, że obrzezanie zaszkodziło wierze, a także wywody tych, którzy twierdzili, że nie należy odcinać części ciała danej przez naturę. Na koniec szerzej omawia ukryte obrzezanie chrześcijan i dowodzi, że zewnętrzne ich nie obowiązuje.*
+
+*Ambroży Konstancjuszowi*
+
+1\. Wielu ludzi niepokoi niebłahe pytanie: dlaczego powaga Starego Testamentu nakazuje obrzezanie jako pożyteczne, a nauka Nowego Testamentu odrzuca je jako bezużyteczne (por. Dz 15, 10)? Przecież nakaz obrzezania otrzymał od Boga jako pierwszy Abraham (por. Rdz 17, 10), a to on ujrzał dzień Pana Jezusa i uradował się (por. J 8, 56). Jest zaś oczywiste, że zważał nie na to, co w prawie Bożym cielesne, lecz na to, co duchowe, i dlatego w ofierze baranka<sup>1</sup> dostrzegł prawdziwą mękę ciała Pańskiego.
+
+2\. Co więc, powiemy, miał na względzie nasz ojciec Abraham, gdy jako pierwszy wprowadził to, czego jego dziedzice nie mieli zachowywać? Z jakiego powodu obrzezuje się ciała niemowląt i zaraz po narodzeniu wystawia się je na niebezpieczeństwo, i to z Bożego nakazu, tak że tajemnica religii staje się zagrożeniem życia? Co to oznacza? Prawdziwa przyczyna jest bowiem ukryta, a należało albo wyrazić rzecz w tajemnicy jasnej, albo nakazać taki znak tajemnic, który nie niesie niebezpieczeństwa.
+
+3\. Dlaczego zaś znak Bożego Przymierza umieszczono na tej części ciała, którą uważa się za mniej przyzwoitą dla oka? I dlaczego sam Twórca naszego ciała zechciał, by u samego początku naszego życia Jego dzieło obrzezywano, raniono i okrwawiano, i by odcinano część, którą Ten, co wszystko urządził w należytym porządku, uznał za potrzebną, skoro stworzył ją razem z innymi członkami? Albo bowiem ta cząstka naszego ciała jest poza naturą, a wtedy nie powinni jej mieć wszyscy ludzie; albo jest zgodna z naturą, a wtedy nie godziło się odcinać tego, co stworzono dla doskonałości natury. Tym bardziej że ludzie, którzy nie należą do cząstki Pana, Boga naszego, z tego właśnie najchętniej szydzą. A wreszcie: skoro Bóg, jak sam często zaświadczył, zamierza pociągnąć jak najwięcej ludzi do zachowywania świętej religii, to o ileż bardziej czuliby się zaproszeni, gdyby niektórych nie odstraszało niebezpieczeństwo samego obrzezania albo związana z nim zniewaga!
+
+4\. Aby więc wrócić do początku i trzymać się zamierzonego porządku, trzeba, jak sądzę, powiedzieć o tym, czym jest samo obrzezanie. Jego obrona musi być podwójna, bo dwojakie jest oskarżenie: jedno wnoszą poganie, drugie podnoszą ci, którzy należą do ludu Bożego. Gwałtowniejsze jest oskarżenie pogan, którzy mężczyzn naznaczonych obrzezaniem uważają wręcz za godnych zniewagi i szyderstwa. A jednak także ich najwięksi mędrcy tak dalece pochwalają obrzezanie, że swoich wybranych uważają za stosowne obrzezać, zanim ci poznają i zaczną sprawować misteria.
+
+5\. Egipcjanie na przykład, którzy przykładają się i do geometrii, i do śledzenia biegu gwiazd, uważają za bezbożnego kapłana, który nie ma znaku obrzezania. Sądzą bowiem, że bez pieczęci obrzezania ani wiedza o magicznych zaklęciach, ani geometria, ani astronomia nie zachowują swojej mocy. Dlatego też, aby swoim praktykom zapewnić skuteczność, uważają, że ich wieszczowie powinni przejść pewne oczyszczenie w tajemnym obrzędzie obrzezania.
+
+6\. W dziejach starożytnych znajdujemy zaś, że nie tylko Egipcjanie, lecz także niektórzy spośród Etiopczyków, Arabów i Fenicjan obrzezywali swoich. Są przekonani, że i dziś trzymają się w tym słusznej zasady. Uważają bowiem, że przez pierwociny własnego ciała i krwi, przez poświęcenie maleńkiej cząstki, należy zniweczyć zasadzki, które demony zastawiają na nasz ród; tak że ci, którzy usiłują szkodzić zbawieniu całego człowieka, widzą, iż prawo świętego obrzezania albo choćby jego widok osłabia ich działanie. Myślę bowiem, że w przeszłości nawet sam książę demonów uznawał, iż jego sztuki tracą szkodliwą moc, jeśli próbował zaszkodzić komuś, kogo widział naznaczonym pieczęcią świętego obrzezania, albo komuś, kto przynajmniej w tej powinności wydawał się posłuszny prawu Bożemu.
+
+7\. Kto zaś starannie rozważy zadania poszczególnych członków, będzie mógł uznać, że także przy tej drobnej cząstce ciała nie bez powodu nie tylko obrzezuje się chłopca, ale robi się to właśnie ósmego dnia. Wtedy bowiem matka narodzonego dziecka zaczyna przebywać we krwi czystej<sup>2</sup>, a przed ósmym dniem, jak powiedziano, pozostaje we krwi nieczystej (por. Rdz 17, 12; Kpł 12, 2–4). Niech to będzie odpowiedź dla tych, których nie łączy z nami żadna jedność wiary; dlatego też rozprawiać z nimi jest trudniej, jako z ludźmi odmiennych przekonań.
+
+8\. Ci natomiast, którzy wierzą w Pana Jezusa, niech przyjmą taką odpowiedź; nie chcieliśmy jej odsłaniać, gdy zwalczaliśmy poglądy pogan. Zostaliśmy przecież wykupieni nie zniszczalnym srebrem i złotem, lecz drogocenną krwią Pana naszego, Jezusa Chrystusa (por. 1 P 1, 18–19). A któż nas sprzedawał<sup>3</sup>, jeśli nie ten, kto już trzymał nas w niewoli, nabytej za cenę grzechu przechodzącego z pokolenia na pokolenie? Bez wątpienia to on żądał zapłaty, by uwolnić z niewoli tych, których miał w więzach. Ceną zaś naszego wyzwolenia była krew Pana Jezusa; trzeba ją było koniecznie zapłacić temu, któremu zostaliśmy zaprzedani przez nasze grzechy.
+
+9\. Dopóki więc za wszystkich ludzi nie zapłacono tej ceny, którą dla uwolnienia wszystkich trzeba było uiścić przelaniem krwi Pańskiej, potrzebna była krew każdego z osobna, kto zgodnie z Prawem i zwyczajowym obrzędem wypełniał nakazy świętej religii. Skoro jednak cena została zapłacona za wszystkich, gdy cierpiał Chrystus Pan, nie trzeba już, by każdy z osobna przelewał krew w obrzezaniu. We krwi Chrystusa dokonało się bowiem obrzezanie wszystkich, a na Jego krzyżu wszyscy zarazem zostaliśmy z Nim ukrzyżowani i razem z Nim pogrzebani w Jego grobie, wszczepieni w podobieństwo Jego śmierci, abyśmy już więcej nie służyli grzechowi (por. Rz 6, 4–6): „Kto bowiem umarł, został usprawiedliwiony od grzechu” (Rz 6, 7).
+
+10\. Jeśli zaś ktoś, jak Marcjon i Manicheusz<sup>4</sup>, sądzi, że należy zganić postanowienie Boga, bo uznał On za słuszne wydać nakaz obrzezania albo prawo, które każe przelewać krew, to musi uznać, że należy zganić również Pana Jezusa. On przecież dla odkupienia tego świata przelał nie odrobinę krwi, lecz wiele, i także dziś każe nam przelewać naszą krew w tak wielkiej walce o wiarę, mówiąc: „Kto chce iść za Mną, niech weźmie swój krzyż i Mnie naśladuje” (Mt 16, 24). Jeżeli zaś takie oskarżenie wcale nie jest słuszne, gdy ktoś z pobożności ofiarowuje całego siebie i oczyszcza się przelaniem wielkiej ilości krwi, to jak możemy ganić Prawo, które wymaga maleńkiej kropli krwi, skoro głosimy, że Pan Jezus nakazuje przelać jej wiele i wydać na śmierć całe ciało?
+
+11\. Również sam znak i widok obrzezania nie był bezcelowy: lud Boży, naznaczony na ciele jakby pieczęcią, odróżniał się dzięki niemu od pozostałych narodów. Teraz zaś, obdarzony imieniem Chrystusa, wcale nie potrzebuje znaku na ciele, bo dostąpił zaszczytu noszenia Bożego imienia. A cóż w tym niedorzecznego, że ze względu na pobożność zadawano, jak się zdaje, nieco bólu czy trudu, aby w takich zmaganiach lepiej wypróbować oddanie? Piękne było i to, że znak religii wzrastał z człowiekiem od samej kołyski i że każdy w dojrzalszym wieku wstydził się ulec trudowi albo bólowi, skoro jedno i drugie zwyciężył w delikatnym niemowlęctwie.
+
+12\. Lekkiego bólu obrzezania nie potrzebuje już jednak lud chrześcijański. Nosi on w sobie śmierć Pana (por. 2 Kor 4, 10) i w każdej chwili wypisuje sobie na czole<sup>5</sup> pogardę własnej śmierci, bo wie, że bez krzyża Pana nie może mieć zbawienia. Kto by walczył igłą, gdy ma w ręku potężniejszą broń?
+
+13\. Każdy też łatwo zauważy, jak odeprzeć zarzut, że bardzo wielu dałoby się pociągnąć do posłuszeństwa świętej religii, gdyby nie odstraszał ich lęk przed bólem i widok trudu. Czy mogło przerażać dorosłego to, co tak wiele niemowląt znosiło bez niebezpieczeństwa? Przyjmijmy jednak, że niektóre żydowskie niemowlęta zmarły, bo nie zdołały znieść bólu obrzezanego ciała i zaognionej rany. To jednak nie odstraszało innych, silnych już w dojrzalszym wieku, a temu, kto okazał posłuszeństwo nakazom z nieba, przynosiło tym większą chwałę.
+
+14\. Jeśli zaś sądzą, że ten niewielki ból był przeszkodą w wyznawaniu wiary, to co powiedzą o męczeństwie? Skoro bowiem ganią ból obrzezania, niech ganią i śmierć męczenników, dzięki którym religia wzrosła, a nie zmalała. Ból obrzezania tak dalece nie zaszkodził wierze, że to właśnie ból czyni ją bardziej wypróbowaną. Większa jest bowiem łaska wiary, gdy ktoś dla religii gardzi bólem, i taki człowiek ma większą nagrodę niż ten, kto chciał znieść ból obrzezania po to, by chlubić się Prawem i szukać pochwały raczej u ludzi niż u Boga (por. Rz 2, 23. 29).
+
+15\. Należało więc, by częściowe obrzezanie dokonywało się przed przyjściem Tego, który miał obrzezać całego człowieka. Ludzka natura musiała bowiem przez to, co częściowe, przywyknąć do wiary w to, co doskonałe (por. 1 Kor 13, 10). A jeśli obrzezanie było konieczne, to na jakiej części ciała należało go dokonywać, jeśli nie na tej, która niektórym wydaje się mniej przyzwoita? Chodziło o to, by te członki naszego ciała, które uchodzą za mniej szlachetne, otaczano większym szacunkiem i by to, co w nas wstydliwe, cieszyło się większym poszanowaniem (por. 1 Kor 12, 23). Gdzież bowiem mężczyzna powinien był otrzymać przypomnienie o swojej krwi, jeśli nie na tej części ciała, która służy błądzeniu?
+
+16\. Pora teraz odpowiedzieć i tym, którzy mówią: jeśli ta część naszego ciała jest zgodna z naturą, nie należało jej odcinać; jeśli nie jest zgodna z naturą, nie powinna była razem z nami się rodzić. Skoro są tak bystrzy, niech i oni mi odpowiedzą: czy następstwo ludzkich pokoleń, które wzrasta dzięki rodzeniu, jest zgodne z naturą, czy przeciwne naturze? Jeśli jest zgodne z naturą, to nigdy nie wolno go przerywać. Jakże więc wychwala się czystość mężczyzn, dziewictwo panien, wstrzemięźliwość wdów i powściągliwość małżonków? Należałoby zatem nigdy nie ustawać w staraniach o potomstwo. A przecież sam Sprawca natury nie poddał się prawu rodzenia: gdy żył w ciele, dał naukę własnym przykładem i zachęcił uczniów do zachowania dziewictwa, mówiąc: „Są eunuchowie, którzy sami się okaleczyli ze względu na królestwo niebieskie; kto może pojąć, niech pojmuje” (Mt 19, 12).
+
+17\. Człowiek składa się z ciała i duszy (na razie wystarczy to powiedzieć, a o duchu zamilczeć), i nie dla obojga to samo jest zgodne z naturą. Co jest zgodne z naturą ciała, jest przeciwne naturze duszy, a co jest zgodne z naturą duszy, jest przeciwne naturze ciała. Mógłbym powiedzieć tak: co jest zgodne z naturą tego, co widzialne, jest przeciwne naturze tego, czego nie widać, a co jest zgodne z naturą tego, czego nie widać, jest przeciwne naturze tego, co widzialne. Nie ma więc nic niestosownego w tym, że u ludzi Bożych dzieje się coś przeciwnego naturze ciała, a zgodnego z naturą duszy.
+
+18\. Ci zaś, którzy mówią, że uwierzyłoby więcej ludzi, gdyby nie było obrzezania, niech przyjmą taką odpowiedź: więcej ludzi wierzyłoby, gdyby nie było męczeństwa, lecz męstwo nielicznych jest cenniejsze niż gnuśność wielu. Najpierw dano liczne rodzaje obmyć<sup>6</sup>, bo miał po nich nastąpić ów jeden prawdziwy sakrament chrztu w Duchu i wodzie (por. J 3, 5), przez który zostaje odkupiony cały człowiek. Tak samo musiało przyjść najpierw obrzezanie bardzo wielu, bo miało po nim nastąpić obrzezanie męki Pańskiej, którą Jezus wycierpiał jako Baranek Boży, aby zgładzić grzechy świata (por. J 1, 29).
+
+19\. Napisaliśmy to, aby pokazać, że obrzezanie zewnętrzne musiało przyjść najpierw, by teraz, po przyjściu Pana, słusznie uznawano je za wykluczone. Dziś zaś konieczne jest obrzezanie w ukryciu, tak jak lepszy jest Żyd, który jest nim w ukryciu, w duchu, a nie w literze (por. Rz 2, 28–29). W jednym człowieku jest bowiem dwóch ludzi, o których powiedziano: „I chociaż ten nasz człowiek, który jest na zewnątrz, niszczeje według zwodniczych żądz, to jednak ten, który jest wewnątrz, odnawia się z dnia na dzień” (por. 2 Kor 4, 16; Ef 4, 22). A w innym miejscu: „Mam bowiem upodobanie w Prawie Bożym według człowieka wewnętrznego” (Rz 7, 22). Wewnętrzny jest ten nasz człowiek, który został uczyniony na obraz i podobieństwo Boga, zewnętrzny – ten, który został ulepiony z mułu. Dlatego i Księga Rodzaju pokazuje ci dwa stworzenia człowieka<sup>7</sup> (por. Rdz 1, 27), gdy mówi, że człowiek został stworzony po raz drugi (por. Rdz 2, 7).
+
+20\. Jak więc jest dwóch ludzi, tak dwojaki jest też sposób życia: jeden człowieka wewnętrznego, drugi zewnętrznego. Wiele czynów człowieka wewnętrznego dosięga zresztą człowieka zewnętrznego, tak jak czystość człowieka wewnętrznego przechodzi także w czystość ciała. Kto bowiem nie zna cudzołóstwa serca, ten na pewno nie zna i cudzołóstwa ciała. Nie wynika z tego jednak, że kto nie cudzołożył ciałem, nie cudzołożył także sercem, zgodnie ze słowami: „Kto spojrzy na kobietę, aby jej pożądać, już w swoim sercu dopuścił się z nią cudzołóstwa” (Mt 5, 28). Choć bowiem nie jest jeszcze cudzołożnikiem w ciele, jest nim już w pragnieniu. Istnieje zatem obrzezanie człowieka wewnętrznego: kto się mu poddaje, zrzuca z siebie jak napletek ponęty całego ciała, aby żyć w duchu, nie w ciele, i duchem uśmiercać uczynki swego ciała (por. Rz 8, 9. 13).
+
+21\. To właśnie jest obrzezanie w ukryciu. Podobnie Abraham był najpierw w stanie nieobrzezania, a potem znalazł się w stanie obrzezania (por. Rz 4, 10–11). Tak i nasz człowiek wewnętrzny, dopóki jest w ciele, jest jakby nieobrzezany; gdy zaś nie jest już w ciele, lecz w duchu, zaczyna być obrzezany, a nie nieobrzezany. A jak ten, kto się obrzezuje, nie zrzuca całego ciała, lecz sam napletek, gdzie zepsucie jest częstsze, tak ten, kto obrzezuje się w ukryciu, zrzuca to ciało, o którym napisano: „Wszelkie ciało to trawa, a cała jego chwała jest jak kwiat trawy. Uschła trawa i opadł jej kwiat, lecz słowo Pana trwa na wieki” (Iz 40, 6–8). A pozostaje ciało, które ujrzy zbawienie Boże, jak napisano: „I ujrzy wszelkie ciało zbawienie Boże” (Łk 3, 6). Oczyść uszy, abyś zrozumiał, jakie to ciało.
+
+22\. Obrzezanie w ukryciu powinno więc być takie, żeby nie dało się go nawet porównać z obrzezaniem zewnętrznym. Dlatego wyżej stoi ten, kto jest Żydem w ukryciu: on pochodzi od Judy<sup>8</sup>, którego ręka spoczywa na karku jego nieprzyjaciół, który położył się i odpoczął jak lew i jak lwie szczenię, którego sławią jego bracia (por. Rdz 49, 8–9). Temu Judzie nie zabraknie władcy (por. Rdz 49, 10), bo jego słowo czyni władcami tych, którzy nie ulegają ponętom świata i nie dają się wziąć w niewolę jego rozkoszom. A ponieważ sam Juda przyszedł w to pokolenie, bardzo wielu z tych, którzy narodzili się później, ma pierwszeństwo, tak że cieszą się władzą, jaką dają cnoty. Miejmy zatem obrzezanie w ukryciu i Żyda w ukryciu, to znaczy człowieka duchowego. Duchowy zaś, jako władca, rozsądza wszystko, a sam przez nikogo nie jest sądzony (por. 1 Kor 2, 15).
+
+23\. Obrzezanie nakazane przepisem Prawa było tylko częściowe, musiało więc ustać, odkąd przyszedł Ten, który miał obrzezać całego człowieka i wypełnić obrzezanie Prawa. A kto to jest, jeśli nie Ten, który powiedział: „Nie przyszedłem znieść Prawa, ale je wypełnić” (por. Mt 5, 17)?
+
+24\. Jeśli jednak uważnie się przyjrzysz, jest jeszcze jeden powód, dla którego obrzezanie napletka musiało już ustać: weszła pełnia pogan (por. Rz 11, 25). Obrzezania nie nakazano przecież poganom, lecz potomstwu Abrahama. Tak bowiem czytasz w pierwszym słowie Boga o tej sprawie: „I rzekł Bóg do Abrahama: Ty zaś będziesz zachowywał moje przymierze, ty i twoje potomstwo po tobie przez ich pokolenia. A to jest moje przymierze, które będziesz zachowywał, między Mną a wami i twoim potomstwem po tobie przez ich pokolenia. Obrzezany będzie każdy wasz mężczyzna. Obrzeżecie ciało waszego napletka i będzie to znakiem przymierza między Mną a wami. Dziecko ośmiodniowe będzie u was obrzezane, każdy mężczyzna w waszych pokoleniach. Sługa urodzony w twoim domu i kupiony za pieniądze od jakiegokolwiek obcego, który nie jest z twego potomstwa, będzie obrzezany. I będzie moje przymierze na waszym ciele jako przymierze wieczne. A nieobrzezany mężczyzna, który nie obrzeże ciała swego napletka ósmego dnia – dusza ta będzie wytracona ze swego rodu, bo złamała moje przymierze” (Rdz 17, 9–14). Twierdzi się wprawdzie, że tekst hebrajski nie ma słów o ósmym dniu, jak to pokazuje Akwila<sup>9</sup>. Ale nie cała powaga jest po stronie Akwili, który jako Żyd trzymający się litery pominął to i nie umieścił ósmego dnia.
+
+25\. Tymczasem usłyszałeś i o ósmym dniu, i o tym, że obrzezanie dano jako znak. Znak zaś wskazuje na coś większego, wskazuje na prawdę, która ma nadejść. Usłyszałeś też, że przymierze dano Abrahamowi i jego potomstwu, bo powiedziano mu: „W Izaaku będzie twoje potomstwo” (Rdz 21, 12). Wolno więc było obrzezać Żyda albo tego, kto urodził się w jego domu lub został kupiony za jego pieniądze. Nie możemy rozciągać tego na cudzoziemca ani na prozelitę<sup>10</sup>, chyba że urodzili się w domu Abrahama albo zostali kupieni za pieniądze jego lub jego potomstwa. O prozelitach Bóg niczego tu przecież nie powiedział, a kiedy chciał o nich mówić, wymienił ich, jak czytasz: „I powiedział Pan do Mojżesza: Mów do Aarona i do jego synów, i do wszystkich synów Izraela, i powiesz im: Ktokolwiek z synów Izraela i z prozelitów, którzy są przyłączeni do was, złoży całopalenie…” (por. Kpł 17, 1–2. 8). Gdzie więc Prawo ich obejmuje, tam ich zobowiązuje; a gdzie słowo Boże ich nie wymienia, jakże można sądzić, że ich wiąże? Tak też czytasz: „Powiedz synom Aarona” (por. Kpł 21, 1), gdy Bóg mówi o kapłanach. Podobnie czytasz, gdy mówi o lewitach.
+
+26\. Pod każdym względem jest więc jasne, także z litery Prawa, że ludy pogańskie nie mogły być zobowiązane do obrzezania. Prawo jest wprawdzie duchowe (por. Rz 7, 14), ale wynika to nawet z samej jego litery. Samo obrzezanie było znakiem do czasu, aż wejdzie pełnia pogan i tak cały Izrael zostanie zbawiony (por. Rz 11, 25–26), obrzezany w sercu, a nie w drobnej cząstce jednego członka. Dostatecznie zatem usprawiedliwiliśmy obrzezanie Żydów, które trwa do dziś, i dostatecznie je wykluczyliśmy.
+
+27\. Mówią też, że poganie je ganili albo ganią. Po pierwsze jednak, sami nie mają prawa ganić ani wyśmiewać tego, co robią inni spośród nich<sup>11</sup>. Przypuśćmy zresztą, że było się z czego śmiać. Czemu miałoby to nas poruszać, skoro sam krzyż Pana jest dla Żydów zgorszeniem, dla Greków głupstwem, dla nas zaś mocą Bożą i mądrością (por. 1 Kor 1, 23–24)? Sam Pan powiedział przecież: „Kto by się Mnie zawstydził przed ludźmi, tego i Ja zawstydzę się przed moim Ojcem, który jest w niebie” (por. Łk 9, 26; Mt 10, 33). Uczy nas w ten sposób, byśmy się nie przejmowali tym, za co ludzie się z nas śmieją, jeśli czynimy to w służbie religii.
+
+**Przypisy**
+
+<sup>1</sup> **w ofierze baranka** – chodzi o zwierzę, które Abraham złożył w ofierze zamiast syna Izaaka (Rdz 22, 13). Ambroży widzi w nim zapowiedź męki Chrystusa i tak rozumie słowa Jezusa, że Abraham ujrzał Jego dzień.
+
+<sup>2</sup> **we krwi czystej** – według Prawa Mojżeszowego matka po urodzeniu syna była nieczysta przez siedem dni, ósmego dnia chłopca obrzezywano, a potem następował trzydziestotrzydniowy okres jej oczyszczenia (Kpł 12, 2–4).
+
+<sup>3</sup> **A któż nas sprzedawał** – mowa o diable, pod którego władzę ludzie dostali się przez grzech. Ambroży posługuje się obrazem wykupu niewolnika: krew Chrystusa jest ceną zapłaconą dotychczasowemu panu.
+
+<sup>4</sup> **Marcjon i Manicheusz** – Marcjon (II wiek) i Mani, założyciel manicheizmu (III wiek), odrzucali Stary Testament i nie uznawali jego Boga za Ojca Jezusa Chrystusa.
+
+<sup>5</sup> **wypisuje sobie na czole** – aluzja do znaku krzyża, który chrześcijanie kreślili na czole przy różnych codziennych czynnościach.
+
+<sup>6</sup> **liczne rodzaje obmyć** – łacińskie *baptismata* oznacza zarówno chrzty, jak i obmycia; Ambroży mówi o dawnych obmyciach rytualnych, które poprzedziły jeden chrzest chrześcijański.
+
+<sup>7</sup> **dwa stworzenia człowieka** – Ambroży odnosi dwa opisy z Księgi Rodzaju do dwóch stron człowieka: stworzenie na obraz Boga (Rdz 1, 27) do człowieka wewnętrznego, a ulepienie z mułu ziemi (Rdz 2, 7) do zewnętrznego.
+
+<sup>8</sup> **on pochodzi od Judy** – łacińskie *Judaeus* („Żyd”) wywodzi się od imienia Judy, syna Jakuba. Ambroży łączy tę nazwę z błogosławieństwem Jakuba dla Judy (Rdz 49, 8–10), które chrześcijanie odnosili do Chrystusa, potomka Judy.
+
+<sup>9</sup> **Akwila** – żydowski prozelita z II wieku, autor bardzo dosłownego przekładu Biblii z hebrajskiego na grecki. W ostatnim zdaniu przytoczonego tekstu słowa „ósmego dnia” ma grecka Septuaginta, a nie ma ich tekst hebrajski, choć wspomina on o ośmiu dniach nieco wcześniej (Rdz 17, 12).
+
+<sup>10</sup> **prozelitę** – prozelitami nazywano pogan, którzy przyłączyli się do ludu Izraela i przyjęli jego wiarę.
+
+<sup>11</sup> **inni spośród nich** – wcześniej w tym liście Ambroży wspomniał, że obrzezanie stosowali także Egipcjanie oraz niektórzy Etiopczycy, Arabowie i Fenicjanie.
+
+## List 73
+
+*Odpowiada na pytanie, po co zostało dane Prawo, skoro Paweł wskazuje, że ono szkodzi: byłoby niepotrzebne, gdyby prawo naturalne, które jest zapisane w naszych sercach i które widać u małych dzieci, pozostało nienaruszone. Gdy je złamano, Prawo stało się konieczne, aby odebrać wymówkę przez ujawnienie grzechu, który potem zgładziła łaska Chrystusa.*
+
+*Ambroży Ireneuszowi*
+
+1\. Czytanie z Apostoła<sup>1</sup> poruszyło cię głęboko, bo usłyszałeś dziś słowa: „Prawo bowiem wywołuje gniew; gdzie zaś nie ma Prawa, nie ma i przestępstwa” (Rz 4, 15). Postanowiłeś więc zapytać, po co zostało dane Prawo, jeśli nic nie pomagało, a nawet szkodziło, skoro wywoływało gniew i wprowadzało przestępstwo.
+
+2\. Co do twojego pytania, jest pewne, że Prawo dane przez Mojżesza nie było konieczne. Gdyby bowiem ludzie potrafili zachować prawo naturalne, które Bóg Stwórca wlał w serce każdego z nich, nie byłoby potrzebne to Prawo, które, wypisane na kamiennych tablicach, raczej uwikłało i zaplątało słabość rodzaju ludzkiego, niż ją z więzów wyplątało i uwolniło. A że prawo naturalne jest w naszych sercach, uczy także Apostoł. Napisał on, że nieraz i poganie z natury czynią to, co należy do Prawa, i chociaż Prawa nie czytali, mają jednak dzieło Prawa wypisane w swoich sercach (por. Rz 2, 14–15).
+
+3\. Tego prawa zatem się nie zapisuje, lecz ma się je wrodzone. Nie poznaje się go z żadnej lektury: wypływa ono w każdym jakby z obfitego źródła natury i czerpią z niego ludzkie umysły. Powinniśmy byli go strzec choćby z lęku przed przyszłym sądem. Świadkiem tego prawa jest nasze sumienie, które samo odsłania się przed Bogiem w milczących myślach, a one albo dowodzą nieprawości, albo bronią niewinności (por. Rz 2, 15). Sumienie jest więc dla Pana zawsze otwarte, ale najbardziej ujawni się w dniu sądu, gdy pod osąd przyjdą tajniki serca, o których sądzono, że są ukryte (por. Rz 2, 16). Wyjawienie tych tajników wcale by jednak nie szkodziło, gdyby prawo naturalne trwało w ludzkich sercach. Jest ono bowiem święte, bez przebiegłości, bez podstępu, złączone ze sprawiedliwością, wolne od nieprawości.
+
+4\. Zapytajmy wreszcie wiek dziecięcy, zobaczmy, czy znajdzie się w nim jakieś przewinienie: chciwość, żądza zaszczytów, podstęp, okrucieństwo, zuchwałość. Dziecko niczego nie uważa za swoje, nie przypisuje sobie żadnych zaszczytów, nie umie wynosić się nad drugiego, nie zna oszustwa, mścić się ani nie chce, ani nie może. Jego czysty i prosty duch nie potrafi pojąć, czym jest zuchwałość.
+
+5\. Prawo to złamał Adam, który chciał przywłaszczyć sobie to, czego nie otrzymał: być jak jego Stwórca i Twórca i sięgnąć po cześć Bożą (por. Rdz 3, 5). Przez nieposłuszeństwo ściągnął więc na siebie gniew, a przez zuchwałość popadł w winę. Gdyby nie złamał rozkazu i był posłuszny niebieskim przykazaniom, zachowałby dla swoich dziedziców przywilej natury i wrodzonej sobie niewinności. Skoro więc przez nieposłuszeństwo przywilej prawa naturalnego został zepsuty i zatarty, uznano za konieczne Prawo spisane, aby ten, kto stracił wszystko, miał przynajmniej część, i aby to, co otrzymał z urodzeniem, a co mu przepadło, poznał choćby przez naukę i tego strzegł. A ponieważ przyczyną jego upadku była pycha, pycha zaś zrodziła się z przywileju niewinności, trzeba było zarazem wydać takie Prawo, które by go podporządkowało Bogu i poddało Jego władzy (por. Rz 3, 19). Bez Prawa bowiem nie znano grzechu (por. Rz 7, 7–8), a wina była mniejsza tam, gdzie nie wiedziano o winie. Dlatego i Pan mówi: „Gdybym nie przyszedł i nie mówił do nich, nie mieliby grzechu; teraz jednak nie mają wymówki dla swego grzechu” (J 15, 22).
+
+6\. Prawo zostało więc dane najpierw po to, by odebrać wymówkę, żeby nikt nie mówił: „Nie znałem grzechu, bo żaden przepis nie mówił, czego mam się strzec”. Następnie po to, by przez poznanie grzechu poddać wszystkich Bogu (por. Rz 3, 19–20). A poddało wszystkich, bo nie tylko Żydom zostało dane, lecz wezwało także pogan; przyłączali się przecież prozelici spośród pogan. I nie może uchodzić za wyjętego spod Prawa ten, kto wezwany się nie stawił, bo kogo Prawo wezwało, tego i związało. Tak więc wina wszystkich sprawiła poddanie, poddanie pokorę, pokora posłuszeństwo. Pycha ściągnęła winę, a wina, przeciwnie, zrodziła posłuszeństwo. Dlatego Prawo spisane, które wydawało się zbyteczne, stało się konieczne, aby grzech rozwiązać grzechem.
+
+7\. Niech jednak nikt znowu się nie zraża, nie mówi, że przez Prawo grzech się rozrósł, i nie sądzi, że Prawo nie tylko nie pomogło, ale nawet zaszkodziło. Ma czym ukoić swój niepokój: choć przez Prawo grzech obficie się rozlał, obficie rozlała się i łaska (por. Rz 5, 20). Zrozummy, co to znaczy.
+
+8\. Grzech obficie rozlał się przez Prawo, ponieważ „przez Prawo jest poznanie grzechu” (Rz 3, 20) i zaczęła mi szkodzić wiedza o tym, czego z powodu słabości nie mogłem uniknąć. Kto wie zawczasu, temu łatwiej się ustrzec; jeśli jednak ustrzec się nie mogę, wiedza mi zaszkodziła. Prawo obróciło się więc przeciwko mnie, a jednak przez samo wzmożenie grzechu stało się dla mnie pożyteczne, bo zostałem upokorzony. Dlatego i Dawid powiedział: „Dobrze to dla mnie, że zostałem upokorzony” (Ps 119, 71). Upokarzając się zaś, rozwiązałem więzy dawnego błędu, którymi Adam i Ewa spętali cały szereg swoich potomków. Dlatego i Pan przyszedł jako posłuszny (por. Flp 2, 8), aby rozwiązać sidło ludzkiego nieposłuszeństwa i przestępstwa. Jak więc przez nieposłuszeństwo grzech wszedł, tak przez posłuszeństwo grzech został rozwiązany. Dlatego i Apostoł mówi: „Bo jak przez nieposłuszeństwo jednego człowieka wielu stało się grzesznikami, tak też przez posłuszeństwo jednego człowieka wielu stanie się sprawiedliwymi” (Rz 5, 19).
+
+9\. Masz więc jedno wyjaśnienie: Prawo i było zbyteczne, i stało się niezbyteczne. Zbyteczne o tyle, że nie byłoby konieczne, gdybyśmy potrafili zachować tamto prawo naturalne. Skoro jednak go nie zachowaliśmy, to Prawo, dane przez Mojżesza, stało się konieczne, aby nauczyć mnie posłuszeństwa i rozwiązać owo sidło przestępstwa Adama, które skrępowało całe jego dziedzictwo. Wprawdzie przez Prawo wzrosła wina, ale i sprawczyni winy, pycha, została zniweczona, a to wyszło mi na dobre. Pycha bowiem wynalazła winę, wina zaś sprawiła łaskę.
+
+10\. Posłuchaj drugiego wyjaśnienia. Prawo dane przez Mojżesza nie było konieczne. Przecież „weszło ukradkiem<sup>2</sup>” (Rz 5, 20), a to zdaje się oznaczać wejście nie zwyczajne, lecz jakby potajemne, dlatego że weszło ono na miejsce prawa naturalnego. Gdyby więc tamto zachowało swoje miejsce, to Prawo spisane nigdy by nie weszło. Ponieważ jednak przestępstwo usunęło tamto prawo i niemal wymazało je z ludzkich serc, królowała pycha i szerzyło się nieposłuszeństwo. Dlatego nastało to Prawo, aby pozwać nas na piśmie<sup>3</sup> i zamknąć wszystkie usta, tak by cały świat poddać Bogu (por. Rz 3, 19). Świat zaś stał się przez Prawo poddany dlatego, że przepis Prawa pozywa wszystkich, a z uczynków Prawa nikt nie dostępuje usprawiedliwienia (por. Rz 3, 20). To znaczy: ponieważ przez Prawo grzech się poznaje, ale wina nie zostaje odpuszczona, wydawało się, że Prawo, które wszystkich uczyniło grzesznikami, zaszkodziło.
+
+11\. Lecz Pan Jezus, gdy przyszedł, darował wszystkim grzech, którego nikt nie mógł uniknąć, i przelewając swoją krew, wymazał nasz zapis dłużny<sup>4</sup> (por. Kol 2, 14). To właśnie mówi Apostoł: „Grzech obficie rozlał się przez Prawo, lecz obficie rozlała się łaska przez Jezusa” (por. Rz 5, 20–21). Gdy bowiem cały świat stał się poddany, On zgładził grzech całego świata, jak zaświadczył Jan, mówiąc: „Oto Baranek Boży, oto Ten, który gładzi grzech świata” (J 1, 29). Dlatego niech nikt nie chlubi się uczynkami (por. Ef 2, 9), bo nikt nie dostępuje usprawiedliwienia dzięki swoim czynom. Kto jest sprawiedliwy, ma to jako dar, bo został usprawiedliwiony przez obmycie<sup>5</sup>. To wiara zatem wyzwala przez krew Chrystusa (por. Rz 3, 25), bo szczęśliwy ten, komu grzech zostaje odpuszczony i darowane przebaczenie (por. Ps 32, 1; Rz 4, 7). Bądź zdrów, synu, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Czytanie z Apostoła** – chodzi o fragment listu świętego Pawła odczytany w kościele; „Apostoł” bez imienia to zwykle Paweł.
+
+<sup>2</sup> **weszło ukradkiem** – Ambroży opiera wywód na łacińskim słowie *subintravit*, w którym przedrostek *sub-* może oznaczać działanie skryte, „od spodu”.
+
+<sup>3</sup> **pozwać nas na piśmie** – obraz z sądu: spisane Prawo jest jak pisemny pozew, na który oskarżony nie znajduje odpowiedzi.
+
+<sup>4</sup> **zapis dłużny** – własnoręcznie podpisane zobowiązanie dłużnika; jego wymazanie oznaczało umorzenie długu.
+
+<sup>5</sup> **obmycie** – chrzest.
+
+## List 74
+
+*Wielu twierdziło, że Prawa nie należało znosić, skoro ustanowił je Bóg, albo z jego zniesienia wnioskowało, że oba Testamenty nie pochodzą od tego samego Boga. Ambroży rozwiązuje tę trudność słowami Apostoła: „Prawo było naszym wychowawcą*<sup>1</sup>*” i tak dalej, bo wychowawca potrzebny jest tylko dzieciom. Żydom jako słabym dano więc Prawo, którego przykazania były niedoskonałe, ale zapowiadały doskonałe. Na koniec, po krótkiej rozprawie z chciwością, zachęca do przyjęcia obu Testamentów, które u Izajasza oznacza para: wół i osioł.*
+
+*Ambroży Ireneuszowi*
+
+1\. Słyszałeś, synu, jak dziś czytano u Apostoła, że „Prawo było naszym wychowawcą w Chrystusie, abyśmy z wiary dostąpili usprawiedliwienia” (Ga 3, 24). Sądzę, że to jedno zdanie rozwiązuje pytania, które wielu zwykle niepokoją. Są bowiem tacy, którzy mówią: Skoro Bóg dał Prawo Mojżeszowi, to dlaczego jest w Prawie tyle rzeczy, które Ewangelia, jak widać, już uchyliła? I jak może być jeden twórca obu Testamentów, skoro to, co było dozwolone w Prawie, z nadejściem Ewangelii przestało być dozwolone? Tak jest z obrzezaniem ciała. Wprawdzie i wtedy dano je jako znak, aby zachowano prawdę obrzezania duchowego, ale dlaczego w ogóle istniało, choćby tylko jako znak? Skąd taka różnica w ocenie, że wtedy obrzezanie uważano za pobożność, a teraz uznaje się je za bezbożność? Dalej, na mocy Prawa przestrzegano zasady, że dzień szabatu ma być wolny od pracy, tak że kto przeniósł choćby wiązkę drewna, podlegał karze śmierci (por. Lb 15, 32–36). Teraz zaś widzimy, że ten sam dzień bezkarnie przeznacza się na dźwiganie ciężarów i załatwianie interesów. Jest też wiele innych przykazań Prawa, które w obecnym czasie, jak widać, już nie obowiązują.
+
+2\. Zastanówmy się więc, jaka jest tego przyczyna. Nie bez powodu bowiem Apostoł powiedział, że „Prawo było naszym wychowawcą w Chrystusie” (Ga 3, 24). Czyj jest wychowawca: człowieka dojrzałego czy dorastającego? Oczywiście dorastającego albo dziecka, to znaczy kogoś w wieku jeszcze słabym. Wychowawca bowiem, jak to oddaje także przekład łaciński, jest nauczycielem dziecka. Niedojrzałemu wiekowi nie może on stawiać doskonałych wymagań, bo dziecko by ich nie udźwignęło. Dlatego Bóg, Dawca Prawa, mówi przez proroka: „Dam wam przykazania niedobre” (por. Ez 20, 25), to znaczy niedoskonałe, bo co dobre, to z pewnością i doskonałe. Ten sam Bóg zachował jednak to, co doskonalsze, dla Ewangelii, skoro mówi: „Nie przyszedłem znieść Prawa, ale je wypełnić” (por. Mt 5, 17).
+
+3\. Jaka jest więc przyczyna tej różnicy, jeśli nie ludzka zmienność? Bóg wiedział, że lud żydowski ma twardy kark, że łatwo upada, jest przyziemny i skłonny do niewiary, że uchem słucha, a nie słyszy, oczami patrzy, a nie widzi (por. Iz 6, 9–10; Mt 13, 13), że jest lekkomyślny jak chwiejne jeszcze dziecko i nie pamięta o przykazaniach. Dlatego niestałemu usposobieniu i słabemu umysłowi tego ludu dał Prawo jako wychowawcę. Same zaś przykazania Prawa ułożył z umiarem: chciał, by co innego w nich czytano, a co innego rozumiano. Tak nierozumny miał zachować przynajmniej to, co czyta, i nie odstępować od przepisu litery, a mądry miał pojąć myśl Bożego umysłu, której litera nie wypowiada. Nieroztropny miał przestrzegać nakazu Prawa, a roztropny – jego tajemnicy. Dlatego Prawo ma surowość miecza, tak jak wychowawca ma rózgę, aby słabość niedoskonałego ludu odstraszyć przynajmniej groźbą kary. Ewangelia natomiast ma łagodność, dzięki której odpuszcza się grzechy.
+
+4\. Słusznie więc mówi Paweł, że „litera zabija, Duch zaś ożywia” (2 Kor 3, 6). Litera obrzezuje niewielką cząstkę ciała, a duch, który rozumie, strzeże obrzezania całej duszy i całego ciała: odcina to, co zbędne (a cóż jest tak zbędne jak wady chciwości i grzechy rozpusty, których nie miała natura, a które wprowadziła wina?), aby zachowywać czystość i miłować umiar. Obrzezanie ciała jest zatem znakiem, a prawdą jest obrzezanie duchowe: tamto odcina część ciała, to odcina grzech. Natura nie zrodziła w człowieku niczego niedoskonałego i nie dlatego kazano coś usunąć, że było zbędne. Ci, którzy odcinali cząstkę własnego ciała, mieli zrozumieć, że o wiele bardziej trzeba odcinać grzechy i odsuwać od siebie tych, którzy namawiają do występku, choćby nawet byli z nami złączeni jakąś jednością ciała, jak masz napisane: „Jeśli twoja prawa ręka jest ci powodem upadku, odetnij ją i odrzuć od siebie. Lepiej bowiem dla ciebie, żeby zginął jeden z twoich członków, niż żeby całe twoje ciało poszło do piekła” (Mt 5, 30). Żydom więc, jak dzieciom, dano przykazania nie pełne, lecz częściowe. Skoro nie potrafili zachować w czystości całego swojego ciała, nakazano im zachować w czystości jakby jedną jego cząstkę.
+
+5\. Nakazano im także obchodzić odpoczynek szabatu przez jeden dzień w tygodniu (por. Wj 31, 15), tak aby nie dźwigali żadnego ciężaru. Obyż, uwolnieni od ziemskich prac, odeszli stąd tak, by na ów wieczny szabat przyszłych wieków nie nieść ze sobą ciężkiego brzemienia występków! Ale Bóg znał chwiejność tego ludu, dlatego słabszym nakazał część, zachowywanie jednego dnia, a pełnię zachował dla mocniejszych. Synagoga przestrzega dnia, Kościół – nieśmiertelności. W Prawie jest więc cząstka, w Ewangelii – doskonałość.
+
+6\. Ludowi żydowskiemu zabrania się nosić drewno (por. Lb 15, 32–36), to znaczy to, co trawi ogień. Kto ucieka od słońca, trzyma się cienia. Tobie Słońce sprawiedliwości<sup>2</sup> nie pozwoliło, by cień był przeszkodą. Rozlewając jawne światło swojej łaski, mówi: „Idź i odtąd uważaj, abyś nie grzeszył” (por. J 8, 11). Tobie naśladowca owego wiecznego Słońca<sup>3</sup> mówi: „Jeśli zaś ktoś na tym fundamencie zbuduje ze złota, ze srebra, z drogich kamieni, z drewna, z siana, ze słomy, dzieło każdego stanie się jawne. Ujawni je bowiem dzień Pański, bo objawi się w ogniu. I ogień wypróbuje, jakie jest dzieło każdego” (por. 1 Kor 3, 12–13). Dlatego budujmy na Chrystusie – bo Chrystus jest naszym fundamentem (por. 1 Kor 3, 11) – to, czego ogień nie spali, lecz co uczyni lepszym. W ogniu lepsze staje się złoto, lepsze staje się srebro.
+
+7\. Usłyszałeś o złocie i srebrze, myślisz o tym materialnym i pragniesz je gromadzić, ale na próżno się trudzisz. To złoto i srebro ma swój ciężar, a pożytku nie ma. Co jest ciężarem dla tego, kto je zdobywa, to wydaje dziedzic. To złoto spala się jak drewno, nie trwa wiecznie. To srebro w owym dniu przyniesie twojemu życiu stratę, nie zysk. Innego złota, innego srebra żąda się od ciebie: dobrej myśli i najlepszego słowa. O nich to Bóg mówi, że daje naczynia złote i srebrne (por. Prz 20, 15). To są dary Boże: „Słowa Pana to słowa czyste, srebro wypróbowane w ogniu, oczyszczone z ziemi, siedmiokroć przetopione” (Ps 12, 7). Wymaga się od ciebie wdzięku myśli i blasku czystej mowy, jasności wiary, a nie brzęku srebra. Tamte dary trwają, srebro przemija. Tamte mają nagrodę i odchodzą stąd razem z nami, ono przynosi stratę, bo zostaje tutaj.
+
+8\. Jeśli jakiś bogacz sądzi, że to srebro, odłożone i schowane, może mu dopomóc do życia, dźwiga próżny ciężar, który strawi ogień sądu. Zostawcie tu swoje drewno, bogacze, aby wasz ciężar nie podsycił przyszłego pożaru. Jeśli rozdasz, ciężaru ubędzie, a to, co zostanie, nie będzie już ciężarem. Nie chowaj, chciwcze, abyś nie stał się chrześcijaninem z samego tylko imienia, a z uczynków Żydem, kiedy się przekonasz, że twoje ciężary są dla ciebie karą. Powiedziano ci bowiem nie w cieniu, lecz w słońcu: „Czyje dzieło przetrwa, ten otrzyma zapłatę, a czyje spłonie, ten poniesie stratę” (por. 1 Kor 3, 14–15).
+
+9\. Dlatego jako człowiek doskonały, pouczony w Prawie, umocniony w Ewangelii, przyjmij wiarę obu Testamentów. „Szczęśliwy bowiem, kto sieje nad każdą wodą, gdzie stąpa wół i osioł” (por. Iz 32, 20), jak dziś czytano, to znaczy ten, kto sieje wśród ludów, które idą za nauką obu Testamentów. Chodzi o wołu, który ciągnie pług i dźwiga jarzmo Prawa. To o nim Prawo mówi: „Młócącemu wołowi nie zawiążesz pyska” (Pwt 25, 4). Ma on rogi Bożych Pism. Na źrebię oślicy zaś, będące figurą ludu pogańskiego, wsiada Pan w Ewangelii (por. Łk 19, 30–35).
+
+10\. Słowo Boże jest jednak bogate, sądzę więc, że powinniśmy rozumieć to także inaczej: wół ma rogi pełne grozy, byk jest dziki, a osioł łagodny. Dobrze się to odnosi do spraw obecnych, bo szczęśliwy jest ten, kto zachowuje i surowość, i łagodność: dzięki pierwszej utrzymuje się karność, dzięki drugiej nie gnębi się niewinności. Zbytnia surowość bowiem często strachem wymusza kłamstwo. Bóg wolał, by Go kochano, niż by się Go bano. Pan wymaga miłości, a sługa – bojaźni. Strach nie może przecież trwać w człowieku wiecznie, bo napisano, jak dziś czytano: „Oto wśród waszego lęku sami będą się lękać ci, których się lękaliście”<sup>4</sup> (por. Iz 33, 7). Bądź zdrów, synu, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **wychowawcą** – *paedagogus* (słowo pochodzenia greckiego) był w starożytnym domu niewolnikiem, który pilnował chłopca, prowadził go do szkoły i karcił. Stąd dalej mowa o rózdze wychowawcy.
+
+<sup>2</sup> **Słońce sprawiedliwości** – Chrystus, nazwany tak według proroctwa Malachiasza (Ml 3, 20). Cień oznacza Prawo, które było tylko zapowiedzią.
+
+<sup>3</sup> **naśladowca owego wiecznego Słońca** – apostoł Paweł, który pisał o sobie: „Bądźcie naśladowcami moimi, tak jak ja jestem naśladowcą Chrystusa” (1 Kor 11, 1).
+
+<sup>4</sup> **„Oto wśród waszego lęku sami będą się lękać ci, których się lękaliście”** – Ambroży cytuje Izajasza w brzmieniu bliskim greckiej Septuagincie. Tekst hebrajski mówi w tym miejscu o czymś innym: o krzyku bohaterów i płaczu posłów pokoju.
+
+## List 75
+
+*Zaznacza, jak trudno dotrzeć do myśli Pawła, po czym przytacza słowa Apostoła, że dziedzicem zostaje się tylko przez wiarę. Następnie odpiera Żydów, którzy twierdzą, że dziedzictwo należy się im z racji Starego Testamentu, i wyjaśnia, za jakich dziedziców trzeba ich uważać.*
+
+*Ambroży Klemencjanowi*
+
+1\. Wiem, że nie ma nic trudniejszego niż wykładać pisma Apostoła, skoro nawet Orygenes jest o wiele słabszy w objaśnianiu Nowego Testamentu niż Starego. Ponieważ jednak uznałeś, że w poprzednim liście<sup>1</sup> dość trafnie wyjaśniłem, dlaczego Prawo nazwano wychowawcą<sup>2</sup>, także w dzisiejszej rozmowie spróbuję odsłonić samą siłę wywodu Apostoła.
+
+2\. Wcześniejsze słowa tego czytania mówią, że nikt nie dostępuje usprawiedliwienia dzięki uczynkom Prawa, lecz dzięki wierze, bo „ci, którzy opierają się na uczynkach Prawa, są pod przekleństwem. Chrystus zaś wykupił nas z przekleństwa Prawa, stając się za nas przekleństwem” (por. Ga 3, 10–13). Dziedzictwo zostało więc dane nie na mocy Prawa, lecz na mocy obietnicy. „Abrahamowi bowiem dano obietnice i jego potomstwu, którym jest Chrystus” (por. Ga 3, 16). Prawo ustanowiono zatem ze względu na przestępstwa, „aż przyjdzie potomstwo, któremu dano obietnicę” (por. Ga 3, 19). Dlatego też wszystko zostało zamknięte pod grzechem, aby obietnica dzięki wierze w Jezusa Chrystusa została dana wierzącym (por. Ga 3, 22). „Odkąd zaś przyszła wiara, nie jesteśmy już pod Prawem” (por. Ga 3, 25), to znaczy pod wychowawcą. A ponieważ jesteśmy synami Bożymi, wszyscy też jesteśmy w Chrystusie Jezusie (por. Ga 3, 26–28). Jeśli zaś wszyscy jesteśmy w Chrystusie Jezusie, to jesteśmy potomstwem Abrahama, dziedzicami zgodnie z obietnicą (por. Ga 3, 29). Taki jest wniosek z myśli Apostoła.
+
+3\. Apostoł wychodzi jednak naprzeciw jeszcze jednemu zarzutowi. Także Żyd mógłby bowiem powiedzieć: „I ja jestem dziedzicem, bo jestem pod Prawem. Prawo zaś nazywa się Starym Testamentem, a gdzie testament, tam i dziedzictwo<sup>3</sup>”. Wprawdzie sam Apostoł powiedział w Liście do Hebrajczyków, że testament nie ma mocy, dopóki nie nastąpi śmierć testatora (por. Hbr 9, 16–17), to znaczy że nie jest ważny, póki testator żyje, a moc zyskuje przez jego śmierć. Skoro jednak u Jeremiasza Pan powiedział o Żydach: „Dziedzictwo stało się dla Mnie jak lew” (Jr 12, 8), Apostoł nie chciał zaprzeczyć, że są dziedzicami. Są jednak dziedzice bez majątku<sup>4</sup> i są dziedzice z majątkiem. Za życia testatora także nazywa się dziedzicami tych, których wpisano do testamentu, ale są nimi bez majątku.
+
+4\. Są też dziedzice nieletni, którzy niczym się nie różnią od niewolnika, bo podlegają opiekunom i zarządcom (por. Ga 4, 1–2). „Tak i my – mówi – Żydzi, byliśmy w niewoli żywiołów tego świata” (por. Ga 4, 3). Odkąd jednak nadeszła pełnia czasu i przyszedł Chrystus, nie jesteśmy już niewolnikami, lecz wolnymi, jeśli wierzymy w Chrystusa (por. Ga 4, 4–7). Bóg dał im więc pozór dziedzictwa, a odmówił jego posiadania. Mają miano dziedzica, ale z dziedzictwa nie korzystają. Podobnie nieletni dziedzice mają samo tylko miano dziedzictwa, a nie władzę: nie przysługuje im prawo rozkazywania ani używania, bo czekają na pełnię swojego wieku, która uwolni ich od opiekunów.
+
+5\. Jak więc nieletni, tak i Żydzi są pod wychowawcą. Prawo jest wychowawcą, a wychowawca prowadzi do nauczyciela. Naszym nauczycielem jest tylko Chrystus: „Nie nazywajcie nikogo swoim panem i nauczycielem, bo jeden jest wasz Pan i Nauczyciel, Chrystus” (por. Mt 23, 8–10). Wychowawca budzi lęk, nauczyciel wskazuje drogę zbawienia. Bojaźń prowadzi więc do wolności, wolność do wiary, wiara do miłości; miłość zyskuje przybrane synostwo, a przybrane synostwo – dziedzictwo. Gdzie zatem wiara, tam wolność, bo niewolnik żyje w lęku, a wolny z wiary. Tamten jest pod literą, ten pod łaską; tamten w niewoli, ten w duchu. „Gdzie zaś Duch Pański, tam wolność” (2 Kor 3, 17). Gdzie więc wiara, tam wolność; gdzie wolność, tam łaska; gdzie łaska, tam dziedzictwo. Żyd natomiast, Żyd według litery, a nie według ducha, jest w niewoli, bo kto nie ma wiary, nie ma wolności ducha. Gdzie zaś nie ma wolności, nie ma łaski; gdzie nie ma łaski, nie ma przybranego synostwa; gdzie nie ma przybranego synostwa, nie ma dziedziczenia.
+
+6\. Widzi więc dziedzictwo jakby przy zamkniętych tablicach testamentu<sup>5</sup>: nie posiada go i nie ma prawa ich odczytać. Jakże bowiem może mówić: „Ojcze nasz” (Mt 6, 9), kto wypiera się prawdziwego Syna Bożego, przez którego zostaje się synem przybranym? Jakże ogłasza testament, kto zaprzecza śmierci testatora? Jakże rości sobie prawo do wolności, kto wypiera się krwi, którą został odkupiony? Ona bowiem jest ceną naszej wolności, jak mówi Piotr: „Zostaliście odkupieni drogocenną krwią” (por. 1 P 1, 18–19) – oczywiście nie krwią baranka, lecz Tego, który przyszedł łagodny i pokorny jak baranek i jedną ofiarą swojego ciała wyzwolił cały świat. Sam tak mówi: „Jak baranek zostałem poprowadzony na ofiarę” (por. Iz 53, 7; Jr 11, 19). Dlatego i Jan mówi: „Oto Baranek Boży, oto Ten, który gładzi grzech świata” (J 1, 29).
+
+7\. Żyd, dziedzic według litery, a nie według ducha, jest więc jak nieletni pod władzą opiekunów i zarządców (por. Ga 4, 2). Chrześcijanin natomiast poznał pełnię czasu, w której przyszedł Chrystus, „zrodzony z niewiasty, zrodzony pod Prawem, aby wykupić wszystkich, którzy byli pod Prawem” (por. Ga 4, 4–5). Chrześcijanin, powtarzam, przez jedność wiary i poznanie Syna Bożego wyrasta na człowieka doskonałego, do miary wieku pełni Chrystusa (por. Ef 4, 13). Bądź zdrów, synu, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **w poprzednim liście** – chodzi o wykład słów „Prawo było naszym wychowawcą” (Ga 3, 24), zawarty w liście 74, który w zbiorze jest zaadresowany do Ireneusza.
+
+<sup>2</sup> **wychowawcą** – zob. wyżej, przypis do listu 74. Wychowawca odprowadzał chłopca do nauczyciela i na różnicy między nimi Ambroży opiera dalszy wywód.
+
+<sup>3</sup> **gdzie testament, tam i dziedzictwo** – łacińskie *testamentum* znaczy w Biblii „przymierze”, a w języku prawa „ostatnia wola”. Cały list korzysta z tej dwuznaczności.
+
+<sup>4</sup> **dziedzice bez majątku** – w prawie rzymskim *heres sine re* to ktoś, komu przysługuje tytuł dziedzica, ale kto w rzeczywistości nie otrzymuje spadku.
+
+<sup>5</sup> **przy zamkniętych tablicach testamentu** – Rzymianie spisywali testament na woskowanych tabliczkach, które wiązano i pieczętowano; otwierano je dopiero po śmierci testatora.
+
+## List 76
+
+*Na prośbę Ireneusza Ambroży podaje treść Listu do Efezjan. Wskazuje, że Apostoł obiecuje w nim nam niebieskie dziedzictwo i udział w niebieskim tronie z Chrystusem, który przywrócił nam wolność, a jako cel wiary ukazuje miłość, która nas z Chrystusem łączy. Dodaje, że żaden inny list nie zawiera tylu błogosławieństw, i omawia je krótko jedno po drugim.*
+
+*Ambroży Ireneuszowi pozdrowienie*
+
+1\. Prosiłeś, żebym wyłożył ci główną treść Listu do Efezjan. Wydaje się on dość niejasny, jeśli nie zbierze się poszczególnych myśli, którymi Apostoł chciał nas przekonać, że nie wolno nam tracić nadziei na królestwo Boże.
+
+2\. Najpierw więc ukazał to, co zwykle najmocniej pobudza dobrych do starania o cnotę: nadzieję nagrody i dziedzictwo obietnic niebieskich, które przybliżyły się w męce i zmartwychwstaniu Chrystusa.
+
+3\. Następnie dodał, że przez Chrystusa nie tylko otwarto nam na nowo powrót do raju, ale także, dzięki wspólnocie z ciałem Chrystusa, udzielono temu naszemu ciału zaszczytu niebieskiego tronu (por. Ef 2, 6). Nie wątp więc już, że możesz tam wstąpić, skoro wiesz, że w ciele Chrystusa to, co masz z Nim wspólne, należy do królestwa niebieskiego. Przez Jego krew dokonało się pojednanie wszystkiego, co jest na ziemi i co jest w niebie (por. Ef 1, 7. 10; Kol 1, 20) – bo po to zstąpił, aby wszystko napełnić (por. Ef 4, 10) – a przez Jego apostołów, proroków i kapłanów umocnienie wszystkich i zgromadzenie narodów. Celem zaś naszej nadziei jest miłość ku Niemu, abyśmy we wszystkim w Nim wzrastali. On bowiem jest Głową wszystkich i ku Niemu wszyscy, każdy według miary swego działania, wznosimy się w jedno ciało, budowani przez miłość (por. Ef 4, 15–16).
+
+4\. Nie trzeba zatem tracić nadziei, że członki będą złączone ze swoją Głową, zwłaszcza że od początku zostaliśmy w Nim przeznaczeni przez Jezusa Chrystusa na przybranych synów Bożych (por. Ef 1, 4–5). To przeznaczenie Apostoł potwierdził, gdy stwierdził, że zapowiedziane na początku słowa: „Opuści człowiek ojca i matkę, a złączy się ze swoją żoną, i będą oboje jednym ciałem” (Rdz 2, 24; Ef 5, 31), są tajemnicą Chrystusa i Kościoła (por. Ef 5, 32). Jeśli więc związek Adama i Ewy jest wielką tajemnicą w Chrystusie i w Kościele, to z pewnością tak jak Ewa była kością z kości męża i ciałem z jego ciała (por. Rdz 2, 23), również my jesteśmy członkami ciała Chrystusa, kością z Jego kości i ciałem z Jego ciała (por. Ef 5, 30).
+
+5\. Żaden zaś list nie rozbrzmiał nad ludem Bożym tak wielkim błogosławieństwem jak ten. Apostoł, wiarygodny świadek łaski Bożej, oznajmił w nim nie tylko, że Bóg nam pobłogosławił, ale że pobłogosławił nam wszelkim błogosławieństwem duchowym i na wyżynach niebieskich (por. Ef 1, 3). Oznajmił, że zostaliśmy przeznaczeni na przybranych synów; że w Synu Bożym zostaliśmy też obsypani łaską i że mamy jej w obfitości, aby poznać tajemnicę odwiecznej woli (por. Ef 1, 5–9); a ponadto, że w pełni czasów, gdy wszystko, co na ziemi i co w niebie, dostępowało pokoju w Chrystusie, los nam przypadł w Nim<sup>1</sup> (por. Ef 1, 10–11), aby wypełniło się w nas to, co należy do Prawa, i to, co należy do łaski. Także bowiem według Prawa okazaliśmy się wybrani w wieku młodości, którym jest życie nieskalane (por. Mdr 4, 9), wolni od dziecięcej swawoli i od starczej słabości. Nauczono nas też z żywą mocą toczyć walkę nie tylko przeciw ciału i krwi, ale i przeciw wszystkim zastępom duchowej niegodziwości na wyżynach niebieskich (por. Ef 6, 12).
+
+6\. Tamtym zatem losem przypadły<sup>2</sup> na własność ziemie odebrane wrogowi, nam zaś przypadł los łaski: mamy być własnością Boga, który posiada nasze nerki (por. Ps 139, 13), to znaczy zasiew czystości i umiarkowania. Pytasz, jak rozpoznać ten los? Przypomnij sobie ten, który padł na Macieja, aby włączono go do liczby dwunastu apostołów (por. Dz 1, 26). Także prorok Dawid mówi: „Jeśli będziecie spać pośród losów” (Ps 68, 14). Kto bowiem znajduje się pośrodku między losem Starego Testamentu a losem Nowego i w obu spoczywa, ten zostaje przyjęty do pokoju królestwa niebieskiego. O ten los ojcowskiego dziedzictwa prosiły córki Selofchada<sup>3</sup>, a wyrok Boży uznał ich prośbę za słuszną (por. Lb 27, 1–7). One jednak prosiły w cieniu, bo Selofchad znaczy „cień ust”. Prosiły więc w cieniu mowy i mówiły o tym, co jeszcze nie było objawione. Córki Selofchada prosiły zatem o ojcowskie dziedzictwo w cieniu mowy, my natomiast prosimy o nie w blasku Ewangelii i w objawieniu łaski.
+
+7\. Bądźmy więc własnością Boga, a On niech będzie naszym działem, bo w Nim są bogactwa Jego chwały i dziedzictwa (por. Ef 1, 18). Któż bowiem jest bogaty, jeśli nie sam Bóg, który wszystko stworzył? Ale o wiele bardziej jest On bogaty w miłosierdzie, bo wszystkich odkupił, a nas, z natury ciała synów gniewu, podległych wzburzeniu, przemienił jako Twórca natury, abyśmy byli synami pokoju i miłości (por. Ef 2, 3–4). Któż bowiem może zmienić naturę, jeśli nie Ten, który naturę stworzył? Wskrzesił więc umarłych, a ożywionych w Chrystusie posadził na wyżynach niebieskich w samym Panu Jezusie (por. Ef 2, 5–6).
+
+8\. Nie znaczy to, że ktokolwiek z ludzi zasłużył na przywilej zasiadania na owym tronie Boga, o którym Ojciec powiedział jedynie do Syna: „Siądź po mojej prawicy” (Ps 110, 1). Znaczy to, że w owym ciele Chrystusa, dzięki wspólnocie tej samej natury, zostało uczczone ciało całego rodzaju ludzkiego. Czytamy, że On w naszym ciele był poddany (por. Łk 2, 51) przez jedność ciała i przez posłuszeństwo ciała, w którym był posłuszny aż do śmierci (por. Flp 2, 8). Tak samo i my w Jego ciele zasiedliśmy razem na wyżynach niebieskich. Nie zasiedliśmy więc sami, lecz zasiedliśmy razem w Chrystusie, który jedyny zasiada po prawicy Boga jako Syn Człowieczy, jak sam powiedział: „Odtąd ujrzycie Syna Człowieczego siedzącego po prawicy Boga” (Mt 26, 64). Jego łaska i dobroć po to bowiem rozlały się na nas obficie w Chrystusie Jezusie, aby umarłych przez uczynki, odkupionych przez wiarę i zbawionych łaską obdarzyć darem tak wielkiej wolności (por. Ef 2, 5–8). W tym darze nawet sama natura, jakby wskrzeszona, doznała łaski nowego stworzenia, abyśmy, stworzeni w Chrystusie, postępowali w dobrych czynach (por. Ef 2, 10), my, którzy wcześniej wyrodziliśmy się przez skazę obciążonego dziedzictwa.
+
+9\. Gdy bowiem usunięto wrogość, która wcześniej była w ciele, w niebie zawarto pokój dla wszystkich (por. Ef 2, 14–16): ludzie mieli być na ziemi jak aniołowie, poganie i Izraelici mieli stać się jednym, a w jednym człowieku mieli się z sobą pogodzić człowiek nowy i stary, gdy runął mur, który niby zapora niezgody dzielił jednego od drugiego. Natura naszego ciała wznieciła bowiem gniew, rozłamy i spory, a Prawo skrępowało nas więzami skazańców. Wtedy Chrystus Jezus przez umartwienie poskromił zuchwałość i nieumiarkowanie ciała, a prawo przykazań zniósł swoimi postanowieniami (por. Ef 2, 15). Pokazał w nich, że nauk duchowego Prawa nie należy wykładać według litery, bo zniósł gnuśną bezczynność szabatu i zbędność cielesnego obrzezania, a wszystkim otworzył w jednym Duchu przystęp do Ojca (por. Ef 2, 18). Jakże bowiem może być niezgoda tam, gdzie jest jedno powołanie, jedno ciało i jeden Duch (por. Ef 4, 4)?
+
+10\. Czego bowiem innego dokonał Pan Jezus, gdy zstąpił (por. Ef 4, 8–9), jeśli nie tego, że wyzwolił nas z niewoli ku wolności, a tych niewolników, skrępowanych więzami niewiary, wziął do niewoli dla siebie i zakuł w pęta mądrości? Każdy roztropny wkłada przecież nogi w jej pęta, jak jest napisane (por. Syr 6, 24). A zstąpił i wstąpił po to, aby wszystko napełnić (por. Ef 4, 10) i abyśmy my wszyscy otrzymali z Jego pełności (por. J 1, 16).
+
+11\. Dlatego ustanowił w Kościele najpierw apostołów, napełnionych Duchem Świętym, innych ustanowił prorokami, innych ewangelistami, jeszcze innych pasterzami i nauczycielami, aby dzięki ich zachętom postęp wierzących doszedł do doskonałości i aby wzrastało dzieło wiernej posługi (por. Ef 4, 11–12). Każdy buduje się przez wznoszenie cnót do miary wewnętrznego wieku. Ta doskonalsza miara to miara życia nieskalanego, czyli człowieka doskonałego: kto czerpie z pełni Chrystusa, otrzymał pełnię łaski (por. Ef 4, 13).
+
+12\. A kto jest człowiekiem doskonałym? Ten, kto wyzwolił się z niedojrzałości dziecięcego umysłu, z chwiejności i niepewnych kroków wieku dorastania i z nieopanowanego żaru młodości, a osiągnął stałość człowieka doskonałego i dorósł do takiej dojrzałości obyczajów, że niełatwo ugina się pod słowami mówcy, który zszedł z drogi. Nie rzuca nim o skały jakby wzburzona nawałnica nierozumnej nauki i nie szuka on ratunku w tym, co podsuwa błąd (por. Ef 4, 14). Idzie za prawdą nie tylko w słowie, ale i w swoich czynach, i pozwala, by budowała się w nim miłość, aby dojść do jedności wiary i poznania (por. Ef 4, 13. 15) i jako członek nie odłączyć się od swojej Głowy, to jest od Chrystusa. On jest Głową wszystkich i z Niego całe ciało wiernych i mądrych wzrasta przez rozumną harmonię Słowa. To bowiem znaczy grecki wyraz<sup>4</sup>: „związane harmonią Słowa”, czyli harmonią Słowa zespolone, spojone i połączone. Przez każde spojenie, które służy pomocą, na miarę każdej części, ciało to rośnie i buduje się w miłości (por. Ef 4, 16), aby we wszystkich wznosiła się jedna świątynia Boga i aby w duchu wszystkich było jedno mieszkanie niebieskiego domu (por. Ef 2, 21–22).
+
+13\. Sądzę, że trzeba tu rozumieć związek wiary i ducha nie tylko świętych ludzi, ale wszystkich wierzących, a także wszystkich wyższych, rozumnych Mocy i Potęg. W ten sposób dzięki pewnej harmonii mocy i posług jedno ciało, złożone ze wszystkich duchów rozumnej natury, przylega do swojej Głowy, Chrystusa. Budowla jest tak mocno spojona, że nawet dotykiem nie wyczuwa się rozbieżności w miejscu, gdzie łączą się poszczególne części. To bowiem tekst grecki nazwał „dotykiem”<sup>5</sup>, który służy pomocą według działania, w należnej mierze (por. Ef 4, 16). Tak wielkiemu Budowniczemu nietrudno będzie połączyć z sobą każdego odpowiednio do miary jego zasług i wiary, skoro budowla miłości nie dopuszcza szczeliny urazy i szczelnie ją zamyka. Nie należy więc wątpić, że do budowy tej świątyni przyłączy się także wspólnota potęg niebieskich. Nie godzi się przecież sądzić, że budowla ludzkiej miłości tak wznosi się w świątynię Boga, iż w nas powstaje mieszkanie Boga w duchu (por. Ef 2, 21–22), a w potęgach niebieskich go nie ma.
+
+14\. Dlatego, aby ta budowla szybciej w nas rosła, Apostoł zachęca nas, abyśmy otworzyli oczy serca, wznieśli je ku górze, gorliwie szukali poznania Boga (por. Ef 1, 17–18) i dociekali prawdy, a przykazania Boże ukryli w sercu (por. Ps 119, 11); abyśmy odrzucili zwodnicze żądze (por. Ef 4, 22) i skryte czyny hańby (por. 2 Kor 4, 2; Ef 5, 12) i odnowili się przez łaskę sakramentów (por. Ef 4, 23); abyśmy miarkowali gniew i uśmierzali wzburzenie przed zachodem słońca (por. Ef 4, 26). Mamy się strzec, żeby tego, co w nas wyższe, nie zajął przeciwnik (por. Ef 4, 27), ów duch, który ma władzę (por. Ef 2, 2), który wdarł się do serca Judasza i wyłamał drzwi jego duszy, tak że nie mógł się oprzeć (por. J 13, 2. 27). Mamy nie wpuszczać złodzieja i odpędzać kłamcę (por. Ef 4, 25. 28), powstać z martwych (por. Ef 5, 14) i przyjąć trzeźwość (por. Ef 5, 18). Żona ma być poddana mężowi jak Kościół Chrystusowi, a mąż ma oddawać życie za żonę, tak jak Chrystus wydał samego siebie za Kościół (por. Ef 5, 22–25). Wreszcie, jak dobry wojownik, każdy ma chwycić za broń Bożą i stale trzymać ją przed sobą nie tylko przeciw ciału i krwi, ale i przeciw duchowym niegodziwościom (por. Ef 6, 11–13), aby swoi go nie zmiękczyli, a obcy nie pojmali. Oto krótki zarys, taki, jaki potrafiłem dać. Bądź zdrów, synu, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **los nam przypadł w Nim** – łacińskie *sors* znaczy zarówno „los”, jak i przydzielony losem „dział”, „dziedzictwo”. Na tym podwójnym znaczeniu Ambroży opiera cały następny wywód.
+
+<sup>2</sup> **Tamtym zatem losem przypadły** – Izraelitom, którzy po zdobyciu Kanaanu podzielili ziemię między pokolenia przez losowanie (por. Joz 14, 1–2).
+
+<sup>3</sup> **córki Selofchada** – pięć sióstr, których ojciec zmarł bez synów. Poprosiły Mojżesza o jego dziedzictwo i na polecenie Boga je otrzymały (Lb 27, 1–11); Ambroży tłumaczy imię ich ojca jako „cień ust”.
+
+<sup>4</sup> **grecki wyraz** – *synarmologoumenon* (Ef 4, 16), „zestrojone, spojone”. Ambroży słyszy w nim słowa *harmonia* i *logos* („słowo”, „rozum”), stąd „harmonia Słowa”.
+
+<sup>5</sup> **„dotykiem”** – grecki wyraz *haphe* (Ef 4, 16) oznacza i dotyk, i miejsce spojenia. Dlatego Ambroży mówi o spojeniu tak dokładnym, że nie wyczuwa go nawet dotyk.
+
+## List 77
+
+*Na pytanie, czym jest dziedzictwo, dla którego wielu nie waha się ponieść śmierci, odpowiada, że jest to właśnie to, które otrzymujemy z obietnicy jako wolni; służąc bowiem Bogu z miłości, cieszymy się prawdziwą wolnością. Poucza, że oznaczało to błogosławieństwo dane Ezawowi, i wnosi stąd, że z Prawa, przez które była niewola, jest także wolność, bo ono przyprowadziło nas do wiary. Dodaje, że oskarżać będzie nie Chrystus, lecz Mojżesz, i że nierozumni są Żydzi, którzy zamiast dobrego sędziego wybierają oskarżyciela.*
+
+*Ambroży Horoncjanowi*<sup>1</sup>
+
+1\. Nie na próżno uznałeś, że trzeba zapytać, czym jest Boże dziedzictwo i dlaczego ceni się je tak wysoko, że wielu oddaje za nie nawet życie. Jeśli jednak zważysz, że także wśród ludzi wzgląd na dziedzictwo majątkowe przydaje powagi prawom rodzinnej miłości, bo i z tego powodu okazuje się rodzicom więcej szacunku, aby zraniona miłość ojca nie pomściła się, wydziedziczając krnąbrne dziecko albo się go wyrzekając, to z pewnością przestaniesz się dziwić, skąd tak wielkie pragnienie Bożego dziedzictwa.
+
+2\. Dziedzictwo to jest przeznaczone dla wszystkich chrześcijan, tak bowiem mówi Izajasz: „Jest dziedzictwo dla wierzących w Pana” (por. Iz 54, 17). Spodziewamy się go z obietnicy, a nie z Prawa. Dowodzi tego przykład ze Starego Testamentu, słowa Sary: „Wypędź niewolnicę i jej syna, bo syn niewolnicy nie będzie dziedzicem razem z moim synem Izaakiem” (Rdz 21, 10). Synem Sary jest Izaak, synem niewolnicy Izmael. Żyli oni przed Prawem, a więc obietnica jest dawniejsza niż Prawo. My na wzór Izaaka jesteśmy synami przez obietnicę, Żydzi według ciała są synami niewolnicy (por. Ga 4, 22–31). Naszą matką jest wolna, która nie rodziła, a potem na mocy obietnicy wydała na świat i urodziła chłopca (por. Iz 54, 1; 66, 7); ich matką jest Hagar, rodząca ku niewoli. Wolny jest ten, komu obiecuje się łaskę; niewolnikiem ten, na kogo nakłada się jarzmo Prawa. Wcześniej więc my otrzymaliśmy obietnicę niż oni Prawo, a i z natury wolność jest dawniejsza niż niewola. Z obietnicy zatem jest wolność, z Prawa niewola. Lecz chociaż sama obietnica jest, jak powiedzieliśmy, przed Prawem, a z obietnicy pochodzi wolność i w wolności jest miłość, to jednak miłość jest zgodna z Prawem, a jest ona większa od wolności.
+
+3\. Czy więc nie jesteśmy sługami? Dlaczego w takim razie napisano: „Chwalcie, słudzy, Pana” (Ps 135, 1)? Dlaczego sam Apostoł mówi: „Lecz jako słudzy Chrystusa, pełniąc z serca i z dobrą wolą wolę Bożą” (Ef 6, 6–7)? Istnieje jednak także służba wolna, to znaczy dobrowolna<sup>2</sup>. Mówi o niej Apostoł: „Kto został powołany jako wolny, jest sługą Chrystusa” (1 Kor 7, 22). Taka służba płynie z serca, nie z przymusu. Jesteśmy więc sługami naszego Stwórcy, ale mamy wolność, którą otrzymaliśmy przez łaskę Chrystusa, zrodzeni z obietnicy według wiary. Dlatego jako zrodzeni z wolnej składajmy ofiarę wolności, naznaczeni na czole<sup>3</sup>, jak przystoi wolnym, abyśmy się nie wstydzili, lecz chlubili, naznaczeni duchem, a nie na ciele. Do takich słusznie się mówi: „Stójcie i nie dajcie się na nowo trzymać w jarzmie niewoli” (Ga 5, 1). Nie powiedział: „Nie służcie”, lecz: „Nie dajcie się trzymać w jarzmie niewoli”; cięższe jest bowiem jarzmo niewoli niż sama służba.
+
+4\. Także Izaak mówi do swego syna Ezawa, gdy ten prosi o błogosławieństwo: „Oto z żyzności ziemi będzie twoje mieszkanie i z rosy nieba z wysoka. Będziesz żył ze swego miecza i będziesz służył swemu bratu. A stanie się to, gdy złożysz i zrzucisz jego jarzmo ze swojej szyi” (Rdz 27, 39–40). Jak to pogodzić, że ma służyć, gdy zrzuci z szyi jarzmo brata, jeśli nie przyjmiemy, że służba służbie nierówna? Na czym więc polega różnica, niech nam wyjaśni samo czytanie. Dobry jest Izaak, dobry i dla nas, którzy na jego wzór rodzimy się ku wolności; dobry też jako ojciec dla obu synów. Że kochał obydwu, okazał jednemu przywiązaniem, drugiemu błogosławieństwem. Starszemu bowiem synowi polecił, aby przyniósł mu posiłek i otrzymał błogosławieństwo. Kiedy jednak ten zwlekał, szukając pokarmu dzikiego i poza domem, młodszy brat przyniósł pokarm domowy, ze stada owiec (por. Rdz 27, 1–29).
+
+5\. Dobrym pokarmem wszystkich jest Chrystus, dobrym pokarmem jest wiara, słodkim pokarmem miłosierdzie, miłym pokarmem łaska. Tymi pokarmami ucztuje lud Kościoła świętego. Dobrym pokarmem jest Duch Boży, dobrym pokarmem odpuszczenie grzechów. Bardzo twardym natomiast pokarmem jest surowość Prawa i groza kar; dzikim pokarmem jest przestrzeganie litery zamiast łaski przebaczenia. Dlatego tamten lud jest pod przekleństwem, my zaś w błogosławieństwie. Szybkim pokarmem jest wiara: „Blisko bowiem jest słowo, w twoich ustach i w twoim sercu” (Pwt 30, 14); wolniej przychodzi pokarm Prawa. Toteż gdy czekano na Prawo, lud zbłądził (por. Wj 32, 1–6).
+
+6\. Ojciec udzielił więc błogosławieństwa synowi gorliwemu i wiernemu. Ponieważ jednak był dobrym ojcem, zachował błogosławieństwo także dla starszego syna: uczynił go sługą jego brata. Nie dlatego, że chciał oddać własny ród w haniebną niewolę, lecz dlatego, że kto nie umie sobą rządzić i kierować, powinien służyć i podlegać roztropniejszemu, aby prowadziła go rada tamtego, by nie runął w przepaść przez własną głupotę i nie upadł przez lekkomyślność. Taka służba zostaje więc dana jako błogosławieństwo. Wylicza się ją przecież wśród dóbr, obok użyczonej żyzności ziemi i rosy nieba z wysoka. Ponieważ zaś Izaak powiedział: „Będziesz żył ze swego miecza”, to aby synowi nie zaszkodziła zbytnia ufność w męstwo i potęgę, dodał: „Będziesz służył swemu bratu”, to znaczy: abyś zyskał i obfite owoce ciała, i rosę Bożej łaski, i abyś szedł za tym, kto będzie cię prowadził, sam trzymając ster.
+
+7\. Lecz stanie się to wtedy, gdy złożysz jego jarzmo ze swojej szyi, abyś miał nagrodę za dobrowolną służbę, a nie znosił krzywdy przymusu. Niezaszczytna jest bowiem służba, do której zmusza konieczność, zaszczytna zaś ta, którą ofiarowuje miłość. Dlatego Apostoł mówi: „Jeśli czynię to chętnie, mam nagrodę; jeśli niechętnie, powierzono mi tylko zarządzanie” (1 Kor 9, 17). Lepiej oczywiście otrzymać nagrodę, niż tylko posłusznie zarządzać. Nie dajmy się więc trzymać w jarzmie niewoli, lecz służmy w miłości Ducha, bo Apostoł mówi: „Przez miłość Ducha służcie sobie nawzajem” (Ga 5, 13). Bojaźń należy do Prawa, miłość do Ewangelii. Dlatego: „Początkiem mądrości jest bojaźń Pana” (Syr 1, 14; por. Ps 111, 10), „pełnią zaś Prawa jest miłość” (Rz 13, 10). A jednak mówi o niej także samo Prawo: „W tym słowie odnawia się każde przykazanie” (por. Rz 13, 9) i „wypełnia się w tym jednym zdaniu: «Będziesz miłował swego bliźniego»” (por. Ga 5, 14; Kpł 19, 18).
+
+8\. To właśnie chcieliśmy wykazać: chociaż z Prawa jest niewola, to jednak zgodnie z Prawem jest wolność, bo miłość należy do wolności, a bojaźń do niewoli. Jest więc i miłość w Prawie, i służba w miłości; Prawo jednak jest zwiastunem miłości, a miłość z Ewangelii kieruje służbą pełną oddania.
+
+9\. Nie jest więc zbyteczne Prawo, które jak wychowawca<sup>4</sup> prowadzi słabszych. Mówię o słabości obyczajów, nie ciała, niemowlętami są bowiem ci, którzy nie umieją mówić słowa Bożego i nie przyjmują Jego dzieł. Jeśli bowiem „wiekiem starości jest życie nieskalane” (Mdr 4, 9), to wiekiem młodości jest z pewnością życie splamione. Prawo zatem, to jest nomos<sup>5</sup>, było wychowawcą, dopóki nie przyszła wiara (por. Ga 3, 24). „I jako słabi – mówi – byliśmy strzeżeni przez Prawo, zamknięci aż do tej wiary, która miała się objawić” (Ga 3, 23). „Gdy zaś przyszła wiara” (Ga 3, 25): nie mówi „Ewangelia”, lecz „wiara”, bo tylko ta jest wiarą, która jest w Ewangelii. Choć bowiem objawia się w niej sprawiedliwość Boża, która jest „z wiary ku wierze” (Rz 1, 17), to jednak tamta wiara, wiara Prawa, jest wiarą wtedy, gdy dołączy się do niej pełnia wiary. Słusznie więc o tej wierze mówi się tak, jakby była jedyna: tamta bez niej nie jest wiarą, w niej zaś znajduje umocnienie. Gdy więc przyszła ta wiara, przyszła pełnia, przyszło przybrane synostwo (por. Ga 4, 4–5), ustała słabość, odeszło niemowlęctwo, wzrastamy w męża doskonałego (por. Ef 4, 13), przyoblekamy się w Chrystusa (por. Ga 3, 27). Jakże więc może być słaby i mały ten, w kim jest Chrystus, moc Boża (por. 1 Kor 1, 24)? Doszliśmy zatem do doskonałości i otrzymaliśmy przykazania doskonałości.
+
+10\. Słyszałeś dziś, jak czytano<sup>6</sup>: „Nie mogę sam z siebie nic uczynić. Jak słyszę, tak sądzę” (J 5, 30). Słyszałeś, jak czytano: „Ja was nie oskarżam, Ja nie sądzę. Ja nie oskarżam; oskarża was Mojżesz, w którym pokładacie nadzieję” (por. J 5, 45; 8, 15). Słyszałeś, jak czytano: „Jeśli Ja sam o sobie wydam świadectwo, moje świadectwo nie jest prawdziwe” (J 5, 31). Nauczyłem się stąd, jakim sędzią i jakim świadkiem powinienem być. Nie mówi bowiem jak słaby: „Nie mogę sam z siebie nic uczynić”; słaby jest raczej ten, kto tak to rozumie. Wprawdzie Syn nic nie czyni bez Ojca, bo wspólne jest Ich działanie i jedna władza, tu jednak mówi jako sędzia, abyśmy my, ludzie, poznali, że sądząc, powinniśmy kształtować wyrok nie według własnej woli i władzy, lecz według słuszności.
+
+11\. Wyobraź sobie oskarżonego, któremu dowiedziono przestępstwa i winy. Nie buduje żadnej obrony, lecz błaga i rzuca się sędziemu do kolan. Sędzia mu odpowiada: „Nie mogę sam z siebie nic uczynić; w sądzeniu liczy się sprawiedliwość, nie władza. To nie ja sądzę: sądzą cię twoje czyny, one cię oskarżają i one potępiają. Skazują cię prawa, których jako sędzia nie zmieniam, lecz strzegę. Niczego nie wydaję sam z siebie; to od ciebie samego wychodzi wyrok na ciebie. Sądzę według tego, co słyszę, a nie według tego, czego chcę, i dlatego mój sąd jest prawdziwy, że folguję nie własnej woli, lecz słuszności”.
+
+12\. Rozważmy więc, jak świętą powinnością jest sądzenie. Pan nieba i ziemi, Sędzia wszystkich, mówi: „Nie mogę sam z siebie nic uczynić. Jak słyszę, tak i sądzę” (J 5, 30), a człowiek mówi swojemu Panu: „Nie wiesz, że mam władzę uwolnić Cię i mam władzę Cię ukrzyżować?” (J 19, 10). Dlaczego Pan nie może? „Bo mój sąd – mówi – jest prawdziwy. Nie szukam bowiem mojej woli, lecz woli Tego, który Mnie posłał” (J 5, 30), to znaczy: nie woli człowieka, którego widzicie, nie upodobania człowieka, bo tylko za człowieka Mnie uważacie, nie woli ciała, bo „duch ochoczy, ale ciało słabe” (Mt 26, 41), lecz woli Bożej, która jest twórczynią prawa i rozstrzyga o sądzie. Podobnie i świadkiem prawdziwym jest ten, kto daje świadectwo nie sobie, lecz drugiemu, bo napisano: „Niech cię chwali twój bliźni, a nie twoje usta” (Prz 27, 2).
+
+13\. Pięknie zaś i w sensie tajemnym mówi się do Żydów: „Ja was nie sądzę” (por. J 8, 15; 12, 47), to znaczy: Ja, odkupienie wszystkich, Ja, odpuszczenie grzechów, nie sądzę was, bo Mnie nie przyjęliście. Nie sądzę Ja, który chętnie przebaczam. Nie sądzę Ja, który swoją krwią odkupuję grzeszników. Nie sądzę Ja, który gładzę nieprawości i nie będę o nich pamiętał (por. Iz 43, 25). Nie sądzę Ja, który wolę życie grzesznika niż jego śmierć (por. Ez 18, 23; 33, 11). Nie sądzę Ja, który nie potępiam, lecz usprawiedliwiam wyznających winy. Oskarża was Mojżesz, obwinia was ten, w którym pokładacie nadzieję. On was oskarża, bo nie ma władzy sądzenia; ta należy się jego Stwórcy. Ten więc, w którym pokładacie nadzieję, oskarża; Ten, w którym nie chcieliście jej pokładać, uwalnia od winy.
+
+14\. Wielka jest nierozwaga Żydów! Słusznie są oskarżani o swoje zbrodnie, bo wybrali oskarżyciela, a dobrego sędziego odrzucili. Dlatego brak im uwolnienia od winy, a nie brak kary.
+
+15\. Słusznie więc, synu, zacząłeś od Prawa, a umocniłeś się w Ewangelii, „z wiary ku wierze”, jak napisano: „Sprawiedliwy bowiem z wiary żyje” (Rz 1, 17). Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Horoncjanowi** – Horoncjan jest adresatem kilku listów Ambrożego, poświęconych głównie objaśnianiu Pisma Świętego.
+
+<sup>2</sup> **służba wolna, to znaczy dobrowolna** – łacińskie *servitus* znaczy zarówno „niewola”, jak i „służba”, a *servus* to „niewolnik” i „sługa”. Na tej dwuznaczności opiera się wywód całego listu.
+
+<sup>3</sup> **naznaczeni na czole** – chodzi o znak krzyża na czole chrześcijanina. W świecie rzymskim piętno na czole wypalano niewolnikom, zwłaszcza zbiegłym, a tu znak na czole jest oznaką wolnych.
+
+<sup>4</sup> **wychowawca** – łacińskie *paedagogus*, z greki, oznaczało niewolnika, który pilnował dziecka i odprowadzał je do nauczyciela. Tak nazywa Prawo święty Paweł (Ga 3, 24).
+
+<sup>5</sup> **nomos** – greckie słowo oznaczające prawo (νόμος), którego używa święty Paweł w Liście do Galatów.
+
+<sup>6</sup> **Słyszałeś dziś, jak czytano** – mowa o czytaniu Ewangelii według świętego Jana podczas liturgii.
+
+## List 78
+
+*Wykazuje, że na wzór Abrahama dostępujemy usprawiedliwienia z wiary, dzięki której jesteśmy synami wolnej; że obrzezanie miało moc tylko przez Chrystusa, a On zniósł je, gdy sam mu się poddał; że sprawiedliwości należy więc oczekiwać jedynie z wiary, która, jeśli jest doskonała, nigdy nie jest pozbawiona miłości.*
+
+*Ambroży Horoncjanowi*
+
+1\. Jeśli „Abraham uwierzył Bogu i poczytano mu to za sprawiedliwość” (Rz 4, 3; por. Rdz 15, 6), a to, co się poczytuje za sprawiedliwość, jest przejściem od niewiary do wiary, to z pewnością dostępujemy usprawiedliwienia z wiary, a nie z uczynków Prawa. Sam Abraham miał zaś dwóch synów<sup>1</sup>, Izmaela i Izaaka, jednego z niewolnicy, drugiego z wolnej (por. Ga 4, 22). I otrzymał taką odpowiedź: ma wypędzić niewolnicę i syna niewolnicy, bo syn niewolnicy nie będzie dziedzicem (por. Rdz 21, 10–12; Ga 4, 30). Nie jesteśmy więc synami niewolnicy, lecz wolnej, dzięki wolności, którą wyzwolił nas Chrystus (por. Ga 4, 31 – 5, 1). Wynika stąd, że synami Abrahama są raczej ci, którzy są z wiary (por. Ga 3, 7), bo dziedzice wiary przewyższają dziedziców z urodzenia. Prawo jest wychowawcą (por. Ga 3, 24), wiara jest wolna. Odrzućmy zatem uczynki niewoli, trzymajmy się łaski wolności; porzućmy cień, skoro poszliśmy za słońcem; porzućmy obrzędy żydowskie.
+
+2\. Obrzezanie jednego członka nic nie pomaga. Mówi przecież Apostoł: „Oto ja, Paweł, mówię wam, że jeśli poddacie się obrzezaniu, Chrystus nic wam nie pomoże” (Ga 5, 2). Nie dlatego, że nie może, lecz dlatego, że tych, którzy porzucają Jego drogi, uważa za niegodnych swoich dobrodziejstw.
+
+3\. Wprawdzie niegdyś Sefora obrzezała swojego syna<sup>2</sup> i oddaliła grożące niebezpieczeństwo (por. Wj 4, 24–26), ale wtedy Chrystus pomógł, bo jeszcze odkładał to, co doskonałe. Gdy lud wierzących był dzieckiem, przyszedł Pan Jezus – nie dziecko, lecz doskonały we wszystkim. Najpierw został obrzezany według Prawa, aby Prawa nie znieść, a potem przez krzyż, aby Prawo wypełnić (por. Mt 5, 17). Ustało więc to, co częściowe, bo przyszło to, co doskonałe (por. 1 Kor 13, 10). Krzyż bowiem obrzezał w Chrystusie nie jeden członek, lecz zbędne rozkosze całego ciała.
+
+4\. Może ktoś jeszcze zapyta, dlaczego zechciał poddać się częściowemu obrzezaniu Ten, który przyszedł ukazać obrzezanie doskonałe. Myślę, że nie trzeba się nad tym długo zastanawiać. Jeśli bowiem stał się grzechem, aby oczyścić nasze grzechy (por. 2 Kor 5, 21), jeśli stał się za nas przekleństwem, aby unieważnić przekleństwa Prawa (por. Ga 3, 13), to z tej samej racji został też za nas obrzezany: aby usunąć obrzezanie Prawa, mając dać zbawienie krzyża.
+
+5\. Apostoł zapewnia zatem, że to w Duchu, z wiary, mamy oczekiwać nadziei sprawiedliwości (por. Ga 5, 5) i że powołani do wolności nie powinniśmy naszej wolności obracać w sposobność dla ciała (por. Ga 5, 13). Bo „ani obrzezanie nic nie znaczy, ani nieobrzezanie, lecz wiara, która działa przez miłość” (Ga 5, 6). Dlatego też napisano: „Będziesz miłował Pana, Boga twego” (Pwt 6, 5). Kto zaś miłuje, ten z pewnością wierzy, a wierząc, każdy zaczyna miłować. Tak i Abraham uwierzył, i w ten sposób zaczął miłować; a uwierzył nie częściowo, lecz we wszystkim. Inaczej nie mógłby mieć pełnej miłości, bo napisano: „Miłość wszystkiemu wierzy” (1 Kor 13, 7). Jeśli nie wszystkiemu wierzy, nie wydaje się miłością doskonałą. Doskonała miłość ma więc całą wiarę.
+
+6\. Niełatwo jednak byłoby mi powiedzieć, że cała wiara zawsze od razu ma doskonałą miłość, skoro Apostoł rzekł: „Gdybym miał całą wiarę, tak że przenosiłbym góry, a miłości bym nie miał, nic mi to nie pomoże” (1 Kor 13, 2–3). Trzy rzeczy są bowiem w chrześcijaninie najważniejsze: nadzieja, wiara i miłość, a „większa od nich jest miłość” (1 Kor 13, 13).
+
+7\. Sądzę jednak, że Apostoł powiedział to ze względu na cel swego wywodu. Nie wydaje mi się bowiem, żeby ktoś, kto ma całą wiarę, tak że przenosi góry, nie miał miłości. Podobnie jest z tamtym: jeśli ktoś zna wszystkie tajemnice i ma wszelką wiedzę (por. 1 Kor 13, 2), jakże miałby nie mieć miłości? Zwłaszcza że Jan mówi: „Każdy, kto wierzy, że Jezus jest Chrystusem, z Boga się narodził” (1 J 5, 1), a wcześniej sam powiedział: „Kto narodził się z Boga, nie grzeszy” (1 J 3, 9). Wynika stąd, że jeśli ten, kto wierzy, że Jezus jest Chrystusem, narodził się z Boga, a kto narodził się z Boga, nie grzeszy, to z pewnością ten, kto wierzy, że Jezus jest Chrystusem, nie grzeszy. Jeśli zaś ktoś grzeszy, nie wierzy; kto nie wierzy, ten i nie miłuje; a kto nie miłuje, podlega grzechowi. Nie miłuje więc ten, kto grzeszy, bo „miłość zakrywa mnóstwo grzechów” (1 P 4, 8). Jeśli zaś miłość wyklucza skłonność do grzechu, skoro nawet lęk usuwa precz (por. 1 J 4, 18), to z pewnością jest ona pełna doskonałej wiary.
+
+8\. Dlatego apostołowie, którzy mieli stać się przyjaciółmi (por. J 15, 15), powiedzieli: „Przymnóż nam wiary” (Łk 17, 5), prosząc dobrego lekarza, aby uzdrowił słabnącą w nich wiarę. Wiara w nich jeszcze chorowała, skoro nawet Piotr usłyszał: „Człowieku najmniejszej wiary, czemu zwątpiłeś?” (Mt 14, 31). Wiara zatem, niby zwiastunka miłości, pierwsza zajmuje duszę i przygotowuje ścieżki miłości, która ma nadejść. Tak więc cała wiara jest tam, gdzie doskonałość miłości.
+
+9\. Dlatego, jak myślę, powiedziano, że „miłość wszystkiemu wierzy” (1 Kor 13, 7), to znaczy: sprawia, że wiara wszystkiemu wierzy i że taka dusza ma całą wiarę. A przez to gdzie doskonała miłość, tam cała wiara, podobnie jak gdzie doskonała miłość, tam cała nadzieja. Bo jak „wszystkiemu wierzy”, tak też napisano, że „we wszystkim pokłada nadzieję” (1 Kor 13, 7). Dlatego jest większa, że obejmuje nadzieję i wiarę.
+
+10\. Kto ma taką miłość, niczego się nie lęka, bo miłość usuwa precz lęk (por. 1 J 4, 18). Toteż gdy oddaliła go i zrzuciła z siebie, „wszystko znosi, wszystko przetrzyma” (1 Kor 13, 7). Kto więc przez miłość wszystko przetrzyma, nie może się lękać męczeństwa. Dlatego też Apostoł, niczym zwycięzca, mówi gdzie indziej, pod koniec listu: „Dla mnie bowiem świat został ukrzyżowany, a ja dla świata” (Ga 6, 14). Bądź zdrów, synu, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **dwóch synów** – list podejmuje temat poprzedniego listu do Horoncjana (77): Prawo i wolność dzieci obietnicy, wyjaśniane na przykładzie dwóch synów Abrahama.
+
+<sup>2</sup> **Sefora obrzezała swojego syna** – gdy w drodze do Egiptu śmierć zagroziła Mojżeszowi, jego żona Sefora obrzezała syna ostrym kamieniem i niebezpieczeństwo minęło (Wj 4, 24–26).
+
+## List 79
+
+*Zapewnia Bellicjusza, który uwierzył w Chrystusa i wyzdrowiał z choroby, że zarówno chorobę, jak i zdrowie należy przypisać nawiedzeniu tegoż Chrystusa; zachęca go, by Go zatrzymał i spieszył ku dalszym sakramentom.*
+
+*Ambroży Bellicjuszowi pozdrowienie*
+
+1\. Doniosłeś mi, że nękany ciężką chorobą uwierzyłeś w Pana Jezusa i że już zaczynasz wracać do zdrowia. Ku zbawieniu<sup>1</sup> była więc ta słabość i więcej niosła bodźca niż niebezpieczeństwa, bo długo zwlekałeś ze spełnieniem obietnicy. To właśnie znaczą słowa: „Zranię i uzdrowię” (Pwt 32, 39). Zranił chorobą, uzdrowił wiarą. Widział bowiem, że twojemu sercu nie brak pobożnego pragnienia, ale że osłabia je ciągłe odkładanie. Dlatego wolał cię upomnieć, i to tak, by zdrowiu nie zaszkodzić, a pobożność rozbudzić.
+
+2\. Jakże bowiem miałby szkodzić zdrowiu Ten, który zwykł mówić, jak czytamy w Ewangelii: „Przyjdę i uzdrowię go” (Mt 8, 7)? Toteż i wtedy, gdy twoi bliscy zapraszali Go, by nawiedził twój dom, bez wątpienia powiedział: „Przyjdę i uzdrowię go”. A choć Go nie usłyszałeś, On jednak przemówił, jako Bóg, w sposób nieuchwytny dla zmysłów; choć Go nie zobaczyłeś, nie można wątpić, że nawiedził cię bezcieleśnie.
+
+3\. Ale ty Go zobaczyłeś, bo Mu uwierzyłeś; zobaczyłeś Go, bo przyjąłeś Go w gościnę swego umysłu; zobaczyłeś Go duchem, zobaczyłeś Go oczami wewnętrznymi. Zatrzymaj więc nowego Gościa, długo oczekiwanego, lecz późno przyjętego, w którym „żyjemy, jesteśmy i poruszamy się” (Dz 17, 28). Zakosztowałeś zatem początków wiary; niech to słowo nie pozostanie ukryte w twoim sercu. Czy to już cała łaska, czy to cały dar? Nikt przecież nie ocenia wnętrza domu po samym wejściu, bo cały pożytek jest w głębi. Nie przystoi też mądremu zaglądać do domu przez okno, a głupotą jest podsłuchiwać pod drzwiami (por. Syr 21, 23–24).
+
+4\. Inne są tajemnice doskonalszych sakramentów<sup>2</sup>, bo „ani oko nie widziało, ani ucho nie słyszało, co Bóg przygotował tym, którzy Go miłują”, jak mówi Pismo (1 Kor 2, 9). Inne są te, które o przyszłej chwale zapowiedzieli prorocy – im to zostało objawione – i które głosili święci, gdy zesłany został z nieba Duch Boży, w którego „pragną wejrzeć nawet aniołowie”, jak mówi apostoł Piotr (1 P 1, 12; por. 1 P 1, 10–11). Inne są te, w których jest odkupienie świata, odpuszczenie grzechów, rozdzielanie łask, udział w sakramentach. Gdy je otrzymasz, zadziwisz się, że człowiekowi darowano tak wiele, iż owa manna, o której z podziwem mówimy, że spłynęła Żydom z nieba (por. Wj 16, 13–15), nie miała ani tak wielkiej łaski, ani tak skutecznego działania ku zbawieniu. Wszyscy bowiem, którzy ją otrzymali na pustyni, pomarli, oprócz Jozuego, syna Nuna, i Kaleba (por. Lb 14, 30; 32, 12); a kto zakosztuje tego sakramentu, nie umrze na wieki (por. J 6, 49–51). Niech cię uzdrowi Pan Jezus. Bądź zdrów.
+
+**Przypisy**
+
+<sup>1</sup> **Ku zbawieniu** – łacińskie *salus* znaczy zarówno „zdrowie”, jak i „zbawienie”. Cały list opiera się na tej dwuznaczności: choroba ciała doprowadziła Bellicjusza do wiary.
+
+<sup>2</sup> **tajemnice doskonalszych sakramentów** – chodzi o chrzest i Eucharystię, do których Ambroży zachęca adresata. Ich znaczenie wyjaśniano w pełni dopiero po przyjęciu chrztu, dlatego list tylko je zapowiada.
+
 ## List 80
 
 *Wykazuje, że uzdrowienie niewidomego od urodzenia było dziełem Bożej mocy, i gani pytanie uczniów; przypomina też kilka innych części tego opowiadania i krótko je objaśnia.*
@@ -643,3 +4911,223 @@ Bądź zdrów, synu, i kochaj nas, jak kochasz, bo my kochamy ciebie.
 <sup>3</sup> **gliną** – łacińskie *lutum* znaczy zarówno „błoto”, jak i „glina”; Ambroży łączy błoto, którym Jezus pomazał oczy niewidomego, z gliną, z której Bóg ukształtował człowieka, i z naszym „glinianym” ciałem.
 
 <sup>4</sup> **Przyjdź do chrztu** – opowiadanie o niewidomym od urodzenia czytano w starożytnym Kościele w czasie przygotowania katechumenów do chrztu wielkanocnego; Ambroży wzywa adresata, by przyjął chrzest.
+
+## List 81
+
+*Podnosi na duchu duchownych, którzy zniechęcili się trudem i przeciwnościami; stawia im przed oczy nie tylko przyszłą nagrodę, lecz także gotową pomoc Chrystusa. Objaśnia w związku z tym kilka miejsc Pisma i upomina, aby nie dali się od Niego oderwać.*
+
+*Ambroży duchownym*
+
+1\. Często wkrada się w ludzkie umysły pokusa, by pod wpływem jakiejś drobnej urazy porzucić swój obowiązek, jeśli coś nie układa się po naszej myśli. U innych ludzi można to znieść, ale u tych, którzy poświęcają się sprawom Bożym, jest to bardzo bolesne.
+
+2\. Są bowiem wśród pełniących służbę duchowną tacy, do których nieprzyjaciel próbuje się podkraść w ten sposób, że gdy inaczej nie może ich podejść, podsuwa im, urażonym, takie myśli: „Co mi z tego, że pozostaję w stanie duchownym, znoszę krzywdy i cierpię trudy, jakby nie mogło mnie wyżywić moje pole albo jakbym, gdyby pola zabrakło, nie mógł zarobić na utrzymanie inaczej?” Takie myśli odciągają od obowiązku nawet ludzi dobrych obyczajów. Jak gdyby duchownemu chodziło tylko o to, żeby zapewnić sobie utrzymanie, a nie raczej o to, żeby zabezpieczyć sobie Bożą pomoc po śmierci! A przecież po śmierci będzie opływał w dostatki ten, kto tutaj zdołał bezpiecznie stoczyć walkę z tyloma zasadzkami nieprzyjaciół.
+
+3\. Dlatego Eklezjastes<sup>1</sup> mówi: „Lepsi dwaj niż jeden; mają oni dobrą zapłatę w swoim trudzie, bo jeśli upadnie, jeden podniesie swego towarzysza” (Koh 4, 9–10). Gdzie dwaj są lepsi niż jeden, jeśli nie tam, gdzie jest Chrystus i ten, kogo Chrystus strzeże? Bo jeśli upadnie ten, kto jest z Panem Jezusem, Jezus go podniesie.
+
+4\. Ale dlaczego powiedział: „w swoim trudzie”? Czy więc i Chrystus się trudzi? Z pewnością trudzi się Ten, który mówi: „Utrudziłem się wołaniem” (Ps 69, 4). Trudzi się, ale w nas. Siedział też przecież utrudzony przy studni (por. J 4, 6). A w jaki sposób się trudzi, pouczył nas Apostoł na mniejszym przykładzie, mówiąc: „Któż jest słaby, a ja nie jestem słaby?” (2 Kor 11, 29). Pouczył nas i sam Pan własnymi słowami: „Byłem chory, a nie odwiedziliście Mnie; byłem nagi, a nie przyodzialiście Mnie” (Mt 25, 43). Trudzi się, aby mnie, leżącego, podnieść.
+
+5\. Dlatego i w Elizeuszu<sup>2</sup> ukazał się wcześniej obraz Pana: zniżył się on i położył na zmarłym, aby go podnieść (por. 2 Krl 4, 34). Jest w tym znak, że Chrystus umarł razem z nami, aby dla nas zmartwychwstać. Zniżył się więc Chrystus aż do naszej słabości, aby nas podnieść. Zniżył się, a nie upadł, i podniósł towarzysza. On sam bowiem uczynił nas swoimi towarzyszami, jak jest napisane, że został namaszczony „olejkiem sprawiedliwości bardziej niż Jego towarzysze” (por. Ps 45, 8).
+
+6\. Pięknie więc mówi Eklezjastes, że „podniesie swego towarzysza, który upadnie” (por. Koh 4, 10), a nie że sam zostanie podniesiony. Chrystus bowiem nie został podniesiony dzięki cudzej pomocy i cudzej mocy, lecz sam siebie wskrzesił. Mówi przecież: „Zburzcie tę świątynię, a Ja w trzy dni ją wskrzeszę” (por. J 2, 19). „A powiedział to o świątyni swego ciała” (por. J 2, 21). I słusznie nie został podniesiony przez drugiego Ten, który nie upadł. Kogo bowiem podnosi drugi, ten upadł, a kto upadł, potrzebuje pomocy, aby się podnieść. Uczą tego i następne słowa Pisma: „Biada samotnemu, gdy upadnie, a nie ma drugiego, który by go podniósł! Także gdy dwaj śpią razem, jest im ciepło” (Koh 4, 10–11). Umarliśmy bowiem razem z Chrystusem i dlatego razem z Nim żyjemy (por. Rz 6, 8). Chrystus umarł razem z nami, aby nas ogrzać, On, który mówi: „Przyszedłem rzucić ogień na ziemię” (Łk 12, 49).
+
+7\. Byłem umarły, ale ponieważ w chrzcie umarłem razem z Chrystusem, otrzymałem od Chrystusa światło życia. A kto umiera w Chrystusie, ten, ogrzany przez Chrystusa, otrzymuje ciepło życia i zmartwychwstania. Chłopiec był zimny; Elizeusz ogrzał go swoim tchnieniem i dał mu ciepło życia (por. 2 Krl 4, 34). Położył się przy nim jak do snu, aby zbudziło go ciepło spoczynku tego, który w znaku został razem z nim pogrzebany. Zimny jest zatem ten, kto nie umiera w Chrystusie. Nie może się ogrzać ten, do kogo nie zbliża się płonący ogień; nie może się rozgrzać przy drugim ten, kto nie ma z sobą Chrystusa.
+
+8\. A żebyś poznał, że słowa „lepsi dwaj niż jeden” wypowiedziano ze względu na tajemnicę, a nie na liczbę, Eklezjastes dodał zdanie o mistycznym znaczeniu: „I sznur potrójny nie ulegnie zniszczeniu” (Koh 4, 12). Trzy bowiem rzeczy, które nie są złożone, nie ulegają zniszczeniu. Tak więc Trójca, której natura jest niezłożona, nie może ulec zniszczeniu, gdyż Bóg, czymkolwiek jest, jest jeden, prosty i niezłożony. A czym jest, tym pozostaje i niczemu nie podlega.
+
+10\. Dobrze jest zatem przylgnąć do drugiego, włożyć szyję w Jego obrożę<sup>3</sup>, poddać ramię i nieść Go, i nie zżymać się na więzy (por. Syr 6, 24–25). Z domu więźniów wyszło bowiem, aby królować, owo Dziecię, które stoi ponad królem starym i głupim (por. Koh 4, 13–14). Dlatego i ci, którzy idą za Nim, są skuci więzami. Paweł jest przecież „więźniem Jezusa Chrystusa” (Ef 3, 1). Dlatego i sam Jezus „wziął do niewoli niewolę” (Ef 4, 8). Nie wydało Mu się dość znieść niewolę, którą narzucił diabeł, bo ten mógłby znowu napaść na wolnych i błąkających się. Za doskonałe uwolnienie uznał to, by żyć pod władzą Chrystusa, włożyć nogi w pęta mądrości i być Jego jeńcem, aby być wolnym od przeciwnika.
+
+11\. Słusznie nazwano Go Dziecięciem, bo „Dziecię nam się narodziło” (Iz 9, 5). I naprawdę najlepsze to Dziecię, któremu Bóg Ojciec powiedział: „Wielka to rzecz dla Ciebie, że nazywasz się moim Dziecięciem<sup>4</sup>” (Iz 49, 6). Jest także mądre, jak uczy Ewangelia, bo „wzrastało w latach i w mądrości” (por. Łk 2, 52). Trafnie nazwano Je też ubogim, bo będąc bogaty, Chrystus stał się ubogi, aby nas ubogacić swoim ubóstwem (por. 2 Kor 8, 9). Dlatego nie gardzi w swoim królestwie ubogim, lecz wysłuchuje go i uwalnia ze wszystkich ucisków i utrapień (por. Ps 34, 7).
+
+12\. Żyjmy więc pod Jego władzą, aby ów król stary i głupi nie miał nad nami żadnej mocy. Chce on królować jako pan własnej woli i nie chce nosić więzów Pana Jezusa, toteż zestarzał się w grzechach i popadł w szpetotę głupoty. Cóż bowiem głupszego niż porzucić sprawy niebieskie i zwrócić się ku ziemskim, wzgardzić tym, co wieczne, a wybrać to, co przemijające i kruche?
+
+13\. Niech więc nikt nie mówi: „Nie ma dla nas działu w Jakubie ani dziedzictwa w Izraelu” (por. 1 Krl 12, 16). Niech nikt nie mówi: „Nie należę do duchownych”, bo napisano: „Dajcie Lewiemu jego działy<sup>5</sup>” (por. Pwt 33, 8). Także Dawid mówi, że kto spoczywa pośrodku, między dwoma działami, ten na skrzydłach duchowych wzlatuje ku wysokościom (por. Ps 68, 14). Nie mów o swoim Bogu: „Jest mi ciężarem” (por. Mdr 2, 14), ani o swoim miejscu: „Jest mi nieprzydatne” (por. Mdr 2, 12), bo napisano: „Nie opuszczaj swego miejsca” (Koh 10, 4). Przeciwnik chce ci je odebrać, chce cię odciągnąć, bo zazdrości ci twojej nadziei, zazdrości ci twojej służby.
+
+14\. Ale ty, kimkolwiek jesteś, skoro należysz do duchownych Pana i jesteś Jego działem i posiadłością, nie odchodź z posiadłości Pana, abyś mógł mówić Panu: „Ty posiadłeś moje nerki, Ty przyjąłeś mnie z łona mojej matki” (Ps 139, 13), i aby On powiedział tobie jak dobremu słudze: „Przejdź i zasiądź do stołu” (por. Łk 17, 7). Bądźcie zdrowi, synowie, i służcie Panu, bo dobry jest Pan (por. Ps 100, 2. 5).
+
+**Przypisy**
+
+<sup>1</sup> **Eklezjastes** – grecka nazwa Księgi Koheleta i jej autora. Ambroży objaśnia w tym liście kolejne zdania jej czwartego rozdziału: o dwóch, którzy są lepsi niż jeden, o potrójnym sznurze oraz o ubogim i mądrym dziecku, lepszym od starego i głupiego króla.
+
+<sup>2</sup> **Elizeuszu** – prorok wskrzesił syna Szunemitki, kładąc się na ciele zmarłego chłopca, aż się ono ogrzało (2 Krl 4, 32–35).
+
+<sup>3</sup> **włożyć szyję w Jego obrożę** – obraz z Księgi Syracha, która zachęca, by przyjąć pęta i obrożę mądrości. Ambroży odnosi go do Chrystusa.
+
+<sup>4</sup> **moim Dziecięciem** – łacińskie *puer* znaczy „dziecko”, „chłopiec”, ale także „sługa”. Dzięki temu Ambroży łączy młodego króla z Księgi Koheleta z Dziecięciem i ze Sługą Pańskim z Księgi Izajasza.
+
+<sup>5</sup> **Dajcie Lewiemu jego działy** – słowo *clerus*, przejęte z greki, znaczy „los”, „dział”, a zarazem „duchowieństwo”. Na tej podwójności opiera się cały wywód: duchowny ma dział u Pana i sam jest Jego działem.
+
+## List 82
+
+*Przypomina, jak został sędzią w sprawie Marcellusa, Letusa i ich siostry i dlaczego podjął się jej tak, że wolał być rozjemcą; przedstawia stan sporu i wykazuje, że Marcellus nie powinien się żalić na stratę. Chwali go, że sam okazał się rozjemcą najsprawiedliwszym ze wszystkich. Wyjaśnia jednak, dlaczego w jego rozstrzygnięciu coś zmienił, a na koniec pokazuje, w jaki sposób każdy zwyciężył bez szkody dla Kościoła.*
+
+*Ambroży Marcellusowi*
+
+1\. Odbyło się przede mną całe postępowanie w twojej sprawie<sup>1</sup>. Nie ty ją wszcząłeś, lecz musiałeś ją podjąć, bo przynaglał cię obowiązek miłości wobec bliskich i chciałeś dowieść swojej hojności dla ubogich. Rozpoznałem ją zaś według wzoru świętego przykazania, do którego skłoniła mnie i powaga świętego Apostoła, i przykład twojej nauki, twojego życia i karności. Kiedy bowiem sam ganiłem to, że wciąż trwa między wami zastarzały spór, strony nałożyły na mnie obowiązek jego rozpoznania.
+
+2\. Przyznaję, że wstyd mi było odmówić, zwłaszcza że adwokaci obu stron wyzywali się nawzajem, mówiąc, że przed moim sądem okaże się, za którą stroną więcej przemawia prawo i sprawiedliwość. Cóż więcej? Terminy już się kończyły i zostało zaledwie kilka godzin, w których prefekt miał zresztą słuchać innych spraw. Wtedy obrońcy poprosili o odroczenie o kilka dni, abym to ja zasiadł jako sędzia<sup>2</sup>. Tak bardzo zależało tym chrześcijanom, żeby prefekt nie sądził sprawy biskupa. Mówili ponadto o jakichś niestosownych postępkach, a każdy, zależnie od tego, komu sprzyjał, rozgłaszał rzeczy, które powinien badać raczej biskup jako sędzia niż prefekt.
+
+3\. Przywiodło mnie to do zakłopotania, a zarazem przypomniało przykazanie Apostoła, który gani, mówiąc: „Czyż nie wy sądzicie tych, którzy są wewnątrz?” (1 Kor 5, 12). I znowu: „Jeśli więc będziecie mieć sądy o sprawy tego świata, ustanówcie sędziami tych, którzy są w Kościele w pogardzie. Mówię to, aby was zawstydzić. Czy tak dalece nie ma wśród was nikogo mądrego, kto mógłby rozsądzić między swoimi braćmi? Tymczasem brat procesuje się z bratem, i to przed niewierzącymi” (1 Kor 6, 4–6). Podjąłem się więc rozpoznania sprawy, ale tak, by być rozjemcą i doprowadzić do ugody. Widziałem bowiem, że jeśli rozsądzę na twoją korzyść, on może się z tym nie pogodzić; jeśli zaś wyrok zapadnie na jego korzyść, ty i święta siostra, broniąc swojej sprawy, okażecie posłuszeństwo. Warunki rozstrzygania były więc nierówne. Druga strona mogłaby też podejrzewać, że sprzyjam ci ze względu na więź między biskupami. Kiedyż bowiem pokonany uważa kogokolwiek za sprawiedliwszego od siebie? Prawdą jest też, że straty wynikłe z dawnego sporu byłyby dla obu stron nie do zniesienia, gdyby jego zakończenie nie przyniosło ani korzyści, ani pociechy płynącej z hojności.
+
+4\. Widziałem więc, że wynik sądu jest niepewny, prawo sporne, a roszczenia obu stron rozliczne; że do tego dochodzą prośby pełne nienawiści, a także zarzuty podstępnego wyłudzenia reskryptów. Zauważyłem też, że tamten, gdyby wygrał, postawi ciężkie żądania: zwrotu pożytków w podwójnej wysokości i kosztów wieloletniego procesu. Tobie natomiast ze względu na twój urząd nie wypadało domagać się kosztów sporu ani jako posiadaczowi procesować się o pożytki, które już zebrałeś. Wolałem więc zakończyć spór ugodą, niż zaognić go wyrokiem. Z wyroku powstałyby bowiem nowe spory, a co najgorsze, nawet gdyby spory ustały, pozostałaby jednak nienawiść, która dla dobrych obyczajów jest stratą.
+
+5\. Znalazłem się wśród takich niepokojów, a zobowiązywały mnie niejako trzy ważne względy: na osobę biskupa, na kobietę, i to czcigodną wdowę, a także na przyjaciela. Uznałem więc, że trzeba dążyć do tego, by nikt nie został pokonany, a wszyscy zwyciężyli. I nie zawiodłem się w tym zamiarze. Wszyscy bowiem zwyciężyliście: dla braterstwa, dla natury, dla Pisma, które mówi: „Czemu raczej nie znosicie krzywdy? Czemu raczej nie dajecie się oszukać?” (1 Kor 6, 7).
+
+6\. Ale ty uważasz, że poniosłeś ciężką szkodę, tracąc swoje prawo i pieniądze. Dla biskupów lepsze są przecież straty niż zyski tego świata: „Więcej bowiem szczęścia jest w dawaniu aniżeli w braniu” (Dz 20, 35). Powiesz może: „Nie powinienem był dać się oszukać, nie powinienem był znosić krzywdy ani ponosić straty”. Cóż więc? Wolałbyś ją zadać? A choćbyś jej nie zadał, on by mówił, że jej doznał. Zobacz zatem, co mówi Apostoł: „Czemu raczej nie dajecie się oszukać?” (1 Kor 6, 7). Wydaje się więc niemal, że kto krzywdy nie znosi, ten ją wyrządził; znosić ją bowiem powinien ten, kto jest silniejszy.
+
+7\. Ale dlaczego tak z tobą rozmawiam, jakby to był mój pomysł, a nie twój? To przecież ty, niczym rozjemca w tym sporze, zaproponowałeś, by siostra do końca życia posiadała część majątku, a po jej śmierci cała posiadłość przeszła na brata i by nikt nie pozywał go ani w twoim imieniu, ani w imieniu Kościoła; niech ma ją dla siebie, jeśli tak woli, i nic z niej Kościołowi nie udziela. Kiedy to rozgłaszałem i podkreślałem, jak wielką łaskę hojności wlano w twoje serce, twój brat odpowiedział, że propozycja mu się podoba, byle znikła obawa, że posiadłość podupadnie. Jakże bowiem kobieta, a co więcej, wdowa, miałaby zarządzać posiadłością obciążoną podatkami? Co mu przyjdzie z tego, że ustąpisz mu prawa własności, skoro jego zdaniem miałby ponieść większe straty z powodu zaniedbania ziemi?
+
+8\. Przekonywało to adwokatów obu stron. Dlatego za jednomyślną zgodą wszystkich postanowiono, że Letus, mąż najznakomitszy<sup>3</sup>, przejmie ziemię i będzie co roku dawał siostrze określoną ilość zboża, wina i oliwy. Twojej świętej siostrze ubyło więc nie prawa, lecz troski; nie plonów, lecz trudu uprawy; nie dochodu, lecz niepewności losu, tej, jak to się mówi, gry w kości. Jeśli gwałtowne wichury zniszczą zbiory, twoja siostra zachowa swoją obfitość. Jeśli od nadmiernej suszy uschnie wszystko, co na tej ziemi rośnie, twojej siostrze urodzaj się nie zmniejszy. Letus sam sobie przypisze warunki, które zaproponował. Jeśli przyjdą ciężkie czasy i nadzwyczajne daniny, twoja siostra dzięki twojemu dobrodziejstwu, a kosztem Letusa, będzie od nich wolna; Letus zaś pocieszy się tym, że jest właścicielem tej ziemi.
+
+9\. Zwyciężyliście więc wszyscy: Letus, bo uzyskał do tej ziemi prawo, którego nie miał; siostra, bo będzie teraz korzystać z corocznych plonów bez procesu i bez sporu. Nikt jednak nie zwyciężył pełniej i chwalebniej niż ty. Chcąc bowiem utwierdzić swoją hojność wobec siostry, obdarzyłeś nią oboje, których łączy z tobą więź rodzeństwa: bratu oddałeś własność, a siostrze użytkowanie. Kościołowi zaś nie ujmuje się niczego, co zyskuje miłość wobec bliskich, bo miłość nie jest stratą, lecz zyskiem Chrystusa; przecież miłość jest owocem Ducha Świętego (por. Ga 5, 22). Rozpoznanie sprawy dokonało się więc na wzór apostolski. Bolało nas wcześniej, że masz proces, ale spór wyszedł na dobre, bo dzięki niemu przyoblokłeś się w kształt apostolskiego życia i przykazania. Proces nie przystawał urzędowi biskupiemu, ta ugoda zaś odpowiada nawet apostolskiej regule.
+
+10\. I nie obawiaj się, że Kościół został bez udziału w twojej hojności. I on ma twoje plony, i to obfitsze: ma owoce twojej nauki, ma daninę twojego życia, ma urodzajność, którą nawodniłeś swoim pouczeniem. Bogaty w te dochody, nie szuka tego, co doczesne, bo posiada to, co wieczne. A dodałeś mu owoce nie tylko apostolskie, lecz także ewangeliczne. Pan bowiem powiedział: „Czyńcie sobie przyjaciół niegodziwą mamoną” (Łk 16, 9). I ty uczyniłeś sobie przyjaciół, a co zadziwiające, ze skłóconych. Sprawiłeś, że rodzeństwo wróciło do praw braterstwa, a dzięki tej miłości i tej łasce może być pewne, że zostanie przyjęte do wiecznych przybytków.
+
+11\. Pokój został więc zawarty za sprawą Chrystusa i przez dwóch biskupów jako rozjemców: ciebie, który pierwszy dałeś jego wzór, i mnie, który ogłosiłem rozstrzygnięcie. Taki pokój nie będzie kulał, skoro za dochowaniem wiary padło tyle głosów, że wiarołomstwo nie może pozostać bez kary.
+
+12\. Letus będzie orał dla siostry, której przedtem zazdrościł cudzej pracy. Letus będzie zbierał żniwo dla siostry, u której przedtem nie mógł ścierpieć cudzych darów. Będzie zwoził plony do spichlerzy siostry, i to z radością, bo odzyskał także właściwy sens swojego imienia<sup>4</sup>.
+
+13\. Ty tymczasem, upodobniony do apostoła Chrystusowego i przejmując powagę proroka, powiesz do Pana: „Ty posiadłeś moje nerki<sup>5</sup>” (Ps 139, 13). Taka posiadłość bardziej przystoi Chrystusowi: niech posiada cnoty swojego kapłana i niech zbiera te owoce, które rodzą nieskazitelność i wstrzemięźliwość, a co więcej, miłość i spokój. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **twojej sprawie** – z listu wynika, że biskup Marcellus przeznaczył swoją ziemię dla owdowiałej siostry i dla Kościoła, a prawa do niej dochodził przed sądem prefekta ich brat Letus.
+
+<sup>2</sup> **zasiadł jako sędzia** – od czasów Konstantyna Wielkiego strony mogły za wspólną zgodą oddać spór cywilny pod rozstrzygnięcie biskupa zamiast urzędnika.
+
+<sup>3</sup> **mąż najznakomitszy** – łacińskie *vir clarissimus*, urzędowy tytuł osób stanu senatorskiego.
+
+<sup>4</sup> **właściwy sens swojego imienia** – imię Letus, *Laetus*, znaczy po łacinie „radosny”.
+
+<sup>5</sup> **moje nerki** – w języku Biblii nerki są siedzibą najgłębszych uczuć i pragnień. Czasownik „posiadłeś” pozwala Ambrożemu przejść od sporu o posiadłość do człowieka, który sam jest posiadłością Boga.
+
+## List 83
+
+*Chwali Syzynniusza za to, że przebaczył synowi, który ożenił się bez jego rady; wylicza korzyści, jakie ojciec z tego odniesie, i pokazuje, że tą gotowością do przebaczenia poszedł w ślady świętych.*
+
+*Ambroży Syzynniuszowi*
+
+1\. To, że na moją prośbę przebaczyłeś naszemu synowi, który ożenił się bez twojej rady, przypisuję bardziej ojcowskiemu sercu<sup>1</sup> niż twojej miłości do mnie. Więcej bowiem znaczy, że uprosiło cię samo ojcowskie serce, niż gdyby uprosił cię ktokolwiek inny. Zresztą biskup wtedy uzyskuje więcej, gdy zwycięża cnota, bo prośba biskupa jest nauką miłości rodzinnej. Uprosiła cię więc natura, uprosił syn, i to tym pełniej, że wzgląd na czyjąś prośbę bywa chwilowy, cnota zaś jest trwałą postawą i stałym usposobieniem ducha.
+
+2\. Pięknie zatem postąpiłeś, że przypomniałeś sobie, iż jesteś ojcem, tym bardziej że oburzenie było słuszne. Wolę bowiem przyznać, że była wina, aby tym większą chwałę zyskała ojcowska wyrozumiałość. A była to uraza prawdziwie ojcowska, bo tę, która miała zająć miejsce córki, a której ty miałeś się stać ojcem, powinieneś był wybrać według własnego osądu. Dzieci bowiem otrzymujemy albo z natury, albo z wyboru: w naturze jest przypadek, w wyborze osąd. Dlatego bardziej nas obciążają błędy co do dzieci przybranych niż rodzonych. Jeśli rodzone dzieci są wyrodne, składa się to na naturę; jeśli zaś niegodne okażą się te, które weszły do rodziny przez adopcję albo małżeństwo, przypisuje się to naszej pomyłce. Miałeś więc za co gniewać się na syna, ale miałeś też powód, by mu wybaczyć: żonę wybrał przecież sobie. Zyskałeś córkę bez ryzyka wyboru. Jeśli pojął dobrą żonę, zjednał ci wdzięczność; jeśli się pomylił, to przyjmując ich, uczynisz ich lepszymi, a odtrącając – gorszymi.
+
+3\. Dojrzalsza to wprawdzie decyzja, gdy ojciec oddaje dziewczynę synowi, ale większa jest wola uległości, gdy to syn przyprowadza ją do ojca i gdy wybrana przez męża wchodzi ona do domu teścia. Syn boi się wtedy, że nie spodoba się jego wybór, a synowa – że nie spodoba się jej posługa. Synową wybraną przez ojca podnosi i ośmiela przywilej tego wyboru; tę zaś obawa przed urazą czyni pokorną, a wstyd pochyla jej głowę. Jeśli zdarzy się jakieś uchybienie, jak to w życiu bywa, syn nie będzie mógł zrzucić go na żonę, jak gdyby sam był bez winy. Przeciwnie, tym bardziej będzie się starał, aby zyskać uznanie w jednym i drugim: w żonie za swój wybór, w sobie za swoje posłuszeństwo.
+
+4\. Zrobiłeś więc to, co robią dobrzy rodzice: przebaczyłeś szybko, ale dopiero uproszony. Zanim cię bowiem poproszono, nie byłoby to przebaczenie, lecz pochwała czynu. Odkładać zaś przebaczenie na dłużej byłoby i dla ciebie gorzkie, i dla nich bez pożytku; ojcowskie serce nie mogłoby już dłużej tego znieść.
+
+5–6. Abraham w najwyższym oddaniu składał na słowo Boże swego syna na całopalenie i jakby wolny od głosu natury dobywał miecza, aby zwłoka nie odebrała ofierze blasku. Kiedy jednak otrzymał rozkaz, by oszczędzić syna, chętnie schował miecz; i ten, który z wiary spieszył złożyć w ofierze jedynaka, z jeszcze większą gorliwością miłości pospieszył podstawić na ofiarę barana (por. Rdz 22, 1–13).
+
+7\. Także Józef, aby zatrzymać młodszego brata, udawał gniew na braci i oburzenie z powodu kradzieży, którą sam upozorował. Kiedy jednak jeden z braci, Juda, przypadł mu do kolan, a inni płakali, pokonany i wzruszony braterskim uczuciem nie zdołał już dłużej udawać surowości. Oddalił świadków i wyznał braciom, że są jego rodzeństwem, a on jest Józefem, którego sprzedali; że nie pamięta swojej krzywdy i po bratersku usprawiedliwia okrucieństwo braterskiej sprzedaży. To, co mógłby im zarzucić, odnosił do wyższych przyczyn: tak musiało się stać z Bożego zrządzenia, aby przeszedł do Egiptu ten, kto miał żywić swój ród potrzebujący obcego zboża i w czasie nieurodzaju wspomóc ojca i jego synów w utrzymaniu (por. Rdz 44, 1 – 45, 11).
+
+8\. A cóż powiedzieć o świętym Dawidzie? Na prośbę jednej kobiety zmiękło jego ojcowskie serce i przyjął do domu wyrodnego syna, splamionego krwią brata<sup>2</sup> (por. 2 Sm 14, 1–24).
+
+9\. Również ów ojciec z Ewangelii, gdy powracał młodszy syn, który żyjąc rozpustnie, roztrwonił cały otrzymany od ojca majątek, dał się wzruszyć pokorze jednego zdania, w którym syn wyznał, że zgrzeszył przeciw ojcu. Czule wybiegł mu na spotkanie, rzucił mu się na szyję, kazał przynieść dla niego najlepszą szatę, pierścień i sandały, a uczciwszy go pocałunkiem i obsypawszy darami, przyjął go wspaniałą ucztą (por. Łk 15, 11–24).
+
+10\. Okazałeś się ich naśladowcą dzięki ojcowskiej miłości, która najbardziej zbliża nas do Boga. Dlatego i ja chętnie zachęciłem naszą córkę, aby nawet w porze zimowej podjęła trud drogi: wygodniej spędzi zimę nie tylko w gościnnym domu, ale i w ojcowskim sercu, skoro po oburzeniu nastała już życzliwość. W pełni przecież chciałeś upodobnić się do świętych i ich naśladować, skoro oskarżyłeś tych, którzy uknutymi kłamstwami próbowali podburzyć cię przeciw dzieciom. Bądź zdrów i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **ojcowskiemu sercu** – łacińskie *pietas* oznacza tu przywiązanie i powinność, które łączą rodziców z dziećmi. To samo słowo powraca w całym liście, także tam, gdzie mowa o miłości rodzinnej i ojcowskiej.
+
+<sup>2</sup> **wyrodnego syna, splamionego krwią brata** – Absalom, syn Dawida, kazał zabić swego przyrodniego brata Amnona i uciekł z kraju. Wstawiła się za nim u króla kobieta z Tekoa.
+
+## List 84
+
+*Chwali Cynegiusza za to, że zwrócił się do niego o radę.*
+
+*Ambroży Cynegiuszowi*
+
+1\. Z jakże szlachetną skromnością przedstawiłeś mi tę sprawę! Pytałeś o radę w czymś, czego sam nie pochwalałeś, ale czyniłeś to z uległości wobec ojca, aby nie uchybić synowskiej miłości, pewny, że nie mogę odpowiedzieć nic innego niż to, co przystoi świętym więzom rodzinnym.
+
+2\. Ja zaś chętnie wziąłem na siebie twój ciężar i, jak sądzę, oddałem dziadkowi wnuczkę<sup>1</sup>. Zupełnie nie wiem, co myślał, kiedy pragnął, by została jego synową, a on z dziadka zmienił się w teścia. Więcej nie trzeba mówić, żeby i to nie przysporzyło wstydu. Bądź zdrów, synu, i kochaj nas, bo my także kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **oddałem dziadkowi wnuczkę** – ojciec Cynegiusza, Paternus, chciał ożenić syna z własną wnuczką, a więc z siostrzenicą Cynegiusza. Ambroży odradza mu to małżeństwo w liście 60.
+
+## List 85
+
+*Dziękuje Syrycjuszowi*<sup>1</sup> *za list przysłany przez prezbitera Syrusa, chwali jego szybki powrót i dodaje kilka słów o pójściu za Chrystusem.*
+
+*Ambroży Syrycjuszowi*
+
+1\. Miło mi, kiedy otrzymuję twój list. A kiedy przysyłasz kogoś z naszych współsług, tak jak teraz z listem wyprawiłeś naszego brata i współprezbitera Syrusa, radość jest podwójna. Oby tylko ta przyjemność trwała dłużej! Ledwie bowiem przybył, uznał, że trzeba wracać. Bardzo to uszczupliło to, czego pragnąłem, ale jemu przydało wiele w moich oczach.
+
+2\. Kocham bowiem tych prezbiterów i diakonów, którzy wyjechawszy dokądś, nie pozwalają sobie na dłuższą nieobecność w swojej służbie. Mówi przecież prorok: „Nie utrudziłem się<sup>2</sup>, idąc za Tobą” (por. Jr 17, 16). A któż może się utrudzić, idąc za Jezusem, skoro On sam mówi: „Przyjdźcie do Mnie wszyscy, którzy się trudzicie i jesteście obciążeni, a Ja was pokrzepię” (Mt 11, 28)? Idźmy więc zawsze za Jezusem i nie ustawajmy. Jeśli zawsze za Nim idziemy, nigdy nie słabniemy, bo On daje siły tym, którzy za Nim idą. Im bliżej więc będziesz mocy, tym będziesz mocniejszy.
+
+3\. Często, gdy za Nim idziemy, przeciwnicy mówią nam: „Gdzie jest słowo Pańskie? Niech przyjdzie!” (Jr 17, 15). My jednak nie ustawajmy w drodze i nie dajmy się z niej zawrócić podstępnym pytaniem. Mówiono to prorokowi, kiedy wtrącano go do więzienia i kiedy zanurzano go w błotnistej otchłani: „Gdzie jest słowo Pańskie? Niech przyjdzie!” (por. Jr 17, 15; 37, 15–16; 38, 6). Prorok jednak tym wytrwalej szedł dalej i dlatego doszedł do nagrody, dlatego otrzymał wieniec (por. 1 Kor 9, 24–25). Nie utrudził się bowiem ten, kto szedł za Jezusem: „Nie ma trudu w Jakubie i nie ujrzy się boleści w Izraelu” (Lb 23, 21). Bądź zdrów i kochaj nas, bo i my kochamy tego, który nas kocha i jest nam ojcem.
+
+**Przypisy**
+
+<sup>1</sup> **Syrycjuszowi** – Syrycjusz był biskupem Rzymu w latach 384–399.
+
+<sup>2</sup> **Nie utrudziłem się** – cały wywód opiera się na łacińskim *laborare*, które znaczy zarówno „trudzić się”, jak i „być znużonym, ustawać”. Kto idzie za Jezusem, nie ustaje, bo od Niego otrzymuje siły.
+
+## List 86
+
+*O listach, które w obie strony przewiózł Pryskus.*
+
+*Ambroży Syrycjuszowi*<sup>1</sup>
+
+1\. Mojemu przyjacielowi i rówieśnikowi Pryskusowi dałeś list, gdy wybierał się do mnie. Ja także, gdy wracał, wręczyłem mu list, który byłem mu winien z obowiązku i z miłości. Swoją przysługą wynagrodził więc nas obu, bo i mnie oddał twój list, i tobie mój. Dlatego w zapłatę za tę przysługę powinien zyskać jeszcze większą przychylność. Bądź zdrów, bracie, i kochaj nas, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **Syrycjuszowi** – zob. wyżej, przypis do listu 85.
+
+## List 87
+
+*Chwali Polibiusza i wyjaśnia, że na jego prośbę napisał do Segacjusza i Delfina dwa listy.*
+
+*Ambroży biskupom Segacjuszowi i Delfinowi*<sup>1</sup>
+
+1\. Nasz syn Polibiusz, wróciwszy z Afryki, gdzie znakomicie sprawował urząd prokonsula<sup>2</sup>, spędził z nami kilka dni i swoją ogromną życzliwością zapadł mi głęboko w serce.
+
+2\. Potem, gdy chciał już stąd odejść i ruszyć w drogę, poprosił, żebym napisał do każdego z was. Obiecałem, że tak będzie. Podyktowałem więc list i dałem mu go, zaadresowany do was obu. Zażądał drugiego. Odpowiedziałem, że zgodnie z naszym zwyczajem i praktyką list jest skierowany do was obu, bo wasze święte serca cieszą się nie liczbą listów, lecz połączeniem imion, i nie mogłyby znieść, żeby rozdzielono imiona tych, których łączy miłość; a mnie moja powinność każe korzystać z tego skrótu, jaki daje miłość.
+
+3\. Po cóż mówić więcej? Domagał się drugiego, więc dałem, żeby i jemu nie odmówić tego, o co prosił, i u siebie nie zmieniać tego, co weszło w zwyczaj. W ten sposób on ma co oddać każdemu z was, bo tłumaczy się tylko tym, że gdyby oddał list jednemu, do drugiego przyszedłby z pustymi rękami. Ja zaś spłacę wam dług niepodzielnej życzliwości bez obawy, że kogoś urażę, i bez skrupułów, że was dzielę. Zresztą taki sposób pisania jest także apostolski: i jeden może pisać do wielu, jak Paweł do Galatów, i dwóch do jednego, jak napisano: „Paweł, więzień Jezusa Chrystusa, i Tymoteusz, brat, do Filemona” (Flm 1). Pozdrawiam was. Kochajcie nas i módlcie się za nas, bo ja was kocham.
+
+**Przypisy**
+
+<sup>1</sup> **Delfinowi** – Delfin był biskupem Bordeaux; ochrzcił Paulina, późniejszego biskupa Noli.
+
+<sup>2</sup> **urząd prokonsula** – prokonsul Afryki był namiestnikiem prowincji ze stolicą w Kartaginie; był to jeden z najbardziej zaszczytnych urzędów na Zachodzie.
+
+## List 88
+
+*Chwali Pryskusa, który przewoził listy ich obu.*
+
+*Ambroży Attykowi*
+
+1\. Mojemu Pryskusowi dałeś list. Mój Pryskus oddał go mnie, a ja dałem swój Pryskusowi. Ty kochaj Pryskusa, jak zwykle, a nawet bardziej niż zwykle. Zachęcam cię do tego, bo i ja mojego Pryskusa cenię nadzwyczajnie. Dawna jest bowiem ta nasza miłość do niego: już od dzieciństwa rosła razem z nami, w miarę jak przybywało nam lat. Zobaczyłem go jednak dopiero po długim czasie, tak że naprawdę przybył do mnie jako dawny Pryskus<sup>1</sup>: nie tylko z imienia, lecz także z powodu tak długiej rozłąki. Bądź zdrów i kochaj nas, którzy jesteśmy ci oddani, bo my kochamy ciebie.
+
+**Przypisy**
+
+<sup>1</sup> **dawny Pryskus** – gra słów: imię *Priscus* znaczy po łacinie „dawny”, „starodawny”. Do tego samego nawiązują wcześniejsze słowa o „dawnej” miłości.
+
+## List 89
+
+*Pisze o liście Alipiusza do siebie i o swoich listach do niego.*
+
+*Ambroży Alipiuszowi*
+
+1\. Antioch, mąż rangi konsularnej, oddał mi list od twojej dostojności, a ja nie uchyliłem się od obowiązku odpowiedzi: wysłałem list przez swoich ludzi, a jeśli się nie mylę, to gdy nadarzyła się druga sposobność, posłałem jeszcze jeden. Uważam jednak, że przysług przyjaźni nie należy odmierzać równą miarą, lecz raczej je pomnażać. Dlatego wypadało, zwłaszcza gdy wraca ten, kto twoim listem zaciągnął na moje konto tak wielki dług, odwzajemnić się jakimś moim słowem. Tak i ja wywiążę się z długu wobec was obu, i on wobec ciebie, bo powinien był przywieźć coś w zamian za to, co otrzymał. Bądź zdrów i kochaj tych, którzy ciebie kochają.
+
+## List 90
+
+*Wspomina miłość Antoniusza do siebie i swoją do niego.*
+
+*Ambroży Antoniuszowi*
+
+1\. Ty nigdy dla mnie nie milczysz i nigdy nie będę się skarżył, że pominąłeś mnie milczeniem, bo wiem, że nie brak mnie w twoim sercu. Skoro bowiem dajesz to, co cenniejsze, jakże mógłbyś odmówić tego, co często trafia nawet do wielu, nie tyle z potrzeby miłości, ile z wymiany uprzejmości?
+
+2\. Ja zaś także po własnym sercu poznaję, co dzieje się w twoim. Dlatego nigdy nie uważam, że ja jestem daleko od ciebie albo ty ode mnie, bo zawsze jesteśmy złączeni duchem. Nigdy też nie sądzę, że brak mi twoich listów albo tobie moich, skoro codziennie rozmawiam z tobą jak twarzą w twarz i ku tobie kieruję oczy, uczucia i wszystkie swoje starania.
+
+3\. W taki sposób miło mi się z tobą spotykać, bo moje listy – powiem otwarcie, skoro mówię do nieodłącznej cząstki mojego serca – mnie zawstydzają. Proszę więc, żebyś zaniechał podziękowań. Największą zapłatą za to, co dla was robię, jest dla mnie to, że mogę uważać, iż nie uchybiłem powinności wobec was. Bądź zdrów i kochaj nas, bo i ja ciebie kocham.
+
+## List 91
+
+*Chwali Kandydiana, a siebie pomniejsza.*
+
+*Ambroży bratu Kandydianowi*
+
+1\. Wielki jest blask twojej mowy, ale jeszcze jaśniej świeci mi on w twoim uczuciu, bo w listach widzę światło twojego umysłu, najmilszy i najszczęśliwszy bracie. Niech Pan ci błogosławi i da ci swoją łaskę, bo w twoich listach rozpoznaję raczej twoje życzenia niż moje zasługi. Jakież bowiem moje zasługi mogłyby dorównać tak wspaniałym twoim słowom? Kochaj nas, bracie, bo my kochamy ciebie.
