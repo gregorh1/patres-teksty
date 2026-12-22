@@ -57,7 +57,7 @@ Trzy teksty z Wikiźródeł są w domenie publicznej. Metryczka każdego tekstu 
 
 ## Wersje
 
-Po każdym dodaniu albo poprawieniu tekstów publikujemy nową wersję w zakładce Releases. Jej opis wymienia teksty nowe, poprawione i usunięte. Każdy nowy przekład ma też własny numer wersji i datę w metryczce.
+Po każdym dodaniu albo poprawieniu tekstów publikujemy nową wersję w zakładce Releases. Jej opis wymienia teksty nowe, uzupełnione, poprawione i usunięte. Każdy nowy przekład ma też własny numer wersji i datę w metryczce.
 
 ## Błędy
 

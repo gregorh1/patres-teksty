@@ -178,14 +178,23 @@ class Readme(unittest.TestCase):
 class Release(unittest.TestCase):
     def test_notes(self):
         a = {'id': 'a', 'author': 'A', 'title': 'Ta', 'era': 'IV w.',
-             'sha256': '1', 'words': 1000}
+             'sha256': '1', 'words': 1000, 'structureLabel': '3 księgi'}
         b = dict(a, id='b', title='Tb', sha256='2')
         c = dict(a, id='c', title='Tc', sha256='3')
+        d = dict(a, id='d', title='Td', sha256='4',
+                 structureLabel='księga 1 z 3')
+        f = dict(d, id='f', title='Tf', sha256='5')
         new = {'updated': '2026-11-20', 'contentVersion': 'x',
-               'texts': [dict(a), dict(b, sha256='9'), c]}
-        notes = z.release_notes(new, {'texts': [a, b]})
-        self.assertIn('Nowe teksty:\n\n- A, *Tc*\n', notes)
-        self.assertIn('Poprawione teksty:\n\n- A, *Tb*\n', notes)
+               'texts': [dict(a), dict(b, sha256='9', words=1010), c,
+                         dict(d, sha256='8', words=3000,
+                              structureLabel='3 księgi'),
+                         dict(f, sha256='7', words=3000,
+                              structureLabel=None)]}
+        notes = z.release_notes(new, {'texts': [a, b, d, f]})
+        self.assertIn('Nowe teksty:\n\n- A, *Tc*\n\n', notes)
+        self.assertIn('Uzupełnione teksty:\n\n- A, *Td*: 3 księgi\n'
+                      '- A, *Tf*\n\n', notes)
+        self.assertIn('Poprawione teksty:\n\n- A, *Tb*\n\n', notes)
         self.assertNotIn('Usunięte', notes)
         self.assertIn('Pierwsza wersja', z.release_notes(new, None))
         self.assertEqual(z.tag(new), 'v2026.11.20-x')

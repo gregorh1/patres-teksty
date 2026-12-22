@@ -4,7 +4,7 @@
 
 Polskie przekłady pism Ojców Kościoła i dawnych pisarzy chrześcijańskich z aplikacji Patres ([Google Play](https://play.google.com/store/apps/details?id=eu.devgreg.patres), [App Store](https://apps.apple.com/app/id6822321510)).
 
-Repozytorium zawiera 204 teksty, razem około 8,2 miliona słów. To dzieła 80 autorów od I do XVI wieku, a do tego list apostolski Piusa XI z 1926 roku. 201 tekstów to nowe przekłady: 153 dzieła przełożono z łaciny, a 48 z greki. Trzy pozostałe teksty pochodzą z Wikiźródeł. Spis wszystkich tekstów jest w pliku [SPIS.md](SPIS.md), a pliki do pobrania są na stronie projektu: https://gregorh1.github.io/patres-teksty/.
+Repozytorium zawiera 243 teksty, razem około 13,6 miliona słów. To dzieła 97 autorów od I do XVII wieku, a do tego list apostolski Piusa XI z 1926 roku. 240 tekstów to nowe przekłady: 175 dzieł przełożono z łaciny, a 65 z greki. Trzy pozostałe teksty pochodzą z Wikiźródeł. Spis wszystkich tekstów jest w pliku [SPIS.md](SPIS.md), a pliki do pobrania są na stronie projektu: https://gregorh1.github.io/patres-teksty/.
 
 ## Kto przełożył te teksty
 
@@ -57,7 +57,7 @@ Trzy teksty z Wikiźródeł są w domenie publicznej. Metryczka każdego tekstu 
 
 ## Wersje
 
-Po każdym dodaniu albo poprawieniu tekstów publikujemy nową wersję w zakładce Releases. Jej opis wymienia teksty nowe, poprawione i usunięte. Każdy nowy przekład ma też własny numer wersji i datę w metryczce.
+Po każdym dodaniu albo poprawieniu tekstów publikujemy nową wersję w zakładce Releases. Jej opis wymienia teksty nowe, uzupełnione, poprawione i usunięte. Każdy nowy przekład ma też własny numer wersji i datę w metryczce.
 
 ## Błędy
 
@@ -67,4 +67,4 @@ Pliki w tym repozytorium generujemy skryptem z danych aplikacji, dlatego nie prz
 
 ## In English
 
-Polish translations of works of the Church Fathers and other early Christian writers, published with the Patres app: 204 texts in all. Claude (Opus), Anthropic's language model, translated 201 of them from Greek and Latin editions that are in the public domain or under free licenses. No specialist has reviewed these translations, which are licensed under CC BY-SA 4.0. The other three texts come from Polish Wikisource and are in the public domain. Each text is available as Markdown, EPUB, HTML and JSON; the files are on https://gregorh1.github.io/patres-teksty/ and the JSON format is described (in Polish) in `FORMAT.md`.
+Polish translations of works of the Church Fathers and other early Christian writers, published with the Patres app: 243 texts in all. Claude (Opus), Anthropic's language model, translated 240 of them from Greek and Latin editions that are in the public domain or under free licenses. No specialist has reviewed these translations, which are licensed under CC BY-SA 4.0. The other three texts come from Polish Wikisource and are in the public domain. Each text is available as Markdown, EPUB, HTML and JSON; the files are on https://gregorh1.github.io/patres-teksty/ and the JSON format is described (in Polish) in `FORMAT.md`.

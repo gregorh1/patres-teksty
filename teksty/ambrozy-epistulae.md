@@ -6,7 +6,7 @@
 - **Czas powstania:** między 374 a 397
 - **Epoka:** IV w.
 - **Przekład:** Claude (Opus), 2026
-- **Podstawa przekładu:** J.-P. Migne, Patrologia Latina 16, Paris 1880, kol. 875–1286; wersja cyfrowa: OpenGreekAndLatin (patrologia\_latina-dev) (CC BY-SA 4.0)
+- **Podstawa przekładu:** J.-P. Migne, Patrologia Latina 16, Paris 1845, kol. 875–1286; wersja cyfrowa: OpenGreekAndLatin (patrologia\_latina-dev) (CC BY-SA 4.0)
 - **Zakres:** 6 listów z 91
 - **Wersja:** 1.0, 12 listopada 2026
 - **Licencja:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl)

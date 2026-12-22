@@ -15,7 +15,8 @@ Patres app.
         KATALOG/archiwa
     python3 narzedzia/zbuduj.py --tag | --tytul | --notatki [LISTA]
         the tag, title and notes of a release; the notes name the texts
-        added, changed or removed since LISTA, the previous teksty.json
+        added, completed, corrected or removed since LISTA, the previous
+        teksty.json
 
 Standard library only.
 """
@@ -49,7 +50,7 @@ CC_BY_SA = 'CC BY-SA 4.0'
 PUBLIC_DOMAIN = 'public_domain'
 # The texts from Wikisource, which README.szablon.md describes by name.
 WIKISOURCE = {'bogurodzica', 'chryzostom-mysli', 'skarga-kazania-sejmowe'}
-# The texts written after the 16th century, which README.szablon.md names
+# The texts written after the 17th century, which README.szablon.md names
 # apart from the range of centuries.
 MODERN = {'pius-xi-teterrima-ac-miseranda'}
 MONTHS = ('stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca',
@@ -1043,9 +1044,9 @@ def check_index(index: dict) -> list[str]:
     if public != WIKISOURCE:
         problems.append(f'teksty w domenie publicznej to {sorted(public)}; '
                         'popraw WIKISOURCE i README.szablon.md')
-    modern = {e['id'] for e in texts if 16 < century(e['era']) < 99}
+    modern = {e['id'] for e in texts if 17 < century(e['era']) < 99}
     if modern != MODERN:
-        problems.append(f'teksty po XVI wieku to {sorted(modern)}; '
+        problems.append(f'teksty po XVII wieku to {sorted(modern)}; '
                         'popraw MODERN i README.szablon.md')
     unknown = [e['id'] for e in texts if century(e['era']) == 99]
     if unknown:
@@ -1178,16 +1179,23 @@ def release_notes(index: dict, previous: dict | None) -> str:
     else:
         old = {e['id']: e for e in previous['texts']}
         new = {e['id']: e for e in texts}
+        changed = [e for i, e in new.items()
+                   if i in old and old[i]['sha256'] != e['sha256']]
+        # A text that got more of its work ("4 listy z 276", now "276 listów").
+        grown = [e for e in changed
+                 if e['words'] > old[e['id']]['words']
+                 and e['structureLabel'] != old[e['id']]['structureLabel']]
         groups = (
             ('Nowe teksty', [e for i, e in new.items() if i not in old]),
-            ('Poprawione teksty', [e for i, e in new.items()
-                                   if i in old
-                                   and old[i]['sha256'] != e['sha256']]),
+            ('Uzupełnione teksty', grown),
+            ('Poprawione teksty', [e for e in changed if e not in grown]),
             ('Usunięte teksty', [e for i, e in old.items() if i not in new]))
         for label, items in groups:
             if items:
                 out += [f'{label}:', '']
                 out += [f"- {e['author']}, *{e['title']}*"
+                        + (f": {e['structureLabel']}"
+                           if items is grown and e['structureLabel'] else '')
                         for e in ordered(items)]
                 out.append('')
         if not any(items for _, items in groups):

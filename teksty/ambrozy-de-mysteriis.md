@@ -6,7 +6,7 @@
 - **Czas powstania:** ok. 390
 - **Epoka:** IV w.
 - **Przekład:** Claude (Opus), 2026
-- **Podstawa przekładu:** J.-P. Migne, Patrologia Latina 16, Paris 1880; wersja cyfrowa: OpenGreekAndLatin (patrologia\_latina-dev) (CC BY-SA 4.0)
+- **Podstawa przekładu:** J.-P. Migne, Patrologia Latina 16, Paris 1845; wersja cyfrowa: OpenGreekAndLatin (patrologia\_latina-dev) (CC BY-SA 4.0)
 - **Zakres:** 9 rozdziałów
 - **Wersja:** 1.0, 4 października 2026
 - **Licencja:** [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl)
