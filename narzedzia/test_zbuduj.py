@@ -126,6 +126,19 @@ class Index(unittest.TestCase):
                          z.PAGES + '/epub/proba.epub')
         self.assertEqual(entry['files']['md'], z.RAW + '/teksty/proba.md')
 
+    def test_polish_original_names_its_edition(self):
+        text = sample_text()
+        text.update(translator=None, translationYear=None,
+                    license=z.PUBLIC_DOMAIN,
+                    colophon='Wersja 1.0, 23 grudnia 2026. Polski oryginał.')
+        entry = sample_entry(text)
+        self.assertEqual(entry['version'], '1.0')
+        self.assertIsNone(entry['translatedFrom'])
+        entry['id'] = min(z.SCANNED)
+        md = z.text_markdown(entry, text)
+        self.assertIn('- **Wydanie:** Wydanie & spółka', md)
+        self.assertNotIn('Przekład:', md)
+
     def test_translation_needs_version_and_language(self):
         text = sample_text()
         text['colophon'] = 'Przekład z greki.'
@@ -172,7 +185,17 @@ class Readme(unittest.TestCase):
         self.assertIn('3 teksty, razem około 7,9 miliona słów', text)
         self.assertIn('2 autorów od I do XVI wieku', text)
         self.assertIn('2 teksty to nowe przekłady: 1 dzieło przełożono '
-                      'z łaciny, a 1 z greki', text)
+                      'z łaciny i 1 z greki', text)
+
+    def test_languages(self):
+        def works(*codes):
+            return [{'translatedFrom': code} for code in codes]
+        self.assertEqual(z.by_language(works('grc', 'grc')),
+                         '2 dzieła przełożono z greki')
+        self.assertEqual(
+            z.by_language(works('de', 'la', 'it', 'grc', 'la', 'grc')),
+            '2 dzieła przełożono z łaciny, 2 z greki, 1 z włoskiego '
+            'i 1 z niemieckiego')
 
 
 class Release(unittest.TestCase):

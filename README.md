@@ -4,15 +4,17 @@
 
 Polskie przekłady pism Ojców Kościoła i dawnych pisarzy chrześcijańskich z aplikacji Patres ([Google Play](https://play.google.com/store/apps/details?id=eu.devgreg.patres), [App Store](https://apps.apple.com/app/id6822321510)).
 
-Repozytorium zawiera 259 tekstów, razem około 13,9 miliona słów. To dzieła 104 autorów od I do XVII wieku, a do tego list apostolski Piusa XI z 1926 roku. 256 tekstów to nowe przekłady: 189 dzieł przełożono z łaciny, a 67 z greki. Trzy pozostałe teksty pochodzą z Wikiźródeł. Spis wszystkich tekstów jest w pliku [SPIS.md](SPIS.md), a pliki do pobrania są na stronie projektu: https://gregorh1.github.io/patres-teksty/.
+Repozytorium zawiera 329 tekstów, razem około 14,3 miliona słów. To dzieła 125 autorów od I do XVII wieku i osiem tekstów z XIX i XX wieku: trzy dokumenty Piusa X i Piusa XI, fragment *Wiedzy krzyża* Edyty Stein oraz pisma Zygmunta Szczęsnego Felińskiego, Józefa Sebastiana Pelczara, Jana Beyzyma i Józefa Bilczewskiego. 322 teksty to nowe przekłady: 198 dzieł przełożono z łaciny, 122 z greki, 1 z włoskiego i 1 z niemieckiego. Z pozostałych trzy pochodzą z Wikiźródeł, a cztery odczytaliśmy ze skanów dawnych polskich wydań. Spis wszystkich tekstów jest w pliku [SPIS.md](SPIS.md), a pliki do pobrania są na stronie projektu: https://gregorh1.github.io/patres-teksty/.
 
-## Kto przełożył te teksty
+## Kto przełożył i opracował te teksty
 
-Nowe przekłady wykonał model językowy Claude (Opus) firmy Anthropic. Podstawą były teksty greckie i łacińskie z wydań, które są w domenie publicznej, albo ich wersje cyfrowe na wolnych licencjach. Metryczka każdego tekstu podaje wydanie, z którego powstał przekład.
+Nowe przekłady wykonał model językowy Claude (Opus) firmy Anthropic. Podstawą były wydania w językach oryginału, które są w domenie publicznej, albo ich wersje cyfrowe na wolnych licencjach. Metryczka każdego tekstu podaje wydanie, z którego powstał przekład.
 
 Przekładów nie czytał żaden specjalista, patrolog ani filolog klasyczny. Mogą zawierać błędy w rozumieniu oryginału, w imionach i w odsyłaczach do Pisma Świętego. W pracy naukowej korzystaj z wydania krytycznego i z przekładów wydanych drukiem.
 
 Teksty z Wikiźródeł to Bogurodzica, dwa z ośmiu Kazań sejmowych Piotra Skargi i Myśli św. Jana Chryzostoma. Bogurodzica i kazania Skargi powstały po polsku. Myśli to przekład z 1937 roku pod redakcją Józefa Birkenmajera.
+
+Ze skanów Polony, cyfrowej biblioteki prowadzonej przez Bibliotekę Narodową, pochodzą konferencje duchowne Felińskiego, *Życie duchowne* Pelczara, listy Beyzyma i listy pasterskie Bilczewskiego. Z każdej z tych książek wybraliśmy jedną część. Skany odczytał ten sam model językowy. Poprawił błędy druku i zapisał teksty w dzisiejszej pisowni, a słów autorów nie zmieniał. Tych czterech tekstów też nie czytał żaden specjalista.
 
 ## Formaty
 
@@ -53,11 +55,13 @@ Nowe przekłady udostępniamy na licencji [Creative Commons Uznanie autorstwa - 
 
 Przykład podpisu: "Didache, przekład: Claude (Opus), projekt Patres, licencja CC BY-SA 4.0, https://github.com/gregorh1/patres-teksty".
 
-Trzy teksty z Wikiźródeł są w domenie publicznej. Metryczka każdego tekstu podaje jego licencję.
+Trzy teksty z Wikiźródeł i cztery teksty ze skanów polskich wydań są w domenie publicznej. Metryczka każdego tekstu podaje jego licencję.
+
+Edyta Stein zginęła w 1942 roku, więc w Unii Europejskiej jej tekst jest w domenie publicznej od 2013 roku. W Stanach Zjednoczonych niemiecki oryginał może być jeszcze chroniony.
 
 ## Wersje
 
-Po każdym dodaniu albo poprawieniu tekstów publikujemy nową wersję w zakładce Releases. Jej opis wymienia teksty nowe, uzupełnione, poprawione i usunięte. Każdy nowy przekład ma też własny numer wersji i datę w metryczce.
+Po każdym dodaniu albo poprawieniu tekstów publikujemy nową wersję w zakładce Releases. Jej opis wymienia teksty nowe, uzupełnione, poprawione i usunięte. Nowe przekłady i teksty ze skanów mają też w metryczce własny numer wersji i datę.
 
 ## Błędy
 
@@ -67,4 +71,4 @@ Pliki w tym repozytorium generujemy skryptem z danych aplikacji, dlatego nie prz
 
 ## In English
 
-Polish translations of works of the Church Fathers and other early Christian writers, published with the Patres app: 259 texts in all. Claude (Opus), Anthropic's language model, translated 256 of them from Greek and Latin editions that are in the public domain or under free licenses. No specialist has reviewed these translations, which are licensed under CC BY-SA 4.0. The other three texts come from Polish Wikisource and are in the public domain. Each text is available as Markdown, EPUB, HTML and JSON; the files are on https://gregorh1.github.io/patres-teksty/ and the JSON format is described (in Polish) in `FORMAT.md`.
+Polish translations of works of the Church Fathers and other early Christian writers, published with the Patres app: 329 texts in all. Claude (Opus), Anthropic's language model, translated 322 of them, nearly all from Greek and Latin, from editions that are in the public domain or under free licenses. No specialist has reviewed these translations, which are licensed under CC BY-SA 4.0. The other seven texts are in the public domain: three come from Polish Wikisource, and four Polish originals were read off scans of old editions. Edith Stein's text is in the public domain in the European Union, but its German original may still be protected in the United States. Each text is available as Markdown, EPUB, HTML and JSON; the files are on https://gregorh1.github.io/patres-teksty/ and the JSON format is described (in Polish) in `FORMAT.md`.

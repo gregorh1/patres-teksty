@@ -24,18 +24,18 @@ Pola jednego tekstu na liście:
 | `era` | wiek powstania, na przykład `IV w.` |
 | `yearWritten` | czas powstania dokładniej, jeżeli jest znany, na przykład `przełom I i II w.` |
 | `category` | rodzaj pisma, na przykład `patrystyka` albo `kaznodziejstwo` |
-| `translatedFrom` | język oryginału nowego przekładu: `la` (łacina) albo `grc` (greka); `null` w tekstach z Wikiźródeł |
-| `translator` | tłumacz albo redaktor przekładu |
+| `translatedFrom` | język oryginału nowego przekładu: `la` (łacina), `grc` (greka), `it` (włoski) albo `de` (niemiecki); `null` w tekstach z Wikiźródeł i w polskich oryginałach |
+| `translator` | tłumacz albo redaktor przekładu; `null` w tekstach napisanych po polsku |
 | `translationYear` | rok przekładu |
-| `source` | wydanie, z którego powstał przekład, albo źródło tekstu |
+| `source` | wydanie, z którego powstał przekład albo odpis polskiego oryginału, albo źródło tekstu |
 | `license` | `CC BY-SA 4.0` albo `public_domain` |
 | `status` | `complete` dla całego dzieła, `partial` dla wyboru albo części dzieła |
 | `structureLabel` | zakres tekstu po polsku, na przykład `Tytuł i 16 rozdziałów` |
 | `structureLabelEn` | zakres tekstu po angielsku |
 | `chaptersCount` | liczba rozdziałów w pliku tekstu |
-| `version` | wersja przekładu z metryczki, na przykład `1.0`; `null` w tekstach z Wikiźródeł |
+| `version` | wersja przekładu albo odpisu z metryczki, na przykład `1.0`; `null` w tekstach z Wikiźródeł |
 | `date` | data tej wersji w formacie RRRR-MM-DD |
-| `words` | liczba słów w rozdziałach razem ze wstępem tłumacza, bez przypisów |
+| `words` | liczba słów w rozdziałach razem z naszym wstępem, bez przypisów |
 | `size` | rozmiar pliku JSON tekstu w bajtach |
 | `sha256` | skrót SHA-256 pliku JSON tekstu |
 | `files` | adresy plików tekstu w czterech formatach: `json`, `epub` i `html` na stronie projektu oraz `md`, sam plik z repozytorium na serwerze raw.githubusercontent.com |
@@ -49,7 +49,7 @@ To ten sam plik, którego używa aplikacja Patres. Pola opisu tekstu mają te sa
 | `formatVersion` | wersja formatu pliku w aplikacji, dziś 2; tekstom z Wikiźródeł brakuje tego pola |
 | `language` | język tekstu, zawsze `pl` |
 | `description` | krótki opis dzieła |
-| `colophon` | metryczka przekładu: wersja i data, język oryginału, wydanie i tłumacz; tekstom z Wikiźródeł brakuje tego pola |
+| `colophon` | metryczka przekładu: wersja i data, język oryginału, wydanie i tłumacz; w polskim oryginale wersja i data oraz kto odczytał skan; tekstom z Wikiźródeł brakuje tego pola |
 | `chapters` | rozdziały w kolejności czytania |
 
 Pola rozdziału:
@@ -58,7 +58,7 @@ Pola rozdziału:
 | --- | --- |
 | `title` | tytuł rozdziału |
 | `group` | nazwa księgi albo części dzieła, do której należy rozdział; kolejne rozdziały z tą samą nazwą tworzą jedną księgę |
-| `intro` | `true` we wstępie tłumacza |
+| `intro` | `true` we wstępie, który napisaliśmy do przekładu albo do polskiego oryginału |
 | `content` | treść rozdziału |
 | `notes` | przypisy rozdziału |
 

@@ -50,14 +50,20 @@ CC_BY_SA = 'CC BY-SA 4.0'
 PUBLIC_DOMAIN = 'public_domain'
 # The texts from Wikisource, which README.szablon.md describes by name.
 WIKISOURCE = {'bogurodzica', 'chryzostom-mysli', 'skarga-kazania-sejmowe'}
+# The texts written in Polish that we read off scans of old editions, which
+# README.szablon.md describes by name too.
+SCANNED = {'beyzym-listy', 'bilczewski-listy-pasterskie',
+           'felinski-konferencje', 'pelczar-zycie-duchowne'}
 # The texts written after the 17th century, which README.szablon.md names
 # apart from the range of centuries.
-MODERN = {'pius-xi-teterrima-ac-miseranda'}
+MODERN = SCANNED | {'pius-x-divino-afflatu', 'pius-xi-ecclesiam-dei',
+                    'pius-xi-teterrima-ac-miseranda', 'stein-wiedza-krzyza'}
 MONTHS = ('stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca',
           'lipca', 'sierpnia', 'września', 'października', 'listopada',
           'grudnia')
 # The languages a colophon names ("Przekład z łaciny") and their codes.
-LANGUAGES = {'łaciny': 'la', 'greki': 'grc'}
+LANGUAGES = {'łaciny': 'la', 'greki': 'grc', 'włoskiego': 'it',
+             'niemieckiego': 'de'}
 ARCHIVE_FORMATS = ('epub', 'html', 'md', 'json')
 
 
@@ -282,7 +288,7 @@ def facts(entry: dict, text: dict) -> list[tuple[str, str | None]]:
         out.append(('Przekład', translation))
     if text.get('source'):
         label = ('Podstawa przekładu' if entry['license'] == CC_BY_SA
-                 else 'Źródło')
+                 else 'Wydanie' if entry['id'] in SCANNED else 'Źródło')
         out.append((label, text['source']))
     if entry.get('structureLabel'):
         out.append(('Zakres', entry['structureLabel']))
@@ -406,12 +412,26 @@ def millions(words: int) -> str:
     return f'{words / 1_000_000:.1f}'.replace('.', ',')
 
 
+def by_language(translations: list[dict]) -> str:
+    """How many of the works come from each of LANGUAGES: "2 dzieła
+    przełożono z łaciny, 2 z greki i 1 z włoskiego"."""
+    parts = []
+    for name, code in LANGUAGES.items():
+        n = sum(e['translatedFrom'] == code for e in translations)
+        if not n:
+            continue
+        works = f"{plural(n, 'dzieło', 'dzieła', 'dzieł')} przełożono"
+        parts.append(f'{n if parts else works} z {name}')
+    if len(parts) < 2:
+        return ''.join(parts)
+    return f"{', '.join(parts[:-1])} i {parts[-1]}"
+
+
 def readme(index: dict) -> str:
     texts = index['texts']
     ours = [e for e in texts if e['license'] == CC_BY_SA]
     older = [e for e in texts if e['id'] not in MODERN]
     centuries = sorted(century(e['era']) for e in older)
-    latin = sum(e['translatedFrom'] == 'la' for e in ours)
     values = {
         'teksty': plural(len(texts), 'tekst', 'teksty', 'tekstów'),
         'slowa': millions(sum(e['words'] for e in texts)),
@@ -420,8 +440,7 @@ def readme(index: dict) -> str:
         'od': roman(centuries[0]),
         'do': roman(centuries[-1]),
         'przeklady': plural(len(ours), 'tekst', 'teksty', 'tekstów'),
-        'lacina': plural(latin, 'dzieło', 'dzieła', 'dzieł'),
-        'greka': str(sum(e['translatedFrom'] == 'grc' for e in ours)),
+        'jezyki': by_language(ours),
         'n': str(len(texts)),
         'p': str(len(ours)),
         'GITHUB': GITHUB,
@@ -889,9 +908,11 @@ def landing_page(index: dict) -> str:
            'chrześcijańskich z aplikacji Patres: '
            f"{plural(len(texts), 'tekst', 'teksty', 'tekstów')}, razem "
            f'około {words} miliona słów. Model językowy Claude (Opus) firmy '
-           f'Anthropic przełożył {ours} z nich z łaciny i z greki. Tych '
-           'przekładów nie czytał żaden specjalista. Trzy teksty pochodzą '
-           'z Wikiźródeł i są w domenie publicznej.</p>',
+           f'Anthropic przełożył {ours} z nich z języków oryginału, prawie '
+           'wszystkie z łaciny i z greki. Tych przekładów nie czytał żaden '
+           'specjalista. Trzy teksty pochodzą z Wikiźródeł, a cztery ze '
+           'skanów dawnych polskich wydań. Te siedem tekstów jest w domenie '
+           'publicznej.</p>',
            '<p>Licencja, format plików i sposób podawania źródła są opisane '
            f'w <a href="{GITHUB}#readme">README repozytorium</a>.</p>',
            f'<p>Wszystkie teksty w jednym archiwum zip: {archives}.</p>',
@@ -1041,9 +1062,9 @@ def check_index(index: dict) -> list[str]:
     if not licenses <= {CC_BY_SA, PUBLIC_DOMAIN}:
         problems.append(f'nieznana licencja: {licenses}')
     public = {e['id'] for e in texts if e['license'] == PUBLIC_DOMAIN}
-    if public != WIKISOURCE:
+    if public != WIKISOURCE | SCANNED:
         problems.append(f'teksty w domenie publicznej to {sorted(public)}; '
-                        'popraw WIKISOURCE i README.szablon.md')
+                        'popraw WIKISOURCE, SCANNED i README.szablon.md')
     modern = {e['id'] for e in texts if 17 < century(e['era']) < 99}
     if modern != MODERN:
         problems.append(f'teksty po XVII wieku to {sorted(modern)}; '

@@ -123,8 +123,8 @@
    "nameOriginal": "Pseudo-Chrysostomus",
    "dates": "",
    "era": "IV–VI w.",
-   "bio": "Pseudo-Chryzostom to umowne miano nieznanych autorów pism przekazanych pod imieniem św. Jana Chryzostoma, biskupa Konstantynopola (zm. 407). Chryzostom był najsławniejszym kaznodzieją Kościoła greckiego i przypisano mu bardzo wiele cudzych homilii, nie tylko greckich. Na Zachodzie krążyły pod jego imieniem także kazania napisane od razu po łacinie. Do nich należą dwa kazania „O pocieszeniu w obliczu śmierci”, dzieło kaznodziei z IV albo V wieku; wydanie Migne’a drukuje je wśród pism niepewnych w dodatku do dzieł Augustyna. Łacińska jest też „Homilia o Psalmach 22 i 116” z VI wieku. Według benedyktyna Germaina Morina należy do grupy mów, których autorem był może Jan, biskup Neapolu.",
-   "significance": "„O pocieszeniu w obliczu śmierci” to dwa kazania do ludzi w żałobie. Pierwsze odróżnia smutek według Boga od smutku tego świata i uczy, jak chrześcijanin ma opłakiwać zmarłych; drugie broni wiary w zmartwychwstanie ciała, przywołując obraz obumierającego ziarna, wizję Ezechiela i świadectwo męczenników. „Homilia o Psalmach 22 i 116” objaśnia psalm o Pasterzu kandydatom do chrztu, którzy mają się go nauczyć na pamięć. Lekcjonarz dwuletni Liturgii Godzin podaje fragmenty wszystkich trzech tekstów w okresie zwykłym."
+   "bio": "Pseudo-Chryzostom to umowne miano nieznanych autorów pism przekazanych pod imieniem św. Jana Chryzostoma, biskupa Konstantynopola (zm. 407). Chryzostom był najsławniejszym kaznodzieją Kościoła greckiego i przypisano mu bardzo wiele cudzych homilii. Po grecku napisano siedem „Homilii paschalnych”, „Homilię 6 o modlitwie” i „Homilię o ziarnku gorczycy”. Na Zachodzie krążyły pod jego imieniem także kazania napisane od razu po łacinie. Do nich należą dwa kazania „O pocieszeniu w obliczu śmierci”, dzieło kaznodziei z IV albo V wieku, które wydanie Migne’a drukuje wśród pism niepewnych w dodatku do dzieł Augustyna. Łacińska jest też „Homilia o Psalmach 22 i 116” z VI wieku. Według benedyktyna Germaina Morina należy do grupy mów, których autorem był może Jan, biskup Neapolu.",
+   "significance": "„Homilie paschalne” objaśniają Paschę opisaną w Księdze Wyjścia jako zapowiedź Chrystusa, a „Homilia 6 o modlitwie” nazywa modlitwę światłem duszy. „Homilia o ziarnku gorczycy” widzi w ziarnku samego Chrystusa, największego jako Bóg, a najmniejszego w ciele i w śmierci. Pierwsze z łacińskich kazań „O pocieszeniu w obliczu śmierci” odróżnia smutek według Boga od smutku tego świata, a drugie broni wiary w zmartwychwstanie ciała. „Homilia o Psalmach 22 i 116” objaśnia psalm o Pasterzu kandydatom do chrztu. Polska Liturgia Godzin czyta homilię o modlitwie w piątek po Popielcu i pierwszą homilię paschalną w poniedziałek II tygodnia okresu wielkanocnego. Fragmenty wszystkich tych tekstów ma lekcjonarz dwuletni."
   },
   {
    "id": "sewerian",
@@ -294,7 +294,7 @@
    "nameOriginal": "",
    "dates": "",
    "era": "I–XIII w.",
-   "bio": "Pod tym hasłem zebrano utwory, których autorzy nie są znani z imienia. Cztery z nich to greckie pisma z I i II wieku, zwykle zaliczane do pism Ojców apostolskich: „Didache”, pouczenie dla gminy chrześcijańskiej, powstałe zapewne w Syrii lub Palestynie; „List do Diogneta”, apologia skierowana do wykształconego poganina; homilia z połowy II wieku, zwana „Drugim Listem Klemensa do Koryntian”; oraz „Męczeństwo Polikarpa”, list Kościoła w Smyrnie o śmierci jego biskupa. Z początku III wieku pochodzi łacińskie „Męczeństwo Perpetuy i Felicyty”, relacja o męczennikach z Kartaginy, w której nieznany redaktor zebrał zapiski samej Perpetui z więzienia i widzenie katechisty Saturusa. Z drugiej połowy tego samego wieku pochodzą „Akta prokonsularne męczeństwa Cypriana”, łacińska relacja o dwóch przesłuchaniach biskupa Kartaginy i o jego śmierci w 258 roku, spisana prawdopodobnie wkrótce po wydarzeniach. Ostatni utwór, „Bogurodzica”, to polska pieśń religijna datowana najczęściej na XIII wiek; jej najstarszy zapis pochodzi z początku XV wieku.",
+   "bio": "Pod tym hasłem zebrano utwory, których autorzy nie są znani z imienia. Cztery z nich to greckie pisma z I i II wieku, zwykle zaliczane do pism Ojców apostolskich: „Didache”, pouczenie dla gminy chrześcijańskiej, powstałe zapewne w Syrii lub Palestynie; „List do Diogneta”, apologia skierowana do wykształconego poganina; homilia z połowy II wieku, zwana „Drugim Listem Klemensa do Koryntian”; oraz „Męczeństwo Polikarpa”, list Kościoła w Smyrnie o śmierci jego biskupa. Z początku III wieku pochodzi łacińskie „Męczeństwo Perpetuy i Felicyty”, relacja o męczennikach z Kartaginy, w której nieznany redaktor zebrał zapiski samej Perpetui z więzienia i widzenie katechisty Saturusa. Z drugiej połowy tego samego wieku pochodzą „Akta prokonsularne męczeństwa Cypriana”, łacińska relacja o dwóch przesłuchaniach biskupa Kartaginy i o jego śmierci w 258 roku, spisana prawdopodobnie wkrótce po wydarzeniach. Nieznany jest też autor łacińskiego „Kazania o miłości Boga i bliźniego”, które w dawnym rękopisie nosi imię Augustyna. Ostatni utwór, „Bogurodzica”, to polska pieśń religijna datowana najczęściej na XIII wiek; jej najstarszy zapis pochodzi z początku XV wieku.",
    "significance": "„Didache” to najstarszy zachowany zbiór wskazań dla wspólnoty chrześcijańskiej: uczy o dwóch drogach, o chrzcie, poście i modlitwie i podaje modlitwy dziękczynne nad kielichem i chlebem. „List do Diogneta” słynie z opisu chrześcijan, którzy są w świecie tym, czym dusza w ciele. Tak zwany „Drugi List Klemensa” to najstarsza zachowana homilia chrześcijańska, a „Męczeństwo Polikarpa” – najstarszy zachowany chrześcijański opis męczeństwa. „Męczeństwo Perpetuy i Felicyty” przechowuje jeden z najstarszych tekstów napisanych przez chrześcijańską kobietę, a jego fragmenty czyta się 7 marca, we wspomnienie obu męczennic. „Akta prokonsularne męczeństwa Cypriana” podają w formie protokołu rozmowy biskupa z dwoma prokonsulami i wyrok, który Cyprian przyjął słowami „Bogu niech będą dzięki”. „Bogurodzica” jest najstarszą znaną polską pieśnią religijną; według Jana Długosza śpiewało ją rycerstwo przed bitwą pod Grunwaldem."
   },
   {
@@ -313,7 +313,7 @@
    "dates": "ok. 170 – 235",
    "era": "II–III w.",
    "bio": "Był prezbiterem Kościoła w Rzymie na przełomie II i III wieku, wykształconym w filozofii greckiej i piszącym po grecku; patriarcha Focjusz nazywa go uczniem Ireneusza. Sprzeciwiał się nauczaniu i postępowaniu papieży Zefiryna i Kallista, a według poglądu rozpowszechnionego od XIX wieku stanął nawet na czele odrębnej wspólnoty. W 235 roku, w prześladowaniu za cesarza Maksymina Traka, został zesłany razem z papieżem Poncjanem do kopalń Sardynii, gdzie obaj zmarli; ich ciała sprowadził do Rzymu papież Fabian. Tradycja przypisuje mu „Odparcie wszystkich herezji”, ale to autorstwo, a z nim obraz Hipolita jako przeciwnika Kallista, który się na nim opiera, jest przedmiotem sporu uczonych.",
-   "significance": "Najważniejszy pisarz Kościoła rzymskiego III wieku piszący po grecku, któremu tradycja przypisuje wiele dzieł: komentarz do Księgi Daniela, najstarszy zachowany chrześcijański komentarz do księgi biblijnej, pismo o Antychryście, kronikę świata i tablice do obliczania daty Wielkanocy; autorstwo części z nich jest sporne. W „Odparciu wszystkich herezji” autor wywodzi herezje z filozofii greckiej, misteriów i astrologii, a kończy wykładem o Słowie wcielonym, który Liturgia Godzin czyta 30 grudnia. Kościół czci Hipolita jako męczennika razem z papieżem Poncjanem; ich wspomnienie przypada 13 sierpnia."
+   "significance": "Najważniejszy pisarz Kościoła rzymskiego III wieku piszący po grecku, któremu tradycja przypisuje wiele dzieł: komentarz do Księgi Daniela, najstarszy zachowany chrześcijański komentarz do księgi biblijnej, pismo o Antychryście, pismo przeciw Noetowi, które Liturgia Godzin czyta 23 grudnia, kronikę świata i tablice do obliczania daty Wielkanocy; autorstwo części z nich jest sporne. W „Odparciu wszystkich herezji” autor wywodzi herezje z filozofii greckiej, misteriów i astrologii, a kończy wykładem o Słowie wcielonym, który Liturgia Godzin czyta 30 grudnia. Kościół czci Hipolita jako męczennika razem z papieżem Poncjanem; ich wspomnienie przypada 13 sierpnia."
   },
   {
    "id": "hilary",
@@ -673,7 +673,7 @@
    "dates": "ok. 1075 – 1129",
    "era": "XI–XII w.",
    "bio": "Urodził się około 1075 roku, prawdopodobnie w okolicy Liège. Jako dziecko został oddany do benedyktyńskiego opactwa św. Wawrzyńca w Liège i tam został mnichem i kapłanem. Spierał się z mistrzami szkół we Francji, między innymi w Laon, o wolę Bożą wobec zła i o Eucharystię. Opiekę zapewnili mu arcybiskup Kolonii Fryderyk i Kunon, opat w Siegburgu, któremu dedykował wiele dzieł. W 1120 roku został opatem klasztoru w Deutz pod Kolonią i rządził nim do śmierci w 1129 roku.",
-   "significance": "Jeden z najpłodniejszych egzegetów XII wieku. Pisał przede wszystkim komentarze do Pisma: do Ewangelii Jana, do proroków mniejszych, do Apokalipsy i do Pieśni nad Pieśniami, którą objaśnił w całości w odniesieniu do Maryi. W dziele „O oficjach Bożych” objaśnił liturgię roku kościelnego. W dziele „O Trójcy Świętej i Jej dziełach” czyta całe Pismo jako historię dzieł Ojca, Syna i Ducha Świętego. Lekcjonarz dwuletni Liturgii Godzin czyta fragment tego dzieła w III Niedzielę Adwentu."
+   "significance": "Jeden z najpłodniejszych egzegetów XII wieku. Pisał przede wszystkim komentarze do Pisma: do Ewangelii Jana, do proroków mniejszych, do Apokalipsy i do Pieśni nad Pieśniami, którą objaśnił w całości w odniesieniu do Maryi. W dziele „O oficjach Bożych” objaśnił liturgię roku kościelnego. W dziele „O Trójcy Świętej i Jej dziełach” czyta całe Pismo jako historię dzieł Ojca, Syna i Ducha Świętego. Lekcjonarz dwuletni Liturgii Godzin czyta fragment tego dzieła w III Niedzielę Adwentu, a fragmenty komentarza do Ewangelii Jana w okresie zwykłym."
   },
   {
    "id": "tomasz-a-kempis",
@@ -691,7 +691,7 @@
    "dates": "ok. 1225 – 1274",
    "era": "XIII w.",
    "bio": "Urodził się około 1225 roku w zamku Roccasecca koło Akwinu, w rodzinie hrabiów z Akwinu. Jako dziecko został oddany do opactwa Monte Cassino, a potem studiował w Neapolu. Tam w 1244 roku wstąpił do dominikanów, choć rodzina przez około rok przetrzymywała go, by odwieść go od tej decyzji. Studiował u Alberta Wielkiego w Paryżu i w Kolonii. Od 1256 roku był mistrzem teologii w Paryżu. Potem uczył we Włoszech, między innymi w Orvieto i w Rzymie, znów w Paryżu i w Neapolu. Zmarł 7 marca 1274 roku w opactwie Fossanova, w drodze na sobór w Lyonie.",
-   "significance": "Najbardziej wpływowy teolog średniowiecza. Napisał „Summę teologii” i „Summę przeciw poganom”, komentarze do ksiąg Pisma Świętego i do pism Arystotelesa oraz wiele mniejszych dzieł. Od średniowiecza przypisuje mu się też oficjum na uroczystość Bożego Ciała, z hymnami i czytaniami. W 1323 roku papież Jan XXII ogłosił go świętym, a w 1567 roku Pius V doktorem Kościoła. Jego wspomnienie przypada 28 stycznia. Liturgia Godzin czyta jego wykład Składu Apostolskiego, komentarz do Ewangelii Jana i lekcje oficjum Bożego Ciała."
+   "significance": "Najbardziej wpływowy teolog średniowiecza. Napisał „Summę teologii” i „Summę przeciw poganom”, komentarze do ksiąg Pisma Świętego i do pism Arystotelesa oraz wiele mniejszych dzieł. Od średniowiecza przypisuje mu się też oficjum na uroczystość Bożego Ciała, z hymnami i czytaniami. W 1323 roku papież Jan XXII ogłosił go świętym, a w 1567 roku Pius V doktorem Kościoła. Jego wspomnienie przypada 28 stycznia. Liturgia Godzin czyta jego wykład Składu Apostolskiego, komentarz do Ewangelii Jana i lekcje oficjum Bożego Ciała, a u dominikanów także wykład Pozdrowienia Anielskiego."
   },
   {
    "id": "pius-xi",
@@ -926,6 +926,249 @@
    "era": "VIII–IX w.",
    "bio": "Urodził się około 790 roku w Soissons. Jako porzucone dziecko trafił do tamtejszych benedyktynek i one go wychowały. Wstąpił do benedyktyńskiej Korbei w północnej Francji, której opatem był Adalard. W 822 roku pojechał z nim do Saksonii, gdzie powstawał nowy klasztor, Korweja. Około 843 roku sam został opatem Korbei. Był tylko diakonem i z pokory nie przyjął święceń kapłańskich. Po kilku latach, w czasie sporu we wspólnocie, zrzekł się urzędu i przez pewien czas mieszkał w opactwie Saint-Riquier. Potem wrócił do Korbei i tam zmarł około 860 roku.",
    "significance": "Najbardziej znane jest jego dzieło „O Ciele i Krwi Pańskiej”, pierwsza na Zachodzie obszerna rozprawa o Eucharystii. Napisał je dla mnichów około 831 roku, a w 844 roku posłał poprawiony tekst królowi Karolowi Łysemu. Uczy w nim, że w Eucharystii jest obecne to samo ciało, które narodziło się z Maryi, cierpiało na krzyżu i zmartwychwstało. Napisał też żywoty opatów Adalarda i Wali, komentarz do Lamentacji i dwanaście ksiąg komentarza do Ewangelii Mateusza. Jego wspomnienie przypada 26 kwietnia. Lekcjonarz dwuletni czyta fragmenty komentarza do Mateusza w I Niedzielę Adwentu i w sobotę XX tygodnia zwykłego."
+  },
+  {
+   "id": "diadoch-z-fotyki",
+   "name": "Diadoch z Fotyki",
+   "nameOriginal": "Διάδοχος Φωτικῆς",
+   "dates": "zm. przed 486",
+   "era": "V w.",
+   "bio": "O jego życiu wiadomo bardzo mało. W połowie V wieku był biskupem Fotyki, niewielkiego miasta w Starym Epirze, na zachodzie Grecji. Po soborze chalcedońskim cesarz Leon I zapytał biskupów, czy trzeba bronić jego uchwał. Diadoch podpisał odpowiedź, którą około 457 roku wysłali cesarzowi biskupi Epiru. Bizantyjski uczony Focjusz zalicza go do przeciwników monofizytów, czyli tych, którzy mówili o jednej naturze Chrystusa. Diadocha wspomina też Wiktor z Wity, który pod koniec V wieku opisał prześladowanie katolików przez Wandalów w Afryce. Na podstawie tej wzmianki badacze przyjmują, że Diadoch zmarł przed 486 rokiem.",
+   "significance": "Jego główne dzieło to „Sto rozdziałów o doskonałości duchowej”. Poprzedza je dziesięć krótkich określeń cnót. Diadoch uczy w nim, jak rozróżniać natchnienia dobre i złe, jak trwać w pamięci o Bogu i jak modlić się imieniem Jezusa. Spiera się z mesalianami, którzy twierdzili, że zło i łaska mieszkają w człowieku razem. Z dzieła korzystał Maksym Wyznawca, a w XVIII wieku włączono je do „Filokalii”, greckiego zbioru pism o modlitwie. Diadochowi przypisuje się też kazanie o Wniebowstąpieniu. Kościoły prawosławne wspominają go 29 marca. Liturgia Godzin czyta jego rozdziały w II i IV tygodniu zwykłym."
+  },
+  {
+   "id": "doroteusz-z-gazy",
+   "name": "Św. Doroteusz z Gazy",
+   "nameOriginal": "Δωρόθεος Γάζης",
+   "dates": "zm. po 560",
+   "era": "VI w.",
+   "bio": "Urodził się na początku VI wieku, prawdopodobnie w Antiochii, w zamożnej rodzinie, i otrzymał staranne wykształcenie. Wstąpił do klasztoru abby Seridosa koło Gazy w Palestynie. Kierowali nim tam dwaj starcy, Barsanufiusz i Jan, którzy żyli w odosobnieniu i odpowiadali na pytania listownie. Doroteusz był furtianem, opiekował się gośćmi, a potem prowadził klasztorny szpital. Pomagał mu młody mnich Dozyteusz, jego pierwszy uczeń. Przez dziewięć lat Doroteusz usługiwał też Janowi. Po śmierci Jana i Seridosa, około połowy wieku, stanął na czele własnego klasztoru w okolicy Gazy. Dokładna data jego śmierci nie jest znana.",
+   "significance": "Zostawił nauki dla mnichów, kilka listów i krótkie sentencje. W naukach mówi o pokorze, sumieniu, bojaźni Bożej i życiu we wspólnocie. Często przytacza słowa Ojców pustyni i opowiada zdarzenia ze swojego klasztoru. Jego nauki czytano później w klasztorach Wschodu, a cenił je między innymi Teodor Studyta. Na język francuski przełożył je w XVII wieku Armand de Rancé, reformator opactwa La Trappe. Kościoły prawosławne wspominają Doroteusza 5 czerwca. Liturgia Godzin czyta naukę o obwinianiu samego siebie w poniedziałek i wtorek IX tygodnia zwykłego."
+  },
+  {
+   "id": "grzegorz-z-agrygentu",
+   "name": "Św. Grzegorz z Agrygentu",
+   "nameOriginal": "Γρηγόριος Ἀκράγαντος",
+   "dates": "zm. po 603",
+   "era": "VI–VII w.",
+   "bio": "Pod koniec VI wieku był biskupem Agrygentu na Sycylii. Najpewniejsze wiadomości o nim są w listach papieża Grzegorza Wielkiego. W 591 roku papież wezwał go do siebie razem z biskupami Katanii i Palermo, a w 592 roku kazał przysłać do Rzymu jego oskarżycieli i dokumenty sprawy. List ze stycznia 603 roku wymienia Grzegorza nadal jako biskupa. Więcej opowiada jego żywot, który napisał po grecku Leoncjusz, mnich z rzymskiego klasztoru świętego Saby. Według niego Grzegorz urodził się w okolicy Agrygentu, w młodości pielgrzymował do Ziemi Świętej i w Jerozolimie został diakonem. Badacze spierają się, ile w tym żywocie jest prawdy.",
+   "significance": "Pod jego imieniem znany jest grecki komentarz do Księgi Koheleta w dziesięciu księgach. Autor objaśnia w nim księgę werset po wersecie, najpierw dosłownie, a potem duchowo. Autorstwo biskupa Agrygentu jest sporne. Dwa rękopisy przypisują komentarz Grzegorzowi z Nyssy, a niektórzy dzisiejsi badacze Metrofanesowi, metropolicie Smyrny w IX wieku. Wspomnienie Grzegorza przypada 23 listopada. Liturgia Godzin czyta fragmenty komentarza pod jego imieniem w piątek i sobotę VII tygodnia zwykłego, a lekcjonarz dwuletni w piątek i sobotę XX tygodnia zwykłego."
+  },
+  {
+   "id": "proklus-z-konstantynopola",
+   "name": "Św. Proklus z Konstantynopola",
+   "nameOriginal": "Πρόκλος Κωνσταντινουπόλεως",
+   "dates": "zm. 446",
+   "era": "V w.",
+   "bio": "Był duchownym w Konstantynopolu i sekretarzem tamtejszego biskupa Attyka. W 426 roku biskup Sisinniusz wyświęcił go na biskupa Kyzikos, ale mieszkańcy wybrali sobie kogoś innego. Proklus został więc w stolicy i głosił tam kazania. Około 430 roku wygłosił w obecności biskupa Nestoriusza mowę, w której bronił tytułu Bogurodzicy. W 434 roku sam został biskupem Konstantynopola, po śmierci Maksymiana. Rok później odpowiedział biskupom Armenii na pytania o wcielenie Syna Bożego. W 438 roku sprowadził do miasta szczątki Jana Chryzostoma, który zmarł na wygnaniu. Kierował tym Kościołem dwanaście lat, aż do śmierci w 446 roku.",
+   "significance": "Znany jest przede wszystkim z kazań na święta Chrystusa i Maryi. Najsławniejsze z nich, mowa o Bogurodzicy, zawiera długi szereg porównań: Maryja jest warsztatem zjednoczenia natur, mostem Boga ku ludziom i krosnem, na którym utkano szatę wcielenia. Drugim ważnym pismem Proklusa jest „Tomos do Ormian”, list o jednej osobie Chrystusa, Boga i człowieka. Kościół łaciński wspomina go 24 października, a Kościoły wschodnie 20 listopada. Liturgia Godzin czyta fragment jego mowy na Teofanię 9 stycznia, a kazania o Narodzeniu Pańskim we wspomnienie Najświętszej Maryi Panny w sobotę."
+  },
+  {
+   "id": "sofroniusz-jerozolimski",
+   "name": "Św. Sofroniusz Jerozolimski",
+   "nameOriginal": "Σωφρόνιος Ἱεροσολύμων",
+   "dates": "ok. 560 – ok. 638",
+   "era": "VI–VII w.",
+   "bio": "Urodził się około 560 roku w Damaszku i uczył retoryki. Potem został mnichem w Palestynie. Przyjaźnił się z Janem Moschosem, z którym odwiedzał mnichów Palestyny i Egiptu i dotarł aż do Rzymu. Tam Moschos zmarł, a Sofroniusz przewiózł jego ciało do Palestyny. W 633 roku sprzeciwił się w Aleksandrii i Konstantynopolu nauce o jednym działaniu w Chrystusie. W 634 roku wybrano go na patriarchę Jerozolimy. Kilka lat później miasto oblegli Arabowie. Po długiej obronie Sofroniusz uzgodnił jego poddanie z kalifem Umarem. Zmarł niedługo potem, około 638 roku.",
+   "significance": "Po wyborze na patriarchę rozesłał list synodalny, w którym wyłożył naukę o dwóch naturach i dwóch działaniach Chrystusa. Zachowało się siedem jego kazań na święta roku kościelnego, najdłuższe na Zwiastowanie. Pisał też wiersze o świętach i miejscach świętych oraz opowieść o cudach męczenników Cyrusa i Jana. Jan Moschos zadedykował mu „Łąkę duchową”, zbiór opowiadań o mnichach. Wspomnienie Sofroniusza przypada 11 marca. Liturgia Godzin czyta jego kazania 2 lutego, w święto Ofiarowania Pańskiego, i we wspomnienia maryjne 2 czerwca i 12 grudnia."
+  },
+  {
+   "id": "teodoret-z-cyru",
+   "name": "Teodoret z Cyru",
+   "nameOriginal": "Θεοδώρητος Κύρου",
+   "dates": "ok. 393 – ok. 460",
+   "era": "V w.",
+   "bio": "Urodził się około 393 roku w Antiochii. Po śmierci rodziców rozdał majątek ubogim i zamieszkał w klasztorze koło Apamei. W 423 roku został biskupem Cyru, niewielkiego miasta w Syrii, a jego diecezja liczyła około ośmiuset parafii. W sporze o osobę Chrystusa stał po stronie biskupów Antiochii i pisał przeciw Cyrylowi Aleksandryjskiemu. W 431 roku był w Efezie i odmówił potępienia Nestoriusza. W 449 roku drugi synod w Efezie zaocznie pozbawił go urzędu. Teodoret odwołał się do papieża Leona Wielkiego. Sobór w Chalcedonie przywrócił mu w 451 roku biskupstwo, gdy publicznie potępił Nestoriusza. Zmarł około 460 roku.",
+   "significance": "Objaśnił wiele ksiąg Biblii, między innymi psalmy, Pieśń nad Pieśniami, proroków i listy Pawła. Pisał jasno i trzymał się historycznego sensu tekstu. „Historia Kościoła” opowiada o latach od początku sporu z arianami do 428 roku, a „Dzieje miłości Bożej” o mnichach Syrii, z których wielu znał osobiście. W dialogu „Żebrak” wykłada, że w Chrystusie są dwie niezmieszane natury. Zostawił też mowy o opatrzności i ponad dwieście listów. Liturgia Godzin czyta fragment jego traktatu „O wcieleniu Pana” we wtorek XIX tygodnia zwykłego."
+  },
+  {
+   "id": "asteriusz-z-amazji",
+   "name": "Św. Asteriusz z Amazji",
+   "nameOriginal": "Ἀστέριος Ἀμασείας",
+   "dates": "zm. po 400",
+   "era": "IV–V w.",
+   "bio": "Asteriusz był biskupem Amazji w Poncie, w północnej części dzisiejszej Turcji. Zanim przyjął ten urząd, pracował jako prawnik. Biskupem został między 380 a 390 rokiem. O jego życiu wiadomo niewiele, a większość wiadomości pochodzi z jego własnych homilii. Czas jego działalności wyznacza kazanie z 1 stycznia 400 roku, w którym sprzeciwił się pogańskim zwyczajom noworocznym. Focjusz, uczony z IX wieku, podaje, że nauczycielem Asteriusza był wykształcony niewolnik, Scyta z pochodzenia. Data śmierci biskupa nie jest znana. Badacze przyjmują, że umarł w pierwszych dziesięcioleciach V wieku.",
+   "significance": "Zachowało się kilkanaście homilii Asteriusza, a wyjątki z kilku zaginionych podał Focjusz. Asteriusz mówił w nich o przypowieściach z Ewangelii, o męczennikach, o chciwości i o pokucie. Chętnie brał przykłady z codziennego życia miasta, dlatego jego kazania są też źródłem wiedzy o ówczesnych obyczajach. W homilii o świętej Eufemii opisał malowidło, które przedstawiało jej męczeństwo. Sobór Nicejski II przytoczył ten opis w 787 roku w obronie obrazów."
+  },
+  {
+   "id": "prokopiusz-z-gazy",
+   "name": "Prokopiusz z Gazy",
+   "nameOriginal": "Προκόπιος ὁ Γαζαῖος",
+   "dates": "ok. 465 – ok. 528",
+   "era": "V–VI w.",
+   "bio": "Prokopiusz urodził się w Gazie w Palestynie, a wykształcenie zdobył w Aleksandrii. Potem wrócił do rodzinnego miasta i uczył w nim wymowy. Kierował tamtejszą szkołą retorów, w której chrześcijanie objaśniali klasyczną literaturę grecką. Inne miasta zapraszały go do siebie, ale nie chciał opuścić Gazy na stałe. Pod koniec życia przekazał większość obowiązków nauczyciela swojemu uczniowi Chorycjuszowi. Chorycjusz wygłosił po jego śmierci mowę pogrzebową, która razem z listami Prokopiusza jest głównym źródłem wiadomości o jego życiu.",
+   "significance": "Prokopiusz zostawił ponad sto sześćdziesiąt listów, mowę pochwalną na cześć cesarza Anastazjusza i inne utwory retoryczne. Pod jego imieniem zachowały się też komentarze do ksiąg Starego Testamentu, między innymi do Księgi Rodzaju, Księgi Izajasza i Pieśni nad Pieśniami. Ich autor zestawiał i skracał objaśnienia dawniejszych pisarzy, dzięki czemu przetrwały fragmenty dzieł, które zaginęły. Takie zbiory nazwano później katenami, czyli łańcuchami. Część badaczy sądzi, że komentatorem był inny Prokopiusz niż nauczyciel wymowy z Gazy. Sporne jest też autorstwo poszczególnych komentarzy, w tym drukowanego pod jego imieniem komentarza do Księgi Przysłów."
+  },
+  {
+   "id": "teodor-studyta",
+   "name": "Św. Teodor Studyta",
+   "nameOriginal": "Θεόδωρος ὁ Στουδίτης",
+   "dates": "759–826",
+   "era": "VIII–IX w.",
+   "bio": "Teodor urodził się w Konstantynopolu w rodzinie urzędników cesarskich. Około 781 roku wstąpił do klasztoru Sakkudion w Bitynii, który założył jego wuj Platon, a w 794 roku został jego przełożonym. Potępił drugie małżeństwo cesarza Konstantyna VI i za to po raz pierwszy skazano go na wygnanie. Pod koniec VIII wieku przeniósł się z mnichami do klasztoru Studios w Konstantynopolu i nim kierował. W 809 roku wygnano go ponownie. Gdy cesarz Leon V w 815 roku znów zakazał czci obrazów, Teodor sprzeciwił się temu publicznie. Został wygnany, uwięziony i wychłostany. Uwolniono go po śmierci cesarza. Umarł poza Konstantynopolem 11 listopada 826 roku.",
+   "significance": "Teodor uporządkował życie klasztoru Studios według zasad Bazylego Wielkiego: mnisi mieli wspólną własność, stałe obowiązki i słuchali regularnych nauk przełożonego. Na tych zwyczajach wzorowały się później klasztory bizantyjskie i ruskie. Nauki do mnichów zachowały się w dwóch zbiorach, Wielkiej i Małej Katechezie. Teodor napisał też traktaty w obronie ikon, w których uczył, że cześć oddana obrazowi odnosi się do osoby na nim przedstawionej. Zostało po nim kilkaset listów, a także mowy, wiersze i hymny. Wspomnienie Teodora przypada 11 listopada."
+  },
+  {
+   "id": "amfilochiusz-z-ikonium",
+   "name": "Św. Amfilochiusz z Ikonium",
+   "nameOriginal": "Ἀμφιλόχιος Ἰκονίου",
+   "dates": "ok. 340 – po 394",
+   "era": "IV w.",
+   "bio": "Amfilochiusz pochodził z Kapadocji i był krewnym Grzegorza z Nazjanzu. Uczył się wymowy u Libaniusza, a potem pracował jako prawnik w Konstantynopolu. Po kilku latach porzucił ten zawód, wrócił w rodzinne strony i żył w odosobnieniu. Około 373 roku został biskupem Ikonium w Azji Mniejszej, do czego przyczynił się Bazyli Wielki. Bazyli pisał do niego listy, w których odpowiadał na pytania o wiarę i dyscyplinę kościelną. W 381 roku Amfilochiusz uczestniczył w soborze w Konstantynopolu. Ostatnia pewna wiadomość o nim pochodzi z 394 roku, gdy był na synodzie w tym samym mieście.",
+   "significance": "Amfilochiusz bronił nauki o bóstwie Ducha Świętego i na ten temat wysłał do biskupów list w imieniu synodu w Ikonium. To na jego prośbę Bazyli Wielki napisał traktat „O Duchu Świętym” i jemu go dedykował. Z pism Amfilochiusza przetrwała niewielka część. Są to homilie na święta i o scenach z Ewangelii, pismo przeciw skrajnym ascetom i fragmenty innych dzieł. Przypisuje mu się też wierszowany list do Seleukosa, w którym jest spis ksiąg Pisma Świętego. Wspomnienie Amfilochiusza przypada 23 listopada."
+  },
+  {
+   "id": "bazyli-z-seleucji",
+   "name": "Bazyli z Seleucji",
+   "nameOriginal": "Βασίλειος Σελευκείας",
+   "dates": "zm. po 468",
+   "era": "V w.",
+   "bio": "Bazyli był biskupem Seleucji w Izaurii, na południu dzisiejszej Turcji. Sprawował ten urząd najpóźniej od 448 roku. Brał udział w sporach o to, jak w Chrystusie łączą się bóstwo i człowieczeństwo. W 448 roku na synodzie w Konstantynopolu głosował za potępieniem Eutychesa. Rok później w Efezie zmienił stanowisko: poparł przywrócenie Eutychesa i złożenie z urzędu patriarchy Flawiana. Na Soborze Chalcedońskim w 451 roku tłumaczył, że uległ naciskowi, i przyjął orzeczenia soboru. W 458 roku biskupi Izaurii razem z nim napisali do cesarza Leona I list w obronie tych orzeczeń.",
+   "significance": "Pod imieniem Bazylego wydano czterdzieści jeden mów o postaciach i wydarzeniach z Biblii. Autorstwo kilku z nich jest sporne. Bazyli opowiada w nich sceny biblijne i często oddaje głos ich uczestnikom, także samemu Chrystusowi. Pisze krótkimi zdaniami i często zestawia przeciwieństwa. Z jego mów korzystali późniejsi autorzy greckich hymnów. Dawniej uważano go też za autora prozą napisanego „Życia i cudów świętej Tekli”. Dziś badacze przypisują to dzieło komuś innemu z Seleucji, z tego samego stulecia."
+  },
+  {
+   "id": "pseudo-german-z-konstantynopola",
+   "name": "Pseudo-German z Konstantynopola",
+   "nameOriginal": "Pseudo-Germanus Constantinopolitanus",
+   "dates": "",
+   "era": "VIII–XI w.",
+   "bio": "Pseudo-German to umowna nazwa autora greckiego objaśnienia liturgii, którego nie umiemy wskazać z pewnością. Tradycja przypisuje to dzieło Germanowi, patriarsze Konstantynopola w latach 715–730. Już w IX wieku Anastazy Bibliotekarz, który przełożył je na łacinę, zastrzegł, że imię autora podaje za Grekami. Krótsza postać tekstu powstała najpóźniej w IX wieku i część badaczy uznaje ją za dzieło Germana. Później inni pisarze dopisywali do niej nowe objaśnienia. Sporo dodali z komentarza Teodora z Andidy. Postać rozszerzoną drukowano od XVI wieku pod imieniem patriarchy, a w Patrologii greckiej jest ona wśród pism wątpliwych.",
+   "significance": "Objaśnienie liturgii przypisywane Germanowi czytano w Bizancjum przez kilka stuleci i często przepisywano, dlatego zachowało się w wielu wersjach. Wierni i duchowni uczyli się z niego, co oznaczają budowla kościoła, szaty, naczynia i kolejne części liturgii. Autor łączy dwa sposoby objaśniania. Według jednego liturgia ziemska jest obrazem liturgii aniołów w niebie. Według drugiego jej obrzędy przypominają wydarzenia z życia Chrystusa, od narodzenia do zmartwychwstania. Z dzieła korzystają też badacze, którzy odtwarzają dzieje liturgii bizantyjskiej."
+  },
+  {
+   "id": "grzegorz-z-antiochii",
+   "name": "Grzegorz z Antiochii",
+   "nameOriginal": "Γρηγόριος Ἀντιοχείας",
+   "dates": "zm. 593",
+   "era": "VI w.",
+   "bio": "Grzegorz był mnichem w Jerozolimie, w klasztorze zwanym klasztorem Bizantyjczyków, a później kierował wspólnotami mnichów na Synaju i w Faran w Palestynie. Około 570 roku cesarz Justyn II usunął patriarchę Antiochii Anastazego i na jego miejsce powołano Grzegorza. Grzegorz był patriarchą ponad dwadzieścia lat. Najpierw podejrzewano go o udział w pogańskiej ofierze, a około 588 roku oskarżono o kazirodztwo. Z tego zarzutu oczyścił go sąd w Konstantynopolu. Cesarz Maurycjusz korzystał z jego pomocy w sprawach publicznych: Grzegorz uspokoił zbuntowane wojsko na granicy z Persją i wyjechał na spotkanie perskiego króla Chosroesa II, gdy ten szukał schronienia u Rzymian. Umarł w 593 roku, a urząd odzyskał Anastazy.",
+   "significance": "Po Grzegorzu zostało kilka mów. Dwie z nich dotyczą chrztu Chrystusa, a jedna kobiet, które przyszły do grobu Pana z wonnościami. Część jego kazań przekazano pod imionami innych autorów. Grzegorz uczył zgodnie z orzeczeniami Soboru Chalcedońskiego i starał się pozyskać dla nich chrześcijan z pogranicza Syrii, którzy je odrzucali. W drugiej mowie o chrzcie Chrystusa prosił słuchaczy o zgodę i o zaprzestanie sporów o słowa. Jego życie znamy głównie z „Historii kościelnej” Ewagriusza Scholastyka, prawnika, który u niego służył i bronił go przed sądem."
+  },
+  {
+   "id": "teodot-z-ancyry",
+   "name": "Teodot z Ancyry",
+   "nameOriginal": "Θεόδοτος Ἀγκύρας",
+   "dates": "zm. przed 446",
+   "era": "V w.",
+   "bio": "Teodot był biskupem Ancyry w Galacji, dzisiejszej Ankary, w pierwszej połowie V wieku. O jego młodości nic pewnego nie wiadomo. Początkowo przyjaźnił się z Nestoriuszem, patriarchą Konstantynopola. Na soborze w Efezie w 431 roku stanął jednak po stronie Cyryla Aleksandryjskiego i zeznał, co Nestoriusz mówił w rozmowach. Należał do delegacji, którą sobór wysłał do cesarza Teodozjusza II. Biskupi wschodni, którzy popierali Jana z Antiochii, ogłosili za to na synodzie w Tarsie, że wyłączają go ze wspólnoty. Teodot umarł przed 446 rokiem.",
+   "significance": "Teodot pisał głównie o tym, że Bóg i człowiek są w Chrystusie jedną osobą. Kilka jego homilii zachowało się wśród akt soboru w Efezie, w tym dwie na Boże Narodzenie. Autorstwo części homilii wydanych pod jego imieniem jest sporne. Przetrwał też jego wykład nicejskiego wyznania wiary. Teodot dowodzi w nim, że ojcowie z Nicei odrzucili poglądy Nestoriusza, zanim ten je ogłosił. Obszerne dzieło przeciw Nestoriuszowi w sześciu księgach zaginęło, a przytaczano je jeszcze na Soborze Nicejskim II w 787 roku."
+  },
+  {
+   "id": "pseudo-hipolit",
+   "name": "Pseudo-Hipolit",
+   "nameOriginal": "Pseudo-Hippolytus",
+   "dates": "",
+   "era": "III–IV w.",
+   "bio": "Pseudo-Hipolit to umowne miano nieznanych autorów pism przekazanych pod imieniem św. Hipolita Rzymskiego, prezbitera i męczennika zmarłego około 235 roku. Hipolit pisał po grecku, a jego dzieła czytano także na Wschodzie. Przypisano mu więc również teksty, których autorstwo jest niepewne albo które powstały później. Należy do nich mowa o końcu świata oraz homilia paschalna, którą większość rękopisów podaje pod imieniem Jana Chryzostoma. „Kazanie na święte Teofanie” nosi w tytule imię Hipolita, biskupa i męczennika, ale poza tym mało co przemawia za jego autorstwem. O samym kaznodziei wiadomo tylko tyle, ile wynika z tekstu: mówił po grecku do wiernych zgromadzonych w święto chrztu Chrystusa.",
+   "significance": "„Kazanie na święte Teofanie” objaśnia chrzest Jezusa w Jordanie. Kaznodzieja chwali wodę, oddaje głos Janowi Chrzcicielowi i Chrystusowi, a na końcu zaprasza do chrztu wszystkie narody. Mówi, że człowiek odrodzony z wody i Ducha staje się dzieckiem Boga i współdziedzicem Chrystusa. Chętnie używa krótkich pytań, przeciwstawień i szeregów podobnych zdań. Liturgia Godzin czyta fragmenty kazania 8 stycznia. Lekcjonarz dwuletni podaje je w tygodniu po Objawieniu Pańskim i w święto Chrztu Pańskiego jako dzieło przypisywane Hipolitowi."
+  },
+  {
+   "id": "pseudo-grzegorz-cudotworca",
+   "name": "Pseudo-Grzegorz Cudotwórca",
+   "nameOriginal": "Pseudo-Gregorius Thaumaturgus",
+   "dates": "",
+   "era": "IV–V w.",
+   "bio": "Pseudo-Grzegorz Cudotwórca to umowne miano nieznanych autorów pism przekazanych pod imieniem św. Grzegorza Cudotwórcy, ucznia Orygenesa i biskupa Neocezarei w Poncie w III wieku. Grzegorz był na Wschodzie otoczony wielką czcią, dlatego podpisywano jego imieniem także cudze teksty. Jeden z nich, obszerne wyznanie wiary „Kata meros pistis”, napisał w IV wieku Apolinary z Laodycei. Pod imieniem Grzegorza wydano też cztery greckie homilie: trzy na Zwiastowanie i jedną na Teofanię, czyli święto chrztu Chrystusa. Dawni wydawcy umieścili je wśród pism wątpliwych. Homilia na Teofanię nazywa Syna współistotnym Ojcu, a tego słowa użył w wyznaniu wiary dopiero sobór w Nicei w 325 roku. Wskazuje to na czas późniejszy niż życie Grzegorza.",
+   "significance": "Homilia na Teofanię rozwija krótką rozmowę Jana Chrzciciela z Jezusem nad Jordanem w szereg długich mów. Jan nie chce dotknąć głowy swojego Władcy, Chrystus tłumaczy mu, co ma wypełnić dla zbawienia ludzi, a na końcu Ojciec wskazuje swojego Syna. Kaznodzieja pisał dla słuchaczy: powtarza początki zdań, zestawia przeciwieństwa i stawia wiele pytań. Lekcjonarz dwuletni Liturgii Godzin czyta fragment tej homilii w święto Chrztu Pańskiego jako dzieło przypisywane Grzegorzowi."
+  },
+  {
+   "id": "brunon-z-segni",
+   "name": "Św. Brunon z Segni",
+   "nameOriginal": "Bruno Signiensis",
+   "dates": "ok. 1045–1123",
+   "era": "XI–XII w.",
+   "bio": "Urodził się około 1045 roku w Solero w Piemoncie. Nazywano go też Brunonem z Asti. W 1079 roku wziął udział w rzymskim synodzie, na którym Berengariusz z Tours odwołał swoją naukę o Eucharystii. Wkrótce potem został biskupem Segni, miasta na południowy wschód od Rzymu. Wspierał reformę Kościoła, którą prowadzili Grzegorz VII i jego następcy. Na początku XII wieku wstąpił do klasztoru na Monte Cassino, a w 1107 roku wybrano go tam opatem. W 1111 roku skrytykował papieża Paschalisa II za ustępstwa wobec cesarza Henryka V w sporze o inwestyturę. Musiał wtedy opuścić opactwo i wrócił do Segni, gdzie zmarł w 1123 roku.",
+   "significance": "Egzegeta i obrońca reformy gregoriańskiej. Był młodszym współczesnym Brunona Kartuza, założyciela kartuzów, i bywa z nim mylony. Napisał komentarze do Pięcioksięgu, Księgi Hioba, Psalmów, Pieśni nad Pieśniami, Izajasza, czterech Ewangelii i Apokalipsy. Zostawił też homilie, pisma o liturgii i sakramentach oraz żywot papieża Leona IX. W komentarzach objaśnia Pismo zdanie po zdaniu, prostym językiem, i szuka w nim przede wszystkim sensu duchowego. Papież Lucjusz III ogłosił go świętym w latach osiemdziesiątych XII wieku. Jego wspomnienie przypada 18 lipca."
+  },
+  {
+   "id": "jan-justus-lanspergiusz",
+   "name": "Jan Justus Lanspergiusz",
+   "nameOriginal": "Iohannes Iustus Lanspergius",
+   "dates": "1489–1539",
+   "era": "XV–XVI w.",
+   "bio": "Urodził się w 1489 roku w Landsbergu nad Lechem w Bawarii i od tego miasta wziął przydomek. Studiował filozofię na uniwersytecie w Kolonii. W 1509 roku wstąpił tam do kartuzji świętej Barbary, a później był w niej mistrzem nowicjuszy. W 1530 roku został przeorem kartuzji Vogelsang koło Jülich. Po kilku latach wrócił do Kolonii z powodu słabego zdrowia. Później został tam podprzeorem i był nim do śmierci. Żył w czasie, gdy w Niemczech szerzyła się reformacja, i bronił w swoich pismach życia zakonnego. Zmarł w Kolonii w sierpniu 1539 roku.",
+   "significance": "Pisarz ascetyczny z kartuzji kolońskiej, która w XVI wieku wydawała wiele dzieł mistycznych. Pisał kazania i objaśnienia czytań mszalnych na cały rok, rozważania o męce Chrystusa, listy i modlitwy. Najbardziej znane jest jego pismo, w którym Jezus przemawia do wiernej duszy („Alloquia Iesu Christi ad animam fidelem”). W 1536 roku wydał po łacinie objawienia świętej Gertrudy z Helfty. Często pisał o Sercu Jezusa i zachęcał, by oddawać Mu cześć. Lekcjonarz dwuletni Liturgii Godzin czyta fragmenty jego kazania o Zacheuszu w XXXI Niedzielę zwykłą."
+  },
+  {
+   "id": "ogeriusz-z-lucedio",
+   "name": "Bł. Ogeriusz z Lucedio",
+   "nameOriginal": "Ogerius Locediensis",
+   "dates": "ok. 1136–1214",
+   "era": "XII–XIII w.",
+   "bio": "Urodził się około 1136 roku w Trino koło Vercelli w północnych Włoszech. W młodości wstąpił do pobliskiego klasztoru cystersów w Lucedio i przyjął święcenia kapłańskie. Towarzyszył opatowi Piotrowi w misjach, które zlecali mu papieże, między innymi przy godzeniu zwaśnionych miast i rozstrzyganiu sporów kościelnych. W 1205 roku sam został opatem Lucedio i rządził klasztorem do śmierci. Także jako opat bywał rozjemcą, na przykład w sporze biskupa Vercelli z miastem. Zmarł w 1214 roku. W Trino otaczano go czcią, a papież Pius IX potwierdził ten kult w 1875 roku. Imię błogosławionego zapisuje się także jako Oglerio.",
+   "significance": "Kaznodzieja cysterski. Zostawił piętnaście kazań o mowie Jezusa podczas Ostatniej Wieczerzy i traktat ku czci Matki Bożej. Kazania krążyły wśród pism Bernarda z Clairvaux i długo uważano je za jego dzieło. Ogeriusz mówi w nich do mnichów ciepło i bezpośrednio. Dopowiada słowa Jezusa własnymi, wyobraża sobie uczucia uczniów i często sięga po obrazy z Pieśni nad Pieśniami. Lekcjonarz dwuletni Liturgii Godzin czyta fragmenty tych kazań w okresie zwykłym. Wspomnienie Ogeriusza przypada 10 września."
+  },
+  {
+   "id": "ryszard-od-swietego-wiktora",
+   "name": "Ryszard od Świętego Wiktora",
+   "nameOriginal": "Richardus de Sancto Victore",
+   "dates": "zm. 1173",
+   "era": "XII w.",
+   "bio": "O jego młodości wiadomo niewiele. Późna tradycja klasztorna mówi, że pochodził ze Szkocji. Wstąpił do opactwa kanoników regularnych Świętego Wiktora w Paryżu, które było wtedy znanym ośrodkiem nauki. Korzystał z pism Hugona, najsłynniejszego mistrza tej szkoły, ale nie jest pewne, czy zdążył być jego uczniem. W 1159 roku był podprzeorem, a w 1162 roku został przeorem i pozostał nim do śmierci. Były to trudne lata, bo opat Ernizjusz źle zarządzał klasztorem i w sprawę musiał wkroczyć papież Aleksander III. Ryszard zmarł 10 marca 1173 roku.",
+   "significance": "Teolog i pisarz mistyczny ze szkoły wiktorynów. W dwóch dziełach, zwanych „Beniamin mniejszy” i „Beniamin większy”, opisuje, jak dusza przygotowuje się do kontemplacji i jakie są jej stopnie. W traktacie „O Trójcy” dowodzi istnienia trzech Osób z natury miłości: doskonała miłość potrzebuje drugiej osoby, a także trzeciej, którą obie wspólnie kochają. Pisał też objaśnienia Pisma, między innymi widzeń Ezechiela. Do jego nauki o kontemplacji sięgał Bonawentura, a Dante umieścił go w „Raju” wśród mędrców. Lekcjonarz dwuletni Liturgii Godzin czyta fragment traktatu „O czterech stopniach gwałtownej miłości” w XXVI Niedzielę zwykłą."
+  },
+  {
+   "id": "pius-x",
+   "name": "Św. Pius X",
+   "nameOriginal": "Pius X",
+   "dates": "1835–1914",
+   "era": "XIX–XX w.",
+   "bio": "Giuseppe Sarto urodził się 2 czerwca 1835 roku w Riese koło Treviso, w ubogiej rodzinie wiejskiej. W 1858 roku przyjął święcenia kapłańskie i przez kilkanaście lat pracował w parafiach. Potem był kanonikiem w Treviso i kierownikiem duchowym w tamtejszym seminarium. W 1884 roku został biskupem Mantui, a w 1893 roku kardynałem i patriarchą Wenecji. Papieżem wybrano go 4 sierpnia 1903 roku. Jako hasło pontyfikatu przyjął słowa św. Pawła o odnowieniu wszystkiego w Chrystusie. Zmarł w Rzymie 20 sierpnia 1914 roku, kilka tygodni po wybuchu pierwszej wojny światowej. W 1954 roku Pius XII ogłosił go świętym.",
+   "significance": "Zmienił wiele w życiu liturgicznym Kościoła. W 1903 roku wydał przepisy o muzyce kościelnej i zalecił śpiew gregoriański. Zachęcał wiernych do częstej, nawet codziennej Komunii, a w 1910 roku pozwolił przystępować do niej już dzieciom około siódmego roku życia. Konstytucją „Divino afflatu” wprowadził nowy układ psałterza w brewiarzu. Rozpoczął prace nad Kodeksem Prawa Kanonicznego, który ogłosił jego następca. W encyklice „Pascendi” z 1907 roku potępił modernizm. Jego wspomnienie przypada 21 sierpnia. Liturgia Godzin czyta wtedy fragment konstytucji „Divino afflatu”."
+  },
+  {
+   "id": "katarzyna-ze-sieny",
+   "name": "Św. Katarzyna ze Sieny",
+   "nameOriginal": "Caterina da Siena",
+   "dates": "1347–1380",
+   "era": "XIV w.",
+   "bio": "Katarzyna Benincasa urodziła się w Sienie w 1347 roku, w wielodzietnej rodzinie farbiarza. Jako młoda dziewczyna przyjęła habit tercjarek dominikańskich, które nie mieszkały w klasztorze. Żyła w domu rodzinnym, modliła się, pościła i opiekowała się chorymi. Skupiła wokół siebie grono uczniów, a jej spowiednikiem był dominikanin Rajmund z Kapui. W 1376 roku pojechała do Awinionu i namawiała papieża Grzegorza XI do powrotu do Rzymu, dokąd wrócił w następnym roku. Pośredniczyła też w sporze Florencji z papieżem. Po wybuchu schizmy w 1378 roku poparła Urbana VI i na jego wezwanie przeniosła się do Rzymu. Zmarła tam 29 kwietnia 1380 roku.",
+   "significance": "Pozostawiła „Dialog o Bożej Opatrzności”, ponad 370 listów i zbiór modlitw. Dyktowała je po włosku, w mowie Sieny. Pisała do papieży, władców, zakonników i zwykłych ludzi. Uczyła, że człowiek poznaje siebie w Bogu, a Boga w sobie, i że droga do Ojca prowadzi przez Chrystusa jak przez most. W 1461 roku Pius II ogłosił ją świętą, a w 1970 roku Paweł VI doktorem Kościoła. Jest patronką Włoch, a od 1999 roku także Europy. Jej święto przypada 29 kwietnia. Liturgia Godzin czyta wtedy fragment zakończenia „Dialogu”."
+  },
+  {
+   "id": "edyta-stein",
+   "name": "Św. Edyta Stein (Teresa Benedykta od Krzyża)",
+   "nameOriginal": "Edith Stein (Teresia Benedicta a Cruce)",
+   "dates": "1891–1942",
+   "era": "XX w.",
+   "bio": "Urodziła się 12 października 1891 roku we Wrocławiu, w rodzinie żydowskiej. Studiowała filozofię, obroniła doktorat u Edmunda Husserla i była jego asystentką. Chrzest przyjęła 1 stycznia 1922 roku. Uczyła w szkole dominikanek w Spirze, a potem w Münster. W 1933 roku straciła posadę z powodu żydowskiego pochodzenia i wstąpiła do karmelitanek bosych w Kolonii. W zakonie nosiła imię Teresa Benedykta od Krzyża. W ostatnim dniu 1938 roku przeniosła się do klasztoru w Echt w Holandii. 2 sierpnia 1942 roku Niemcy aresztowali ją razem z siostrą Różą. Obie wywieziono do Auschwitz i 9 sierpnia 1942 roku zamordowano w komorze gazowej.",
+   "significance": "Filozofka z kręgu fenomenologów. Badała wczucie, czyli poznawanie przeżyć innych ludzi, a po chrzcie łączyła fenomenologię z myślą Tomasza z Akwinu, którego tłumaczyła na niemiecki. Główne dzieło filozoficzne, „Byt skończony a byt wieczny”, napisała już w zakonie. Pisała też o wychowaniu i powołaniu kobiet, a w ostatniej książce, „Wiedza krzyża”, o Janie od Krzyża. Jan Paweł II ogłosił ją błogosławioną w 1987 roku, świętą w 1998 roku, a rok później patronką Europy. Jej święto przypada 9 sierpnia. Liturgia Godzin czyta wtedy fragment „Wiedzy krzyża”."
+  },
+  {
+   "id": "jan-beyzym",
+   "name": "Bł. Jan Beyzym",
+   "nameOriginal": "Jan Beyzym",
+   "dates": "1850–1912",
+   "era": "XIX–XX w.",
+   "bio": "Urodził się 15 maja 1850 roku w Beyzymach Wielkich na Wołyniu, w rodzinie ziemiańskiej, która po powstaniu styczniowym straciła majątek. Szkołę średnią ukończył w Kijowie. W grudniu 1872 roku wstąpił w Starej Wsi do jezuitów, a w 1881 roku przyjął w Krakowie święcenia kapłańskie. Był wychowawcą w szkołach jezuickich w Tarnopolu i Chyrowie. W 1898 roku wyjechał na Madagaskar i zamieszkał z trędowatymi w schronisku Ambahivoraka koło Tananariwy. Od 1903 roku budował dla nich szpital w Maranie koło Fianarantsoa. Otwarto go 16 sierpnia 1911 roku. Zmarł na Madagaskarze 2 października 1912 roku.",
+   "significance": "Pozostawił listy, w których opisywał życie trędowatych i prosił o jałmużny na budowę szpitala. Wydał je jezuita Marcin Czermiński, a zbiór z 1927 roku był już piątym wydaniem. Ofiary przychodziły głównie z Polski, Austrii i Niemiec. W kaplicy szpitala umieścił kopię obrazu Matki Bożej Częstochowskiej, której opiece powierzył całe dzieło. O modlitwę prosił w listach krakowskie karmelitanki. Szpital w Maranie działał także po jego śmierci. Jan Paweł II ogłosił go błogosławionym 18 sierpnia 2002 roku w Krakowie. Jego wspomnienie przypada 12 października i Liturgia Godzin czyta wtedy fragment listu o otwarciu szpitala."
+  },
+  {
+   "id": "jozef-bilczewski",
+   "name": "Św. Józef Bilczewski",
+   "nameOriginal": "Józef Bilczewski",
+   "dates": "1860–1923",
+   "era": "XIX–XX w.",
+   "bio": "Urodził się 26 kwietnia 1860 roku w Wilamowicach koło Kęt. Ukończył gimnazjum w Wadowicach, studiował teologię w Krakowie i w 1884 roku przyjął tam święcenia kapłańskie. Doktorat z teologii uzyskał w Wiedniu, a potem uczył się w Rzymie i Paryżu. Był profesorem dogmatyki na uniwersytecie we Lwowie, a w 1900 roku został jego rektorem. W grudniu tego samego roku Leon XIII mianował go arcybiskupem lwowskim obrządku łacińskiego. Sakrę przyjął 20 stycznia 1901 roku. Zmarł we Lwowie 20 marca 1923 roku. Zgodnie z jego wolą pochowano go na cmentarzu Janowskim, wśród ubogich.",
+   "significance": "Pisał o Eucharystii i o archeologii chrześcijańskiej, a jako arcybiskup zachęcał w listach pasterskich do częstej Komunii. Za jego rządów w archidiecezji lwowskiej powstało około 330 kościołów i kaplic. W czasie pierwszej wojny światowej i walk polsko-ukraińskich organizował pomoc dla ubogich. W listopadzie 1918 roku razem z metropolitą greckokatolickim Andrzejem Szeptyckim wzywał do zaprzestania rozlewu krwi. Jan Paweł II ogłosił go błogosławionym we Lwowie 26 czerwca 2001 roku, a Benedykt XVI kanonizował go 23 października 2005 roku. Jego wspomnienie przypada 23 października."
+  },
+  {
+   "id": "zygmunt-szczesny-felinski",
+   "name": "Św. Zygmunt Szczęsny Feliński",
+   "nameOriginal": "Zygmunt Szczęsny Feliński",
+   "dates": "1822–1895",
+   "era": "XIX w.",
+   "bio": "Urodził się 1 listopada 1822 roku w Wojutynie na Wołyniu. Studiował matematykę w Moskwie, a potem nauki humanistyczne w Paryżu. W 1851 roku wstąpił do seminarium w Żytomierzu. Uczył się dalej w Akademii Duchownej w Petersburgu, w 1855 roku przyjął święcenia kapłańskie, a później wykładał w Akademii filozofię. W 1862 roku papież Pius IX mianował go arcybiskupem warszawskim. W czerwcu 1863 roku, podczas powstania styczniowego, władze carskie wywiozły go do Jarosławia nad Wołgą. Zwolniony w 1883 roku, nie mógł wrócić do Warszawy i zamieszkał w Dźwiniaczce w archidiecezji lwowskiej. Zmarł w Krakowie 17 września 1895 roku.",
+   "significance": "W 1857 roku założył w Petersburgu zgromadzenie Sióstr Franciszkanek Rodziny Maryi. Napisał „Konferencje duchowne”, przeznaczone przede wszystkim dla seminariów, „Konferencje o powołaniu” oraz wspomnienie o siostrze, „Paulina, córka Ewy Felińskiej”. Na zesłaniu pomagał innym wygnańcom. Jan Paweł II ogłosił go błogosławionym w 2002 roku w Krakowie, a Benedykt XVI świętym w 2009 roku w Rzymie. Jego wspomnienie przypada 17 września i Liturgia Godzin czyta wtedy fragmenty obu zbiorów konferencji."
+  },
+  {
+   "id": "jozef-sebastian-pelczar",
+   "name": "Św. Józef Sebastian Pelczar",
+   "nameOriginal": "Józef Sebastian Pelczar",
+   "dates": "1842–1924",
+   "era": "XIX–XX w.",
+   "bio": "Urodził się 17 stycznia 1842 roku w Korczynie koło Krosna. Uczył się w Rzeszowie i w seminarium w Przemyślu, a w 1864 roku przyjął święcenia kapłańskie. Był wikariuszem w Samborze, potem studiował w Rzymie i uczył w przemyskim seminarium. Od 1877 roku był profesorem Uniwersytetu Jagiellońskiego w Krakowie, a w roku akademickim 1882/1883 jego rektorem. W 1894 roku założył z Klarą Szczęsną zgromadzenie Służebnic Najświętszego Serca Jezusowego, zwanych sercankami. W 1899 roku został biskupem pomocniczym w Przemyślu, a w 1900 roku biskupem tej diecezji. Zwołał trzy synody diecezjalne. Zmarł w Przemyślu w nocy z 27 na 28 marca 1924 roku.",
+   "significance": "Pisał prace z teologii, historii Kościoła i prawa kanonicznego, podręczniki, modlitewniki, listy pasterskie i kazania. Najbardziej znane jest „Życie duchowne”, którego ósme wydanie ukazało się w roku jego śmierci. W Krakowie przez wiele lat kierował Towarzystwem Oświaty Ludowej, które zakładało czytelnie i wypożyczalnie książek. Jako biskup otwierał ochronki, kuchnie dla ubogich i szkoły dla dziewcząt. Jan Paweł II ogłosił go błogosławionym w 1991 roku w Rzeszowie, a świętym w 2003 roku w Rzymie. Jego wspomnienie przypada 19 stycznia i Liturgia Godzin czyta wtedy fragment „Życia duchownego”."
   }
  ],
  "authorMapping": {
@@ -1033,6 +1276,33 @@
   "Wolfgang Pyrringer i św. Piotr Kanizjusz": "pyrringer-i-kanizjusz",
   "Św. Cyryl Jerozolimski": "cyryl-jerozolimski",
   "Św. Brunon z Kwerfurtu": "brunon-z-kwerfurtu",
-  "Św. Paschazjusz Radbert": "paschazjusz-radbert"
+  "Św. Paschazjusz Radbert": "paschazjusz-radbert",
+  "Diadoch z Fotyki": "diadoch-z-fotyki",
+  "Św. Doroteusz z Gazy": "doroteusz-z-gazy",
+  "Św. Grzegorz z Agrygentu": "grzegorz-z-agrygentu",
+  "Św. Proklus z Konstantynopola": "proklus-z-konstantynopola",
+  "Św. Sofroniusz Jerozolimski": "sofroniusz-jerozolimski",
+  "Teodoret z Cyru": "teodoret-z-cyru",
+  "Św. Asteriusz z Amazji": "asteriusz-z-amazji",
+  "Prokopiusz z Gazy": "prokopiusz-z-gazy",
+  "Św. Teodor Studyta": "teodor-studyta",
+  "Św. Amfilochiusz z Ikonium": "amfilochiusz-z-ikonium",
+  "Bazyli z Seleucji": "bazyli-z-seleucji",
+  "Pseudo-German z Konstantynopola": "pseudo-german-z-konstantynopola",
+  "Grzegorz z Antiochii": "grzegorz-z-antiochii",
+  "Teodot z Ancyry": "teodot-z-ancyry",
+  "Pseudo-Hipolit": "pseudo-hipolit",
+  "Pseudo-Grzegorz Cudotwórca": "pseudo-grzegorz-cudotworca",
+  "Św. Brunon z Segni": "brunon-z-segni",
+  "Jan Justus Lanspergiusz": "jan-justus-lanspergiusz",
+  "Bł. Ogeriusz z Lucedio": "ogeriusz-z-lucedio",
+  "Ryszard od Świętego Wiktora": "ryszard-od-swietego-wiktora",
+  "Św. Pius X": "pius-x",
+  "Św. Katarzyna ze Sieny": "katarzyna-ze-sieny",
+  "Św. Edyta Stein (Teresa Benedykta od Krzyża)": "edyta-stein",
+  "Bł. Jan Beyzym": "jan-beyzym",
+  "Św. Józef Bilczewski": "jozef-bilczewski",
+  "Św. Zygmunt Szczęsny Feliński": "zygmunt-szczesny-felinski",
+  "Św. Józef Sebastian Pelczar": "jozef-sebastian-pelczar"
  }
 }
