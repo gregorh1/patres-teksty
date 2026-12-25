@@ -1,0 +1,63 @@
+{
+  "formatVersion": 2,
+  "id": "jan-kazimierz-sluby-lwowskie",
+  "title": "Śluby lwowskie",
+  "titleOriginal": "Votum Ioannis Casimiri regis",
+  "author": "Jan Kazimierz",
+  "authorOriginal": "Ioannes Casimirus",
+  "era": "XVII w.",
+  "yearWritten": "1656",
+  "category": "historia",
+  "language": "pl",
+  "translator": "Claude (Opus)",
+  "translationYear": "2026",
+  "source": "W. J. Rudawski, Historiarum Poloniae ab excessu Vladislai IV ad pacem Olivensem usque libri IX, wyd. W. Mizler, Warszawa–Lipsk 1755, s. 241–242; wersja cyfrowa: skany Jagiellońskiej Biblioteki Cyfrowej, tekst przepisany z obrazów stron (domena publiczna)",
+  "license": "CC BY-SA 4.0",
+  "colophon": "Wersja 1.0, 24 grudnia 2026. Przekład z łaciny (wyd. W. J. Rudawski, *Historiarum Poloniae ab excessu Vladislai IV ad pacem Olivensem usque libri IX*, wyd. W. Mizler, Warszawa–Lipsk 1755, s. 241–242) w ramach projektu Patres. Przekład i lektura całości: Claude (Opus), bez lektury specjalisty.",
+  "description": "Modlitwa i publiczne zobowiązanie króla Jana Kazimierza, złożone we Lwowie 1 kwietnia 1656 roku. Od 1648 roku trwała wojna z Kozakami, potem zaczęła się wojna z Moskwą, a latem 1655 roku kraj najechali Szwedzi. Król musiał na pewien czas opuścić Rzeczpospolitą i złożył śluby po powrocie. Ten tekst zawiera całość w dłuższej z dwóch wersji, które znamy z dawnych druków. Król zwraca się do Maryi: „dzisiaj obieram Ciebie na moją Patronkę i na Królową moich państw”. Poleca Jej opiece kraj, wojska i wszystkie ludy i przyrzeka szerzyć Jej cześć. Ślubuje, że po zwycięstwie poprosi Stolicę Apostolską o doroczne święto. Klęski ostatnich siedmiu lat uważa za karę za ucisk ludzi stanu plebejskiego. Przyrzeka więc, że gdy nastanie pokój, uwolni lud „od niesprawiedliwych ciężarów i ucisku”. Na końcu prosi o łaskę wypełnienia tych ślubów. Liturgia Godzin czyta śluby 3 maja, w uroczystość Najświętszej Maryi Panny, Królowej Polski.",
+  "structureLabel": "Śluby",
+  "structureLabelEn": "Vows",
+  "chapters": [
+    {
+      "title": "Wstęp",
+      "intro": true,
+      "content": "1 kwietnia 1656 roku we Lwowie król Jan Kazimierz złożył ślub Matce Bożej. Rzeczpospolita była wtedy w ciężkim położeniu. Od 1648 roku trwała wojna z Kozakami Bohdana Chmielnickiego, potem doszła do niej wojna z Moskwą, a latem 1655 roku kraj najechali Szwedzi i król musiał na pewien czas go opuścić. Śluby złożył po powrocie, gdy opór przeciw najeźdźcom już narastał.\nTekst jest krótką modlitwą króla i zarazem publicznym zobowiązaniem. Król obiera Maryję na swoją Patronkę i na Królową swoich państw, poleca Jej opiece kraj, wojska i ludy (ustęp 1) i przyrzeka szerzyć Jej cześć (ustęp 2). Ślubuje, że po zwycięstwie będzie zabiegał u Stolicy Apostolskiej o doroczne święto (ustęp 3). Klęski ostatnich siedmiu lat uznaje za karę za ucisk ludzi stanu plebejskiego i ślubuje uwolnić lud od niesprawiedliwych ciężarów (ustęp 4). Na końcu prosi Maryję o łaskę wypełnienia tych przyrzeczeń (ustęp 5).\nLiturgia Godzin czyta śluby 3 maja, w uroczystość Najświętszej Maryi Panny, Królowej Polski.\nŚluby znamy z dawnych druków w dwóch wersjach, dłuższej i krótszej. Tłumaczymy całą wersję dłuższą, z łacińskiej kroniki Wawrzyńca Jana Rudawskiego, wydanej w 1755 roku. Krótsza, z kroniki Wespazjana Kochowskiego, nie ma kilku przyrzeczeń. Dawne druki, z których korzystaliśmy, podają tekst po łacinie i nie mówią, w jakim języku król wypowiedział te słowa. Podział na pięć ustępów jest nasz.\nTo nowy przekład, zrobiony przez Claude (Opus) bez lektury specjalisty."
+    },
+    {
+      "title": "Śluby lwowskie",
+      "content": "{1} Wielka Matko Boga-Człowieka i Najświętsza Dziewico! Ja, Jan Kazimierz, król z miłosierdzia Syna Twojego, Króla królów (por. Ap 19, 16) i Pana mojego, a także z Twojego miłosierdzia, padam do Twoich najświętszych stóp i dzisiaj[^1] obieram Ciebie na moją Patronkę i na Królową moich państw. Siebie samego i moje Królestwo Polskie, Wielkie Księstwo Litewskie, księstwa ruskie, pruskie, mazowieckie, żmudzkie, inflanckie, czernihowskie i inne, wojska obu narodów[^2] i wszystkie ludy polecam Twojej szczególnej opiece i obronie. W tym nieszczęsnym i niepewnym położeniu mojego królestwa pokornie błagam Cię o pomoc i miłosierdzie przeciw wrogom Świętego Kościoła Rzymskiego.\n{2} Zobowiązany do wdzięczności za Twoje ogromne dobrodziejstwa, czuję wraz z moim narodem nowe i gorące pragnienie, aby Ci służyć. Dlatego w imieniu własnym oraz moich dostojników[^3] i ludów przyrzekam Tobie i Twojemu Synowi, Panu Jezusowi Chrystusowi, że odtąd z całą gorliwością będę szerzył Twoją cześć i chwałę wszędzie na ziemiach mojego królestwa.\n{3} Przyrzekam ponadto i ślubuję, że gdy dzięki Twojemu przemożnemu wstawiennictwu i wielkiemu miłosierdziu Twojego Syna odniosę zwycięstwo nad wrogami, a zwłaszcza nad Szwedami, będę zabiegał u Stolicy Apostolskiej, aby na podziękowanie Tobie i Twojemu Synowi dzisiejszy dzień obchodzono co roku, po wieczne czasy, jako uroczysty i świąteczny. Wraz z biskupami mojego królestwa dołożę też starań, aby moje ludy wypełniały to, co przyrzekam.\n{4} Z wielkim bólem serca widzę jasno, że to z powodu jęków i ucisku ludzi stanu plebejskiego[^4] Syn Twój, sprawiedliwy Sędzia (por. 2 Tm 4, 8), zesłał na moje państwa w ciągu tych siedmiu lat[^5] plagi zarazy, wojen i innych nieszczęść. Dlatego przyrzekam ponadto i ślubuję, że gdy nastanie pokój, wraz ze wszystkimi stanami[^6] z całą powagą użyję wszelkich środków, aby lud mojego królestwa został uwolniony od niesprawiedliwych ciężarów i ucisku.\n{5} O najmiłosierniejsza Królowo i Pani, Ty dałaś mi wolę złożenia tych ślubów; wyjednaj mi też u Twojego Syna łaskę, abym je wypełnił.",
+      "notes": [
+        {
+          "n": 1,
+          "lemma": "dzisiaj",
+          "text": "król złożył te śluby 1 kwietnia 1656 roku we Lwowie, w czasie najazdu szwedzkiego zwanego potopem."
+        },
+        {
+          "n": 2,
+          "lemma": "wojska obu narodów",
+          "text": "wojska Korony Królestwa Polskiego i Wielkiego Księstwa Litewskiego, które razem tworzyły Rzeczpospolitą."
+        },
+        {
+          "n": 3,
+          "lemma": "moich dostojników",
+          "text": "w oryginale *satrapae*, dosłownie „satrapowie”: starożytną nazwą perskich namiestników łacina tamtej epoki określała wysokich urzędników i możnych. Tu chodzi zapewne o senatorów."
+        },
+        {
+          "n": 4,
+          "lemma": "ludzi stanu plebejskiego",
+          "text": "ludzi, którzy nie należeli do szlachty ani duchowieństwa: przede wszystkim chłopów, ale także mieszkańców miast."
+        },
+        {
+          "n": 5,
+          "lemma": "siedmiu lat",
+          "text": "wojny trwały od 1648 roku, kiedy wybuchło powstanie kozackie pod wodzą Bohdana Chmielnickiego. Potem doszły do nich wojna z Moskwą (od 1654 roku) i najazd szwedzki (od 1655 roku)."
+        },
+        {
+          "n": 6,
+          "lemma": "ze wszystkimi stanami",
+          "text": "chodzi o stany Rzeczypospolitej, które wraz z królem decydowały o jej sprawach na sejmie."
+        }
+      ]
+    }
+  ]
+}

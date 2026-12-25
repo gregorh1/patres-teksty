@@ -24,7 +24,7 @@ Pola jednego tekstu na liście:
 | `era` | wiek powstania, na przykład `IV w.` |
 | `yearWritten` | czas powstania dokładniej, jeżeli jest znany, na przykład `przełom I i II w.` |
 | `category` | rodzaj pisma, na przykład `patrystyka` albo `kaznodziejstwo` |
-| `translatedFrom` | język oryginału nowego przekładu: `la` (łacina), `grc` (greka), `it` (włoski) albo `de` (niemiecki); `null` w tekstach z Wikiźródeł i w polskich oryginałach |
+| `translatedFrom` | język, z którego powstał nowy przekład: `la` (łacina), `grc` (greka), `it` (włoski), `fr` (francuski), `es` (hiszpański), `en` (angielski), `de` (niemiecki), `fro` (starofrancuski), `syc` (syryjski), `oge` (starogruziński) albo `cu` (cerkiewnosłowiański); gdy dzieło przełożono z dawnego przekładu, jest to język tego przekładu; `null` w tekstach z Wikiźródeł i w polskich oryginałach |
 | `translator` | tłumacz albo redaktor przekładu; `null` w tekstach napisanych po polsku |
 | `translationYear` | rok przekładu |
 | `source` | wydanie, z którego powstał przekład albo odpis polskiego oryginału, albo źródło tekstu |
@@ -49,7 +49,7 @@ To ten sam plik, którego używa aplikacja Patres. Pola opisu tekstu mają te sa
 | `formatVersion` | wersja formatu pliku w aplikacji, dziś 2; tekstom z Wikiźródeł brakuje tego pola |
 | `language` | język tekstu, zawsze `pl` |
 | `description` | krótki opis dzieła |
-| `colophon` | metryczka przekładu: wersja i data, język oryginału, wydanie i tłumacz; w polskim oryginale wersja i data oraz kto odczytał skan; tekstom z Wikiźródeł brakuje tego pola |
+| `colophon` | metryczka przekładu: wersja i data, język źródła, wydanie i tłumacz; w polskim oryginale wersja i data oraz kto odczytał skan; tekstom z Wikiźródeł brakuje tego pola |
 | `chapters` | rozdziały w kolejności czytania |
 
 Pola rozdziału:

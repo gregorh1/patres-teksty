@@ -177,13 +177,13 @@ class Readme(unittest.TestCase):
             {'id': 'b', 'author': 'B', 'era': 'XVI w.',
              'license': z.PUBLIC_DOMAIN, 'translatedFrom': None,
              'words': 3_900_000},
-            {'id': next(iter(z.MODERN)), 'author': 'Pius XI', 'era': 'XX w.',
+            {'id': 'c', 'author': 'Pius XI', 'era': 'XX w.',
              'license': z.CC_BY_SA, 'translatedFrom': 'la', 'words': 1000},
         ]
         text = z.readme({'texts': texts})
         self.assertNotIn('$', text)
         self.assertIn('3 teksty, razem około 7,9 miliona słów', text)
-        self.assertIn('2 autorów od I do XVI wieku', text)
+        self.assertIn('3 autorów od I do XX wieku', text)
         self.assertIn('2 teksty to nowe przekłady: 1 dzieło przełożono '
                       'z łaciny i 1 z greki', text)
 
@@ -196,6 +196,17 @@ class Readme(unittest.TestCase):
             z.by_language(works('de', 'la', 'it', 'grc', 'la', 'grc')),
             '2 dzieła przełożono z łaciny, 2 z greki, 1 z włoskiego '
             'i 1 z niemieckiego')
+        self.assertEqual(z.by_language(works('fro')),
+                         '1 dzieło przełożono ze starofrancuskiego')
+
+    def test_language_of_a_colophon(self):
+        def code(colophon):
+            return z.LANGUAGES[z.TRANSLATED_FROM.search(colophon).group(1)]
+        self.assertEqual(code('Wersja 1.0. Przekład z łaciny (wyd. A)'), 'la')
+        self.assertEqual(code('Przekład ze starofrancuskiego (wyd. A)'),
+                         'fro')
+        self.assertEqual(code('Przekład z gruzińskiego przekładu zaginionego '
+                              'greckiego oryginału (wyd. A)'), 'oge')
 
 
 class Release(unittest.TestCase):

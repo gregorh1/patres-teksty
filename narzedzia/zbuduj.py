@@ -54,16 +54,18 @@ WIKISOURCE = {'bogurodzica', 'chryzostom-mysli', 'skarga-kazania-sejmowe'}
 # README.szablon.md describes by name too.
 SCANNED = {'beyzym-listy', 'bilczewski-listy-pasterskie',
            'felinski-konferencje', 'pelczar-zycie-duchowne'}
-# The texts written after the 17th century, which README.szablon.md names
-# apart from the range of centuries.
-MODERN = SCANNED | {'pius-x-divino-afflatu', 'pius-xi-ecclesiam-dei',
-                    'pius-xi-teterrima-ac-miseranda', 'stein-wiedza-krzyza'}
 MONTHS = ('stycznia', 'lutego', 'marca', 'kwietnia', 'maja', 'czerwca',
           'lipca', 'sierpnia', 'września', 'października', 'listopada',
           'grudnia')
-# The languages a colophon names ("Przekład z łaciny") and their codes.
-LANGUAGES = {'łaciny': 'la', 'greki': 'grc', 'włoskiego': 'it',
-             'niemieckiego': 'de'}
+# The languages a colophon names ("Przekład z łaciny") and their codes, in
+# the order of the README's list. For a work translated from an old
+# translation it is the language of that translation ("Przekład
+# z gruzińskiego przekładu zaginionego greckiego oryginału").
+LANGUAGES = {'z łaciny': 'la', 'z greki': 'grc', 'z włoskiego': 'it',
+             'z francuskiego': 'fr', 'z hiszpańskiego': 'es',
+             'z angielskiego': 'en', 'z niemieckiego': 'de',
+             'ze starofrancuskiego': 'fro', 'z syryjskiego': 'syc',
+             'z gruzińskiego': 'oge', 'z cerkiewnosłowiańskiego': 'cu'}
 ARCHIVE_FORMATS = ('epub', 'html', 'md', 'json')
 
 
@@ -421,7 +423,7 @@ def by_language(translations: list[dict]) -> str:
         if not n:
             continue
         works = f"{plural(n, 'dzieło', 'dzieła', 'dzieł')} przełożono"
-        parts.append(f'{n if parts else works} z {name}')
+        parts.append(f'{n if parts else works} {name}')
     if len(parts) < 2:
         return ''.join(parts)
     return f"{', '.join(parts[:-1])} i {parts[-1]}"
@@ -430,12 +432,11 @@ def by_language(translations: list[dict]) -> str:
 def readme(index: dict) -> str:
     texts = index['texts']
     ours = [e for e in texts if e['license'] == CC_BY_SA]
-    older = [e for e in texts if e['id'] not in MODERN]
-    centuries = sorted(century(e['era']) for e in older)
+    centuries = sorted(century(e['era']) for e in texts)
     values = {
         'teksty': plural(len(texts), 'tekst', 'teksty', 'tekstów'),
         'slowa': millions(sum(e['words'] for e in texts)),
-        'autorzy': plural(len({e['author'] for e in older}),
+        'autorzy': plural(len({e['author'] for e in texts}),
                           'autora', 'autorów', 'autorów'),
         'od': roman(centuries[0]),
         'do': roman(centuries[-1]),
@@ -908,11 +909,11 @@ def landing_page(index: dict) -> str:
            'chrześcijańskich z aplikacji Patres: '
            f"{plural(len(texts), 'tekst', 'teksty', 'tekstów')}, razem "
            f'około {words} miliona słów. Model językowy Claude (Opus) firmy '
-           f'Anthropic przełożył {ours} z nich z języków oryginału, prawie '
-           'wszystkie z łaciny i z greki. Tych przekładów nie czytał żaden '
-           'specjalista. Trzy teksty pochodzą z Wikiźródeł, a cztery ze '
-           'skanów dawnych polskich wydań. Te siedem tekstów jest w domenie '
-           'publicznej.</p>',
+           f'Anthropic przełożył {ours} z nich, najwięcej z łaciny i z greki. '
+           'Większość dzieł przełożył z języka oryginału, a część z dawnego '
+           'przekładu. Tych przekładów nie czytał żaden specjalista. Trzy '
+           'teksty pochodzą z Wikiźródeł, a cztery ze skanów dawnych polskich '
+           'wydań. Te siedem tekstów jest w domenie publicznej.</p>',
            '<p>Licencja, format plików i sposób podawania źródła są opisane '
            f'w <a href="{GITHUB}#readme">README repozytorium</a>.</p>',
            f'<p>Wszystkie teksty w jednym archiwum zip: {archives}.</p>',
@@ -945,7 +946,7 @@ def landing_page(index: dict) -> str:
 # --- Import from the app ---
 
 VERSION = re.compile(r'Wersja (\d+(?:\.\d+)*), (\d{1,2}) (\w+) (\d{4})')
-TRANSLATED_FROM = re.compile(r'Przekład z (\w+)')
+TRANSLATED_FROM = re.compile(r'Przekład (ze? \w+)')
 
 
 def load(path: Path):
@@ -969,13 +970,13 @@ def index_entry(listed: dict, text: dict, raw: bytes,
     m = TRANSLATED_FROM.search(colophon)
     if m:
         if m.group(1) not in LANGUAGES:
-            raise SystemExit(f'{text_id}: nowy język oryginału '
+            raise SystemExit(f'{text_id}: nowy język źródła '
                              f'"{m.group(1)}": dopisz go do LANGUAGES '
-                             'i do README.szablon.md')
+                             'i do FORMAT.md')
         translated_from = LANGUAGES[m.group(1)]
     if text['license'] == CC_BY_SA and not (version and translated_from):
         raise SystemExit(f'{text_id}: metryczka bez wersji, daty '
-                         'albo języka oryginału')
+                         'albo języka źródła')
     return {
         'id': text_id,
         'title': text['title'],
@@ -1065,10 +1066,6 @@ def check_index(index: dict) -> list[str]:
     if public != WIKISOURCE | SCANNED:
         problems.append(f'teksty w domenie publicznej to {sorted(public)}; '
                         'popraw WIKISOURCE, SCANNED i README.szablon.md')
-    modern = {e['id'] for e in texts if 17 < century(e['era']) < 99}
-    if modern != MODERN:
-        problems.append(f'teksty po XVII wieku to {sorted(modern)}; '
-                        'popraw MODERN i README.szablon.md')
     unknown = [e['id'] for e in texts if century(e['era']) == 99]
     if unknown:
         problems.append(f'epoka bez wieku: {unknown}')

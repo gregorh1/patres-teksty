@@ -4,11 +4,11 @@
 
 Polskie przekłady pism Ojców Kościoła i dawnych pisarzy chrześcijańskich z aplikacji Patres ([Google Play](https://play.google.com/store/apps/details?id=eu.devgreg.patres), [App Store](https://apps.apple.com/app/id6822321510)).
 
-Repozytorium zawiera $teksty, razem około $slowa miliona słów. To dzieła $autorzy od $od do $do wieku i osiem tekstów z XIX i XX wieku: trzy dokumenty Piusa X i Piusa XI, fragment *Wiedzy krzyża* Edyty Stein oraz pisma Zygmunta Szczęsnego Felińskiego, Józefa Sebastiana Pelczara, Jana Beyzyma i Józefa Bilczewskiego. $przeklady to nowe przekłady: $jezyki. Z pozostałych trzy pochodzą z Wikiźródeł, a cztery odczytaliśmy ze skanów dawnych polskich wydań. Spis wszystkich tekstów jest w pliku [SPIS.md](SPIS.md), a pliki do pobrania są na stronie projektu: $PAGES/.
+Repozytorium zawiera $teksty, razem około $slowa miliona słów. To dzieła $autorzy od $od do $do wieku. $przeklady to nowe przekłady: $jezyki. Z pozostałych trzy pochodzą z Wikiźródeł, a cztery odczytaliśmy ze skanów dawnych polskich wydań. Spis wszystkich tekstów jest w pliku [SPIS.md](SPIS.md), a pliki do pobrania są na stronie projektu: $PAGES/.
 
 ## Kto przełożył i opracował te teksty
 
-Nowe przekłady wykonał model językowy Claude (Opus) firmy Anthropic. Podstawą były wydania w językach oryginału, które są w domenie publicznej, albo ich wersje cyfrowe na wolnych licencjach. Metryczka każdego tekstu podaje wydanie, z którego powstał przekład.
+Nowe przekłady wykonał model językowy Claude (Opus) firmy Anthropic. Podstawą były wydania, które są w domenie publicznej, albo ich wersje cyfrowe na wolnych licencjach. Większość dzieł przełożył z języka oryginału. Część przełożył z dawnego przekładu, najczęściej łacińskiego, bo oryginał zaginął albo nie ma go w domenie publicznej. Metryczka każdego tekstu podaje wydanie, z którego powstał przekład.
 
 Przekładów nie czytał żaden specjalista, patrolog ani filolog klasyczny. Mogą zawierać błędy w rozumieniu oryginału, w imionach i w odsyłaczach do Pisma Świętego. W pracy naukowej korzystaj z wydania krytycznego i z przekładów wydanych drukiem.
 
@@ -71,4 +71,4 @@ Pliki w tym repozytorium generujemy skryptem z danych aplikacji, dlatego nie prz
 
 ## In English
 
-Polish translations of works of the Church Fathers and other early Christian writers, published with the Patres app: $n texts in all. Claude (Opus), Anthropic's language model, translated $p of them, nearly all from Greek and Latin, from editions that are in the public domain or under free licenses. No specialist has reviewed these translations, which are licensed under CC BY-SA 4.0. The other seven texts are in the public domain: three come from Polish Wikisource, and four Polish originals were read off scans of old editions. Edith Stein's text is in the public domain in the European Union, but its German original may still be protected in the United States. Each text is available as Markdown, EPUB, HTML and JSON; the files are on $PAGES/ and the JSON format is described (in Polish) in `FORMAT.md`.
+Polish translations of works of the Church Fathers and other early Christian writers, published with the Patres app: $n texts in all. Claude (Opus), Anthropic's language model, translated $p of them, most of them from Latin and Greek, from editions that are in the public domain or under free licenses. Some come from an old translation, because the original is lost or not in the public domain. No specialist has reviewed these translations, which are licensed under CC BY-SA 4.0. The other seven texts are in the public domain: three come from Polish Wikisource, and four Polish originals were read off scans of old editions. Edith Stein's text is in the public domain in the European Union, but its German original may still be protected in the United States. Each text is available as Markdown, EPUB, HTML and JSON; the files are on $PAGES/ and the JSON format is described (in Polish) in `FORMAT.md`.
