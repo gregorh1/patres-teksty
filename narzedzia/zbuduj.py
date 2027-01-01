@@ -10,9 +10,9 @@ Patres app.
     python3 narzedzia/zbuduj.py --sprawdz
         checks that those files and api/v1 agree, writes nothing
     python3 narzedzia/zbuduj.py --wydanie KATALOG
-        writes the site into KATALOG/strona (index.html, api/v1, each text
-        as EPUB and HTML) and the zip archives of a release into
-        KATALOG/archiwa
+        writes the site into KATALOG/strona (index.html, sitemap.xml,
+        api/v1, each text as EPUB and HTML) and the zip archives of
+        a release into KATALOG/archiwa
     python3 narzedzia/zbuduj.py --tag | --tytul | --notatki [LISTA]
         the tag, title and notes of a release; the notes name the texts
         added, completed, corrected or removed since LISTA, the previous
@@ -45,6 +45,13 @@ PAGES = 'https://gregorh1.github.io/patres-teksty'
 # it only up to about 500 KB and leaves out the text of the largest files.
 RAW = 'https://raw.githubusercontent.com/gregorh1/patres-teksty/main'
 ARCHIVES = GITHUB + '/releases/latest/download'
+# The app in the stores. Play Console counts who came to its listing by the
+# utm_source and utm_campaign of the link; without the country Apple opens
+# the American store, in English.
+GOOGLE_PLAY = ('https://play.google.com/store/apps/details'
+               '?id=eu.devgreg.patres&utm_source=patres-teksty'
+               '&utm_campaign=strona')
+APP_STORE = 'https://apps.apple.com/pl/app/id6822321510?l=pl'
 LICENSE_DEED = 'https://creativecommons.org/licenses/by-sa/4.0/deed.pl'
 CC_BY_SA = 'CC BY-SA 4.0'
 PUBLIC_DOMAIN = 'public_domain'
@@ -299,6 +306,11 @@ def facts(entry: dict, text: dict) -> list[tuple[str, str | None]]:
                     f"{entry['version']}, {polish_date(entry['date'])}"))
     out.append(('Licencja', None))
     return out
+
+
+def plain_description(text: dict) -> str:
+    return ' '.join(plain(p) for p in
+                    paragraphs(text.get('description') or ''))
 
 
 def md_license(entry: dict) -> str:
@@ -614,6 +626,10 @@ dl.metryczka dd { margin: 0; }
   font-size: .95rem; color: var(--slabszy);
   border-left: 2px solid var(--linia); padding-left: 1em;
 }
+.aplikacja {
+  margin: 1.5em 0; padding: .8em 0; font-size: .95rem;
+  border: solid var(--linia); border-width: 1px 0;
+}
 nav.spis ol { padding-left: 1.3em; }
 nav.spis li { margin: .15em 0; }
 .nr { color: var(--akcent); font-weight: 700; font-size: .8em; }
@@ -648,18 +664,57 @@ footer {
   }
   body { max-width: none; padding: 0; font-size: 11pt; }
   nav.spis { break-after: page; }
+  .aplikacja { display: none; }
   a { text-decoration: none; }
 }
 """
 
 
-def html_page(title: str, body: str) -> str:
+def html_page(title: str, description: str, body: str) -> str:
     return ('<!doctype html>\n<html lang="pl">\n<head>\n'
             '<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, '
             'initial-scale=1">\n'
-            f'<title>{esc(title)}</title>\n<style>{HTML_CSS}</style>\n'
+            f'<title>{esc(title)}</title>\n'
+            f'<meta name="description" content="{esc(description)}">\n'
+            f'<style>{HTML_CSS}</style>\n'
             f'</head>\n<body>\n{body}\n</body>\n</html>\n')
+
+
+def shortened(text: str, limit: int = 300) -> str:
+    """The text cut after a whole word, with "..." for the rest."""
+    if len(text) <= limit:
+        return text
+    return text[:limit - 2].rsplit(' ', 1)[0].rstrip(' .,;:–(„') + '...'
+
+
+def search_description(entry: dict, text: dict) -> str:
+    """What a search engine may show under the title of a text's page: who
+    translated it and how much of it is here, then what it is. The scope is
+    the one the page names, since a work marked as complete may still be
+    only what has survived of it, or one of its books."""
+    title = plain(text['title'])
+    if entry['license'] == CC_BY_SA:
+        language = next(name for name, code in LANGUAGES.items()
+                        if code == entry['translatedFrom'])
+        # A title that is a question ends its own sentence.
+        polish = 'Po polsku' if title[-1] in '?!' else 'po polsku'
+        lead = f'{title} {polish}, za darmo, w przekładzie AI {language}'
+    else:
+        lead = f'{title}, tekst za darmo'
+    scope = entry['structureLabel'] or ''
+    # "Kazanie" says nothing new after the title "Kazanie o jałmużnie".
+    if scope.casefold() not in title.casefold():
+        lead += f': {scope}'
+    return shortened(f'{lead}. {plain_description(text)}'.strip())
+
+
+def app_note() -> str:
+    return ('<p class="aplikacja">Bezpłatna aplikacja Patres z pismami Ojców '
+            'Kościoła działa bez internetu i nie wymaga konta. Jest w '
+            f'<a href="{esc(GOOGLE_PLAY)}">Google Play</a> na telefony '
+            f'z Androidem i w <a href="{esc(APP_STORE)}">App Store</a> '
+            "na iPhone'a.</p>")
 
 
 def footer(entry: dict | None) -> str:
@@ -685,7 +740,8 @@ def text_html(entry: dict, text: dict) -> str:
             f'{items(children) if children else ""}</li>'
             for label, i, children in nodes) + '</ol>'
 
-    out = ['<header>', *title_block(entry, text, 'h1'), '</header>',
+    out = ['<header>', *title_block(entry, text, 'h1'), app_note(),
+           '</header>',
            f'<nav class="spis"><h2>Spis treści</h2>'
            f'{items(toc_tree(chapters))}</nav>', '<main>']
     group = None
@@ -708,7 +764,7 @@ def text_html(entry: dict, text: dict) -> str:
         out.append('</section>')
     out += ['</main>', footer(entry)]
     return html_page(f"{plain(text['title'])} - {text['author']}",
-                     '\n'.join(out))
+                     search_description(entry, text), '\n'.join(out))
 
 
 EPUB_CSS = """body { margin: 0 4%; line-height: 1.5; }
@@ -846,8 +902,7 @@ def epub_files(entry: dict, text: dict, updated: str) -> list:
              f'<dc:rights>{esc(rights)}</dc:rights>']
     if text.get('source'):
         meta.append(f'<dc:source>{esc(text["source"])}</dc:source>')
-    description = ' '.join(plain(p) for p in
-                           paragraphs(text.get('description') or ''))
+    description = plain_description(text)
     if description:
         meta.append(f'<dc:description>{esc(description)}</dc:description>')
     if entry.get('date'):
@@ -914,6 +969,7 @@ def landing_page(index: dict) -> str:
            'przekładu. Tych przekładów nie czytał żaden specjalista. Trzy '
            'teksty pochodzą z Wikiźródeł, a cztery ze skanów dawnych polskich '
            'wydań. Te siedem tekstów jest w domenie publicznej.</p>',
+           app_note(),
            '<p>Licencja, format plików i sposób podawania źródła są opisane '
            f'w <a href="{GITHUB}#readme">README repozytorium</a>.</p>',
            f'<p>Wszystkie teksty w jednym archiwum zip: {archives}.</p>',
@@ -940,7 +996,22 @@ def landing_page(index: dict) -> str:
             f'<a href="api/v1/teksty/{e["id"]}.json">JSON</a> · '
             f'<a href="{files["md"]}">Markdown</a></p></li>')
     out += ['</ul>', '</main>', footer(None)]
-    return html_page('Patres - teksty', '\n'.join(out))
+    description = ('Pisma Ojców Kościoła i dawnych pisarzy chrześcijańskich '
+                   f'po polsku, za darmo: {count(index)} do czytania '
+                   'w przeglądarce i do pobrania jako EPUB. '
+                   f'{ours} z nich przełożył model AI Claude.')
+    return html_page('Patres - teksty', description, '\n'.join(out))
+
+
+def sitemap(index: dict) -> str:
+    """The pages for search engines, without dates: the date of a text's
+    version is often older than its last correction, and Google uses only
+    dates that are exact."""
+    pages = [f'{PAGES}/'] + [e['files']['html'] for e in index['texts']]
+    urls = ''.join(f'<url><loc>{esc(page)}</loc></url>\n' for page in pages)
+    return ('<?xml version="1.0" encoding="utf-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+            f'{urls}</urlset>\n')
 
 
 # --- Import from the app ---
@@ -1149,6 +1220,7 @@ def release(target: Path) -> int:
     (site / 'epub').mkdir()
     (site / 'html').mkdir()
     write(site / 'index.html', landing_page(index))
+    write(site / 'sitemap.xml', sitemap(index))
     updated = index['updated']
     for e in index['texts']:
         text = load(API / 'teksty' / f"{e['id']}.json")

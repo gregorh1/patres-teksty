@@ -318,6 +318,75 @@ class Html(unittest.TestCase):
         self.assertIn('<a href="#g2">Księga 1</a>', page)
         self.assertIn('1 &lt; 2', page)
 
+    def test_every_page_leads_to_the_app(self):
+        text = sample_text()
+        entry = sample_entry(text)
+        for page in (z.text_html(entry, text),
+                     z.landing_page({'texts': [entry]})):
+            self.assertIn('href="https://play.google.com/store/apps/details'
+                          '?id=eu.devgreg.patres&amp;utm_source=', page)
+            self.assertIn(f'href="{z.APP_STORE}"', page)
+        # Readers of an EPUB may be offline and keep the file for years.
+        for content in dict(z.epub_files(entry, text, '2026-11-20')).values():
+            self.assertNotIn('play.google.com', content)
+
+
+class SearchEngines(unittest.TestCase):
+    def describe(self, **changes) -> str:
+        text = sample_text()
+        text.update({k: v for k, v in changes.items() if k in text})
+        entry = dict(sample_entry(text), **changes)
+        return z.search_description(entry, text)
+
+    def test_description_names_the_scope(self):
+        self.assertEqual(self.describe(),
+                         'Próba po polsku, za darmo, w przekładzie AI '
+                         'z greki: 2 rozdziały. Opis dzieła.')
+        # A complete text may still be a part of the work: what has survived.
+        self.assertIn('z greki: 10 zachowanych ksiąg z 20. Opis',
+                      self.describe(status='complete',
+                                    structureLabel='10 zachowanych ksiąg z 20'))
+
+    def test_description_without_a_scope_to_name(self):
+        self.assertIn('z greki. Opis', self.describe(structureLabel=None))
+        self.assertIn('z greki. Opis', self.describe(
+            title='Kazanie o jałmużnie', structureLabel='Kazanie'))
+
+    def test_description_of_a_title_that_is_a_question(self):
+        self.assertTrue(self.describe(title='Kto czyta?').startswith(
+            'Kto czyta? Po polsku, za darmo'))
+
+    def test_description_of_a_text_that_is_not_our_translation(self):
+        self.assertEqual(self.describe(license='public_domain'),
+                         'Próba, tekst za darmo: 2 rozdziały. Opis dzieła.')
+
+    def test_long_description_ends_after_a_word(self):
+        self.assertEqual(z.shortened('Ala ma kota', 11), 'Ala ma kota')
+        self.assertEqual(z.shortened('Ala ma, kota', 11), 'Ala ma...')
+        self.assertEqual(z.shortened('Ala ma. Kot nie', 14), 'Ala ma. Kot...')
+        for limit in range(8, 40):
+            cut = z.shortened('Jeden dwa, trzy. Cztery pięć; sześć siedem osiem',
+                              limit)
+            self.assertLessEqual(len(cut), limit)
+            self.assertRegex(cut, r'\w\.\.\.$')
+
+    def test_description_is_escaped_in_the_page(self):
+        text = sample_text()
+        text['description'] = 'Mowa "o <chlebie>" & winie.'
+        page = z.text_html(sample_entry(text), text)
+        self.assertIn('2 rozdziały. Mowa &quot;o &lt;chlebie&gt;&quot; &amp; '
+                      'winie.">', page)
+        self.assertEqual(page.count('<meta name="description"'), 1)
+
+    def test_sitemap_lists_every_page(self):
+        entry = sample_entry(sample_text())
+        root = ElementTree.fromstring(
+            z.sitemap({'texts': [entry]}).encode('utf-8'))
+        space = '{http://www.sitemaps.org/schemas/sitemap/0.9}'
+        self.assertEqual(root.tag, space + 'urlset')
+        self.assertEqual([e.text for e in root.iter(space + 'loc')],
+                         [z.PAGES + '/', z.PAGES + '/html/proba.html'])
+
 
 if __name__ == '__main__':
     unittest.main()
