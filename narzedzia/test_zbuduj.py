@@ -378,6 +378,14 @@ class SearchEngines(unittest.TestCase):
                       'winie.">', page)
         self.assertEqual(page.count('<meta name="description"'), 1)
 
+    def test_only_the_landing_page_has_the_owner_tag(self):
+        text = sample_text()
+        entry = sample_entry(text)
+        head = z.landing_page({'texts': [entry]}).split('</head>')[0]
+        self.assertEqual(head.count('<meta name="google-site-verification" '
+                                    f'content="{z.GOOGLE_VERIFICATION}">'), 1)
+        self.assertNotIn('google-site-verification', z.text_html(entry, text))
+
     def test_sitemap_lists_every_page(self):
         entry = sample_entry(sample_text())
         root = ElementTree.fromstring(

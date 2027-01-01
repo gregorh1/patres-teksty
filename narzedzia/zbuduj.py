@@ -52,6 +52,9 @@ GOOGLE_PLAY = ('https://play.google.com/store/apps/details'
                '?id=eu.devgreg.patres&utm_source=patres-teksty'
                '&utm_campaign=strona')
 APP_STORE = 'https://apps.apple.com/pl/app/id6822321510?l=pl'
+# By this tag on the landing page Google Search Console knows the owner of
+# the site. It has to stay there: Google looks for it again from time to time.
+GOOGLE_VERIFICATION = '8hMejOSmP6mtVsDNDBbk1TH9E3oJTbr7N3z6EXUlNhc'
 LICENSE_DEED = 'https://creativecommons.org/licenses/by-sa/4.0/deed.pl'
 CC_BY_SA = 'CC BY-SA 4.0'
 PUBLIC_DOMAIN = 'public_domain'
@@ -670,14 +673,14 @@ footer {
 """
 
 
-def html_page(title: str, description: str, body: str) -> str:
+def html_page(title: str, description: str, body: str, head: str = '') -> str:
     return ('<!doctype html>\n<html lang="pl">\n<head>\n'
             '<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, '
             'initial-scale=1">\n'
             f'<title>{esc(title)}</title>\n'
             f'<meta name="description" content="{esc(description)}">\n'
-            f'<style>{HTML_CSS}</style>\n'
+            f'{head}<style>{HTML_CSS}</style>\n'
             f'</head>\n<body>\n{body}\n</body>\n</html>\n')
 
 
@@ -1000,7 +1003,9 @@ def landing_page(index: dict) -> str:
                    f'po polsku, za darmo: {count(index)} do czytania '
                    'w przeglądarce i do pobrania jako EPUB. '
                    f'{ours} z nich przełożył model AI Claude.')
-    return html_page('Patres - teksty', description, '\n'.join(out))
+    return html_page('Patres - teksty', description, '\n'.join(out),
+                     '<meta name="google-site-verification" '
+                     f'content="{GOOGLE_VERIFICATION}">\n')
 
 
 def sitemap(index: dict) -> str:
