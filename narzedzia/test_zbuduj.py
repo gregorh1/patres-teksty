@@ -352,9 +352,31 @@ class SearchEngines(unittest.TestCase):
         self.assertIn('z greki. Opis', self.describe(
             title='Kazanie o jałmużnie', structureLabel='Kazanie'))
 
-    def test_description_of_a_title_that_is_a_question(self):
-        self.assertTrue(self.describe(title='Kto czyta?').startswith(
-            'Kto czyta? Po polsku, za darmo'))
+    def test_page_title_of_a_translation(self):
+        text = sample_text()
+        self.assertEqual(z.page_title(text),
+                         f"Próba po polsku - {text['author']}")
+        self.assertIn(f'<title>{z.page_title(text)}</title>',
+                      z.text_html(sample_entry(text), text))
+        text['translator'] = None
+        self.assertEqual(z.page_title(text), f"Próba - {text['author']}")
+
+    def test_quotation_marks_close_a_title(self):
+        def title(**changes) -> str:
+            return z.in_polish(dict(sample_text(), **changes))
+
+        self.assertEqual(title(title='O modlitwie'),
+                         '„O modlitwie” po polsku')
+        self.assertEqual(title(title='Kto czyta?'), '„Kto czyta?” po polsku')
+        self.assertEqual(title(title='Objawienia'), 'Objawienia po polsku')
+        for text_id in z.QUOTED_TITLES:
+            self.assertEqual(title(id=text_id), '„Próba” po polsku')
+        self.assertTrue(self.describe(title='O modlitwie').startswith(
+            '„O modlitwie” po polsku, za darmo'))
+
+    def test_quoted_titles_are_those_of_our_texts(self):
+        texts = z.load(z.API / 'teksty.json')['texts']
+        self.assertLessEqual(z.QUOTED_TITLES, {e['id'] for e in texts})
 
     def test_description_of_a_text_that_is_not_our_translation(self):
         self.assertEqual(self.describe(license='public_domain'),

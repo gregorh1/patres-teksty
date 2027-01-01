@@ -691,6 +691,38 @@ def shortened(text: str, limit: int = 300) -> str:
     return text[:limit - 2].rsplit(' ', 1)[0].rstrip(' .,;:–(„') + '...'
 
 
+# These titles start with a noun, but "po polsku" would still read as a part
+# of them: "Wspomnienia spisane przez sekretarkę po polsku".
+QUOTED_TITLES = {
+    'de-chaugy-wspomnienia-o-joannie-de-chantal',
+    'jan-bosko-maraviglie-maria-ausiliatrice',
+    'jan-chryzostom-jakie-zony-nalezy-brac',
+    'montfort-traite-vraie-devotion',
+    'ogeriusz-z-lucedio-sermones-de-sermone-domini-in-cena',
+    'orygenes-homilie-o-ksiedze-jeremiasza-lacinskie',
+    'pius-x-divino-afflatu',
+    'pseudo-chryzostom-homilia-6-o-modlitwie',
+    'roza-z-limy-pisma',
+}
+
+
+def in_polish(text: dict) -> str:
+    """The title with the words by which people look for a translation.
+    Quotation marks close the title where those words would change what it
+    says: "O modlitwie po polsku" is about praying in Polish."""
+    title = plain(text['title'])
+    if (title.startswith(('O ', 'Do ', 'Na ', 'W ', 'Przeciw ', 'Przeciwko '))
+            or title[-1] in '?!' or text['id'] in QUOTED_TITLES):
+        title = f'„{title}”'
+    return f'{title} po polsku'
+
+
+def page_title(text: dict) -> str:
+    # A text without a translator was written in Polish.
+    title = in_polish(text) if text['translator'] else plain(text['title'])
+    return f"{title} - {text['author']}"
+
+
 def search_description(entry: dict, text: dict) -> str:
     """What a search engine may show under the title of a text's page: who
     translated it and how much of it is here, then what it is. The scope is
@@ -700,9 +732,7 @@ def search_description(entry: dict, text: dict) -> str:
     if entry['license'] == CC_BY_SA:
         language = next(name for name, code in LANGUAGES.items()
                         if code == entry['translatedFrom'])
-        # A title that is a question ends its own sentence.
-        polish = 'Po polsku' if title[-1] in '?!' else 'po polsku'
-        lead = f'{title} {polish}, za darmo, w przekładzie AI {language}'
+        lead = f'{in_polish(text)}, za darmo, w przekładzie AI {language}'
     else:
         lead = f'{title}, tekst za darmo'
     scope = entry['structureLabel'] or ''
@@ -766,7 +796,7 @@ def text_html(entry: dict, text: dict) -> str:
             out.append('</div>')
         out.append('</section>')
     out += ['</main>', footer(entry)]
-    return html_page(f"{plain(text['title'])} - {text['author']}",
+    return html_page(page_title(text),
                      search_description(entry, text), '\n'.join(out))
 
 
